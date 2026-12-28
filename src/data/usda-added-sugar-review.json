@@ -225,6 +225,10 @@
       "description": "Chicken, broilers or fryers, thigh, meat only, cooked, roasted",
       "rule": "zero-unsweetened"
     },
+    "172389": {
+      "description": "Chicken, broilers or fryers, thigh, meat only, cooked, stewed",
+      "rule": "zero-unsweetened"
+    },
     "172803": {
       "description": "Leavening agents, baking powder, double-acting, sodium aluminum sulfate",
       "rule": "zero-unsweetened"

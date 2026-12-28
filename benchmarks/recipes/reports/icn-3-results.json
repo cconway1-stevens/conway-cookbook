@@ -1,0 +1,170 @@
+[
+  {
+    "id": "apples-almond",
+    "title": "Apples and Almond Butter",
+    "assumptions": "Unheated. Generic unpeeled apple and plain unsalted almond butter (salt/brand unspecified). All ingredients weighed.",
+    "stats": [
+      {
+        "name": "Calories",
+        "target": 244,
+        "actual": 243.897,
+        "strict": true,
+        "floor": true
+      },
+      {
+        "name": "Fat",
+        "target": 18,
+        "actual": 17.782,
+        "strict": true,
+        "floor": true
+      },
+      {
+        "name": "Saturated Fat",
+        "target": 1,
+        "actual": 1.345,
+        "strict": false,
+        "floor": true
+      },
+      {
+        "name": "Sodium",
+        "target": 3,
+        "actual": 3.164,
+        "strict": false,
+        "floor": true
+      },
+      {
+        "name": "Carbohydrates",
+        "target": 19,
+        "actual": 18.974,
+        "strict": true,
+        "floor": true
+      },
+      {
+        "name": "Fiber",
+        "target": 6,
+        "actual": 5.529,
+        "strict": false,
+        "floor": true
+      },
+      {
+        "name": "Protein",
+        "target": 7,
+        "actual": 6.9,
+        "strict": true,
+        "floor": true
+      }
+    ]
+  },
+  {
+    "id": "broccoli-bites",
+    "title": "Broccoli Bites",
+    "assumptions": "All four main ingredients weighed. Low-fat cheddar/colby and plain dry breadcrumbs generic; pan spray not quantified.",
+    "stats": [
+      {
+        "name": "Calories",
+        "target": 142,
+        "actual": null,
+        "strict": null,
+        "floor": null
+      },
+      {
+        "name": "Fat",
+        "target": 3,
+        "actual": null,
+        "strict": null,
+        "floor": null
+      },
+      {
+        "name": "Saturated Fat",
+        "target": 2,
+        "actual": null,
+        "strict": null,
+        "floor": null
+      },
+      {
+        "name": "Sodium",
+        "target": 186,
+        "actual": 317.651,
+        "strict": false,
+        "floor": false
+      },
+      {
+        "name": "Carbohydrates",
+        "target": 19,
+        "actual": 16.953,
+        "strict": false,
+        "floor": false
+      },
+      {
+        "name": "Fiber",
+        "target": 3,
+        "actual": 3.351,
+        "strict": false,
+        "floor": true
+      },
+      {
+        "name": "Protein",
+        "target": 12,
+        "actual": 11.245,
+        "strict": false,
+        "floor": false
+      }
+    ]
+  },
+  {
+    "id": "baked-batatas",
+    "title": "Baked Batatas and Apples",
+    "assumptions": "Main edible weights explicit; generic sweet potato, apples and juice; salt and oil volume using USDA portions; spray weight unquantified; cooking retention not modeled.",
+    "stats": [
+      {
+        "name": "Calories",
+        "target": 102,
+        "actual": null,
+        "strict": null,
+        "floor": null
+      },
+      {
+        "name": "Fat",
+        "target": 3,
+        "actual": null,
+        "strict": null,
+        "floor": null
+      },
+      {
+        "name": "Saturated Fat",
+        "target": 0,
+        "actual": null,
+        "strict": null,
+        "floor": null
+      },
+      {
+        "name": "Sodium",
+        "target": 104,
+        "actual": 117.12,
+        "strict": false,
+        "floor": false
+      },
+      {
+        "name": "Carbohydrates",
+        "target": 21,
+        "actual": 22.485,
+        "strict": false,
+        "floor": false
+      },
+      {
+        "name": "Fiber",
+        "target": 2,
+        "actual": 2.029,
+        "strict": true,
+        "floor": true
+      },
+      {
+        "name": "Protein",
+        "target": 1,
+        "actual": 0.856,
+        "strict": false,
+        "floor": true
+      }
+    ]
+  }
+]

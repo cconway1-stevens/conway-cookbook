@@ -1,0 +1,725 @@
+{
+  "dataset": "USDA SR Legacy, April 2018",
+  "source": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+  "units": {
+    "Calories": "kcal",
+    "Protein": "g",
+    "Fat": "g",
+    "Carbohydrates": "g",
+    "Sodium": "mg",
+    "Fiber": "g",
+    "Saturated Fat": "g"
+  },
+  "foods": {
+    "167976": {
+      "description": "Candies, semisweet chocolate",
+      "nutrients": {
+        "Carbohydrates": 63.9,
+        "Calories": 480.0,
+        "Fiber": 5.9,
+        "Sodium": 11.0,
+        "Protein": 4.2,
+        "Saturated Fat": 17.75,
+        "Fat": 30.0
+      }
+    },
+    "168209": {
+      "description": "Raspberries, frozen, red, unsweetened",
+      "nutrients": {
+        "Protein": 1.15,
+        "Fiber": 4.3,
+        "Sodium": 4.0,
+        "Saturated Fat": 0.064,
+        "Fat": 0.81,
+        "Carbohydrates": 12.55,
+        "Calories": 56.0
+      }
+    },
+    "168450": {
+      "description": "Pumpkin, canned, without salt",
+      "nutrients": {
+        "Fiber": 2.9,
+        "Carbohydrates": 8.09,
+        "Calories": 34.0,
+        "Protein": 1.1,
+        "Fat": 0.28,
+        "Saturated Fat": 0.146,
+        "Sodium": 5.0
+      }
+    },
+    "169593": {
+      "description": "Cocoa, dry powder, unsweetened",
+      "nutrients": {
+        "Carbohydrates": 57.9,
+        "Calories": 228.0,
+        "Fiber": 37.0,
+        "Saturated Fat": 8.07,
+        "Sodium": 21.0,
+        "Protein": 19.6,
+        "Fat": 13.7
+      }
+    },
+    "169640": {
+      "description": "Honey",
+      "nutrients": {
+        "Saturated Fat": 0.0,
+        "Protein": 0.3,
+        "Fiber": 0.2,
+        "Sodium": 4.0,
+        "Fat": 0.0,
+        "Carbohydrates": 82.4,
+        "Calories": 304.0
+      }
+    },
+    "169641": {
+      "description": "Jams and preserves",
+      "nutrients": {
+        "Sodium": 32.0,
+        "Protein": 0.37,
+        "Fat": 0.07,
+        "Saturated Fat": 0.01,
+        "Fiber": 1.1,
+        "Carbohydrates": 68.86,
+        "Calories": 278.0
+      }
+    },
+    "169655": {
+      "description": "Sugars, granulated",
+      "nutrients": {
+        "Protein": 0.0,
+        "Sodium": 1.0,
+        "Fat": 0.0,
+        "Calories": 387.0,
+        "Saturated Fat": 0.0,
+        "Carbohydrates": 99.98,
+        "Fiber": 0.0
+      }
+    },
+    "169698": {
+      "description": "Cornstarch",
+      "nutrients": {
+        "Fat": 0.05,
+        "Carbohydrates": 91.27,
+        "Calories": 381.0,
+        "Protein": 0.26,
+        "Fiber": 0.9,
+        "Sodium": 9.0,
+        "Saturated Fat": 0.009
+      }
+    },
+    "170872": {
+      "description": "Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D",
+      "nutrients": {
+        "Sodium": 44.0,
+        "Protein": 3.37,
+        "Fat": 0.97,
+        "Saturated Fat": 0.633,
+        "Carbohydrates": 4.99,
+        "Calories": 42.0,
+        "Fiber": 0.0
+      }
+    },
+    "171320": {
+      "description": "Spices, cinnamon, ground",
+      "nutrients": {
+        "Fiber": 53.1,
+        "Protein": 3.99,
+        "Sodium": 10.0,
+        "Saturated Fat": 0.345,
+        "Fat": 1.24,
+        "Carbohydrates": 80.59,
+        "Calories": 247.0
+      }
+    },
+    "171332": {
+      "description": "Spices, pumpkin pie spice",
+      "nutrients": {
+        "Fat": 12.6,
+        "Carbohydrates": 69.28,
+        "Calories": 342.0,
+        "Fiber": 14.8,
+        "Sodium": 52.0,
+        "Protein": 5.76,
+        "Saturated Fat": 6.53
+      }
+    },
+    "171705": {
+      "description": "Avocados, raw, all commercial varieties",
+      "nutrients": {
+        "Protein": 2.0,
+        "Fiber": 6.7,
+        "Sodium": 7.0,
+        "Fat": 14.66,
+        "Saturated Fat": 2.126,
+        "Carbohydrates": 8.53,
+        "Calories": 160.0
+      }
+    },
+    "172470": {
+      "description": "Peanut butter, smooth style, without salt",
+      "nutrients": {
+        "Sodium": 17.0,
+        "Saturated Fat": 10.325,
+        "Protein": 22.21,
+        "Fiber": 5.0,
+        "Fat": 51.36,
+        "Carbohydrates": 22.31,
+        "Calories": 598.0
+      }
+    },
+    "172688": {
+      "description": "Bread, whole-wheat, commercially prepared",
+      "nutrients": {
+        "Fat": 3.5,
+        "Carbohydrates": 42.71,
+        "Calories": 252.0,
+        "Protein": 12.45,
+        "Fiber": 6.0,
+        "Sodium": 455.0,
+        "Saturated Fat": 0.722
+      }
+    },
+    "173424": {
+      "description": "Egg, whole, cooked, hard-boiled",
+      "nutrients": {
+        "Fiber": 0.0,
+        "Calories": 155.0,
+        "Protein": 12.58,
+        "Sodium": 124.0,
+        "Saturated Fat": 3.267,
+        "Fat": 10.61,
+        "Carbohydrates": 1.12
+      }
+    },
+    "173430": {
+      "description": "Butter, without salt",
+      "nutrients": {
+        "Calories": 717.0,
+        "Saturated Fat": 50.489,
+        "Fat": 81.11,
+        "Carbohydrates": 0.06,
+        "Protein": 0.85,
+        "Fiber": 0.0,
+        "Sodium": 11.0
+      }
+    },
+    "173944": {
+      "description": "Bananas, raw",
+      "nutrients": {
+        "Saturated Fat": 0.112,
+        "Carbohydrates": 22.84,
+        "Calories": 89.0,
+        "Fiber": 2.6,
+        "Sodium": 1.0,
+        "Protein": 1.09,
+        "Fat": 0.33
+      }
+    },
+    "174081": {
+      "description": "Tortillas, ready-to-bake or -fry, whole wheat",
+      "nutrients": {
+        "Fat": 9.76,
+        "Carbohydrates": 45.89,
+        "Calories": 310.0,
+        "Protein": 9.76,
+        "Fiber": 9.8,
+        "Saturated Fat": 4.878,
+        "Sodium": 617.0
+      }
+    },
+    "174524": {
+      "description": "Sauce, salsa, ready-to-serve",
+      "nutrients": {
+        "Sodium": 711.0,
+        "Fiber": 1.9,
+        "Protein": 1.52,
+        "Saturated Fat": 0.021,
+        "Carbohydrates": 6.64,
+        "Calories": 29.0,
+        "Fat": 0.17
+      }
+    }
+  },
+  "portions": {
+    "82319": {
+      "fdc": 167976,
+      "grams": 168.0,
+      "modifier": "cup chips (6 oz package)",
+      "amount": 1.0
+    },
+    "82674": {
+      "fdc": 168209,
+      "grams": 140.0,
+      "modifier": "cup, unthawed",
+      "amount": 1.0
+    },
+    "83114": {
+      "fdc": 168450,
+      "grams": 245.0,
+      "modifier": "cup",
+      "amount": 1.0
+    },
+    "85187": {
+      "fdc": 169593,
+      "grams": 5.4,
+      "modifier": "tbsp",
+      "amount": 1.0
+    },
+    "85265": {
+      "fdc": 169640,
+      "grams": 21.0,
+      "modifier": "tbsp",
+      "amount": 1.0
+    },
+    "85267": {
+      "fdc": 169641,
+      "grams": 20.0,
+      "modifier": "tbsp",
+      "amount": 1.0
+    },
+    "85288": {
+      "fdc": 169655,
+      "grams": 200.0,
+      "modifier": "cup",
+      "amount": 1.0
+    },
+    "85370": {
+      "fdc": 169698,
+      "grams": 128.0,
+      "modifier": "cup",
+      "amount": 1.0
+    },
+    "87459": {
+      "fdc": 170872,
+      "grams": 244.0,
+      "modifier": "cup",
+      "amount": 1.0
+    },
+    "88429": {
+      "fdc": 171320,
+      "grams": 2.6,
+      "modifier": "tsp",
+      "amount": 1.0
+    },
+    "88453": {
+      "fdc": 171332,
+      "grams": 1.7,
+      "modifier": "tsp",
+      "amount": 1.0
+    },
+    "89226": {
+      "fdc": 171705,
+      "grams": 201.0,
+      "modifier": "avocado, NS as to Florida or California",
+      "amount": 1.0
+    },
+    "90673": {
+      "fdc": 172470,
+      "grams": 32.0,
+      "modifier": "tbsp",
+      "amount": 2.0
+    },
+    "91108": {
+      "fdc": 172688,
+      "grams": 32.0,
+      "modifier": "slice",
+      "amount": 1.0
+    },
+    "92500": {
+      "fdc": 173424,
+      "grams": 50.0,
+      "modifier": "large",
+      "amount": 1.0
+    },
+    "92512": {
+      "fdc": 173430,
+      "grams": 14.2,
+      "modifier": "tbsp",
+      "amount": 1.0
+    },
+    "93514": {
+      "fdc": 173944,
+      "grams": 101.0,
+      "modifier": "small (6\" to 6-7/8\" long)",
+      "amount": 1.0
+    },
+    "93515": {
+      "fdc": 173944,
+      "grams": 118.0,
+      "modifier": "medium (7\" to 7-7/8\" long)",
+      "amount": 1.0
+    },
+    "93749": {
+      "fdc": 174081,
+      "grams": 41.0,
+      "modifier": "tortilla 1 serving",
+      "amount": 1.0
+    },
+    "94513": {
+      "fdc": 174524,
+      "grams": 36.0,
+      "modifier": "tbsp",
+      "amount": 2.0
+    }
+  },
+  "recipes": {
+    "va-pdf-128": {
+      "title": "Peanut Butter and Banana Milkshake",
+      "source": "https://nutrition.va.gov/NUTRITION/docs/UpdatedPatientEd/HealthyCookingatHome_March2021.pdf#page=128",
+      "yield": "4",
+      "portionCount": 4,
+      "reference": {
+        "Calories": 225.0,
+        "Fat": 8.5,
+        "Saturated Fat": 1.5,
+        "Sodium": 25.0,
+        "Carbohydrates": 32.0,
+        "Fiber": 4.0,
+        "Protein": 6.5
+      },
+      "assumptions": "Use raw banana data for frozen bananas with no other ingredient, omit unspecified extra milk; unsalted smooth natural peanut butter proxy.",
+      "items": [
+        {
+          "line": "4 frozen medium bananas",
+          "components": [
+            {
+              "fdc": 173944,
+              "portion": 93515,
+              "factor": 4
+            }
+          ]
+        },
+        {
+          "line": "3/4 cup 1% milk",
+          "components": [
+            {
+              "fdc": 170872,
+              "portion": 87459,
+              "factor": 0.75
+            }
+          ]
+        },
+        {
+          "line": "2 tablespoons creamy natural peanut butter",
+          "components": [
+            {
+              "fdc": 172470,
+              "portion": 90673,
+              "factor": 1
+            }
+          ]
+        }
+      ]
+    },
+    "va-pdf-19": {
+      "title": "Savory Avocado Toast",
+      "source": "https://nutrition.va.gov/NUTRITION/docs/UpdatedPatientEd/HealthyCookingatHome_March2021.pdf#page=19",
+      "yield": "1",
+      "portionCount": 1,
+      "reference": {
+        "Calories": 245.0,
+        "Fat": 15.0,
+        "Saturated Fat": 3.5,
+        "Sodium": 390.0,
+        "Carbohydrates": 18.0,
+        "Fiber": 6.0,
+        "Protein": 10.5
+      },
+      "assumptions": "Assume large egg and all-commercial-variety avocado, generic salsa.",
+      "items": [
+        {
+          "line": "1 slice whole wheat bread",
+          "components": [
+            {
+              "fdc": 172688,
+              "portion": 91108,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "1 hardboiled egg",
+          "components": [
+            {
+              "fdc": 173424,
+              "portion": 92500,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "1/4 avocado",
+          "components": [
+            {
+              "fdc": 171705,
+              "portion": 89226,
+              "factor": 0.25
+            }
+          ]
+        },
+        {
+          "line": "2 tablespoons salsa",
+          "components": [
+            {
+              "fdc": 174524,
+              "portion": 94513,
+              "factor": 1
+            }
+          ]
+        }
+      ]
+    },
+    "va-pdf-20": {
+      "title": "Breakfast PB&J Wrap-Up",
+      "source": "https://nutrition.va.gov/NUTRITION/docs/UpdatedPatientEd/HealthyCookingatHome_March2021.pdf#page=20",
+      "yield": "1",
+      "portionCount": 1,
+      "reference": {
+        "Calories": 370.0,
+        "Fat": 10.0,
+        "Saturated Fat": 5.0,
+        "Sodium": 150.0,
+        "Carbohydrates": 70.0,
+        "Fiber": 6.0,
+        "Protein": 8.0
+      },
+      "assumptions": "USDA generic whole wheat tortilla 41g; recipe specifies 8-inch. Generic fruit preserves and unsalted smooth peanut butter.",
+      "items": [
+        {
+          "line": "1 whole wheat tortilla",
+          "components": [
+            {
+              "fdc": 174081,
+              "portion": 93749,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "2 tablespoons natural peanut butter",
+          "components": [
+            {
+              "fdc": 172470,
+              "portion": 90673,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "2 tablespoons fruit preserves",
+          "components": [
+            {
+              "fdc": 169641,
+              "portion": 85267,
+              "factor": 2
+            }
+          ]
+        },
+        {
+          "line": "1 small banana",
+          "components": [
+            {
+              "fdc": 173944,
+              "portion": 93514,
+              "factor": 1
+            }
+          ]
+        }
+      ]
+    },
+    "va-pdf-120": {
+      "title": "Simple Pumpkin Pudding",
+      "source": "https://nutrition.va.gov/NUTRITION/docs/UpdatedPatientEd/HealthyCookingatHome_March2021.pdf#page=120",
+      "yield": "4",
+      "portionCount": 4,
+      "reference": {
+        "Calories": 120.0,
+        "Fat": 1.0,
+        "Saturated Fat": 0.0,
+        "Sodium": 50.0,
+        "Carbohydrates": 24.0,
+        "Fiber": 1.5,
+        "Protein": 4.0
+      },
+      "assumptions": "Use canned unsalted puree, first listed option. Convert 2 tbsp to 1/8 cup.",
+      "items": [
+        {
+          "line": "1 3/4 cups 1% milk",
+          "components": [
+            {
+              "fdc": 170872,
+              "portion": 87459,
+              "factor": 1.75
+            }
+          ]
+        },
+        {
+          "line": "1/2 cup pumpkin puree",
+          "components": [
+            {
+              "fdc": 168450,
+              "portion": 83114,
+              "factor": 0.5
+            }
+          ]
+        },
+        {
+          "line": "1/4 cup sugar",
+          "components": [
+            {
+              "fdc": 169655,
+              "portion": 85288,
+              "factor": 0.25
+            }
+          ]
+        },
+        {
+          "line": "2 tablespoons cornstarch",
+          "components": [
+            {
+              "fdc": 169698,
+              "portion": 85370,
+              "factor": 0.125
+            }
+          ]
+        },
+        {
+          "line": "1/2 teaspoon pumpkin pie spice",
+          "components": [
+            {
+              "fdc": 171332,
+              "portion": 88453,
+              "factor": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    "va-pdf-125": {
+      "title": "Chocolate-Raspberry Banana Sorbet",
+      "source": "https://nutrition.va.gov/NUTRITION/docs/UpdatedPatientEd/HealthyCookingatHome_March2021.pdf#page=125",
+      "yield": "4",
+      "portionCount": 4,
+      "reference": {
+        "Calories": 100.0,
+        "Fat": 2.0,
+        "Saturated Fat": 1.0,
+        "Sodium": 10.0,
+        "Carbohydrates": 22.0,
+        "Fiber": 4.5,
+        "Protein": 2.0
+      },
+      "assumptions": "Use raw banana for frozen bananas; unsweetened raspberries assumed; semisweet chips 168g/cup.",
+      "items": [
+        {
+          "line": "2 frozen medium bananas",
+          "components": [
+            {
+              "fdc": 173944,
+              "portion": 93515,
+              "factor": 2
+            }
+          ]
+        },
+        {
+          "line": "1 cup frozen raspberries",
+          "components": [
+            {
+              "fdc": 168209,
+              "portion": 82674,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "1/4 cup 1% milk",
+          "components": [
+            {
+              "fdc": 170872,
+              "portion": 87459,
+              "factor": 0.25
+            }
+          ]
+        },
+        {
+          "line": "1 1/2 tablespoons cocoa powder",
+          "components": [
+            {
+              "fdc": 169593,
+              "portion": 85187,
+              "factor": 1.5
+            }
+          ]
+        },
+        {
+          "line": "2 tablespoons semisweet chocolate chips",
+          "components": [
+            {
+              "fdc": 167976,
+              "portion": 82319,
+              "factor": 0.125
+            }
+          ]
+        }
+      ]
+    },
+    "va-pdf-114": {
+      "title": "Caramelized Bananas",
+      "source": "https://nutrition.va.gov/NUTRITION/docs/UpdatedPatientEd/HealthyCookingatHome_March2021.pdf#page=114",
+      "yield": "2",
+      "portionCount": 2,
+      "reference": {
+        "Calories": 150.0,
+        "Fat": 3.5,
+        "Saturated Fat": 2.0,
+        "Sodium": 25.0,
+        "Carbohydrates": 32.0,
+        "Fiber": 3.5,
+        "Protein": 1.5
+      },
+      "assumptions": "Assume medium bananas, honey first listed, minimum of cinnamon range; cooking retention and pan losses not modeled.",
+      "items": [
+        {
+          "line": "2 bananas",
+          "components": [
+            {
+              "fdc": 173944,
+              "portion": 93515,
+              "factor": 2
+            }
+          ]
+        },
+        {
+          "line": "1/2 tablespoon unsalted butter",
+          "components": [
+            {
+              "fdc": 173430,
+              "portion": 92512,
+              "factor": 0.5
+            }
+          ]
+        },
+        {
+          "line": "1 tablespoon honey",
+          "components": [
+            {
+              "fdc": 169640,
+              "portion": 85265,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "1/2 teaspoon cinnamon",
+          "components": [
+            {
+              "fdc": 171320,
+              "portion": 88429,
+              "factor": 0.5
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

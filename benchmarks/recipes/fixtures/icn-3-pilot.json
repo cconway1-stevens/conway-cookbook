@@ -1,0 +1,421 @@
+{
+  "dataset": "USDA SR Legacy April 2018",
+  "units": {
+    "Calories": "kcal",
+    "Protein": "g",
+    "Fat": "g",
+    "Carbohydrates": "g",
+    "Sodium": "mg",
+    "Fiber": "g",
+    "Saturated Fat": "g"
+  },
+  "foods": {
+    "168482": {
+      "description": "Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)",
+      "nutrients": {
+        "Fiber": 3.0,
+        "Saturated Fat": 0.018,
+        "Carbohydrates": 20.12,
+        "Calories": 86.0,
+        "Sodium": 55.0,
+        "Fat": 0.05,
+        "Protein": 1.57
+      }
+    },
+    "168588": {
+      "description": "Nuts, almond butter, plain, without salt added",
+      "nutrients": {
+        "Fat": 55.5,
+        "Fiber": 10.3,
+        "Protein": 20.96,
+        "Sodium": 7.0,
+        "Carbohydrates": 18.82,
+        "Calories": 614.0,
+        "Saturated Fat": 4.152
+      }
+    },
+    "168833": {
+      "description": "Sugars, brown",
+      "nutrients": {
+        "Fat": 0.0,
+        "Carbohydrates": 98.09,
+        "Calories": 380.0,
+        "Saturated Fat": 0.0,
+        "Protein": 0.12,
+        "Fiber": 0.0,
+        "Sodium": 28.0
+      }
+    },
+    "169098": {
+      "description": "Orange juice, raw (Includes foods for USDA's Food Distribution Program)",
+      "nutrients": {
+        "Protein": 0.7,
+        "Fiber": 0.2,
+        "Sodium": 1.0,
+        "Saturated Fat": 0.024,
+        "Fat": 0.2,
+        "Carbohydrates": 10.4,
+        "Calories": 45.0
+      }
+    },
+    "169968": {
+      "description": "Broccoli, frozen, chopped, unprepared",
+      "nutrients": {
+        "Carbohydrates": 4.78,
+        "Calories": 26.0,
+        "Protein": 2.81,
+        "Fiber": 3.0,
+        "Sodium": 24.0,
+        "Saturated Fat": 0.044,
+        "Fat": 0.29
+      }
+    },
+    "171320": {
+      "description": "Spices, cinnamon, ground",
+      "nutrients": {
+        "Fiber": 53.1,
+        "Protein": 3.99,
+        "Sodium": 10.0,
+        "Saturated Fat": 0.345,
+        "Fat": 1.24,
+        "Carbohydrates": 80.59,
+        "Calories": 247.0
+      }
+    },
+    "171688": {
+      "description": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
+      "nutrients": {
+        "Carbohydrates": 13.81,
+        "Calories": 52.0,
+        "Saturated Fat": 0.028,
+        "Fat": 0.17,
+        "Fiber": 2.4,
+        "Sodium": 1.0,
+        "Protein": 0.26
+      }
+    },
+    "171689": {
+      "description": "Apples, raw, without skin",
+      "nutrients": {
+        "Saturated Fat": 0.021,
+        "Carbohydrates": 12.76,
+        "Calories": 48.0,
+        "Sodium": 0.0,
+        "Fiber": 1.3,
+        "Protein": 0.27,
+        "Fat": 0.13
+      }
+    },
+    "172203": {
+      "description": "Egg, white, raw, frozen, pasteurized",
+      "nutrients": {
+        "Sodium": 169.0,
+        "Fat": 0.0,
+        "Carbohydrates": 1.04,
+        "Calories": 48.0,
+        "Protein": 10.2,
+        "Saturated Fat": 0.0,
+        "Fiber": 0.0
+      }
+    },
+    "172336": {
+      "description": "Oil, canola",
+      "nutrients": {
+        "Fat": 100.0,
+        "Saturated Fat": 7.365,
+        "Protein": 0.0,
+        "Carbohydrates": 0.0,
+        "Calories": 884.0,
+        "Fiber": 0.0,
+        "Sodium": 0.0
+      }
+    },
+    "173439": {
+      "description": "Cheese, low fat, cheddar or colby",
+      "nutrients": {
+        "Sodium": 873.0,
+        "Fat": 7.0,
+        "Carbohydrates": 1.91,
+        "Calories": 173.0,
+        "Fiber": 0.0,
+        "Protein": 24.35,
+        "Saturated Fat": 4.342
+      }
+    },
+    "173468": {
+      "description": "Salt, table",
+      "nutrients": {
+        "Fiber": 0.0,
+        "Sodium": 38758.0,
+        "Saturated Fat": 0.0,
+        "Protein": 0.0,
+        "Fat": 0.0,
+        "Carbohydrates": 0.0,
+        "Calories": 0.0
+      }
+    },
+    "174928": {
+      "description": "Bread, crumbs, dry, grated, plain",
+      "nutrients": {
+        "Fat": 5.3,
+        "Protein": 13.35,
+        "Fiber": 4.5,
+        "Sodium": 732.0,
+        "Carbohydrates": 71.98,
+        "Calories": 395.0,
+        "Saturated Fat": 1.203
+      }
+    }
+  },
+  "portions": {
+    "83855": {
+      "fdc": 168833,
+      "grams": 220.0,
+      "modifier": "cup packed",
+      "amount": 1.0
+    },
+    "88429": {
+      "fdc": 171320,
+      "grams": 2.6,
+      "modifier": "tsp",
+      "amount": 1.0
+    },
+    "90375": {
+      "fdc": 172336,
+      "grams": 218.0,
+      "modifier": "cup",
+      "amount": 1.0
+    },
+    "92594": {
+      "fdc": 173468,
+      "grams": 6.0,
+      "modifier": "tsp",
+      "amount": 1.0
+    }
+  },
+  "recipes": {
+    "apples-almond": {
+      "title": "Apples and Almond Butter",
+      "source": "https://theicn.org/cnrb/pdfs/CACFP_Snack_Menu_Planner-Quantity_Recipes_Ages6-18/usdacacfp_snack-recipe_quantity_Apples_and_Almond_Butter_ages6-18.pdf",
+      "sourceSha256": "1296052b5f9c036403d9826c1dafba35fde9e325b403227c6f685685275723a2",
+      "yield": "25",
+      "portionCount": 25,
+      "reference": {
+        "Calories": 244.0,
+        "Fat": 18.0,
+        "Saturated Fat": 1.0,
+        "Sodium": 3.0,
+        "Carbohydrates": 19.0,
+        "Fiber": 6.0,
+        "Protein": 7.0
+      },
+      "assumptions": "Unheated. Generic unpeeled apple and plain unsalted almond butter (salt/brand unspecified). All ingredients weighed.",
+      "items": [
+        {
+          "line": "5 lb 3 oz fresh unpeeled cored apples",
+          "components": [
+            {
+              "fdc": 171688,
+              "mass": {
+                "amount": 83,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "1 lb 12 oz smooth almond butter",
+          "components": [
+            {
+              "fdc": 168588,
+              "mass": {
+                "amount": 28,
+                "unit": "oz"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "broccoli-bites": {
+      "title": "Broccoli Bites",
+      "source": "https://theicn.org/cnrb/pdfs/cacfp/Broccoli-Bites_25-50.pdf",
+      "sourceSha256": "3dcaa9116ed4e7e826f79be14467abc0156b9cfc23e2fc37e3bb4064ec725516",
+      "yield": "25",
+      "portionCount": 25,
+      "reference": {
+        "Calories": 142.0,
+        "Fat": 3.0,
+        "Saturated Fat": 2.0,
+        "Sodium": 186.0,
+        "Carbohydrates": 19.0,
+        "Fiber": 3.0,
+        "Protein": 12.0
+      },
+      "assumptions": "All four main ingredients weighed. Low-fat cheddar/colby and plain dry breadcrumbs generic; pan spray not quantified.",
+      "items": [
+        {
+          "line": "4 lb 12 oz chopped frozen broccoli",
+          "components": [
+            {
+              "fdc": 169968,
+              "mass": {
+                "amount": 76,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "12 oz low-fat cheddar cheese",
+          "components": [
+            {
+              "fdc": 173439,
+              "mass": {
+                "amount": 12,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "1 lb 12 oz frozen egg whites thawed",
+          "components": [
+            {
+              "fdc": 172203,
+              "mass": {
+                "amount": 28,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "15 oz bread crumbs",
+          "components": [
+            {
+              "fdc": 174928,
+              "mass": {
+                "amount": 15,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "Pan release spray (unquantified)",
+          "excluded": "unquantified spray; calories/fat potentially omitted",
+          "mask": [
+            "Calories",
+            "Fat",
+            "Saturated Fat"
+          ]
+        }
+      ]
+    },
+    "baked-batatas": {
+      "title": "Baked Batatas and Apples",
+      "source": "https://theicn.org/cnrb/pdfs/2021_508c/Baked-Batatas-and-Apples.25-50_508c_2021.pdf",
+      "sourceSha256": "19531351af6acc6949396fc43c6d39d327436b19ae95e698fa5383230df2266d",
+      "yield": "25",
+      "portionCount": 25,
+      "reference": {
+        "Calories": 102.0,
+        "Fat": 3.0,
+        "Saturated Fat": 0.0,
+        "Sodium": 104.0,
+        "Carbohydrates": 21.0,
+        "Fiber": 2.0,
+        "Protein": 1.0
+      },
+      "assumptions": "Main edible weights explicit; generic sweet potato, apples and juice; salt and oil volume using USDA portions; spray weight unquantified; cooking retention not modeled.",
+      "items": [
+        {
+          "line": "3/4 cup packed brown sugar",
+          "components": [
+            {
+              "fdc": 168833,
+              "portion": 83855,
+              "factor": 0.75
+            }
+          ]
+        },
+        {
+          "line": "2 tsp ground cinnamon",
+          "components": [
+            {
+              "fdc": 171320,
+              "portion": 88429,
+              "factor": 2
+            }
+          ]
+        },
+        {
+          "line": "1 tsp table salt",
+          "components": [
+            {
+              "fdc": 173468,
+              "portion": 92594,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "1 spray nonstick cooking spray",
+          "excluded": "unquantified spray; calories/fat potentially omitted",
+          "mask": [
+            "Calories",
+            "Fat",
+            "Saturated Fat"
+          ]
+        },
+        {
+          "line": "2 lb 3.5 oz peeled raw sweet potatoes",
+          "components": [
+            {
+              "fdc": 168482,
+              "mass": {
+                "amount": 35.5,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "2 lb 15 oz fresh peeled cored apple",
+          "components": [
+            {
+              "fdc": 171689,
+              "mass": {
+                "amount": 47,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "1/4 cup canola oil",
+          "components": [
+            {
+              "fdc": 172336,
+              "portion": 90375,
+              "factor": 0.25
+            }
+          ]
+        },
+        {
+          "line": "8 oz orange juice",
+          "components": [
+            {
+              "fdc": 169098,
+              "mass": {
+                "amount": 8,
+                "unit": "oz"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

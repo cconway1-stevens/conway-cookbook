@@ -2104,7 +2104,7 @@
   "chicken-noodle-soup": {
     "yield": "6",
     "portionCount": 6,
-    "assumptions": "Edible cooked chicken weight and exact broth are required for a credible total.",
+    "assumptions": "Estimated with USDA Food Buying Guide yield: 1½ lb skinless bone-in thighs × 0.53 = 12.72 oz cooked boneless meat, mapped to stewed thigh. Cooking-specific yield varies; nutrients transferred from the thighs into the soup broth are not separately quantified. Generic stock is a proxy; salt and pepper are unmeasured. Not a measured prepared serving.",
     "items": [
       {
         "line": "1 tablespoon olive oil",
@@ -2172,7 +2172,16 @@
       },
       {
         "line": "1½ pounds bone-in chicken thighs, skin removed",
-        "unresolved": "Bone-in thigh weight is not edible meat weight; weigh cooked edible meat and account for broth."
+        "components": [
+          {
+            "fdc": 172389,
+            "mass": {
+              "amount": 12.72,
+              "unit": "oz"
+            },
+            "note": "USDA Food Buying Guide 0.53 cooked edible yield from boned skinless thigh; cooked stewed meat is the proxy. Soup liquid retains an unknown amount of rendered nutrients."
+          }
+        ]
       },
       {
         "line": "2 thyme sprigs",

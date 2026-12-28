@@ -1,0 +1,25 @@
+# External recipe reference audit: 9 executed predictions out of 100+ reference candidates
+
+| Cohort | Predictions | Available checks | Strict 5% | Practical floors | Core macro strict | Core macro practical |
+|---|---:|---:|---:|---:|---:|---:|
+| VA six volumetric recipes | 6 | 42/42 | 10/42 | 20/42 | 5/24 | 10/24 |
+| USDA ICN weighted pilot | 3 | 15/21 | 5/15 | 10/15 | 4/8 | 5/8 |
+
+VA 100-candidate list is reference extraction only; 94 VA recipes remain unreviewed. ICN three are separate reference PDFs; 6 unavailable ICN nutrients (Calories, Fat, Saturated Fat on both cooked recipes) reflect unquantified pan-release spray. Unavailable count is visible, not part of pass numerator or denominator. The aggregate is **9 executed recipe predictions**, 57 comparable checks, 15 strict and 30 practical passes; 6 unknowns. Do not use aggregate as representative random accuracy: VA six were selected for short/simple mapping; ICN three selected to prioritize weights. `run_pilots.mjs` regenerates counts.
+
+## Visual audit
+Rendered actual PDF pages 19, 20, 114, 120, 125, 128 of VA source and all 8 pages of three ICN PDFs. Verified all ingredients, seven per-serving nutrition values, and yield counts. VA source recipes use household units, implicit size assumptions, generic brands; exact physical preparation/label data not given. ICN source recipe main ingredient weights exact, but two cooked recipes include an unmeasured spray. None specifies all ingredient brands or laboratory method. Both sources may themselves derive nutrients from USDA/label data. External published reference, not lab ground truth.
+
+## VA discrepancies
+- PB banana milkshake, 4 servings: printed 225 kcal / 8.5g fat; independent result 172.08 / 4.94g. Actual source has 4 medium bananas, ¾ cup 1% milk (more as needed), 2 tbsp natural PB, no extra ingredient omitted. Extra milk and product choices unspecified.
+- PB&J wrap-up, 1 serving, printed 370 kcal / 10g fat; independent sum 519.55 / 20.80g. Actual PDF says 2 tbsp natural PB, 2 tbsp fruit preserves, 1 small banana, 1 8-inch whole grain wrap. Generic tortilla and preserves may differ; typical 2 tbsp PB alone can exceed reported total fat, so reference inconsistency is plausible. Do not retune to that number.
+- Savory avocado toast, 1 serving, 245 kcal vs 248.98; avocado and egg size, bread/salsa brands unspecified. Macronutrients and sodium differ.
+- Pumpkin pudding, 4 servings, all four core nutrients within practical floors. Saturated fat reported 0 vs estimate 0.735g; precision/rounding or milk brand may explain part. Sorbet and caramelized bananas vary by banana size, seasoning range, product choices and cooking.
+
+## Stronger weighed pilot
+- Apples & Almond Butter: both ingredients exact edible weights, no cooking; 243.897 kcal vs 244, 17.782g fat vs 18, 18.974g carbohydrate vs 19, 6.900g protein vs 7. All 4 core strict pass and all 7 practical pass. Plain unsalted generic almond butter assumed; salt/brand unspecified.
+- Broccoli Bites: four weighed ingredients, pan spray listed only in directions. Available total carbohydrate 16.953 vs 19, protein 11.245 vs 12, sodium 317.651 vs 186. Different cheese, breadcrumbs and egg-white formulations can explain divergence. Calories/fat/saturated fat correctly withheld pending spray quantity.
+- Baked Batatas and Apples: exact weight of peeled apples, sweet potatoes and OJ; quantified sugar, salt, cinnamon, oil measured by volume; spray unquantified. Carb 22.485 vs 21, protein 0.856 vs 1, sodium 117.12 vs 104; fiber 2.029 vs 2. Calories/fat/saturated fat unavailable.
+
+## Next work
+A fair 100-recipe validation needs 100 frozen reviewed mappings for exact identity, edible mass, preparation/cooking retention, brand formulation/label, serving count and rounding, mapped by reviewers blind to target. Split ingredient-mapping coverage from comparison error and track missing values. More precise weight/brand records can be obtained for tested USDA standardized recipes or separately documented recipes. Do not claim the target achieved simply by tuning or assuming small quantities. Preserve creator-reported macros independently.

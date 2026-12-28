@@ -1,0 +1,25 @@
+---
+import Cookbook from '../layouts/Cookbook.astro';
+import { book } from '../lib/cookbook';
+import { base } from '../lib/recipes';
+---
+<Cookbook title="Use, food safety and accessibility"><article class="wrap notice">
+  <h1>Use, food safety &amp; accessibility</h1>
+  <p>Updated <time datetime="2026-12-28">December 28, 2026</time>.</p>
+  <p>The Conway Cookbook is an informational home-cooking collection. It is not a medical, dietary, or food-safety advisory service. We aim to make recipes useful and accurate, but ingredients, brands, equipment, quantities and preparation vary.</p>
+  <h2 id="food-safety">Cooking and allergies</h2>
+  <p><strong>Do not rely on a recipe, allergen indicator or filter as proof that food is safe for an allergy.</strong> Read the ingredients and original packaged-product labels each time, consider cross-contact with utensils and shared equipment, and ask the manufacturer about uncertain ingredients. Substitutions can change allergens. If you have a medical or dietary concern, consult a qualified health professional. See the <a href="https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies">FDA food allergy guidance</a>.</p>
+  <p>Use appropriate food hygiene, storage and a food thermometer. Cooking times are approximate; follow <a href="https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures">USDA/FoodSafety.gov safe internal temperatures</a>. Alcohol may remain after cooking. Recipes containing alcohol are for adults of legal drinking age where they live.</p>
+  <h2 id="nutrition">Nutrition estimates</h2>
+  <p>Nutrition figures, if shown, are approximate recipe estimates, not laboratory measurements or certified packaged-food labels. Serving sizes, food brands and cooking losses alter the result. Missing data is not proof of zero. Do not use an estimate as the sole basis for medical decisions. Read <a href={base + 'nutrition/'}>how nutrition and allergen information works</a>.</p>
+  <h2 id="content">Content, sources and contributions</h2>
+  <p>Recipe sources are identified where known. Names and trademarks identify ingredients, sources or adaptations and do not imply sponsorship, affiliation or endorsement. Rights in third-party text, photographs, recordings, illustrations, fonts and other materials remain with their respective rights holders. Public availability is not blanket permission to republish material; nothing here changes any applicable statutory rights or existing license.</p>
+  <p>When contributing, publish only your own material, material you have permission or a lawful basis to share, and material for which you can meet applicable license and credit terms. Obtain permission before publishing photos or recordings of other people, especially children, and remove private information. Contributions to GitHub may remain in publicly visible history and forks. Do not post another cookbook’s photographs, scans, or copied expressive directions just because a source link is available.</p>
+  <p>See the <a href={base + 'licenses/third-party-notices.txt'}>third-party software and font notices</a> and the source repository for the component license information.</p>
+  <h2 id="accessibility">Accessibility</h2>
+  <p>We aim to make the cookbook readable and usable with keyboards, screen readers, larger text, reduced motion and different screen sizes. The Settings page and reading-help button provide display and reading options. Automated accessibility checks help identify issues but are not a certification or substitute for manual testing with assistive technology.</p>
+  <h2>Corrections and concerns</h2>
+  <p>Use the <a href={`https://github.com/${book.repo}/issues`}>cookbook’s GitHub issue page</a> to flag an inaccessible control, factual error, or a general rights concern. Include the page URL and what needs attention, but not personal information or private documents. If sensitive details are needed, ask for a private contact channel first. If you believe content infringes rights, see <a href="https://docs.github.com/en/site-policy/content-removal-policies/dmca-takedown-policy">GitHub’s copyright policy</a> as another route for content hosted there.</p>
+  <p>External sites have their own terms and privacy practices. You can also read our <a href={base + 'privacy/'}>privacy &amp; cookies notice</a>. This page does not waive any rights or remedies provided by law.</p>
+</article></Cookbook>
+<style>.notice { max-width: 68ch; padding-block: 2rem; overflow-wrap: anywhere; }.notice h2 { margin-top: 1.5rem; }.notice p { margin-block: .75rem; }</style>

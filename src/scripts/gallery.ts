@@ -51,7 +51,7 @@ async function add(files: File[]) {
     } catch (error) { failed.push(`${file.name} ${(error as Error).message}.`); }
   }
   if (kept.length) (navigator as any).storage?.persist?.().catch(() => {});
-  say.textContent = [kept.length && `Added ${kept.length} ${kept.length === 1 ? 'file' : 'files'}. Only you can see ${kept.length === 1 ? 'it' : 'them'}, in this browser.`, ...failed].filter(Boolean).join(' ');
+  say.textContent = [kept.length && `Added ${kept.length} ${kept.length === 1 ? 'file' : 'files'}. Saved in this browser profile, not uploaded. Other people using the profile may see ${kept.length === 1 ? 'it' : 'them'}.`, ...failed].filter(Boolean).join(' ');
   tidy();
 }
 const mine = new Map<HTMLElement, { item: Mine; url: string }>();

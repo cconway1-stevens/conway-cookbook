@@ -63,7 +63,7 @@ Menus in the public library have their own pages. Each dish links back to its re
 3. With repository write access, open the [Publish a menu draft workflow](https://github.com/cconway1-stevens/conway-cookbook/actions/workflows/publish-menu.yml). Choose **Run workflow** on `main`, paste the link, and add a library description.
 4. Follow **Review draft and open a pull request** in the finished run. The menu joins the library after you merge the draft.
 
-The builder keeps your working menu in the browser. Only submit plans and notes you want to share publicly. You can also add menu files by hand in [`src/content/menus/`](src/content/menus/), using recipe filenames as dish IDs.
+The builder keeps your working menu in the browser. Only submit plans and notes you want to share publicly. Share links encode the menu title, note and dishes; anyone with the link can read these. You can also add menu files by hand in [`src/content/menus/`](src/content/menus/), using recipe filenames as dish IDs.
 
 ## Photos, video, and notes
 
@@ -72,7 +72,7 @@ Recipe pages have a gallery and notes. Decide whether to keep your additions on 
 - **On this device**: Use the gallery and notes controls on a recipe page. Your additions stay in that browser.
 - **For everyone**: Add gallery files to `src/media/<recipe-id>/`, or use the recipe’s GitHub link. Set `media` to customize captions, order, or embed links. Set `familyNotes` to publish notes. GitHub’s web upload accepts individual files up to 25 MB.
 
-The build resizes gallery photos and strips hidden metadata from the copies it serves. Originals you commit stay public. The recipe page can save cleaned copies before you upload them.
+The build resizes gallery photos and omits hidden metadata from the photo copies it serves. Original files, commit history, and drafts remain public; audio and video may preserve metadata. Only contribute material you have permission to share publicly, and avoid identifiable or private details without permission. The recipe page can export cleaned still-photo copies before upload.
 
 ## Develop and deploy
 
@@ -101,6 +101,6 @@ A recipe can optionally list `shoppingMeasures` for quantities that are safe to 
 
 Cooking Academy lessons are in `src/lib/academy.ts`. Ingredient and direction matches link recipe cards to lessons on the static Academy page.
 
-Recipe changes trigger **Save recipe nutrition**, which stores Spoonacular results in `src/data/nutrition/<recipe-id>.json`. Recipe views and Pages deployments read those files locally. The workflow skips previously analyzed ingredient lists and yields, including incomplete matches. After an API error it saves completed results and stops. Run the workflow manually to resume after quota resets. To retry an incomplete match, correct the ingredients or remove its snapshot and run the workflow. The key is used only by the nutrition workflow.
+Automatic external nutrition fetching is paused. Only reviewed, independently sourced estimates with matching recipe fingerprints may be published. No API key or visitor data belongs in static site assets. For future coverage, use attributed [USDA FoodData Central](https://fdc.nal.usda.gov/api-guide/) public-domain data or verified product labels, with reviewed ingredient/weight mappings and explicit missing values. See [release review checklist](docs/privacy-quality-checks.md).
 
 To curate a recipe’s collapsed **Technique help**, set `academyLinks` to lesson or module IDs, for example `["dice", "prep-school"]`. Omit the field for automatic skill matches, or use an empty list to hide the control. Unknown IDs fail the build.

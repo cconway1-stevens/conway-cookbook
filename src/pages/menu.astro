@@ -61,6 +61,7 @@ const courses = courseNames.map((c) => ({ c, list: recipes.filter((r) => r.data.
         <button class="button" id="print-menu">Print table menu</button>
         <section class="menu-share" aria-labelledby="menu-share-title">
           <h2 id="menu-share-title" tabindex="-1">Share this menu</h2>
+          <p>Anyone who receives the link can read its menu name, note and dishes. Do not include private or medical details. Publishing on GitHub makes the menu public.</p>
           <p>Anyone with the link can open a copy of this menu. It won’t appear in the library automatically.</p>
           <div class="block-actions"><button type="button" class="button craft-copy" id="share">Copy share link</button></div>
           {book.repo && (

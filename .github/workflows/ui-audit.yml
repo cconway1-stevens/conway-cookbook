@@ -15,6 +15,7 @@ jobs:
       - run: node --test scripts/test-allergens.mjs
       - run: node --test scripts/test-voice.mjs
       - run: npm run build
+      - run: node scripts/test-wolfe-pages.mjs
       - run: node scripts/test-mic-ui.mjs
       - run: node scripts/audit-policies.mjs
       - name: Check known dependency vulnerabilities (report only)

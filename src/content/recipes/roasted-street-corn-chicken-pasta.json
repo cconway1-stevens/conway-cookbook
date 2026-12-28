@@ -15,7 +15,7 @@
     "High protein",
     "Pasta"
   ],
-  "author": "Adapted from @adamwolfefitness",
+  "author": "Adam Wolfe (@adamwolfefitness)",
   "date": "2026-12-28",
   "time": "About 45 minutes",
   "minutes": 45,
@@ -32,10 +32,10 @@
         "½ tablespoon butter",
         "¼ cup chopped cilantro",
         "½ medium red onion, diced",
-        "100 grams cotija cheese",
+        "3.5 oz cotija cheese (about 1 cup crumbled)",
         "Juice of 2 limes",
-        "300 grams Greek yogurt",
-        "100 grams light mayonnaise",
+        "1¼ cups Greek yogurt (10.6 oz)",
+        "About ½ cup light mayonnaise (3.5 oz)",
         "Tajín seasoning, to taste"
       ]
     },
@@ -68,7 +68,7 @@
   "steps": [
     {
       "title": "Season and sear the chicken",
-      "text": "Coat the chicken breast with the chicken seasoning blend. Pan-cook over medium heat until the thickest parts reach 165°F (74°C) on a food thermometer. Cut into bite-size pieces."
+      "text": "Coat the chicken breast with the chicken seasoning blend. Pan-cook over medium heat until the thickest parts reach 165°F on a food thermometer. Cut into bite-size pieces."
     },
     {
       "title": "Roast the corn",
@@ -87,17 +87,17 @@
       "text": "Divide into six containers and sprinkle Tajín over each to taste."
     }
   ],
-  "nutritionNote": "Creator-reported estimate per one-sixth of the recipe: 528 calories, 51 g protein, 13 g fat and 54 g carbohydrate. Actual values vary with brands, corn can size and portions; other nutrients and serving weight are unavailable. Not an independently verified Nutrition Facts label.",
+  "nutritionNote": "Creator-reported estimates, not independently recalculated: 6 servings: 528 calories, 51 g protein, 13 g fat, 54 g carbohydrate per serving. Actual values vary with brands, substitutions and portions; other nutrients and serving weight are unavailable.",
   "notes": {
     "Flavor": "The chicken and dressing get separate seasoning blends. Use Tajín to taste.",
     "Corn": "The creator did not specify the can size; standard 15-ounce cans are the assumption here.",
-    "Meal prep": "Serve chilled like a pasta salad, or reheat leftovers to 165°F (74°C) if serving hot. Refrigerate promptly in shallow containers within two hours; keep chilled at 40°F (4°C) or below. Gently stirred sauce may change texture after warming.",
+    "Meal prep": "Serve chilled like a pasta salad, or reheat leftovers to 165°F if serving hot. Refrigerate promptly in shallow containers within two hours; keep chilled at 40°F or below. Gently stirred sauce may change texture after warming.",
     "Vegetarian swap": "Chickpeas may replace the chicken; this changes nutrition and protein amounts.",
     "Allergens": "Contains milk (butter, cotija and Greek yogurt) and wheat (ordinary rotini); light mayonnaise commonly contains egg, so check the exact ingredients, including soy and other packaged ingredients. Cross-contact is unknown."
   },
   "source": {
-    "name": "Adam Wolfe | Fitness on Instagram",
-    "url": "https://www.instagram.com/reel/Dej3ym-Kyv6/"
+    "name": "Adam Wolfe (@adamwolfefitness) | Instagram reel",
+    "url": "https://www.instagram.com/reel/Dej3ym-Kyv6/?cnvx=MTh5YzJiYndoaGZ5aQ=="
   },
   "image": "images/roasted-street-corn-chicken-pasta.webp"
 }

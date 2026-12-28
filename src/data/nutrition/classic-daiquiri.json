@@ -1,133 +1,68 @@
 {
   "fingerprint": "cc0fae280e75feeb6c62053b472be4e911884fef7a02ae17269ec9365db786c0",
-  "version": 3,
   "rows": [
     {
       "name": "Calories",
-      "amount": 262.46,
+      "amount": 213.2300524,
       "unit": "kcal"
     },
     {
       "name": "Fat",
-      "amount": 0.02,
+      "amount": 0.021175000000000003,
       "unit": "g"
     },
     {
       "name": "Saturated Fat",
-      "amount": 0,
+      "amount": 0.003025,
       "unit": "g"
     },
     {
-      "name": "Cholesterol",
-      "amount": 0,
-      "unit": "mg"
-    },
-    {
-      "name": "Sodium",
-      "amount": 21.74,
-      "unit": "mg"
-    },
-    {
       "name": "Carbohydrates",
-      "amount": 25.69,
+      "amount": 20.54705,
+      "unit": "g"
+    },
+    {
+      "name": "Fiber",
+      "amount": 0.121,
       "unit": "g"
     },
     {
       "name": "Sugar",
-      "amount": 23.64,
+      "amount": 18.511225,
+      "unit": "g"
+    },
+    {
+      "name": "Added Sugar",
+      "amount": 18,
       "unit": "g"
     },
     {
       "name": "Protein",
-      "amount": 0.13,
+      "amount": 0.12705,
       "unit": "g"
     },
     {
+      "name": "Sodium",
+      "amount": 0.605,
+      "unit": "mg"
+    },
+    {
       "name": "Calcium",
-      "amount": 10.1,
+      "amount": 4.234999999999999,
       "unit": "mg"
     },
     {
       "name": "Iron",
-      "amount": 1.17,
+      "amount": 0.027225,
       "unit": "mg"
     },
     {
       "name": "Potassium",
-      "amount": 55.94,
-      "unit": "mg"
-    },
-    {
-      "name": "Fiber",
-      "amount": 0,
-      "unit": "g"
-    }
-  ],
-  "more": [
-    {
-      "name": "Net Carbohydrates",
-      "amount": 25.57,
-      "unit": "g"
-    },
-    {
-      "name": "Alcohol",
-      "amount": 24,
-      "unit": "g"
-    },
-    {
-      "name": "Alcohol %",
-      "amount": 17.05,
-      "unit": "%"
-    },
-    {
-      "name": "Vitamin C",
-      "amount": 9.24,
-      "unit": "mg"
-    },
-    {
-      "name": "Vitamin B1",
-      "amount": 0.05,
-      "unit": "mg"
-    },
-    {
-      "name": "Magnesium",
-      "amount": 6.18,
-      "unit": "mg"
-    },
-    {
-      "name": "Vitamin B2",
-      "amount": 0.02,
-      "unit": "mg"
-    },
-    {
-      "name": "Copper",
-      "amount": 0.03,
+      "amount": 35.3925,
       "unit": "mg"
     }
   ],
-  "caloricBreakdown": {
-    "percentProtein": 0.5,
-    "percentFat": 0.2,
-    "percentCarbs": 99.3
-  },
-  "ingredients": [
-    {
-      "name": "rum",
-      "calories": 169.78
-    },
-    {
-      "name": "lime juice",
-      "calories": 7.7
-    },
-    {
-      "name": "simple syrup",
-      "calories": 84.98
-    },
-    {
-      "name": "ice",
-      "calories": 0
-    }
-  ],
+  "assumptions": "One strained drink with 80-proof rum, fresh lime juice, and a standard cane syrup. Energy includes the alcohol. Ice contributes no energy.",
   "sources": [
     {
       "name": "TTB spirits serving reference",
@@ -142,5 +77,5 @@
       "url": "https://monin.us/products/pure-cane-syrup"
     }
   ],
-  "assumptions": "One strained drink with 80-proof rum, fresh lime juice, and a standard cane syrup. Energy includes the alcohol. Ice contributes no energy."
+  "provenance": "independent"
 }

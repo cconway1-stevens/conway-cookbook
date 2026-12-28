@@ -75,7 +75,7 @@ Run `npm run build` to generate the site in `dist/`, or `npm run preview` to pre
 
 The deploy can record narration with Kokoro. If recording fails, cook mode uses a voice on the visitor’s device. Run `npm run narrate -- --list` to print the recording script. Local recording needs `ffmpeg` and downloads the voice model.
 
-Reading help uses the [AccessibleWeb Widget](https://github.com/ifrederico/accessible-web-widget). Voice commands use on-device speech recognition when the browser supports it.
+Reading help uses the [AccessibleWeb Widget](https://github.com/ifrederico/accessible-web-widget). Voice commands prefer on-device speech recognition when the browser supports it. Otherwise users can explicitly opt in to browser speech recognition during Cook Mode; the browser may process speech remotely. No microphone audio or transcripts are collected by the cookbook.
 
 Made by Cameron Conway.
 

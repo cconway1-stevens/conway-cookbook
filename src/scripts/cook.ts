@@ -2,7 +2,7 @@
 import { stepEmphasis } from '../lib/ingredient-links.mjs';
 import { setupKitchenTimers } from './kitchen-timers';
 import { confetti, number, replay } from './motion';
-import { chosen, listen, prefs, quiet, speak, type Line, type Narrator } from './voice';
+import { chosen, listen, prefs, quiet, speak, type Line, type Narrator, type MicMode } from './voice';
 
 // Ingredient words get the same hover as on the recipe page.
 function fill(el: HTMLElement, line: Line, emphasize = false) {
@@ -214,31 +214,43 @@ function command(heard: string) {
   if (words.split(' ').length > 4) return;
   if (/\b(stop|quiet|pause)\b/.test(words)) return hush();
   if (/^(why|why is that|explain)$/.test(words)) return speaking ? undefined : whyNow();
+  if (/^(repeat|redo|read again)$/.test(words)) return readPage();
   if (speaking) return; // don't obey our own narration
   const step = words.match(/\bstep (\w+)/);
   if (step) { const n = /^\d+$/.test(step[1]) ? Number(step[1]) : numbers.indexOf(step[1]); if (n > 0) return go(n); }
   if (/\b(check|tick)\b/.test(words)) return tickNext();
   if (/\bdone\b/.test(words)) { tickAll(); return next(); }
-  if (/\b(repeat|again|read)\b/.test(words)) return readPage();
+  if (/\b(repeat|redo|again|read)\b/.test(words)) return readPage();
   if (/\bingredients?\b/.test(words)) return go(0);
   if (/\btimer\b/.test(words)) $('cook-extra').querySelector<HTMLButtonElement>('[data-timer]')?.click();
 }
-async function mic(on: boolean) {
+function micMessage(on: boolean, message = '') {
+  $('cook-mic-status').textContent = message;
+  document.dispatchEvent(new CustomEvent('mic:state', { detail: { on, message } }));
+}
+async function mic(on: boolean, mode: MicMode = 'unavailable') {
   const request = ++micRequest;
   stopMic?.(); stopMic = undefined; micOn = on;
-  if (!on) return;
-  const stop = await listen(command, (why) => { if (request !== micRequest) return; micOn = false; $('cook-warn').textContent = why; document.dispatchEvent(new CustomEvent('mic:failed', { detail: why })); }, () => request === micRequest && micOn && dialog.open);
-  if (stop && request === micRequest && micOn && dialog.open) { stopMic = stop; $('cook-warn').textContent = 'Listening. Try saying “next”.'; } else stop?.();
+  if (!on) { micMessage(false); return; }
+  const wanted = () => request === micRequest && micOn && dialog.open && !document.hidden;
+  const stop = await listen(mode, command, (why) => {
+    if (request !== micRequest) return;
+    micOn = false; micMessage(false, why);
+  }, (message) => { if (wanted()) micMessage(true, message); }, wanted);
+  if (stop && wanted()) stopMic = stop; else stop?.();
 }
 
 /* ---------- Keep the screen on, open and close ---------- */
 let lock: any;
 const stayAwake = async () => { try { lock = await (navigator as any).wakeLock?.request('screen'); } catch { /* battery saver */ } };
-document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && dialog.open) stayAwake(); });
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'visible' && dialog.open) stayAwake();
+  else if (micOn) mic(false); // require a new explicit opt-in on return
+});
 
 function open(from: HTMLElement) {
   openedFrom = from; dialog.showModal(); document.documentElement.classList.add('cooking');
-  kitchenTimers.place(); stayAwake(); draw(); if (prefs.mic) mic(true);
+  kitchenTimers.place(); stayAwake(); draw();
 }
 dialog.addEventListener('close', () => {
   hush(); kitchenTimers.place(); mic(false); panel(false, false);
@@ -270,8 +282,8 @@ dialog.addEventListener('keydown', (event) => {
   else if (event.key.toLowerCase() === 'r') speaking ? hush() : readPage();
 });
 if ('mediaSession' in navigator) {
-  navigator.mediaSession.setActionHandler('nexttrack', () => dialog.open && next());
-  navigator.mediaSession.setActionHandler('previoustrack', () => dialog.open && go(page - 1));
+  try { navigator.mediaSession.setActionHandler('nexttrack', () => dialog.open && next()); } catch { /* not supported on this device */ }
+  try { navigator.mediaSession.setActionHandler('previoustrack', () => dialog.open && go(page - 1)); } catch { /* not supported on this device */ }
 }
 
 /* ---------- The voice panel ---------- */
@@ -293,6 +305,9 @@ document.addEventListener('voice:change', (event) => {
     hush();
     narrator = undefined;
   }
-  if ((event as CustomEvent).detail === 'mic' && dialog.open) mic(prefs.mic);
   if ((event as CustomEvent).detail === 'auto' && !prefs.auto) hush();
+});
+
+document.addEventListener('voice:mic', (event) => {
+  if (dialog.open) { const { on, mode } = (event as CustomEvent).detail; mic(on, mode); }
 });

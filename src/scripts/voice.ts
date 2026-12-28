@@ -2,8 +2,13 @@
 export interface Part { s: string; e?: string[]; o?: string[]; g?: string; gm?: string; amount?: string }
 export interface Line { text: string; say: string; audio?: string; parts?: (string | Part)[] }
 
-export const prefs = { auto: true, rate: 1, voice: '', mic: false };
-try { Object.assign(prefs, JSON.parse(localStorage.getItem('conway-voice') ?? '{}')); } catch { /* defaults */ }
+export const prefs = { auto: true, rate: 1, voice: '' };
+try {
+  const { auto, rate, voice } = JSON.parse(localStorage.getItem('conway-voice') ?? '{}');
+  if (typeof auto === 'boolean') prefs.auto = auto;
+  if (typeof rate === 'number') prefs.rate = rate;
+  if (typeof voice === 'string') prefs.voice = voice;
+} catch { /* defaults */ }
 export const savePrefs = () => { try { localStorage.setItem('conway-voice', JSON.stringify(prefs)); } catch { /* this page only */ } };
 
 const synth = 'speechSynthesis' in window ? window.speechSynthesis : undefined;
@@ -52,34 +57,88 @@ export const speak = (line: Line, narrator?: Narrator) => {
 };
 export const preview = (line: Line, pick: Narrator) => { quiet(); return speak(line, pick); };
 
-/* ---------- Listening, on the device or not at all ---------- */
+/* ---------- Listening ---------- */
+// Prefer strictly on-device recognition. Older Safari implements the normal
+// Web Speech API but not the optional on-device controls. That mode is opt-in.
 const SR = (window as any).SpeechRecognition ?? (window as any).webkitSpeechRecognition;
 const local = { langs: ['en-US'], processLocally: true };
-export const micStatus = async (): Promise<string> =>
-  !SR || !('processLocally' in SR.prototype) || typeof SR.available !== 'function' ? 'unavailable' : SR.available(local).catch(() => 'unavailable');
-export async function listen(onHeard: (text: string) => void, onFail: (why: string) => void, wanted: () => boolean) {
-  let status = await micStatus();
-  if (!wanted()) return;
-  if (status !== 'available' && status !== 'unavailable' && typeof SR.install === 'function') {
-    await SR.install(local).catch(() => false);
-    status = await micStatus();
+export type MicMode = 'local' | 'browser' | 'unavailable';
+export const micStatus = async (): Promise<MicMode> => {
+  if (!SR) return 'unavailable';
+  if ('processLocally' in SR.prototype && typeof SR.available === 'function') {
+    try {
+      const available = await SR.available(local);
+      if (available === 'available' || ((available === 'downloadable' || available === 'downloading') && typeof SR.install === 'function')) return 'local';
+    } catch { /* the optional local API is not usable */ }
   }
-  if (status !== 'available') return void onFail('This browser couldn’t set up on-device listening, so the microphone stays off.');
+  return 'browser';
+};
+export async function listen(mode: MicMode, onHeard: (text: string) => void, onFail: (why: string) => void, onState: (state: string) => void, wanted: () => boolean) {
+  if (!wanted() || mode === 'unavailable' || !SR) return;
+  if (mode === 'local') {
+    try {
+      let status = await SR.available(local);
+      if (!wanted()) return;
+      if (status !== 'available' && typeof SR.install === 'function') {
+        onState('Preparing on-device listening…');
+        await SR.install(local);
+        status = await SR.available(local);
+      }
+      if (!wanted()) return;
+      if (status !== 'available') throw Error('No local language pack');
+    } catch {
+      if (wanted()) onFail('On-device listening could not be set up. Try again or use the step buttons.');
+      return;
+    }
+  }
+  // In browser mode there was no await: start directly from the user gesture.
   if (!wanted()) return;
-  const rec = new SR();
-  rec.lang = 'en-US'; rec.processLocally = true; rec.continuous = true; rec.interimResults = false;
-  rec.onresult = (e: any) => { for (let i = e.resultIndex; i < e.results.length; i++) if (e.results[i].isFinal) onHeard(e.results[i][0].transcript); };
-  let dead = false;
-  rec.onerror = (e: any) => { if (['not-allowed', 'service-not-allowed', 'language-not-supported', 'audio-capture'].includes(e.error)) { dead = true; onFail('The microphone isn’t available. Check this browser’s permission for the page.'); } };
-  const start = () => {
+  let rec: any;
+  try { rec = new SR(); } catch { onFail('Speech recognition is not available here. Try Safari or use the step buttons.'); return; }
+  rec.lang = 'en-US';
+  if (mode === 'local') rec.processLocally = true;
+  rec.continuous = true; rec.interimResults = false;
+  let dead = false, retry: ReturnType<typeof setTimeout> | undefined;
+  let openedAt = 0, rapidEnds = 0;
+  const stop = () => {
+    dead = true; clearTimeout(retry);
+    try { rec.abort(); } catch { /* already ended */ }
+  };
+  const fail = (message: string) => {
     if (dead || !wanted()) return;
-    try { rec.start(); }
-    catch {
-      dead = true;
-      onFail('On-device listening couldn’t start. Check microphone access and try again.');
+    stop(); onFail(message);
+  };
+  rec.onresult = (e: any) => {
+    if (!dead && wanted()) for (let i = e.resultIndex; i < e.results.length; i++) {
+      if (e.results[i].isFinal) { rapidEnds = 0; onHeard(e.results[i][0].transcript); }
     }
   };
-  rec.onend = () => setTimeout(start, 300);
+  rec.onstart = () => { if (!dead && wanted()) onState('Listening. Try saying “next”, “back” or “redo”.'); };
+  rec.onerror = (e: any) => {
+    if (['no-speech', 'aborted'].includes(e.error)) return;
+    fail(e.error === 'not-allowed' || e.error === 'service-not-allowed'
+      ? 'Listening is blocked. Allow microphone access in your browser. On iPhone, open in Safari and enable Siri or Dictation in Settings.'
+      : e.error === 'audio-capture' ? 'No microphone is available. Check access and try again.'
+      : 'Speech recognition stopped. Try again, or use the step buttons.');
+  };
+  const start = () => {
+    if (dead || !wanted()) return;
+    openedAt = Date.now();
+    onState('Starting microphone…');
+    try { rec.start(); }
+    catch { fail('Listening could not start. Allow microphone access, then switch it on again.'); }
+  };
+  rec.onend = () => {
+    if (dead || !wanted()) return;
+    // Some engines end recognition after one phrase. Resume gently, but
+    // stop a fast permission/service failure loop that emits only end.
+    if (Date.now() - openedAt < 1000 && ++rapidEnds >= 3) {
+      fail('Listening keeps stopping. Check microphone access (and Siri or Dictation on iPhone), then try again.');
+      return;
+    }
+    if (Date.now() - openedAt >= 1000) rapidEnds = 0;
+    retry = setTimeout(start, 400);
+  };
   start();
-  return () => { dead = true; rec.abort(); };
+  return stop;
 }

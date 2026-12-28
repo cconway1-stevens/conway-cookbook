@@ -1,0 +1,1810 @@
+{
+  "sweet-potato-chorizo-breakfast-bake": {
+    "yield": "6",
+    "source": "https://www.instagram.com/reel/DgDId7WKFMY/?fqnt=d3NuZGQ3c2pzejFo",
+    "portions": [
+      6
+    ],
+    "assumptions": "Illustrative DIY chorizo with 93% lean turkey and Violife cheddar shreds. Assumes full packaged chile can before draining, no optional garnish or extra crust oil/salt. Raw ingredient input estimates; cooking loss and actual drained/cooked weights unknown. Purchased chorizo or different cheese changes numbers.",
+    "items": [
+      {
+        "line": "28 ounces sweet potatoes",
+        "components": [
+          {
+            "id": 168482,
+            "mass": {
+              "amount": 28,
+              "unit": "oz"
+            }
+          }
+        ]
+      },
+      {
+        "line": "6 whole eggs",
+        "components": [
+          {
+            "id": 171287,
+            "portion": 88374,
+            "factor": 6
+          }
+        ]
+      },
+      {
+        "line": "2 cups liquid egg whites",
+        "components": [
+          {
+            "id": 172183,
+            "portion": 90044,
+            "factor": 2,
+            "note": "Raw fresh egg white proxy for pasteurized liquid whites; USDA 243 g/cup."
+          }
+        ]
+      },
+      {
+        "line": "8 ounces ground turkey chorizo (or use DIY variation)",
+        "components": [
+          {
+            "id": 172850,
+            "mass": {
+              "amount": 8,
+              "unit": "oz"
+            },
+            "note": "DIY scenario 93% lean raw turkey, not purchased chorizo."
+          },
+          {
+            "id": 173469,
+            "portion": 92598,
+            "factor": 1
+          },
+          {
+            "id": 171329,
+            "portion": 88447,
+            "factor": 1,
+            "note": "Generic paprika proxy for smoked paprika when specified."
+          },
+          {
+            "id": 171329,
+            "portion": 88447,
+            "factor": 0.5,
+            "note": "Generic paprika proxy for smoked paprika when specified."
+          },
+          {
+            "id": 170923,
+            "portion": 87544,
+            "factor": 0.5,
+            "note": "Whole cumin seed teaspoon proxy for ground cumin, density may differ."
+          },
+          {
+            "id": 171325,
+            "portion": 88439,
+            "factor": 0.5
+          },
+          {
+            "id": 171328,
+            "portion": 88445,
+            "factor": 0.5
+          },
+          {
+            "id": 170922,
+            "portion": 87542,
+            "factor": 0.25
+          },
+          {
+            "id": 170932,
+            "portion": 87564,
+            "factor": 0.25,
+            "note": "Ground cayenne teaspoon proxy for crushed red pepper; density may differ."
+          },
+          {
+            "id": 173468,
+            "portion": 92594,
+            "factor": 0.5,
+            "note": "Assume table salt, measured teaspoons; no unlisted salt."
+          }
+        ]
+      },
+      {
+        "line": "1 red bell pepper, diced",
+        "components": [
+          {
+            "id": 170108,
+            "portion": 86066,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "1 can (4 ounces) diced green chiles, drained",
+        "components": [
+          {
+            "id": "green-chiles",
+            "labelServings": 4,
+            "note": "Full 4-oz can as packaged, before draining; drainage can lower sodium."
+          }
+        ]
+      },
+      {
+        "line": "1 cup dairy-free cheddar-style shreds (Violife suggested)",
+        "components": [
+          {
+            "id": "violife",
+            "labelServings": 4,
+            "note": "Manufacturer 28g/oz; retailer corroborates ¼ cup per serving."
+          }
+        ]
+      },
+      {
+        "line": "Green onions, optional garnish",
+        "omitted": "Optional garnish not included in scenario.",
+        "kind": "scenario-excluded"
+      },
+      {
+        "line": "Cooking spray, salt and black pepper, as needed for crust",
+        "omitted": "No extra crust cooking spray, salt or pepper in scenario; actual amounts could increase fat/sodium.",
+        "kind": "scenario-excluded"
+      },
+      {
+        "line": "2 teaspoons smoked paprika",
+        "components": [
+          {
+            "id": 171329,
+            "portion": 88447,
+            "factor": 2,
+            "note": "Generic paprika proxy for smoked paprika when specified."
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon paprika",
+        "components": [
+          {
+            "id": 171329,
+            "portion": 88447,
+            "factor": 1,
+            "note": "Generic paprika proxy for smoked paprika when specified."
+          }
+        ]
+      },
+      {
+        "line": "1½ teaspoons ground cumin",
+        "components": [
+          {
+            "id": 170923,
+            "portion": 87544,
+            "factor": 1.5,
+            "note": "Whole cumin seed teaspoon proxy for ground cumin, density may differ."
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon dried oregano",
+        "components": [
+          {
+            "id": 171328,
+            "portion": 88445,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "½ teaspoon ground coriander",
+        "components": [
+          {
+            "id": 170922,
+            "portion": 87542,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "½ teaspoon black pepper",
+        "components": [
+          {
+            "id": 170931,
+            "portion": 87560,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "¾ teaspoon salt, adjust to taste",
+        "components": [
+          {
+            "id": 173468,
+            "portion": 92594,
+            "factor": 0.75,
+            "note": "Assume table salt, measured teaspoons; no unlisted salt."
+          }
+        ]
+      },
+      {
+        "line": "¼ teaspoon cayenne pepper, optional",
+        "omitted": "Optional cayenne omitted from scenario.",
+        "kind": "scenario-excluded"
+      }
+    ],
+    "variants": [
+      {
+        "name": "Purchased Jennie-O chorizo scenario",
+        "assumptions": "Same other ingredients as DIY scenario; substitute 8 oz Jennie-O chorizo instead of DIY turkey and added spices. Product label uses 70 g servings. Actual product and retained fat/drained chile liquid unknown.",
+        "replace": {
+          "8 ounces ground turkey chorizo (or use DIY variation)": [
+            {
+              "id": "jennie-o-chorizo",
+              "labelServings": 3.2399455,
+              "note": "8 oz / manufacturer 70 g serving; no DIY spices added."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "shrimp-sausage-jambalaya": {
+    "yield": "6",
+    "source": "https://www.instagram.com/reel/DhS3bITqlb8/?bqrl=aG9qeTI1dGdyZTky",
+    "portions": [
+      6,
+      4
+    ],
+    "assumptions": "Illustrative chicken andouille and unsalted broth scenario; Cajun seasoning not counted until brand specified. Sodium and other totals affected. Raw shrimp and dry rice, all other measured inputs assumed retained.",
+    "items": [
+      {
+        "line": "32 ounces raw shrimp, peeled, deveined and tails removed",
+        "components": [
+          {
+            "id": 175179,
+            "mass": {
+              "amount": 32,
+              "unit": "oz"
+            }
+          }
+        ]
+      },
+      {
+        "line": "12 ounces fully cooked Cajun chicken or turkey andouille sausage, sliced",
+        "components": [
+          {
+            "id": "andouille",
+            "labelServings": 6,
+            "note": "Chicken andouille scenario; original creator's pork sausage and other products differ."
+          }
+        ]
+      },
+      {
+        "line": "1 cup uncooked jasmine rice",
+        "components": [
+          {
+            "id": 169756,
+            "portion": 85461,
+            "factor": 1,
+            "note": "Unenriched raw long-grain white rice proxy for jasmine."
+          }
+        ]
+      },
+      {
+        "line": "1¾ cups no-salt-added chicken broth",
+        "components": [
+          {
+            "id": "swanson",
+            "labelServings": 1.75,
+            "note": "Actual label per cup; no brand assumed beyond scenario."
+          }
+        ]
+      },
+      {
+        "line": "1 red bell pepper, diced",
+        "components": [
+          {
+            "id": 170108,
+            "portion": 86066,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "1 green bell pepper, diced",
+        "components": [
+          {
+            "id": 170427,
+            "portion": 86627,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "1 small white onion, diced",
+        "components": [
+          {
+            "id": 170000,
+            "portion": 85862,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "3 celery stalks, diced",
+        "components": [
+          {
+            "id": 169988,
+            "portion": 85828,
+            "factor": 3
+          }
+        ]
+      },
+      {
+        "line": "1 tablespoon minced garlic",
+        "components": [
+          {
+            "id": 169230,
+            "portion": 84479,
+            "factor": 3,
+            "note": "Minced garlic, teaspoon measure conversion."
+          }
+        ]
+      },
+      {
+        "line": "2 tablespoons tomato paste",
+        "components": [
+          {
+            "id": 170459,
+            "portion": 86698,
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "line": "2 tablespoons Worcestershire sauce",
+        "components": [
+          {
+            "id": 171610,
+            "portion": 89070,
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "line": "1 tablespoon Cajun seasoning",
+        "omitted": "Cajun seasoning brand not specified; may contribute considerable sodium.",
+        "kind": "unresolved"
+      },
+      {
+        "line": "2 teaspoons smoked paprika",
+        "components": [
+          {
+            "id": 171329,
+            "portion": 88447,
+            "factor": 2,
+            "note": "Generic paprika proxy for smoked paprika when specified."
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon garlic powder",
+        "components": [
+          {
+            "id": 171325,
+            "portion": 88439,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon onion powder",
+        "components": [
+          {
+            "id": 171327,
+            "portion": 88443,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon dried thyme",
+        "components": [
+          {
+            "id": 170938,
+            "portion": 87578,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon dried oregano",
+        "components": [
+          {
+            "id": 171328,
+            "portion": 88445,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "½ teaspoon salt",
+        "components": [
+          {
+            "id": 173468,
+            "portion": 92594,
+            "factor": 0.5,
+            "note": "Assume table salt, measured teaspoons; no unlisted salt."
+          }
+        ]
+      },
+      {
+        "line": "½ teaspoon black pepper",
+        "components": [
+          {
+            "id": 170931,
+            "portion": 87560,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "½ teaspoon red pepper flakes",
+        "components": [
+          {
+            "id": 170932,
+            "portion": 87564,
+            "factor": 0.5,
+            "note": "Ground cayenne teaspoon proxy for crushed red pepper; density may differ."
+          }
+        ]
+      }
+    ]
+  },
+  "chicken-shawarma-bowls": {
+    "yield": "4",
+    "source": "https://www.instagram.com/reel/DhNsEmuq8QM/?fqnt=a3VhOTFuY3VtM2ox",
+    "portions": [
+      4
+    ],
+    "assumptions": "Foundation exact raw boneless skinless thighs; generic bouillon, table salt and medium onions/cucumber. Extras to taste not counted. All measured sauce and oil counted; meat drippings or unused sauce may reduce nutrients.",
+    "items": [
+      {
+        "line": "1½ pounds boneless, skinless chicken thighs",
+        "components": [
+          {
+            "id": "foundation-thigh",
+            "mass": {
+              "amount": 1.5,
+              "unit": "lb"
+            }
+          }
+        ]
+      },
+      {
+        "line": "½ tablespoon ground cumin",
+        "components": [
+          {
+            "id": 170923,
+            "portion": 87544,
+            "factor": 1.5,
+            "note": "Whole cumin seed teaspoon proxy for ground cumin, density may differ."
+          }
+        ]
+      },
+      {
+        "line": "½ tablespoon onion powder",
+        "components": [
+          {
+            "id": 171327,
+            "portion": 88443,
+            "factor": 1.5
+          }
+        ]
+      },
+      {
+        "line": "½ tablespoon olive oil",
+        "components": [
+          {
+            "id": 171413,
+            "portion": 88667,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "½ tablespoon minced garlic",
+        "components": [
+          {
+            "id": 169230,
+            "portion": 84479,
+            "factor": 1.5,
+            "note": "Minced garlic, teaspoon measure conversion."
+          }
+        ]
+      },
+      {
+        "line": "2 teaspoons turmeric",
+        "components": [
+          {
+            "id": 172231,
+            "portion": 90123,
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "line": "2 teaspoons chicken bouillon",
+        "components": [
+          {
+            "id": 171562,
+            "portion": 88993,
+            "factor": 2,
+            "note": "Generic chicken bouillon; brand and salt vary."
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon ground allspice",
+        "components": [
+          {
+            "id": 171315,
+            "portion": 88417,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon salt",
+        "components": [
+          {
+            "id": 173468,
+            "portion": 92594,
+            "factor": 1,
+            "note": "Assume table salt, measured teaspoons; no unlisted salt."
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon black pepper",
+        "components": [
+          {
+            "id": 170931,
+            "portion": 87560,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "Juice of ½ lemon",
+        "components": [
+          {
+            "id": 167747,
+            "portion": 81889,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "1 cup jasmine rice",
+        "components": [
+          {
+            "id": 169756,
+            "portion": 85461,
+            "factor": 1,
+            "note": "Unenriched raw long-grain rice proxy for jasmine."
+          }
+        ]
+      },
+      {
+        "line": "2 cups water",
+        "components": [
+          {
+            "id": 174158,
+            "portion": 93846,
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "line": "1 tablespoon butter",
+        "components": [
+          {
+            "id": 173430,
+            "portion": 92512,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "½ yellow onion, chopped",
+        "components": [
+          {
+            "id": 170000,
+            "portion": 85860,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "1 tablespoon turmeric",
+        "components": [
+          {
+            "id": 172231,
+            "portion": 90123,
+            "factor": 3
+          }
+        ]
+      },
+      {
+        "line": "2 teaspoons garlic powder",
+        "components": [
+          {
+            "id": 171325,
+            "portion": 88439,
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon black pepper",
+        "components": [
+          {
+            "id": 170931,
+            "portion": 87560,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "½ red onion, sliced",
+        "components": [
+          {
+            "id": 170000,
+            "portion": 85860,
+            "factor": 0.5,
+            "note": "Generic onion proxy for red onion."
+          }
+        ]
+      },
+      {
+        "line": "½ cucumber, chopped",
+        "components": [
+          {
+            "id": 168409,
+            "portion": 83050,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "24 cherry tomatoes, halved",
+        "components": [
+          {
+            "id": 170457,
+            "portion": 86684,
+            "factor": 24
+          }
+        ]
+      },
+      {
+        "line": "Juice of ½ lemon",
+        "components": [
+          {
+            "id": 167747,
+            "portion": 81889,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "Salt and black pepper, to taste",
+        "omitted": "No additional salad salt/pepper in measured scenario.",
+        "kind": "scenario-excluded"
+      },
+      {
+        "line": "½ cup nonfat plain Greek yogurt",
+        "components": [
+          {
+            "id": "survey-yogurt",
+            "portion": "survey-yogurt-cup",
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "½ tablespoon minced garlic",
+        "components": [
+          {
+            "id": 169230,
+            "portion": 84479,
+            "factor": 1.5,
+            "note": "Minced garlic, teaspoon measure conversion."
+          }
+        ]
+      },
+      {
+        "line": "1 tablespoon chopped parsley",
+        "components": [
+          {
+            "id": 170416,
+            "portion": 86608,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon salt",
+        "components": [
+          {
+            "id": 173468,
+            "portion": 92594,
+            "factor": 1,
+            "note": "Assume table salt, measured teaspoons; no unlisted salt."
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon black pepper",
+        "components": [
+          {
+            "id": 170931,
+            "portion": 87560,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "Juice of ½ lemon",
+        "components": [
+          {
+            "id": 167747,
+            "portion": 81889,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "½ tablespoon olive oil",
+        "components": [
+          {
+            "id": 171413,
+            "portion": 88667,
+            "factor": 0.5
+          }
+        ]
+      }
+    ]
+  },
+  "italian-chicken-orzo-bake": {
+    "yield": "6",
+    "source": "https://www.instagram.com/reel/DhVe3QRqFnU/?evlk=M3o4ZHdocHdyM201",
+    "portions": [
+      6,
+      4
+    ],
+    "assumptions": "Raw boneless skinless chicken breast, dry enriched pasta, dry sun-dried tomatoes, Boursin and Swanson unsalted broth. Two handfuls spinach and unspecified seasoning blend unquantified.",
+    "items": [
+      {
+        "line": "32 ounces boneless, skinless chicken breast, cubed",
+        "components": [
+          {
+            "id": 171077,
+            "mass": {
+              "amount": 32,
+              "unit": "oz"
+            }
+          }
+        ]
+      },
+      {
+        "line": "8 ounces dry orzo",
+        "components": [
+          {
+            "id": 169736,
+            "mass": {
+              "amount": 8,
+              "unit": "oz"
+            },
+            "note": "Dry enriched pasta proxy for orzo."
+          }
+        ]
+      },
+      {
+        "line": "20 ounces cherry tomatoes",
+        "components": [
+          {
+            "id": 170457,
+            "mass": {
+              "amount": 20,
+              "unit": "oz"
+            }
+          }
+        ]
+      },
+      {
+        "line": "1 wheel garlic and fine herbs Boursin cheese",
+        "components": [
+          {
+            "id": "boursin",
+            "labelServings": 5.172413793103448,
+            "note": "One manufacturer 150g wheel."
+          }
+        ]
+      },
+      {
+        "line": "¼ cup julienne-cut sun-dried tomatoes",
+        "components": [
+          {
+            "id": 168567,
+            "portion": 83339,
+            "factor": 0.25,
+            "note": "Dry sun-dried tomatoes scenario; oil-packed would differ."
+          }
+        ]
+      },
+      {
+        "line": "2 handfuls chopped spinach",
+        "omitted": "Two handfuls spinach not weighed; leave unquantified.",
+        "kind": "unresolved"
+      },
+      {
+        "line": "1½ cups unsalted chicken broth",
+        "components": [
+          {
+            "id": "swanson",
+            "labelServings": 1.5,
+            "note": "Actual label per cup; no brand assumed beyond scenario."
+          }
+        ]
+      },
+      {
+        "line": "½ cup freshly grated Parmesan cheese",
+        "components": [
+          {
+            "id": 171247,
+            "portion": 88261,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "1 tablespoon minced garlic",
+        "components": [
+          {
+            "id": 169230,
+            "portion": 84479,
+            "factor": 3,
+            "note": "Minced garlic, teaspoon measure conversion."
+          }
+        ]
+      },
+      {
+        "line": "2 teaspoons Italian seasoning",
+        "omitted": "Italian herb seasoning blend brand/composition unspecified; not counted.",
+        "kind": "unresolved"
+      },
+      {
+        "line": "1 teaspoon smoked paprika",
+        "components": [
+          {
+            "id": 171329,
+            "portion": 88447,
+            "factor": 1,
+            "note": "Generic paprika proxy for smoked paprika when specified."
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon garlic powder",
+        "components": [
+          {
+            "id": 171325,
+            "portion": 88439,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon onion powder",
+        "components": [
+          {
+            "id": 171327,
+            "portion": 88443,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "½ teaspoon salt",
+        "components": [
+          {
+            "id": 173468,
+            "portion": 92594,
+            "factor": 0.5,
+            "note": "Assume table salt, measured teaspoons; no unlisted salt."
+          }
+        ]
+      },
+      {
+        "line": "½ teaspoon black pepper",
+        "components": [
+          {
+            "id": 170931,
+            "portion": 87560,
+            "factor": 0.5
+          }
+        ]
+      }
+    ]
+  },
+  "creamy-chicken-pasta-alla-vodka": {
+    "yield": "6",
+    "source": "https://www.instagram.com/reel/DgShgrLKi4Q/?cnvx=MWdjdnVuajF5azF5OQ==",
+    "portions": [
+      6
+    ],
+    "assumptions": "Boursin label and dry enriched pasta; vodka counted at initial raw-input amount (actual ethanol evaporates), dry-curd cottage cheese proxy may differ from blended wet product. Unquantified shallot/basil/seasoning and extra salt not counted.",
+    "items": [
+      {
+        "line": "32 ounces boneless, skinless chicken breast",
+        "components": [
+          {
+            "id": 171077,
+            "mass": {
+              "amount": 32,
+              "unit": "oz"
+            }
+          }
+        ]
+      },
+      {
+        "line": "8 ounces dry rigatoni",
+        "components": [
+          {
+            "id": 169736,
+            "mass": {
+              "amount": 8,
+              "unit": "oz"
+            },
+            "note": "Dry enriched pasta proxy for rigatoni."
+          }
+        ]
+      },
+      {
+        "line": "20 ounces cherry tomatoes",
+        "components": [
+          {
+            "id": 170457,
+            "mass": {
+              "amount": 20,
+              "unit": "oz"
+            }
+          }
+        ]
+      },
+      {
+        "line": "1 package garlic and fine herbs Boursin cheese",
+        "components": [
+          {
+            "id": "boursin",
+            "labelServings": 5.172413793103448
+          }
+        ]
+      },
+      {
+        "line": "1 shallot, diced",
+        "omitted": "One shallot without size or edible weight.",
+        "kind": "unresolved"
+      },
+      {
+        "line": "4 cloves garlic, minced",
+        "components": [
+          {
+            "id": 169230,
+            "portion": 84480,
+            "factor": 4
+          }
+        ]
+      },
+      {
+        "line": "3 tablespoons tomato paste",
+        "components": [
+          {
+            "id": 170459,
+            "portion": 86698,
+            "factor": 3
+          }
+        ]
+      },
+      {
+        "line": "¼ cup vodka",
+        "components": [
+          {
+            "id": 174815,
+            "portion": 94945,
+            "factor": 2,
+            "note": "Whole raw vodka addition; actual alcohol retention unknown."
+          }
+        ]
+      },
+      {
+        "line": "1 cup fat-free cottage cheese, blended smooth",
+        "components": [
+          {
+            "id": 172181,
+            "portion": 90039,
+            "factor": 1,
+            "note": "USDA fat-free dry-curd cottage cheese proxy; actual brand water content may differ."
+          }
+        ]
+      },
+      {
+        "line": "½ cup grated Parmesan cheese",
+        "components": [
+          {
+            "id": 171247,
+            "portion": 88261,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "1 tablespoon olive oil",
+        "components": [
+          {
+            "id": 171413,
+            "portion": 88667,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "Fresh basil",
+        "omitted": "Fresh basil amount not specified.",
+        "kind": "unresolved"
+      },
+      {
+        "line": "2 teaspoons Italian seasoning",
+        "omitted": "Italian herb seasoning blend brand/composition unspecified; not counted.",
+        "kind": "unresolved"
+      },
+      {
+        "line": "1 teaspoon garlic powder",
+        "components": [
+          {
+            "id": 171325,
+            "portion": 88439,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon paprika",
+        "components": [
+          {
+            "id": 171329,
+            "portion": 88447,
+            "factor": 1,
+            "note": "Generic paprika proxy for smoked paprika when specified."
+          }
+        ]
+      },
+      {
+        "line": "½ teaspoon crushed red pepper",
+        "components": [
+          {
+            "id": 170932,
+            "portion": 87564,
+            "factor": 0.5,
+            "note": "Ground cayenne teaspoon proxy for crushed red pepper; density may differ."
+          }
+        ]
+      },
+      {
+        "line": "Salt and black pepper, to taste",
+        "omitted": "No extra salt/pepper in scenario.",
+        "kind": "scenario-excluded"
+      },
+      {
+        "line": "1 teaspoon onion powder, optional (sauce only; shown in video, not in caption)",
+        "omitted": "Optional sauce onion powder omitted as caption version.",
+        "kind": "scenario-excluded"
+      }
+    ]
+  },
+  "roasted-street-corn-chicken-pasta": {
+    "yield": "6",
+    "source": "https://www.instagram.com/reel/Dej3ym-Kyv6/?cnvx=MTh5YzJiYndoaGZ5aQ==",
+    "portions": [
+      6
+    ],
+    "assumptions": "Raw skinless breast, dry enriched pasta, two standard canned corn drained portions, lowfat Greek yogurt and light mayonnaise. Tajín not counted; can size/drained amount and actual brands vary.",
+    "items": [
+      {
+        "line": "2 pounds boneless, skinless chicken breast",
+        "components": [
+          {
+            "id": 171077,
+            "mass": {
+              "amount": 2,
+              "unit": "lb"
+            }
+          }
+        ]
+      },
+      {
+        "line": "10 ounces tri-color rotini",
+        "components": [
+          {
+            "id": 169736,
+            "mass": {
+              "amount": 10,
+              "unit": "oz"
+            },
+            "note": "Dry enriched pasta proxy for tri-color rotini."
+          }
+        ]
+      },
+      {
+        "line": "2 cans whole-kernel corn, drained (about 15 ounces each, assumed)",
+        "components": [
+          {
+            "id": 169214,
+            "portion": 84448,
+            "factor": 2,
+            "note": "USDA standard 303 can drained solids (298g); two assumed 15 oz cans, actual drained weight may vary."
+          }
+        ]
+      },
+      {
+        "line": "½ tablespoon butter",
+        "components": [
+          {
+            "id": 173430,
+            "portion": 92512,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "¼ cup chopped cilantro",
+        "components": [
+          {
+            "id": 169997,
+            "portion": 85844,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "½ medium red onion, diced",
+        "components": [
+          {
+            "id": 170000,
+            "portion": 85860,
+            "factor": 0.5,
+            "note": "Generic onion proxy for red onion."
+          }
+        ]
+      },
+      {
+        "line": "3.5 oz cotija cheese (about 1 cup crumbled)",
+        "components": [
+          {
+            "id": "survey-cotija",
+            "mass": {
+              "amount": 3.5,
+              "unit": "oz"
+            }
+          }
+        ]
+      },
+      {
+        "line": "Juice of 2 limes",
+        "components": [
+          {
+            "id": 168156,
+            "portion": 82574,
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "line": "1¼ cups Greek yogurt (10.6 oz)",
+        "components": [
+          {
+            "id": 170903,
+            "mass": {
+              "amount": 10.6,
+              "unit": "oz"
+            },
+            "note": "Plain lowfat Greek yogurt scenario; fat percentage not specified."
+          }
+        ]
+      },
+      {
+        "line": "About ½ cup light mayonnaise (3.5 oz)",
+        "components": [
+          {
+            "id": 173594,
+            "mass": {
+              "amount": 3.5,
+              "unit": "oz"
+            },
+            "note": "Generic light mayonnaise."
+          }
+        ]
+      },
+      {
+        "line": "Tajín seasoning, to taste",
+        "omitted": "No Tajín topping in measured scenario; actual amount may add sodium.",
+        "kind": "scenario-excluded"
+      },
+      {
+        "line": "2 teaspoons chili powder",
+        "components": [
+          {
+            "id": 171319,
+            "portion": 88427,
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon smoked paprika",
+        "components": [
+          {
+            "id": 171329,
+            "portion": 88447,
+            "factor": 1,
+            "note": "Generic paprika proxy for smoked paprika when specified."
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon garlic powder",
+        "components": [
+          {
+            "id": 171325,
+            "portion": 88439,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon onion powder",
+        "components": [
+          {
+            "id": 171327,
+            "portion": 88443,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon salt",
+        "components": [
+          {
+            "id": 173468,
+            "portion": 92594,
+            "factor": 1,
+            "note": "Assume table salt, measured teaspoons; no unlisted salt."
+          }
+        ]
+      },
+      {
+        "line": "½ teaspoon black pepper",
+        "components": [
+          {
+            "id": 170931,
+            "portion": 87560,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "½ teaspoon ground cumin",
+        "components": [
+          {
+            "id": 170923,
+            "portion": 87544,
+            "factor": 0.5,
+            "note": "Whole cumin seed teaspoon proxy for ground cumin, density may differ."
+          }
+        ]
+      },
+      {
+        "line": "¼ teaspoon dried oregano",
+        "components": [
+          {
+            "id": 171328,
+            "portion": 88445,
+            "factor": 0.25
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon chili powder",
+        "components": [
+          {
+            "id": 171319,
+            "portion": 88427,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon smoked paprika",
+        "components": [
+          {
+            "id": 171329,
+            "portion": 88447,
+            "factor": 1,
+            "note": "Generic paprika proxy for smoked paprika when specified."
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon garlic powder",
+        "components": [
+          {
+            "id": 171325,
+            "portion": 88439,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon onion powder",
+        "components": [
+          {
+            "id": 171327,
+            "portion": 88443,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "½ teaspoon ground cumin",
+        "components": [
+          {
+            "id": 170923,
+            "portion": 87544,
+            "factor": 0.5,
+            "note": "Whole cumin seed teaspoon proxy for ground cumin, density may differ."
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon salt",
+        "components": [
+          {
+            "id": 173468,
+            "portion": 92594,
+            "factor": 1,
+            "note": "Assume table salt, measured teaspoons; no unlisted salt."
+          }
+        ]
+      },
+      {
+        "line": "½ teaspoon black pepper",
+        "components": [
+          {
+            "id": 170931,
+            "portion": 87560,
+            "factor": 0.5
+          }
+        ]
+      }
+    ]
+  },
+  "marry-me-chicken-pasta": {
+    "yield": "6",
+    "source": "https://www.instagram.com/reel/DeZYh0ZqTUt/",
+    "portions": [
+      6
+    ],
+    "assumptions": "Foundation raw boneless skinless thigh, Boursin and oil-packed drained sun-dried tomatoes scenario. Shallot and Italian seasoning not quantified; all other measured ingredients counted.",
+    "items": [
+      {
+        "line": "2 pounds boneless, skinless chicken thighs",
+        "components": [
+          {
+            "id": "foundation-thigh",
+            "mass": {
+              "amount": 2,
+              "unit": "lb"
+            }
+          }
+        ]
+      },
+      {
+        "line": "8 ounces dry penne pasta",
+        "components": [
+          {
+            "id": 169736,
+            "mass": {
+              "amount": 8,
+              "unit": "oz"
+            },
+            "note": "Dry enriched pasta proxy for penne."
+          }
+        ]
+      },
+      {
+        "line": "4 cups cherry tomatoes",
+        "components": [
+          {
+            "id": 170457,
+            "portion": 86681,
+            "factor": 4
+          }
+        ]
+      },
+      {
+        "line": "1 (5.3-ounce) package Garlic & Fine Herbs Boursin",
+        "components": [
+          {
+            "id": "boursin",
+            "labelServings": 5.172413793103448
+          }
+        ]
+      },
+      {
+        "line": "½ cup sun-dried tomatoes, drained well",
+        "components": [
+          {
+            "id": 169384,
+            "portion": 84764,
+            "factor": 0.5,
+            "note": "Oil-packed, drained sun-dried tomatoes assumed as instructed."
+          }
+        ]
+      },
+      {
+        "line": "1 shallot, thinly sliced",
+        "omitted": "One shallot, size/weight not known.",
+        "kind": "unresolved"
+      },
+      {
+        "line": "6 garlic cloves, peeled",
+        "components": [
+          {
+            "id": 169230,
+            "portion": 84480,
+            "factor": 6
+          }
+        ]
+      },
+      {
+        "line": "2 cups baby spinach",
+        "components": [
+          {
+            "id": 168462,
+            "portion": 83132,
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "line": "½ cup freshly grated Parmesan",
+        "components": [
+          {
+            "id": 171247,
+            "portion": 88261,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "1 tablespoon olive oil",
+        "components": [
+          {
+            "id": 171413,
+            "portion": 88667,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "½ cup fresh basil, chopped",
+        "components": [
+          {
+            "id": 172232,
+            "portion": 90126,
+            "factor": 4,
+            "note": "¼ cup chopped = 4 tbsp; ½ cup = 8 tbsp; USDA portion 2 tbsp."
+          }
+        ]
+      },
+      {
+        "line": "2 teaspoons Italian seasoning",
+        "omitted": "Italian herb seasoning blend brand/composition unspecified; not counted.",
+        "kind": "unresolved"
+      },
+      {
+        "line": "½ teaspoon red pepper flakes",
+        "components": [
+          {
+            "id": 170932,
+            "portion": 87564,
+            "factor": 0.5,
+            "note": "Ground cayenne teaspoon proxy for crushed red pepper; density may differ."
+          }
+        ]
+      },
+      {
+        "line": "½ teaspoon salt",
+        "components": [
+          {
+            "id": 173468,
+            "portion": 92594,
+            "factor": 0.5,
+            "note": "Assume table salt, measured teaspoons; no unlisted salt."
+          }
+        ]
+      },
+      {
+        "line": "½ teaspoon black pepper",
+        "components": [
+          {
+            "id": 170931,
+            "portion": 87560,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "1½ teaspoons garlic powder",
+        "components": [
+          {
+            "id": 171325,
+            "portion": 88439,
+            "factor": 1.5
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon smoked paprika",
+        "components": [
+          {
+            "id": 171329,
+            "portion": 88447,
+            "factor": 1,
+            "note": "Generic paprika proxy for smoked paprika when specified."
+          }
+        ]
+      },
+      {
+        "line": "½ teaspoon salt",
+        "components": [
+          {
+            "id": 173468,
+            "portion": 92594,
+            "factor": 0.5,
+            "note": "Assume table salt, measured teaspoons; no unlisted salt."
+          }
+        ]
+      },
+      {
+        "line": "½ teaspoon black pepper",
+        "components": [
+          {
+            "id": 170931,
+            "portion": 87560,
+            "factor": 0.5
+          }
+        ]
+      }
+    ]
+  },
+  "conway-ginger-gin-buck": {
+    "yield": "1",
+    "portions": [
+      1
+    ],
+    "assumptions": "Illustrative Reed’s Premium Ginger Beer scenario, not an identification of the actual brand used. 4 fl oz is approximately one-third of the 355mL bottle. Generic 80-proof London dry gin and fresh lime juice; serving garnish and ice omitted. Check label and measure actual mixer.",
+    "items": [
+      {
+        "line": "2 fluid ounces London dry gin",
+        "components": [
+          {
+            "id": 174815,
+            "portion": 94945,
+            "factor": 2,
+            "note": "Generic 80-proof gin proxy"
+          }
+        ]
+      },
+      {
+        "line": "½ fluid ounce fresh lime juice",
+        "components": [
+          {
+            "id": 168156,
+            "portion": 82573,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "4 fluid ounces ginger beer, chilled",
+        "components": [
+          {
+            "id": "reeds-ginger",
+            "labelServings": 0.3333333333333333,
+            "note": "12 fl oz bottle; brand scenario only."
+          }
+        ]
+      },
+      {
+        "line": "1 lime wedge",
+        "kind": "scenario-excluded",
+        "omitted": "Serving garnish not counted."
+      },
+      {
+        "line": "Ice",
+        "kind": "scenario-excluded",
+        "omitted": "Dilution from ice not quantified."
+      }
+    ]
+  },
+  "classic-daiquiri": {
+    "yield": "1",
+    "portions": [
+      1
+    ],
+    "assumptions": "Named 80-proof white rum and Monin 750mL glass-bottle cane syrup scenario; source recipe does not identify syrup brand or proof. TTB defines standard distilled spirits serving as 1½ fl oz, not a nutrient quantity. USDA exact rum and lime source portions used; ice dilution ignored. Alcohol energy included. Historical separately verified snapshot estimated 213.23 kcal.",
+    "sources": [
+      {
+        "name": "TTB standard spirits serving",
+        "url": "https://www.ttb.gov/laws-regulations-and-public-guidance/rulings/2004-1_faq"
+      }
+    ],
+    "items": [
+      {
+        "line": "2 fluid ounces white rum",
+        "components": [
+          {
+            "id": 174817,
+            "portion": 94948,
+            "factor": 2,
+            "note": "USDA 80-proof distilled rum; actual proof unknown."
+          }
+        ]
+      },
+      {
+        "line": "1 fluid ounce fresh lime juice",
+        "components": [
+          {
+            "id": 168156,
+            "portion": 82573,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "¾ fluid ounce simple syrup",
+        "components": [
+          {
+            "id": "monin-cane-glass",
+            "labelServings": 3,
+            "note": "Monin named glass bottle scenario; ¾ fl oz = 3 declared quarter-ounce servings."
+          }
+        ]
+      },
+      {
+        "line": "Ice",
+        "kind": "scenario-excluded",
+        "omitted": "Unmeasured ice is strained; no energy from plain ice, finished volume/dilution not measured."
+      }
+    ]
+  },
+  "cranberry-orange-spritz": {
+    "yield": "2",
+    "portions": [
+      2
+    ],
+    "assumptions": "Ocean Spray current 32 oz pure cranberry juice manufacturer label, raw unsweetened USDA orange juice, and plain water as energy-equivalent sparkling-water proxy. Mineral content of sparkling water depends on actual brand, so mask sodium/calcium/iron/potassium. Orange slices are garnish, assumed not consumed; ice dilution unmeasured. Historical independently reviewed snapshot estimated 42.9 kcal and approximated cranberry carbs from energy; current label shows 18 g total carbs per cup.",
+    "items": [
+      {
+        "line": "½ cup unsweetened cranberry juice",
+        "components": [
+          {
+            "id": "ocean-spray-pure-cranberry",
+            "labelServings": 0.5
+          }
+        ]
+      },
+      {
+        "line": "½ cup orange juice",
+        "components": [
+          {
+            "id": 169098,
+            "portion": 84231,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "1 cup chilled sparkling water",
+        "components": [
+          {
+            "id": 174158,
+            "portion": 93846,
+            "factor": 1,
+            "note": "USDA plain bottled water proxy for unsweetened sparkling water; actual mineral composition unknown.",
+            "mask": [
+              "Sodium",
+              "Calcium",
+              "Iron",
+              "Potassium"
+            ]
+          }
+        ]
+      },
+      {
+        "line": "2 orange slices",
+        "kind": "scenario-excluded",
+        "omitted": "Garnish not counted in consumed-liquid scenario; count if eaten."
+      },
+      {
+        "line": "Ice",
+        "kind": "scenario-excluded",
+        "omitted": "Unmeasured ice dilution; plain ice contributes no energy."
+      }
+    ]
+  },
+  "vanilla-rice-krispies-treats": {
+    "yield": "16",
+    "portions": [
+      16
+    ],
+    "assumptions": "Named label scenario using Kellogg’s original dry cereal, Jet-Puffed mini marshmallows and Land O Lakes unsalted butter. 16 equal pieces; extra pan butter not quantified and excluded. Vanilla extract USDA composition includes its initial alcohol energy (heated retention unknown); fine salt treated as table salt. Current dry cereal label has 1½ cup/40 g serving; previous independently verified historical snapshot estimated 124.56 kcal. Values reflect current package labels and stated ingredient amounts, not historical snapshot reconstruction.",
+    "items": [
+      {
+        "line": "4 tablespoons unsalted butter, plus more for the pan",
+        "components": [
+          {
+            "id": "land-o-lakes-unsalted",
+            "labelServings": 4,
+            "note": "Exactly measured 4 tbsp; extra pan butter omitted (unmeasured)."
+          }
+        ]
+      },
+      {
+        "line": "10 ounces mini marshmallows",
+        "components": [
+          {
+            "id": "jet-puffed-mini",
+            "labelServings": 9.449841041666668,
+            "note": "10 oz by mass, divide 30g label serving; do not rely on approximate bag serving count."
+          }
+        ]
+      },
+      {
+        "line": "2 teaspoons vanilla extract",
+        "components": [
+          {
+            "id": 173471,
+            "portion": 92603,
+            "factor": 2,
+            "note": "Vanilla composition as added; unknown evaporated alcohol."
+          }
+        ]
+      },
+      {
+        "line": "¼ teaspoon fine salt",
+        "components": [
+          {
+            "id": 173468,
+            "portion": 92594,
+            "factor": 0.25,
+            "note": "Table salt teaspoon weight proxy."
+          }
+        ]
+      },
+      {
+        "line": "6 cups Rice Krispies cereal",
+        "components": [
+          {
+            "id": "kellogg-rice-krispies-original",
+            "labelServings": 4,
+            "note": "Current original dry cereal 1½ cups per labeled serving; 6 cups = 4 portions."
+          }
+        ]
+      }
+    ]
+  }
+}

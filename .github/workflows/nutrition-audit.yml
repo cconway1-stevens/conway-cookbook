@@ -12,6 +12,12 @@ jobs:
       - uses: actions/setup-node@v6
         with:
           node-version: 24
-      - run: node --test scripts/test-nutrition.mjs scripts/test-nutrition-usda.mjs
+      - run: node --test scripts/test-nutrition.mjs scripts/test-nutrition-usda.mjs scripts/test-reviewed-nutrition.mjs scripts/test-nutrition-rounding.mjs
+      - run: node scripts/generate-recipe-labels.mjs --check
       - name: Public benchmark report (discrepancies are flagged, not force-fitted)
         run: node scripts/benchmark-usda-upgrade.mjs
+
+      - name: Independent recipe and meat preparation comparisons
+        run: |
+          node benchmarks/recipes/scripts/run_pilots.mjs
+          node benchmarks/meat-method/scripts/run.mjs

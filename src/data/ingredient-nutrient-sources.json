@@ -1,0 +1,2026 @@
+{
+  "units": {
+    "Calories": "kcal",
+    "Fat": "g",
+    "Saturated Fat": "g",
+    "Trans Fat": "g",
+    "Cholesterol": "mg",
+    "Sodium": "mg",
+    "Carbohydrates": "g",
+    "Fiber": "g",
+    "Sugar": "g",
+    "Added Sugar": "g",
+    "Protein": "g",
+    "Vitamin D": "mcg",
+    "Calcium": "mg",
+    "Iron": "mg",
+    "Potassium": "mg"
+  },
+  "foods": {
+    "167747": {
+      "description": "Lemon juice, raw",
+      "nutrients": {
+        "Cholesterol": 0,
+        "Vitamin D": 0,
+        "Protein": 0.35,
+        "Trans Fat": 0,
+        "Saturated Fat": 0.04,
+        "Fiber": 0.3,
+        "Iron": 0.08,
+        "Sodium": 1,
+        "Sugar": 2.52,
+        "Calcium": 6,
+        "Potassium": 103,
+        "Fat": 0.24,
+        "Carbohydrates": 6.9,
+        "Calories": 22,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 167747,
+      "source": "https://fdc.nal.usda.gov/food-details/167747/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "Reviewed unsweetened food identity (not analytical measurement)."
+    },
+    "168156": {
+      "description": "Lime juice, raw",
+      "nutrients": {
+        "Protein": 0.42,
+        "Fiber": 0.4,
+        "Iron": 0.09,
+        "Sodium": 2,
+        "Fat": 0.07,
+        "Sugar": 1.69,
+        "Calcium": 14,
+        "Potassium": 117,
+        "Saturated Fat": 0.008,
+        "Carbohydrates": 8.42,
+        "Calories": 25,
+        "Trans Fat": 0,
+        "Cholesterol": 0,
+        "Vitamin D": 0,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 168156,
+      "source": "https://fdc.nal.usda.gov/food-details/168156/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "Reviewed unsweetened food identity (not analytical measurement)."
+    },
+    "168409": {
+      "description": "Cucumber, with peel, raw",
+      "nutrients": {
+        "Carbohydrates": 3.63,
+        "Calories": 15,
+        "Sugar": 1.67,
+        "Saturated Fat": 0.037,
+        "Trans Fat": 0,
+        "Cholesterol": 0,
+        "Sodium": 2,
+        "Calcium": 16,
+        "Potassium": 147,
+        "Fat": 0.11,
+        "Fiber": 0.5,
+        "Iron": 0.28,
+        "Protein": 0.65,
+        "Vitamin D": 0,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 168409,
+      "source": "https://fdc.nal.usda.gov/food-details/168409/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "Reviewed unsweetened food identity (not analytical measurement)."
+    },
+    "168462": {
+      "description": "Spinach, raw",
+      "nutrients": {
+        "Trans Fat": 0,
+        "Calcium": 99,
+        "Potassium": 558,
+        "Protein": 2.86,
+        "Iron": 2.71,
+        "Sodium": 79,
+        "Cholesterol": 0,
+        "Fiber": 2.2,
+        "Sugar": 0.42,
+        "Fat": 0.39,
+        "Carbohydrates": 3.63,
+        "Calories": 23,
+        "Saturated Fat": 0.063,
+        "Vitamin D": 0,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 168462,
+      "source": "https://fdc.nal.usda.gov/food-details/168462/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "Reviewed unsweetened food identity (not analytical measurement)."
+    },
+    "168482": {
+      "description": "Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)",
+      "nutrients": {
+        "Fiber": 3,
+        "Saturated Fat": 0.018,
+        "Sugar": 4.18,
+        "Carbohydrates": 20.12,
+        "Calories": 86,
+        "Trans Fat": 0,
+        "Sodium": 55,
+        "Cholesterol": 0,
+        "Fat": 0.05,
+        "Calcium": 30,
+        "Potassium": 337,
+        "Iron": 0.61,
+        "Protein": 1.57,
+        "Vitamin D": 0,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 168482,
+      "source": "https://fdc.nal.usda.gov/food-details/168482/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "Reviewed unsweetened food identity (not analytical measurement)."
+    },
+    "168567": {
+      "description": "Tomatoes, sun-dried",
+      "nutrients": {
+        "Sugar": 37.59,
+        "Carbohydrates": 55.76,
+        "Calories": 258,
+        "Sodium": 107,
+        "Trans Fat": 0,
+        "Protein": 14.11,
+        "Fiber": 12.3,
+        "Iron": 9.09,
+        "Saturated Fat": 0.426,
+        "Cholesterol": 0,
+        "Fat": 2.97,
+        "Calcium": 110,
+        "Potassium": 3427,
+        "Vitamin D": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 168567,
+      "source": "https://fdc.nal.usda.gov/food-details/168567/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0"
+    },
+    "169214": {
+      "description": "Corn, sweet, yellow, canned, whole kernel, drained solids",
+      "nutrients": {
+        "Trans Fat": 0,
+        "Fat": 1.22,
+        "Carbohydrates": 14.34,
+        "Calories": 67,
+        "Sugar": 4.44,
+        "Potassium": 132,
+        "Saturated Fat": 0.245,
+        "Fiber": 2,
+        "Iron": 0.27,
+        "Sodium": 205,
+        "Protein": 2.29,
+        "Cholesterol": 0,
+        "Calcium": 3,
+        "Vitamin D": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 169214,
+      "source": "https://fdc.nal.usda.gov/food-details/169214/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0"
+    },
+    "169230": {
+      "description": "Garlic, raw",
+      "nutrients": {
+        "Carbohydrates": 33.06,
+        "Calories": 149,
+        "Sugar": 1,
+        "Trans Fat": 0,
+        "Saturated Fat": 0.089,
+        "Cholesterol": 0,
+        "Fiber": 2.1,
+        "Iron": 1.7,
+        "Sodium": 17,
+        "Protein": 6.36,
+        "Calcium": 181,
+        "Potassium": 401,
+        "Fat": 0.5,
+        "Vitamin D": 0,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 169230,
+      "source": "https://fdc.nal.usda.gov/food-details/169230/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "Reviewed unsweetened food identity (not analytical measurement)."
+    },
+    "169384": {
+      "description": "Tomatoes, sun-dried, packed in oil, drained",
+      "nutrients": {
+        "Fiber": 5.8,
+        "Trans Fat": 0,
+        "Fat": 14.08,
+        "Carbohydrates": 23.33,
+        "Calories": 213,
+        "Calcium": 47,
+        "Potassium": 1565,
+        "Protein": 5.06,
+        "Iron": 2.68,
+        "Cholesterol": 0,
+        "Sodium": 266,
+        "Saturated Fat": 1.893,
+        "Vitamin D": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 169384,
+      "source": "https://fdc.nal.usda.gov/food-details/169384/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0"
+    },
+    "169736": {
+      "description": "Pasta, dry, enriched",
+      "nutrients": {
+        "Sodium": 6,
+        "Sugar": 2.67,
+        "Calcium": 21,
+        "Potassium": 223,
+        "Iron": 3.3,
+        "Trans Fat": 0,
+        "Saturated Fat": 0.277,
+        "Carbohydrates": 74.67,
+        "Calories": 371,
+        "Cholesterol": 0,
+        "Fat": 1.51,
+        "Fiber": 3.2,
+        "Protein": 13.04,
+        "Vitamin D": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 169736,
+      "source": "https://fdc.nal.usda.gov/food-details/169736/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0"
+    },
+    "169756": {
+      "description": "Rice, white, long-grain, regular, raw, unenriched",
+      "nutrients": {
+        "Sugar": 0.12,
+        "Cholesterol": 0,
+        "Saturated Fat": 0.18,
+        "Protein": 7.13,
+        "Fiber": 1.3,
+        "Iron": 0.8,
+        "Sodium": 5,
+        "Fat": 0.66,
+        "Carbohydrates": 79.95,
+        "Calories": 365,
+        "Calcium": 28,
+        "Potassium": 115,
+        "Vitamin D": 0,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 169756,
+      "source": "https://fdc.nal.usda.gov/food-details/169756/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "Reviewed unsweetened food identity (not analytical measurement)."
+    },
+    "169988": {
+      "description": "Celery, raw",
+      "nutrients": {
+        "Trans Fat": 0,
+        "Calories": 14,
+        "Saturated Fat": 0.042,
+        "Carbohydrates": 2.97,
+        "Fat": 0.17,
+        "Sugar": 1.34,
+        "Cholesterol": 0,
+        "Calcium": 40,
+        "Sodium": 80,
+        "Fiber": 1.6,
+        "Iron": 0.2,
+        "Protein": 0.69,
+        "Potassium": 260,
+        "Vitamin D": 0,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 169988,
+      "source": "https://fdc.nal.usda.gov/food-details/169988/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "Reviewed unsweetened food identity (not analytical measurement)."
+    },
+    "169997": {
+      "description": "Coriander (cilantro) leaves, raw",
+      "nutrients": {
+        "Protein": 2.13,
+        "Carbohydrates": 3.67,
+        "Calories": 23,
+        "Calcium": 67,
+        "Saturated Fat": 0.014,
+        "Trans Fat": 0,
+        "Cholesterol": 0,
+        "Fiber": 2.8,
+        "Iron": 1.77,
+        "Sodium": 46,
+        "Potassium": 521,
+        "Fat": 0.52,
+        "Sugar": 0.87,
+        "Vitamin D": 0,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 169997,
+      "source": "https://fdc.nal.usda.gov/food-details/169997/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "Reviewed unsweetened food identity (not analytical measurement)."
+    },
+    "170000": {
+      "description": "Onions, raw",
+      "nutrients": {
+        "Sugar": 4.24,
+        "Calcium": 23,
+        "Potassium": 146,
+        "Fat": 0.1,
+        "Carbohydrates": 9.34,
+        "Calories": 40,
+        "Saturated Fat": 0.042,
+        "Protein": 1.1,
+        "Fiber": 1.7,
+        "Iron": 0.21,
+        "Sodium": 4,
+        "Trans Fat": 0,
+        "Cholesterol": 0,
+        "Vitamin D": 0,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 170000,
+      "source": "https://fdc.nal.usda.gov/food-details/170000/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "Reviewed unsweetened food identity (not analytical measurement)."
+    },
+    "170108": {
+      "description": "Peppers, sweet, red, raw",
+      "nutrients": {
+        "Fiber": 2.1,
+        "Calories": 26,
+        "Trans Fat": 0,
+        "Saturated Fat": 0.059,
+        "Sodium": 4,
+        "Cholesterol": 0,
+        "Sugar": 4.2,
+        "Carbohydrates": 6.03,
+        "Iron": 0.43,
+        "Protein": 0.99,
+        "Calcium": 7,
+        "Potassium": 211,
+        "Fat": 0.3,
+        "Vitamin D": 0,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 170108,
+      "source": "https://fdc.nal.usda.gov/food-details/170108/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "Reviewed unsweetened food identity (not analytical measurement)."
+    },
+    "170416": {
+      "description": "Parsley, fresh",
+      "nutrients": {
+        "Carbohydrates": 6.33,
+        "Calories": 36,
+        "Trans Fat": 0,
+        "Calcium": 138,
+        "Potassium": 554,
+        "Fat": 0.79,
+        "Protein": 2.97,
+        "Fiber": 3.3,
+        "Iron": 6.2,
+        "Sodium": 56,
+        "Saturated Fat": 0.132,
+        "Cholesterol": 0,
+        "Sugar": 0.85,
+        "Vitamin D": 0,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 170416,
+      "source": "https://fdc.nal.usda.gov/food-details/170416/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "Reviewed unsweetened food identity (not analytical measurement)."
+    },
+    "170427": {
+      "description": "Peppers, sweet, green, raw",
+      "nutrients": {
+        "Calcium": 10,
+        "Potassium": 175,
+        "Fat": 0.17,
+        "Protein": 0.86,
+        "Fiber": 1.7,
+        "Iron": 0.34,
+        "Sodium": 3,
+        "Saturated Fat": 0.058,
+        "Carbohydrates": 4.64,
+        "Calories": 20,
+        "Sugar": 2.4,
+        "Trans Fat": 0,
+        "Cholesterol": 0,
+        "Vitamin D": 0,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 170427,
+      "source": "https://fdc.nal.usda.gov/food-details/170427/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "Reviewed unsweetened food identity (not analytical measurement)."
+    },
+    "170457": {
+      "description": "Tomatoes, red, ripe, raw, year round average",
+      "nutrients": {
+        "Trans Fat": 0,
+        "Cholesterol": 0,
+        "Sugar": 2.63,
+        "Carbohydrates": 3.89,
+        "Calories": 18,
+        "Saturated Fat": 0.028,
+        "Calcium": 10,
+        "Potassium": 237,
+        "Fat": 0.2,
+        "Fiber": 1.2,
+        "Iron": 0.27,
+        "Sodium": 5,
+        "Protein": 0.88,
+        "Vitamin D": 0,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 170457,
+      "source": "https://fdc.nal.usda.gov/food-details/170457/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "Reviewed unsweetened food identity (not analytical measurement)."
+    },
+    "170459": {
+      "description": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+      "nutrients": {
+        "Cholesterol": 0,
+        "Trans Fat": 0,
+        "Saturated Fat": 0.1,
+        "Carbohydrates": 18.91,
+        "Calories": 82,
+        "Sugar": 12.18,
+        "Sodium": 59,
+        "Calcium": 36,
+        "Potassium": 1014,
+        "Fat": 0.47,
+        "Iron": 2.98,
+        "Protein": 4.32,
+        "Vitamin D": 0,
+        "Fiber": 4.1
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 170459,
+      "source": "https://fdc.nal.usda.gov/food-details/170459/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0"
+    },
+    "170903": {
+      "description": "Yogurt, Greek, plain, lowfat",
+      "nutrients": {
+        "Fat": 1.92,
+        "Carbohydrates": 3.94,
+        "Calories": 73,
+        "Sugar": 3.56,
+        "Calcium": 115,
+        "Potassium": 141,
+        "Protein": 9.95,
+        "Fiber": 0,
+        "Iron": 0.04,
+        "Sodium": 34,
+        "Vitamin D": 0,
+        "Cholesterol": 10,
+        "Trans Fat": 0.06,
+        "Saturated Fat": 1.23
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 170903,
+      "source": "https://fdc.nal.usda.gov/food-details/170903/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0"
+    },
+    "170922": {
+      "description": "Spices, coriander seed",
+      "nutrients": {
+        "Fat": 17.77,
+        "Carbohydrates": 54.99,
+        "Calories": 298,
+        "Calcium": 709,
+        "Potassium": 1267,
+        "Iron": 16.32,
+        "Sodium": 35,
+        "Cholesterol": 0,
+        "Saturated Fat": 0.99,
+        "Protein": 12.37,
+        "Fiber": 41.9,
+        "Vitamin D": 0,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 170922,
+      "source": "https://fdc.nal.usda.gov/food-details/170922/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "Reviewed unsweetened food identity (not analytical measurement)."
+    },
+    "170923": {
+      "description": "Spices, cumin seed",
+      "nutrients": {
+        "Protein": 17.81,
+        "Fiber": 10.5,
+        "Iron": 66.36,
+        "Sodium": 168,
+        "Cholesterol": 0,
+        "Fat": 22.27,
+        "Carbohydrates": 44.24,
+        "Calories": 375,
+        "Calcium": 931,
+        "Potassium": 1788,
+        "Saturated Fat": 1.535,
+        "Sugar": 2.25,
+        "Vitamin D": 0,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 170923,
+      "source": "https://fdc.nal.usda.gov/food-details/170923/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "Reviewed unsweetened food identity (not analytical measurement)."
+    },
+    "170931": {
+      "description": "Spices, pepper, black",
+      "nutrients": {
+        "Cholesterol": 0,
+        "Fat": 3.26,
+        "Sugar": 0.64,
+        "Carbohydrates": 63.95,
+        "Calories": 251,
+        "Calcium": 443,
+        "Potassium": 1329,
+        "Protein": 10.39,
+        "Fiber": 25.3,
+        "Iron": 9.71,
+        "Sodium": 20,
+        "Trans Fat": 0,
+        "Saturated Fat": 1.392,
+        "Vitamin D": 0,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 170931,
+      "source": "https://fdc.nal.usda.gov/food-details/170931/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "Reviewed unsweetened food identity (not analytical measurement)."
+    },
+    "170932": {
+      "description": "Spices, pepper, red or cayenne",
+      "nutrients": {
+        "Fat": 17.27,
+        "Carbohydrates": 56.63,
+        "Calories": 318,
+        "Calcium": 148,
+        "Potassium": 2014,
+        "Protein": 12.01,
+        "Sodium": 30,
+        "Iron": 7.8,
+        "Cholesterol": 0,
+        "Saturated Fat": 3.26,
+        "Fiber": 27.2,
+        "Sugar": 10.34,
+        "Vitamin D": 0,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 170932,
+      "source": "https://fdc.nal.usda.gov/food-details/170932/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "Reviewed unsweetened food identity (not analytical measurement)."
+    },
+    "170938": {
+      "description": "Spices, thyme, dried",
+      "nutrients": {
+        "Fat": 7.43,
+        "Carbohydrates": 63.94,
+        "Calories": 276,
+        "Calcium": 1890,
+        "Potassium": 814,
+        "Protein": 9.11,
+        "Iron": 123.6,
+        "Sodium": 55,
+        "Saturated Fat": 2.73,
+        "Cholesterol": 0,
+        "Fiber": 37,
+        "Sugar": 1.71,
+        "Trans Fat": 0,
+        "Vitamin D": 0,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 170938,
+      "source": "https://fdc.nal.usda.gov/food-details/170938/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "Reviewed unsweetened food identity (not analytical measurement)."
+    },
+    "171077": {
+      "description": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+      "nutrients": {
+        "Calcium": 5,
+        "Iron": 0.37,
+        "Potassium": 334,
+        "Fat": 2.62,
+        "Calories": 120,
+        "Saturated Fat": 0.563,
+        "Sodium": 45,
+        "Protein": 22.5,
+        "Cholesterol": 73,
+        "Trans Fat": 0.007,
+        "Sugar": 0,
+        "Carbohydrates": 0,
+        "Fiber": 0,
+        "Vitamin D": 0,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 171077,
+      "source": "https://fdc.nal.usda.gov/food-details/171077/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "Reviewed unsweetened food identity (not analytical measurement)."
+    },
+    "171247": {
+      "description": "Cheese, parmesan, grated",
+      "nutrients": {
+        "Vitamin D": 0.5,
+        "Fat": 27.84,
+        "Carbohydrates": 13.91,
+        "Calories": 420,
+        "Sugar": 0.07,
+        "Calcium": 853,
+        "Potassium": 180,
+        "Protein": 28.42,
+        "Iron": 0.49,
+        "Sodium": 1804,
+        "Cholesterol": 86,
+        "Trans Fat": 0.876,
+        "Saturated Fat": 15.371,
+        "Fiber": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 171247,
+      "source": "https://fdc.nal.usda.gov/food-details/171247/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0"
+    },
+    "171287": {
+      "description": "Egg, whole, raw, fresh",
+      "nutrients": {
+        "Calories": 143,
+        "Cholesterol": 372,
+        "Trans Fat": 0.038,
+        "Saturated Fat": 3.126,
+        "Protein": 12.56,
+        "Iron": 1.75,
+        "Sodium": 142,
+        "Sugar": 0.37,
+        "Calcium": 56,
+        "Potassium": 138,
+        "Fat": 9.51,
+        "Carbohydrates": 0.72,
+        "Vitamin D": 2,
+        "Fiber": 0,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 171287,
+      "source": "https://fdc.nal.usda.gov/food-details/171287/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "Reviewed unsweetened food identity (not analytical measurement)."
+    },
+    "171315": {
+      "description": "Spices, allspice, ground",
+      "nutrients": {
+        "Fiber": 21.6,
+        "Iron": 7.06,
+        "Sodium": 77,
+        "Protein": 6.09,
+        "Cholesterol": 0,
+        "Saturated Fat": 2.55,
+        "Fat": 8.69,
+        "Carbohydrates": 72.12,
+        "Calories": 263,
+        "Calcium": 661,
+        "Potassium": 1044,
+        "Trans Fat": 0,
+        "Vitamin D": 0,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 171315,
+      "source": "https://fdc.nal.usda.gov/food-details/171315/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "Reviewed unsweetened food identity (not analytical measurement)."
+    },
+    "171319": {
+      "description": "Spices, chili powder",
+      "nutrients": {
+        "Cholesterol": 0,
+        "Sugar": 7.19,
+        "Sodium": 2867,
+        "Fat": 14.28,
+        "Carbohydrates": 49.7,
+        "Calories": 282,
+        "Calcium": 330,
+        "Potassium": 1950,
+        "Protein": 13.46,
+        "Fiber": 34.8,
+        "Iron": 17.3,
+        "Trans Fat": 0,
+        "Saturated Fat": 2.462,
+        "Vitamin D": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 171319,
+      "source": "https://fdc.nal.usda.gov/food-details/171319/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0"
+    },
+    "171325": {
+      "description": "Spices, garlic powder",
+      "nutrients": {
+        "Cholesterol": 0,
+        "Fiber": 9,
+        "Iron": 5.65,
+        "Sodium": 60,
+        "Protein": 16.55,
+        "Trans Fat": 0,
+        "Saturated Fat": 0.249,
+        "Vitamin D": 0,
+        "Sugar": 2.43,
+        "Calcium": 79,
+        "Potassium": 1193,
+        "Fat": 0.73,
+        "Carbohydrates": 72.73,
+        "Calories": 331,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 171325,
+      "source": "https://fdc.nal.usda.gov/food-details/171325/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "Reviewed unsweetened food identity (not analytical measurement)."
+    },
+    "171327": {
+      "description": "Spices, onion powder",
+      "nutrients": {
+        "Cholesterol": 0,
+        "Sugar": 6.63,
+        "Calcium": 384,
+        "Potassium": 985,
+        "Fat": 1.04,
+        "Carbohydrates": 79.12,
+        "Calories": 341,
+        "Fiber": 15.2,
+        "Iron": 3.9,
+        "Sodium": 73,
+        "Saturated Fat": 0.219,
+        "Protein": 10.41,
+        "Trans Fat": 0,
+        "Vitamin D": 0,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 171327,
+      "source": "https://fdc.nal.usda.gov/food-details/171327/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "Reviewed unsweetened food identity (not analytical measurement)."
+    },
+    "171328": {
+      "description": "Spices, oregano, dried",
+      "nutrients": {
+        "Cholesterol": 0,
+        "Sugar": 4.09,
+        "Fat": 4.28,
+        "Carbohydrates": 68.92,
+        "Calories": 265,
+        "Calcium": 1597,
+        "Potassium": 1260,
+        "Fiber": 42.5,
+        "Iron": 36.8,
+        "Sodium": 25,
+        "Trans Fat": 0,
+        "Saturated Fat": 1.551,
+        "Protein": 9,
+        "Vitamin D": 0,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 171328,
+      "source": "https://fdc.nal.usda.gov/food-details/171328/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "Reviewed unsweetened food identity (not analytical measurement)."
+    },
+    "171329": {
+      "description": "Spices, paprika",
+      "nutrients": {
+        "Cholesterol": 0,
+        "Trans Fat": 0,
+        "Sugar": 10.34,
+        "Fiber": 34.9,
+        "Iron": 21.14,
+        "Sodium": 68,
+        "Protein": 14.14,
+        "Calcium": 229,
+        "Potassium": 2280,
+        "Fat": 12.89,
+        "Carbohydrates": 53.99,
+        "Calories": 282,
+        "Saturated Fat": 2.14,
+        "Vitamin D": 0,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 171329,
+      "source": "https://fdc.nal.usda.gov/food-details/171329/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "Reviewed unsweetened food identity (not analytical measurement)."
+    },
+    "171413": {
+      "description": "Oil, olive, salad or cooking",
+      "nutrients": {
+        "Fat": 100,
+        "Carbohydrates": 0,
+        "Calories": 884,
+        "Calcium": 1,
+        "Potassium": 1,
+        "Iron": 0.56,
+        "Sodium": 2,
+        "Protein": 0,
+        "Saturated Fat": 13.808,
+        "Cholesterol": 0,
+        "Fiber": 0,
+        "Sugar": 0,
+        "Vitamin D": 0,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 171413,
+      "source": "https://fdc.nal.usda.gov/food-details/171413/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "Reviewed unsweetened food identity (not analytical measurement)."
+    },
+    "171562": {
+      "description": "Soup, chicken broth or bouillon, dry",
+      "nutrients": {
+        "Protein": 16.66,
+        "Fiber": 0,
+        "Iron": 1.03,
+        "Cholesterol": 13,
+        "Saturated Fat": 3.43,
+        "Fat": 13.88,
+        "Carbohydrates": 18.01,
+        "Calories": 267,
+        "Calcium": 187,
+        "Potassium": 309,
+        "Sugar": 17.36,
+        "Sodium": 23875,
+        "Vitamin D": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 171562,
+      "source": "https://fdc.nal.usda.gov/food-details/171562/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0"
+    },
+    "171610": {
+      "description": "Sauce, worcestershire",
+      "nutrients": {
+        "Protein": 0,
+        "Fiber": 0,
+        "Iron": 5.3,
+        "Cholesterol": 0,
+        "Saturated Fat": 0,
+        "Fat": 0,
+        "Calcium": 107,
+        "Potassium": 800,
+        "Sodium": 1300,
+        "Carbohydrates": 19.17,
+        "Calories": 77,
+        "Sugar": 10.03,
+        "Vitamin D": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 171610,
+      "source": "https://fdc.nal.usda.gov/food-details/171610/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0"
+    },
+    "172181": {
+      "description": "Cheese, cottage, nonfat, uncreamed, dry, large or small curd",
+      "nutrients": {
+        "Sugar": 1.85,
+        "Fat": 0.29,
+        "Carbohydrates": 6.66,
+        "Calories": 72,
+        "Calcium": 86,
+        "Potassium": 137,
+        "Cholesterol": 7,
+        "Saturated Fat": 0.169,
+        "Protein": 10.34,
+        "Iron": 0.15,
+        "Sodium": 372,
+        "Fiber": 0,
+        "Vitamin D": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 172181,
+      "source": "https://fdc.nal.usda.gov/food-details/172181/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0"
+    },
+    "172183": {
+      "description": "Egg, white, raw, fresh",
+      "nutrients": {
+        "Fiber": 0,
+        "Sugar": 0.71,
+        "Iron": 0.08,
+        "Sodium": 166,
+        "Protein": 10.9,
+        "Calcium": 7,
+        "Potassium": 163,
+        "Fat": 0.17,
+        "Cholesterol": 0,
+        "Saturated Fat": 0,
+        "Calories": 52,
+        "Vitamin D": 0,
+        "Carbohydrates": 0.73,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 172183,
+      "source": "https://fdc.nal.usda.gov/food-details/172183/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "Reviewed unsweetened food identity (not analytical measurement)."
+    },
+    "172231": {
+      "description": "Spices, turmeric, ground",
+      "nutrients": {
+        "Cholesterol": 0,
+        "Sugar": 3.21,
+        "Fat": 3.25,
+        "Carbohydrates": 67.14,
+        "Calories": 312,
+        "Calcium": 168,
+        "Potassium": 2080,
+        "Protein": 9.68,
+        "Fiber": 22.7,
+        "Iron": 55,
+        "Sodium": 27,
+        "Trans Fat": 0.056,
+        "Saturated Fat": 1.838,
+        "Vitamin D": 0,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 172231,
+      "source": "https://fdc.nal.usda.gov/food-details/172231/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "Reviewed unsweetened food identity (not analytical measurement)."
+    },
+    "172232": {
+      "description": "Basil, fresh",
+      "nutrients": {
+        "Iron": 3.17,
+        "Saturated Fat": 0.041,
+        "Cholesterol": 0,
+        "Sugar": 0.3,
+        "Trans Fat": 0,
+        "Vitamin D": 0,
+        "Fat": 0.64,
+        "Carbohydrates": 2.65,
+        "Calories": 23,
+        "Calcium": 177,
+        "Potassium": 295,
+        "Fiber": 1.6,
+        "Sodium": 4,
+        "Protein": 3.15,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 172232,
+      "source": "https://fdc.nal.usda.gov/food-details/172232/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "Reviewed unsweetened food identity (not analytical measurement)."
+    },
+    "172850": {
+      "description": "Turkey, ground, 93% lean, 7% fat, raw",
+      "nutrients": {
+        "Fiber": 0,
+        "Iron": 1.17,
+        "Sodium": 69,
+        "Vitamin D": 0.4,
+        "Cholesterol": 74,
+        "Trans Fat": 0.112,
+        "Saturated Fat": 2.17,
+        "Protein": 18.73,
+        "Fat": 8.34,
+        "Sugar": 0,
+        "Calcium": 21,
+        "Potassium": 213,
+        "Carbohydrates": 0,
+        "Calories": 150,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 172850,
+      "source": "https://fdc.nal.usda.gov/food-details/172850/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "Reviewed unsweetened food identity (not analytical measurement)."
+    },
+    "173430": {
+      "description": "Butter, without salt",
+      "nutrients": {
+        "Sugar": 0.06,
+        "Calcium": 24,
+        "Calories": 717,
+        "Iron": 0.02,
+        "Cholesterol": 215,
+        "Potassium": 24,
+        "Vitamin D": 0,
+        "Saturated Fat": 50.489,
+        "Fat": 81.11,
+        "Carbohydrates": 0.06,
+        "Protein": 0.85,
+        "Fiber": 0,
+        "Sodium": 11,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 173430,
+      "source": "https://fdc.nal.usda.gov/food-details/173430/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "Reviewed unsweetened food identity (not analytical measurement)."
+    },
+    "173468": {
+      "description": "Salt, table",
+      "nutrients": {
+        "Fiber": 0,
+        "Iron": 0.33,
+        "Sodium": 38758,
+        "Saturated Fat": 0,
+        "Cholesterol": 0,
+        "Protein": 0,
+        "Fat": 0,
+        "Carbohydrates": 0,
+        "Calories": 0,
+        "Calcium": 24,
+        "Potassium": 8,
+        "Trans Fat": 0,
+        "Sugar": 0,
+        "Vitamin D": 0,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 173468,
+      "source": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "Reviewed unsweetened food identity (not analytical measurement)."
+    },
+    "173469": {
+      "description": "Vinegar, cider",
+      "nutrients": {
+        "Cholesterol": 0,
+        "Saturated Fat": 0,
+        "Fiber": 0,
+        "Fat": 0,
+        "Protein": 0,
+        "Carbohydrates": 0.93,
+        "Calories": 21,
+        "Sugar": 0.4,
+        "Calcium": 7,
+        "Potassium": 73,
+        "Trans Fat": 0,
+        "Sodium": 5,
+        "Iron": 0.2,
+        "Vitamin D": 0,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 173469,
+      "source": "https://fdc.nal.usda.gov/food-details/173469/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "Reviewed unsweetened food identity (not analytical measurement)."
+    },
+    "173594": {
+      "description": "Salad dressing, mayonnaise, light",
+      "nutrients": {
+        "Vitamin D": 0,
+        "Fiber": 0,
+        "Fat": 22.22,
+        "Carbohydrates": 9.23,
+        "Sugar": 3.56,
+        "Calcium": 6,
+        "Potassium": 31,
+        "Protein": 0.37,
+        "Iron": 0.14,
+        "Cholesterol": 16,
+        "Trans Fat": 0.056,
+        "Saturated Fat": 3.446,
+        "Calories": 238,
+        "Sodium": 827
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 173594,
+      "source": "https://fdc.nal.usda.gov/food-details/173594/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0"
+    },
+    "174158": {
+      "description": "Water, bottled, generic",
+      "nutrients": {
+        "Saturated Fat": 0,
+        "Protein": 0,
+        "Fiber": 0,
+        "Iron": 0,
+        "Sodium": 2,
+        "Cholesterol": 0,
+        "Fat": 0,
+        "Carbohydrates": 0,
+        "Calories": 0,
+        "Sugar": 0,
+        "Calcium": 10,
+        "Potassium": 0,
+        "Trans Fat": 0,
+        "Vitamin D": 0,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 174158,
+      "source": "https://fdc.nal.usda.gov/food-details/174158/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "Reviewed unsweetened food identity (not analytical measurement)."
+    },
+    "174815": {
+      "description": "Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",
+      "nutrients": {
+        "Alcohol": 33.4,
+        "Calcium": 0,
+        "Calories": 231,
+        "Carbohydrates": 0,
+        "Cholesterol": 0,
+        "Fat": 0,
+        "Fiber": 0,
+        "Iron": 0.04,
+        "Potassium": 2,
+        "Protein": 0,
+        "Saturated Fat": 0,
+        "Sodium": 1,
+        "Sugar": 0,
+        "Trans Fat": 0,
+        "Vitamin D": 0
+      },
+      "basisGrams": 100,
+      "fdcId": 174815,
+      "source": "https://fdc.nal.usda.gov/food-details/174815/nutrients",
+      "type": "USDA SR Legacy",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0"
+    },
+    "175179": {
+      "description": "Crustaceans, shrimp, raw",
+      "nutrients": {
+        "Fat": 0.51,
+        "Carbohydrates": 0,
+        "Calories": 85,
+        "Calcium": 64,
+        "Potassium": 264,
+        "Protein": 20.1,
+        "Iron": 0.52,
+        "Sodium": 119,
+        "Cholesterol": 161,
+        "Trans Fat": 0.004,
+        "Saturated Fat": 0.101,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 175179,
+      "source": "https://fdc.nal.usda.gov/food-details/175179/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "Reviewed unsweetened food identity (not analytical measurement)."
+    },
+    "foundation-thigh": {
+      "description": "Chicken, thigh, boneless, skinless, raw",
+      "fdcId": 2646171,
+      "source": "https://fdc.nal.usda.gov/food-details/2646171/nutrients",
+      "sha256": "dd414cc9f1a132626bad354ef6655972c78b44aff14f16114dc899708663c579",
+      "type": "Foundation",
+      "basisGrams": 100,
+      "energyNutrient": "2048",
+      "nutrients": {
+        "Protein": 18.6,
+        "Fat": 7.92,
+        "Carbohydrates": 0,
+        "Sodium": 62.3,
+        "Saturated Fat": 1.66,
+        "Trans Fat": 0.024,
+        "Cholesterol": 91.7,
+        "Calcium": 5.65,
+        "Iron": 0.602,
+        "Potassium": 272,
+        "Calories": 149,
+        "Added Sugar": 0
+      },
+      "portions": [
+        [
+          312731,
+          114,
+          null
+        ]
+      ],
+      "addedSugarProvenance": "Reviewed unsweetened food identity (not analytical measurement).",
+      "archiveURL": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_foundation_food_json_2026-10-29.zip"
+    },
+    "survey-yogurt": {
+      "description": "Yogurt, Greek, nonfat milk, plain",
+      "fdcId": 2705424,
+      "source": "https://fdc.nal.usda.gov/food-details/2705424/nutrients",
+      "sha256": "dfb06ae7ddc397ccd570b91c14b75438ab2ba39f64f22d321f61d4a52a77f3eb",
+      "type": "FNDDS",
+      "basisGrams": 100,
+      "energyNutrient": "1008",
+      "nutrients": {
+        "Calories": 59,
+        "Protein": 10.3,
+        "Fat": 0.37,
+        "Carbohydrates": 3.64,
+        "Sodium": 36,
+        "Fiber": 0,
+        "Saturated Fat": 0.108,
+        "Cholesterol": 5,
+        "Sugar": 3.27,
+        "Vitamin D": 0,
+        "Calcium": 111,
+        "Iron": 0.07,
+        "Potassium": 141,
+        "Added Sugar": 0
+      },
+      "portions": [
+        [
+          290705,
+          150,
+          "1 container, NFS"
+        ],
+        [
+          290703,
+          150,
+          "1 5.3 oz container"
+        ],
+        [
+          290707,
+          150,
+          "Quantity not specified"
+        ],
+        [
+          290704,
+          170,
+          "1 6 oz container"
+        ],
+        [
+          290706,
+          245,
+          "1 cup"
+        ]
+      ],
+      "addedSugarProvenance": "Reviewed unsweetened food identity (not analytical measurement).",
+      "archiveURL": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_json_2024-10-31.zip"
+    },
+    "survey-cotija": {
+      "description": "Queso cotija",
+      "fdcId": 2705746,
+      "source": "https://fdc.nal.usda.gov/food-details/2705746/nutrients",
+      "sha256": "dfb06ae7ddc397ccd570b91c14b75438ab2ba39f64f22d321f61d4a52a77f3eb",
+      "type": "FNDDS",
+      "basisGrams": 100,
+      "energyNutrient": "1008",
+      "nutrients": {
+        "Calories": 351,
+        "Protein": 23.8,
+        "Fat": 27.2,
+        "Carbohydrates": 2.72,
+        "Sodium": 1620,
+        "Fiber": 0,
+        "Saturated Fat": 15.9,
+        "Cholesterol": 89,
+        "Sugar": 0,
+        "Vitamin D": 0,
+        "Calcium": 700,
+        "Iron": 0,
+        "Potassium": 117
+      },
+      "portions": [
+        [
+          291798,
+          21,
+          "Quantity not specified"
+        ],
+        [
+          291797,
+          6.2,
+          "1 tablespoon"
+        ],
+        [
+          291796,
+          100,
+          "1 cup"
+        ]
+      ],
+      "archiveURL": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_json_2024-10-31.zip"
+    },
+    "violife": {
+      "description": "Violife Just Like Cheddar Shreds",
+      "source": "https://www.violife.com/en-us/products/dairy-free-cheese-shreds/just-like-cheddar-shreds",
+      "type": "Manufacturer nutrition label",
+      "labelServing": "28 g (¼ cup, corroborated Kroger)",
+      "nutrients": {
+        "Calories": 100,
+        "Fat": 7,
+        "Saturated Fat": 6,
+        "Cholesterol": 0,
+        "Sodium": 250,
+        "Carbohydrates": 7,
+        "Protein": 0,
+        "Calcium": 80
+      },
+      "notes": "Current manufacturer values; no fiber/sugars/other micronutrient amounts published. Volume source https://www.kroger.com/p/violife-just-like-cheddar-shreds-shredded-cheese-dairy-free-vegan/0081093403021."
+    },
+    "boursin": {
+      "description": "Boursin Garlic & Fine Herbs Cheese",
+      "source": "https://www.boursin.com/product/garlic-fine-herbs/",
+      "type": "Manufacturer nutrition label",
+      "labelServing": "29 g",
+      "nutrients": {
+        "Calories": 120,
+        "Fat": 11,
+        "Saturated Fat": 7,
+        "Cholesterol": 40,
+        "Sodium": 170,
+        "Carbohydrates": 1,
+        "Sugar": 1,
+        "Protein": 2,
+        "Calcium": 30,
+        "Potassium": 20
+      },
+      "notes": "Manufacturer calls fiber, added sugars, trans fat, vitamin D and iron not significant; not numeric zero."
+    },
+    "swanson": {
+      "description": "Swanson Unsalted Chicken Broth",
+      "source": "https://www.campbells.com/swanson/products/broth/unsalted-chicken-broth/",
+      "type": "Manufacturer nutrition label",
+      "labelServing": "1 cup",
+      "nutrients": {
+        "Calories": 10,
+        "Fat": 0,
+        "Saturated Fat": 0,
+        "Trans Fat": 0,
+        "Cholesterol": 0,
+        "Sodium": 35,
+        "Carbohydrates": {
+          "min": 0,
+          "max": 1
+        },
+        "Fiber": 0,
+        "Sugar": {
+          "min": 0,
+          "max": 1
+        },
+        "Added Sugar": 0,
+        "Protein": 2,
+        "Vitamin D": 0,
+        "Calcium": 10,
+        "Iron": 0,
+        "Potassium": 30
+      },
+      "notes": "Manufacturer rounded nutrition label; less-than values represented as intervals."
+    },
+    "green-chiles": {
+      "description": "Old El Paso Mild Chopped Green Chiles",
+      "source": "https://www.oldelpaso.com/products/old-el-paso-chopped-green-chiles-2",
+      "type": "Manufacturer nutrition label",
+      "labelServing": "2 tbsp; 4 servings per 4 oz can",
+      "nutrients": {
+        "Calories": 10,
+        "Fat": 0,
+        "Saturated Fat": 0,
+        "Trans Fat": 0,
+        "Cholesterol": 0,
+        "Sodium": 95,
+        "Carbohydrates": 2,
+        "Fiber": 0,
+        "Sugar": 0,
+        "Added Sugar": 0,
+        "Protein": 0
+      },
+      "notes": "As packaged, before draining. The four micronutrient quantities not published."
+    },
+    "andouille": {
+      "description": "Johnsonville Chicken Andouille Rope Sausage",
+      "source": "https://johnsonville.com/products/andouille-chicken-sauasge-split-rope/",
+      "type": "Manufacturer nutrition label",
+      "labelServing": "2 oz (56g)",
+      "nutrients": {
+        "Calories": 90,
+        "Fat": 6,
+        "Saturated Fat": 1.5,
+        "Trans Fat": 0,
+        "Cholesterol": 40,
+        "Sodium": 400,
+        "Carbohydrates": 2,
+        "Fiber": 0,
+        "Sugar": {
+          "min": 0,
+          "max": 1
+        },
+        "Protein": 8
+      },
+      "notes": "Manufacturer label leaves several micronutrients and added sugar amounts unavailable. Chicken scenario only; has beef collagen casing."
+    },
+    "jennie-o-chorizo": {
+      "description": "Jennie-O Chorizo Seasoned Ground Turkey Sausage",
+      "source": "https://nutrition.hormelfoods.com/product-info/10042222130384",
+      "type": "Manufacturer nutrition label",
+      "labelServing": "70 g",
+      "nutrients": {
+        "Calories": 120,
+        "Fat": 9,
+        "Saturated Fat": 2,
+        "Trans Fat": 0,
+        "Cholesterol": 50,
+        "Sodium": 310,
+        "Carbohydrates": 0,
+        "Fiber": 0,
+        "Sugar": 0,
+        "Added Sugar": 0,
+        "Protein": 10,
+        "Calcium": 30,
+        "Iron": 0.7,
+        "Potassium": 190
+      },
+      "notes": "Hormel SmartLabel updated 2026-09-03. Conditional purchased brand; creator brand unconfirmed."
+    },
+    "reeds-ginger": {
+      "description": "Reed’s Premium Ginger Beer",
+      "source": "https://drinkreeds.com/products/reeds-premium-ginger-beer",
+      "type": "Manufacturer nutrition label",
+      "labelServing": "355 mL (approximately 12 fl oz) bottle",
+      "nutrients": {
+        "Calories": 140,
+        "Fat": 0,
+        "Sodium": 10,
+        "Carbohydrates": 34,
+        "Sugar": 34,
+        "Added Sugar": 32,
+        "Protein": 0
+      },
+      "notes": "Label image https://cdn.shopify.com/s/files/1/0283/9956/6953/files/reeds-premium-ginger-beer-24-pack-6309196.png?v=1755131171. Calcium/potassium 0% DV, no exact amounts; other unreported nutrients unknown."
+    },
+    "169098": {
+      "description": "Orange juice, raw (Includes foods for USDA's Food Distribution Program)",
+      "nutrients": {
+        "Sugar": 8.4,
+        "Alcohol": 0,
+        "Trans Fat": 0,
+        "Protein": 0.7,
+        "Fiber": 0.2,
+        "Iron": 0.2,
+        "Sodium": 1,
+        "Saturated Fat": 0.024,
+        "Cholesterol": 0,
+        "Fat": 0.2,
+        "Carbohydrates": 10.4,
+        "Calories": 45,
+        "Calcium": 11,
+        "Potassium": 200,
+        "Vitamin D": 0,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 169098,
+      "source": "https://fdc.nal.usda.gov/food-details/169098/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "Reviewed unsweetened 100% fruit juice identity (not analytical measurement)."
+    },
+    "173471": {
+      "description": "Vanilla extract",
+      "nutrients": {
+        "Calcium": 11,
+        "Potassium": 148,
+        "Fat": 0.06,
+        "Carbohydrates": 12.65,
+        "Calories": 288,
+        "Protein": 0.06,
+        "Alcohol": 34.4,
+        "Fiber": 0,
+        "Iron": 0.12,
+        "Sodium": 9,
+        "Cholesterol": 0,
+        "Saturated Fat": 0.01,
+        "Trans Fat": 0,
+        "Sugar": 12.65,
+        "Vitamin D": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 173471,
+      "source": "https://fdc.nal.usda.gov/food-details/173471/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0"
+    },
+    "174817": {
+      "description": "Alcoholic beverage, distilled, rum, 80 proof",
+      "nutrients": {
+        "Fiber": 0,
+        "Iron": 0.12,
+        "Sodium": 1,
+        "Protein": 0,
+        "Alcohol": 33.4,
+        "Cholesterol": 0,
+        "Saturated Fat": 0,
+        "Fat": 0,
+        "Carbohydrates": 0,
+        "Calories": 231,
+        "Calcium": 0,
+        "Potassium": 2,
+        "Trans Fat": 0,
+        "Sugar": 0,
+        "Vitamin D": 0,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 174817,
+      "source": "https://fdc.nal.usda.gov/food-details/174817/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "Reviewed plain unflavored 80-proof distilled rum identity, no sugars according to exact USDA source."
+    },
+    "monin-cane-glass": {
+      "description": "Monin Pure Cane Syrup — 750 mL glass bottle",
+      "source": "https://monin.us/products/pure-cane-syrup",
+      "type": "Manufacturer nutrition label",
+      "labelServing": "¼ fl oz (7.5 mL)",
+      "nutrients": {
+        "Calories": 25,
+        "Fat": 0,
+        "Saturated Fat": 0,
+        "Trans Fat": 0,
+        "Cholesterol": 0,
+        "Sodium": 0,
+        "Carbohydrates": 6,
+        "Fiber": 0,
+        "Sugar": 6,
+        "Added Sugar": 6,
+        "Protein": 0
+      },
+      "notes": "Official glass-bottle label, not the internally inconsistent plastic-bottle variant. Other micronutrients not reported."
+    },
+    "ocean-spray-pure-cranberry": {
+      "description": "Ocean Spray Pure Unsweetened Cranberry Juice",
+      "source": "https://www.oceanspray.com/products/pure-cranberry-32-oz",
+      "type": "Manufacturer nutrition label",
+      "labelServing": "8 fl oz (240 mL), 1 cup",
+      "nutrients": {
+        "Calories": 60,
+        "Fat": 0,
+        "Sodium": 10,
+        "Carbohydrates": 18,
+        "Sugar": 9,
+        "Added Sugar": 0,
+        "Protein": 0,
+        "Potassium": 180
+      },
+      "notes": "Manufacturer label image exact current package: https://images.ctfassets.net/fk5croonv4b3/17AVSbYCaeW4ozLXUceO6P/717934138a61e3fa3a2683e3666df725/OS_32oz_Pure_Cranberry_CMB_00002_0000032155__8781__1.png. Not significant source statement does not quantify remaining nutrients. Retailer older label reports 15mg sodium; current manufacturer image uses 10mg."
+    },
+    "kellogg-rice-krispies-original": {
+      "description": "Kellogg’s Rice Krispies original dry cereal",
+      "source": "https://smartlabel.wkkellogg.com/Product/Index?gtin=00038000005947",
+      "type": "Manufacturer nutrition label",
+      "labelServing": "1½ cups (40 g), dry cereal only",
+      "nutrients": {
+        "Calories": 150,
+        "Fat": 0,
+        "Saturated Fat": 0,
+        "Trans Fat": 0,
+        "Cholesterol": 0,
+        "Sodium": 200,
+        "Carbohydrates": 36,
+        "Fiber": 0,
+        "Sugar": 4,
+        "Added Sugar": 4,
+        "Protein": 3,
+        "Vitamin D": 3,
+        "Calcium": 0,
+        "Iron": 11.2,
+        "Potassium": 30
+      },
+      "notes": "Official WK Kellogg Co label, cereal column not with milk; GTIN 00038000005947."
+    },
+    "jet-puffed-mini": {
+      "description": "Jet-Puffed Mini Marshmallows, 10 oz bag",
+      "source": "https://www.kraftheinz.com/jet-puffed/products/00600699001540-mini-marshmallows",
+      "type": "Manufacturer nutrition label",
+      "labelServing": "2/3 cup (30 g)",
+      "nutrients": {
+        "Calories": 100,
+        "Fat": 0,
+        "Saturated Fat": 0,
+        "Trans Fat": 0,
+        "Cholesterol": 0,
+        "Sodium": 25,
+        "Carbohydrates": 25,
+        "Fiber": 0,
+        "Sugar": 17,
+        "Added Sugar": 17,
+        "Protein": 0,
+        "Vitamin D": 0,
+        "Calcium": 0,
+        "Iron": 0,
+        "Potassium": 0
+      },
+      "notes": "Official US label updated 2026-12-18. Serving count on package is approximate; calculated actual recipe weight divided by 30g."
+    },
+    "land-o-lakes-unsalted": {
+      "description": "Land O Lakes Unsalted Butter",
+      "source": "https://www.landolakes.com/products/butter-spreads/unsalted-butter/",
+      "type": "Manufacturer nutrition label",
+      "labelServing": "1 tablespoon (14 g)",
+      "nutrients": {
+        "Calories": 100,
+        "Fat": 11,
+        "Saturated Fat": 7,
+        "Trans Fat": 0,
+        "Cholesterol": 30,
+        "Sodium": 0,
+        "Carbohydrates": 0,
+        "Fiber": 0,
+        "Sugar": 0,
+        "Added Sugar": 0,
+        "Protein": 0,
+        "Vitamin D": 0,
+        "Calcium": 0,
+        "Iron": 0,
+        "Potassium": 0
+      },
+      "notes": "Current manufacturer label; rounded zeros are label values, not exact chemical zeros."
+    }
+  },
+  "portions": {
+    "81889": {
+      "id": 167747,
+      "grams": 48,
+      "description": "lemon yields",
+      "amount": 1
+    },
+    "82573": {
+      "id": 168156,
+      "grams": 30.8,
+      "amount": 1,
+      "description": "fl oz"
+    },
+    "82574": {
+      "id": 168156,
+      "grams": 44,
+      "description": "lime yields",
+      "amount": 1
+    },
+    "83050": {
+      "id": 168409,
+      "grams": 301,
+      "description": "cucumber (8-1/4\")",
+      "amount": 1
+    },
+    "83132": {
+      "id": 168462,
+      "grams": 30,
+      "description": "cup",
+      "amount": 1
+    },
+    "83339": {
+      "id": 168567,
+      "grams": 54,
+      "description": "cup",
+      "amount": 1
+    },
+    "84448": {
+      "id": 169214,
+      "grams": 298,
+      "description": "can (303 x 406)",
+      "amount": 1
+    },
+    "84479": {
+      "id": 169230,
+      "grams": 2.8,
+      "description": "tsp",
+      "amount": 1
+    },
+    "84480": {
+      "id": 169230,
+      "grams": 3,
+      "description": "clove",
+      "amount": 1
+    },
+    "84764": {
+      "id": 169384,
+      "grams": 110,
+      "description": "cup",
+      "amount": 1
+    },
+    "85461": {
+      "id": 169756,
+      "grams": 185,
+      "description": "cup",
+      "amount": 1
+    },
+    "85828": {
+      "id": 169988,
+      "grams": 40,
+      "description": "stalk, medium (7-1/2\" - 8\" long)",
+      "amount": 1
+    },
+    "85844": {
+      "id": 169997,
+      "grams": 4,
+      "description": "cup",
+      "amount": 0.25
+    },
+    "85860": {
+      "id": 170000,
+      "grams": 110,
+      "description": "medium (2-1/2\" dia)",
+      "amount": 1
+    },
+    "85862": {
+      "id": 170000,
+      "grams": 70,
+      "description": "small",
+      "amount": 1
+    },
+    "86066": {
+      "id": 170108,
+      "grams": 119,
+      "description": "medium (approx 2-3/4\" long, 2-1/2 dia.)",
+      "amount": 1
+    },
+    "86608": {
+      "id": 170416,
+      "grams": 3.8,
+      "description": "tbsp",
+      "amount": 1
+    },
+    "86627": {
+      "id": 170427,
+      "grams": 119,
+      "description": "medium (approx 2-3/4\" long, 2-1/2\" dia)",
+      "amount": 1
+    },
+    "86681": {
+      "id": 170457,
+      "grams": 149,
+      "description": "cup cherry tomatoes",
+      "amount": 1
+    },
+    "86684": {
+      "id": 170457,
+      "grams": 17,
+      "description": "cherry",
+      "amount": 1
+    },
+    "86698": {
+      "id": 170459,
+      "grams": 16,
+      "description": "tbsp",
+      "amount": 1
+    },
+    "87542": {
+      "id": 170922,
+      "grams": 1.8,
+      "description": "tsp",
+      "amount": 1
+    },
+    "87544": {
+      "id": 170923,
+      "grams": 2.1,
+      "description": "tsp, whole",
+      "amount": 1
+    },
+    "87560": {
+      "id": 170931,
+      "grams": 2.3,
+      "description": "tsp, ground",
+      "amount": 1
+    },
+    "87564": {
+      "id": 170932,
+      "grams": 1.8,
+      "description": "tsp",
+      "amount": 1
+    },
+    "87565": {
+      "id": 170932,
+      "grams": 5.3,
+      "description": "tbsp",
+      "amount": 1
+    },
+    "87578": {
+      "id": 170938,
+      "grams": 1,
+      "description": "tsp, leaves",
+      "amount": 1
+    },
+    "88261": {
+      "id": 171247,
+      "grams": 100,
+      "description": "cup",
+      "amount": 1
+    },
+    "88374": {
+      "id": 171287,
+      "grams": 50,
+      "description": "large",
+      "amount": 1
+    },
+    "88417": {
+      "id": 171315,
+      "grams": 1.9,
+      "description": "tsp",
+      "amount": 1
+    },
+    "88427": {
+      "id": 171319,
+      "grams": 2.7,
+      "description": "tsp",
+      "amount": 1
+    },
+    "88439": {
+      "id": 171325,
+      "grams": 3.1,
+      "description": "tsp",
+      "amount": 1
+    },
+    "88443": {
+      "id": 171327,
+      "grams": 2.4,
+      "description": "tsp",
+      "amount": 1
+    },
+    "88445": {
+      "id": 171328,
+      "grams": 1,
+      "description": "tsp, leaves",
+      "amount": 1
+    },
+    "88447": {
+      "id": 171329,
+      "grams": 2.3,
+      "description": "tsp",
+      "amount": 1
+    },
+    "88667": {
+      "id": 171413,
+      "grams": 13.5,
+      "description": "tablespoon",
+      "amount": 1
+    },
+    "88993": {
+      "id": 171562,
+      "grams": 2,
+      "description": "teaspoon",
+      "amount": 1
+    },
+    "89070": {
+      "id": 171610,
+      "grams": 17,
+      "description": "tbsp",
+      "amount": 1
+    },
+    "90039": {
+      "id": 172181,
+      "grams": 145,
+      "description": "cup (not packed)",
+      "amount": 1
+    },
+    "90044": {
+      "id": 172183,
+      "grams": 243,
+      "description": "cup",
+      "amount": 1
+    },
+    "90123": {
+      "id": 172231,
+      "grams": 3,
+      "description": "tsp",
+      "amount": 1
+    },
+    "90126": {
+      "id": 172232,
+      "grams": 5.3,
+      "description": "tbsp, chopped",
+      "amount": 2
+    },
+    "92512": {
+      "id": 173430,
+      "grams": 14.2,
+      "description": "tbsp",
+      "amount": 1
+    },
+    "92594": {
+      "id": 173468,
+      "grams": 6,
+      "description": "tsp",
+      "amount": 1
+    },
+    "92598": {
+      "id": 173469,
+      "grams": 14.9,
+      "description": "tbsp",
+      "amount": 1
+    },
+    "93846": {
+      "id": 174158,
+      "grams": 237,
+      "description": "cup",
+      "amount": 1
+    },
+    "94945": {
+      "id": 174815,
+      "grams": 27.8,
+      "amount": 1,
+      "description": "fl oz"
+    },
+    "survey-yogurt-cup": {
+      "id": "survey-yogurt",
+      "grams": 245,
+      "description": "1 cup (FNDDS portion 290706)",
+      "amount": 1
+    },
+    "84231": {
+      "id": 169098,
+      "grams": 248,
+      "description": "cup",
+      "amount": 1
+    },
+    "92603": {
+      "id": 173471,
+      "grams": 4.2,
+      "description": "tsp",
+      "amount": 1
+    },
+    "94948": {
+      "id": 174817,
+      "grams": 27.8,
+      "description": "fl oz",
+      "amount": 1
+    }
+  },
+  "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0"
+}

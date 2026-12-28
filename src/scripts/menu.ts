@@ -1,3 +1,4 @@
+import { bindPrintOptions } from './print';
 import { calm, replay } from './motion';
 import { decodeMenuPayload, encodeMenu, type Menu, type MenuItem } from '../lib/menu-link';
 import { book, clean, load, save, toast } from './menu-store';
@@ -444,10 +445,10 @@ const copy = async (button: HTMLButtonElement, text: string, ok: string) => {
 const shareButton = $<HTMLButtonElement>('share'), copyShopButton = $<HTMLButtonElement>('copy-shop');
 shareButton.addEventListener('click', () => void copy(shareButton, location.origin + location.pathname + '#m=' + encodeMenu(menu), 'Link copied.'));
 copyShopButton.addEventListener('click', () => void copy(copyShopButton, shoppingText, 'Shopping list copied.'));
-const print = (what: 'menu' | 'shop') => { document.body.dataset.print = what; window.print(); };
-window.addEventListener('afterprint', () => { delete document.body.dataset.print; });
-$('print-menu').addEventListener('click', () => print('menu'));
-$('print-shop').addEventListener('click', () => print('shop'));
+bindPrintOptions($<HTMLDialogElement>('print-options'), [
+  {element: $('print-menu'), kind:'menu', title:'Print table menu'},
+  {element: $('print-shop'), kind:'shop', title:'Print shopping list'},
+]);
 
 // The picker edits your own menu, so hold it while someone else's is on the table.
 document.addEventListener('click', (event) => {

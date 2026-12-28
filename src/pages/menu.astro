@@ -1,4 +1,5 @@
 ---
+import PrintOptions from '../components/PrintOptions.astro';
 import Cookbook from '../layouts/Cookbook.astro';
 import { allRecipes, base, json, menuData, searchText, isSample } from '../lib/recipes';
 import { book, courseNames } from '../lib/cookbook';
@@ -88,6 +89,7 @@ const courses = courseNames.map((c) => ({ c, list: recipes.filter((r) => r.data.
       </section>
     </div>
   </div>
+  <PrintOptions decorative />
   <dialog id="clear-menu-dialog" class="craft-confirm" aria-labelledby="clear-menu-title" aria-describedby="clear-menu-help">
     <form method="dialog">
       <h2 id="clear-menu-title">Clear this menu?</h2>

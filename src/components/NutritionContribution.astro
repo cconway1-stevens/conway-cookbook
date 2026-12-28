@@ -1,0 +1,15 @@
+---
+interface Props { contributions?: Record<string,{low:number|null;high:number|null;unit:string}> }
+const {contributions}=Astro.props;
+const keys=['Calories','Protein','Fat','Carbohydrates','Sodium'];
+const format=(value:number,key:string)=>value>0&&value<.1?'<0.1':Number(value.toFixed(key==='Calories'||key==='Sodium'?1:2)).toLocaleString('en-US');
+function describe(key:string) {
+  const c=contributions?.[key];
+  if(c?.low==null)return 'unknown';
+  return (c.low===c.high?format(c.low,key):format(c.low,key)+'–'+format(c.high??c.low,key))+' '+c.unit;
+}
+---
+<div class="ingredient-contribution"><strong>Per serving:</strong> {keys.map((key,i)=><>{i>0&&' · '}{key} {describe(key)}</>)}</div>
+<style>
+.ingredient-contribution { margin-top:.18rem; font-size:.86rem; line-height:1.5; overflow-wrap:anywhere; }
+</style>

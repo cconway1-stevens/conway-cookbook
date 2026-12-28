@@ -19,6 +19,7 @@ jobs:
       - run: npm run build
       - run: node scripts/test-wolfe-pages.mjs
       - run: node scripts/test-usda-display.mjs
+      - run: node scripts/test-all-recipe-labels.mjs
       - run: node scripts/test-mic-ui.mjs
       - run: node scripts/audit-policies.mjs
       - name: Check known dependency vulnerabilities (report only)

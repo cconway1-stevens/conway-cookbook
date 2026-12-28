@@ -1,0 +1,47 @@
+---
+interface Props {
+  id?: string;
+  title?: string;
+  photo?: boolean;
+  notes?: boolean;
+  nutrition?: boolean;
+  recipe?: boolean;
+  decorative?: boolean;
+}
+const { id='print-options', title='Print', photo=false, notes=false, nutrition=false, recipe=false, decorative=false } = Astro.props;
+---
+<dialog id={id} class="print-options" data-print-dialog aria-labelledby={id+'-title'}>
+  <form method="dialog">
+    <h2 id={id+'-title'} data-print-title>{title}</h2>
+    <p>Choose a paper-friendly format. In the print preview you can also save a PDF.</p>
+    <label class="print-format">Format
+      <select name="format">
+        <option value="standard">Standard · compact, 12 pt</option>
+        <option value="large">Large print · high contrast, 18 pt</option>
+      </select>
+    </label>
+    {(recipe || decorative) && <fieldset>
+      <legend>Include</legend>
+      {photo && <label><input type="checkbox" name="photo" /> Recipe photo</label>}
+      {notes && <label><input type="checkbox" name="notes" /> Family notes and story</label>}
+      {recipe && <label><input type="checkbox" name="tips" /> Extra cooking explanations (safety tips always included)</label>}
+      {nutrition && <label><input type="checkbox" name="nutrition" /> Nutrition Facts and estimate details</label>}
+      {decorative && <label data-print-decorative><input type="checkbox" name="decorative" /> Use the chosen menu paper colors</label>}
+    </fieldset>}
+    {recipe && <p class="print-help">Ingredients, directions, allergen information and recipe notes are always included.</p>}
+    <p class="print-help">Large print uses a single column and may use more pages. US Letter is the default; your printer controls final scaling.</p>
+    <div class="block-actions"><button type="submit" value="print" class="button">Print / save PDF</button><button type="submit" value="cancel" class="button quiet">Cancel</button></div>
+  </form>
+</dialog>
+<style>
+.print-options { width:min(92vw,32rem); max-height:90dvh; margin:auto; overflow:auto; padding:1.1rem; background:var(--card); color:var(--ink); border:1px solid var(--line); border-radius:.65rem; }
+.print-options::backdrop { background:#14292199; }
+.print-options form { display:grid; gap:.75rem; }
+.print-options label { min-height:44px; display:flex; gap:.55rem; align-items:center; text-align:left; }
+.print-options .print-format { display:grid; gap:.2rem; }
+.print-options select { min-height:44px; max-width:100%; }
+.print-options fieldset { display:grid; gap:.15rem; border-top:1px solid var(--line); }
+.print-options legend { font-weight:700; }
+.print-options input[type=checkbox] { width:1.1em; height:1.1em; flex:none; }
+.print-help { color:var(--soft); font-size:.85rem; line-height:1.4; }
+</style>

@@ -51,10 +51,20 @@ jobs:
           key: ${{ steps.voice.outputs.cache-primary-key }}
       # The site itself never installs the voice tools.
       - run: npm ci --omit=dev
+      - name: Validate reviewed recipe inputs and regression tests
+        run: |
+          node --test scripts/test-nutrition.mjs scripts/test-nutrition-usda.mjs scripts/test-reviewed-nutrition.mjs scripts/test-nutrition-rounding.mjs scripts/test-allergens.mjs scripts/test-voice.mjs
+          node scripts/generate-recipe-labels.mjs --check
       - run: npm run build
         env:
           PAGES_ORIGIN: ${{ steps.pages.outputs.origin }}
           PAGES_BASE: ${{ steps.pages.outputs.base_path }}
+      - name: Verify published recipe content
+        run: |
+          node scripts/test-wolfe-pages.mjs
+          node scripts/test-usda-display.mjs
+          node scripts/test-all-recipe-labels.mjs
+          node scripts/audit-policies.mjs
       - uses: actions/upload-pages-artifact@v4
         with:
           name: github-pages-${{ github.run_attempt }}

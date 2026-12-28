@@ -23,3 +23,15 @@ Rendered actual PDF pages 19, 20, 114, 120, 125, 128 of VA source and all 8 page
 
 ## Next work
 A fair 100-recipe validation needs 100 frozen reviewed mappings for exact identity, edible mass, preparation/cooking retention, brand formulation/label, serving count and rounding, mapped by reviewers blind to target. Split ingredient-mapping coverage from comparison error and track missing values. More precise weight/brand records can be obtained for tested USDA standardized recipes or separately documented recipes. Do not claim the target achieved simply by tuning or assuming small quantities. Preserve creator-reported macros independently.
+
+## Rounding-aware rerun
+
+Added a distinct FDA-style **display-equivalence** comparison using the same rounding function used by the visual label. The original strict and practical results above remain unchanged. Several published recipes print values that a US packaged-food label would not use (e.g. 244 calories); comparing a rounded prediction against the printed reference is diagnostic, not an assertion that those references follow FDA rules.
+
+| Cohort | Comparable | Strict ±5% | Numeric label equivalent | Strict OR label equivalent |
+|---|---:|---:|---:|---:|
+| VA six | 42 | 10 | 12 | 15 |
+| USDA weighed three | 15 | 5 | 7 | 8 |
+| Combined | 57 | 15 | 19 | 23 |
+
+Eight previously strict-failing checks become passes under this additional criterion, not all remaining errors. Six unknowns stay unknown. A post-hoc sensitivity excluding the two questioned VA recipes (PB&J wrap and PB banana milkshake) leaves 43 available checks, 14 strict passes and 20 strict-or-rounded passes; this is exploratory, not a replacement for the all-case score. For the next genuinely blind benchmark, preregister any exclusions before score calculation. See [FDA food labeling guidance](https://www.fda.gov/files/food/published/Food-Labeling-Guide-%28PDF%29.pdf#page=129).

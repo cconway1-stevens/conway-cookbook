@@ -1,0 +1,14 @@
+---
+import type { Recipe } from '../lib/recipes';
+const { recipe } = Astro.props as { recipe: Recipe };
+const { data } = recipe;
+const notes = Object.entries(data.notes ?? {});
+const family = data.familyNotes ?? [];
+const when = (date?: Date) => date?.toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric',timeZone:'UTC'});
+---
+{(notes.length > 0 || family.length > 0 || data.story) && <section class="print-recipe-notes" aria-label="Recipe notes">
+  <h2>Notes</h2>
+  {notes.map(([title,text])=><section class="print-essential-note"><h3>{title}</h3><p>{text}</p></section>)}
+  {data.story && <section class="print-optional-note"><h3>The story</h3><p>{data.story}</p></section>}
+  {family.length > 0 && <section class="print-optional-note"><h3>Family notes</h3><ul>{family.map(note=><li><p>{note.text}</p>{(note.by||note.date)&&<small>{[note.by,when(note.date)].filter(Boolean).join(', ')}</small>}</li>)}</ul></section>}
+</section>}

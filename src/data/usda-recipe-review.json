@@ -1834,7 +1834,7 @@
   "roasted-garlic-spaghetti-al-pomodoro": {
     "yield": "4",
     "portionCount": 4,
-    "assumptions": "A weighed peeled garlic head is needed to report recipe total; salted pasta-water uptake is unknown.",
+    "assumptions": "A typical head is estimated as 10 cloves × 3 g edible raw garlic = about 30 g, using the USDA clove portion and Clemson Extension bulb guidance. Actual variety, clove size and trimming affect this estimate. Generic Parmesan is a proxy; unmeasured salted pasta water, salt to taste and the measured kosher salt of unspecified brand are not included in counted sodium.",
     "items": [
       {
         "line": "1½ pounds cherry or grape tomatoes",
@@ -1850,7 +1850,14 @@
       },
       {
         "line": "1 whole head garlic",
-        "unresolved": "Whole garlic head size / edible clove count not stated; no USDA head weight in the selected record."
+        "components": [
+          {
+            "fdc": 169230,
+            "portion": 84480,
+            "factor": 10,
+            "note": "Approximate 10-clove bulb from Clemson Extension; USDA 3 g per clove. Actual edible weight after trimming/roasting not measured."
+          }
+        ]
       },
       {
         "line": "¼ cup extra-virgin olive oil, divided",
@@ -1901,6 +1908,16 @@
             "note": "Generic grated Parmesan, volume varies."
           }
         ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Clemson Extension: typical garlic bulb has about 10 cloves",
+        "url": "https://hgic.clemson.edu/factsheet/onion-leek-shallot-garlic/"
+      },
+      {
+        "name": "Purdue Extension: bulb size / clove-count variation",
+        "url": "https://extension.purdue.edu/foodlink/food.php?food=garlic"
       }
     ]
   },

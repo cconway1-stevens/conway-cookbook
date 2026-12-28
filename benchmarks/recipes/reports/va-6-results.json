@@ -1,344 +1,430 @@
 {
-  "pass": 20,
-  "total": 42,
-  "macroPass": 10,
-  "macroTotal": 24,
-  "results": [
+  "fixture": "va-6-pilot.json",
+  "recipes": 6,
+  "all": {
+    "count": 42,
+    "available": 42,
+    "unavailable": 0,
+    "strict": 10,
+    "practical": 20,
+    "roundedEquivalent": 12,
+    "strictOrRounded": 15
+  },
+  "core": {
+    "count": 24,
+    "available": 24,
+    "unavailable": 0,
+    "strict": 5,
+    "practical": 10,
+    "roundedEquivalent": 6,
+    "strictOrRounded": 8
+  },
+  "sensitivityExcludingPostHocQuestionedReferences": {
+    "note": "Post-hoc sensitivity analysis only. Original all-case score remains authoritative; pre-register caveats before a new holdout. Printed reference recipes are not necessarily FDA-regulated labels.",
+    "excluded": [
+      {
+        "id": "va-pdf-128",
+        "reason": "Published recipe allows extra unspecified milk; recipe quantities do not explain the published 225 kcal. Reference questioned after the initial audit."
+      },
+      {
+        "id": "va-pdf-20",
+        "reason": "The stated 2 tbsp peanut butter alone can exceed the reported 10 g total fat. Reference questioned after the initial audit."
+      }
+    ],
+    "scores": {
+      "count": 28,
+      "available": 28,
+      "unavailable": 0,
+      "strict": 9,
+      "practical": 16,
+      "roundedEquivalent": 10,
+      "strictOrRounded": 12
+    }
+  },
+  "records": [
     {
       "id": "va-pdf-128",
       "title": "Peanut Butter and Banana Milkshake",
-      "assumptions": "Use raw banana data for frozen bananas with no other ingredient, omit unspecified extra milk; unsalted smooth natural peanut butter proxy.",
       "stats": [
         {
           "name": "Calories",
           "target": 225,
           "actual": 172.075,
           "strict": false,
-          "floor": false
+          "floor": false,
+          "roundedEquivalent": false
         },
         {
           "name": "Fat",
           "target": 8.5,
           "actual": 4.942,
           "strict": false,
-          "floor": false
+          "floor": false,
+          "roundedEquivalent": false
         },
         {
           "name": "Saturated Fat",
           "target": 1.5,
           "actual": 1.248,
           "strict": false,
-          "floor": true
+          "floor": true,
+          "roundedEquivalent": false
         },
         {
           "name": "Sodium",
           "target": 25,
           "actual": 22.67,
           "strict": false,
-          "floor": true
+          "floor": true,
+          "roundedEquivalent": true
         },
         {
           "name": "Carbohydrates",
           "target": 32,
           "actual": 31.019,
           "strict": true,
-          "floor": true
+          "floor": true,
+          "roundedEquivalent": false
         },
         {
           "name": "Fiber",
           "target": 4,
           "actual": 3.468,
           "strict": false,
-          "floor": false
+          "floor": false,
+          "roundedEquivalent": false
         },
         {
           "name": "Protein",
           "target": 6.5,
           "actual": 4.605,
           "strict": false,
-          "floor": false
+          "floor": false,
+          "roundedEquivalent": false
         }
-      ]
+      ],
+      "assumptions": "Use raw banana data for frozen bananas with no other ingredient, omit unspecified extra milk; unsalted smooth natural peanut butter proxy.",
+      "referenceCaveat": "Published recipe allows extra unspecified milk; recipe quantities do not explain the published 225 kcal. Reference questioned after the initial audit."
     },
     {
       "id": "va-pdf-19",
       "title": "Savory Avocado Toast",
-      "assumptions": "Assume large egg and all-commercial-variety avocado, generic salsa.",
       "stats": [
         {
           "name": "Calories",
           "target": 245,
           "actual": 248.98,
           "strict": true,
-          "floor": true
+          "floor": true,
+          "roundedEquivalent": false
         },
         {
           "name": "Fat",
           "target": 15,
           "actual": 13.853,
           "strict": false,
-          "floor": false
+          "floor": false,
+          "roundedEquivalent": false
         },
         {
           "name": "Saturated Fat",
           "target": 3.5,
           "actual": 2.94,
           "strict": false,
-          "floor": false
+          "floor": false,
+          "roundedEquivalent": false
         },
         {
           "name": "Sodium",
           "target": 390,
           "actual": 467.077,
           "strict": false,
-          "floor": false
+          "floor": false,
+          "roundedEquivalent": false
         },
         {
           "name": "Carbohydrates",
           "target": 18,
           "actual": 20.904,
           "strict": false,
-          "floor": false
+          "floor": false,
+          "roundedEquivalent": false
         },
         {
           "name": "Fiber",
           "target": 6,
           "actual": 5.971,
           "strict": true,
-          "floor": true
+          "floor": true,
+          "roundedEquivalent": true
         },
         {
           "name": "Protein",
           "target": 10.5,
           "actual": 11.826,
           "strict": false,
-          "floor": false
+          "floor": false,
+          "roundedEquivalent": false
         }
-      ]
+      ],
+      "assumptions": "Assume large egg and all-commercial-variety avocado, generic salsa.",
+      "referenceCaveat": null
     },
     {
       "id": "va-pdf-20",
       "title": "Breakfast PB&J Wrap-Up",
-      "assumptions": "USDA generic whole wheat tortilla 41g; recipe specifies 8-inch. Generic fruit preserves and unsalted smooth peanut butter.",
       "stats": [
         {
           "name": "Calories",
           "target": 370,
           "actual": 519.55,
           "strict": false,
-          "floor": false
+          "floor": false,
+          "roundedEquivalent": false
         },
         {
           "name": "Fat",
           "target": 10,
           "actual": 20.798,
           "strict": false,
-          "floor": false
+          "floor": false,
+          "roundedEquivalent": false
         },
         {
           "name": "Saturated Fat",
           "target": 5,
           "actual": 5.421,
           "strict": false,
-          "floor": true
+          "floor": true,
+          "roundedEquivalent": true
         },
         {
           "name": "Sodium",
           "target": 150,
           "actual": 272.22,
           "strict": false,
-          "floor": false
+          "floor": false,
+          "roundedEquivalent": false
         },
         {
           "name": "Carbohydrates",
           "target": 70,
           "actual": 76.567,
           "strict": false,
-          "floor": false
+          "floor": false,
+          "roundedEquivalent": false
         },
         {
           "name": "Fiber",
           "target": 6,
           "actual": 8.684,
           "strict": false,
-          "floor": false
+          "floor": false,
+          "roundedEquivalent": false
         },
         {
           "name": "Protein",
           "target": 8,
           "actual": 12.358,
           "strict": false,
-          "floor": false
+          "floor": false,
+          "roundedEquivalent": false
         }
-      ]
+      ],
+      "assumptions": "USDA generic whole wheat tortilla 41g; recipe specifies 8-inch. Generic fruit preserves and unsalted smooth peanut butter.",
+      "referenceCaveat": "The stated 2 tbsp peanut butter alone can exceed the reported 10 g total fat. Reference questioned after the initial audit."
     },
     {
       "id": "va-pdf-120",
       "title": "Simple Pumpkin Pudding",
-      "assumptions": "Use canned unsalted puree, first listed option. Convert 2 tbsp to 1/8 cup.",
       "stats": [
         {
           "name": "Calories",
           "target": 120,
           "actual": 119.589,
           "strict": true,
-          "floor": true
+          "floor": true,
+          "roundedEquivalent": true
         },
         {
           "name": "Fat",
           "target": 1,
           "actual": 1.15,
           "strict": false,
-          "floor": true
+          "floor": true,
+          "roundedEquivalent": true
         },
         {
           "name": "Saturated Fat",
           "target": 0,
           "actual": 0.735,
           "strict": false,
-          "floor": false
+          "floor": false,
+          "roundedEquivalent": false
         },
         {
           "name": "Sodium",
           "target": 50,
           "actual": 49.097,
           "strict": true,
-          "floor": true
+          "floor": true,
+          "roundedEquivalent": true
         },
         {
           "name": "Carbohydrates",
           "target": 24,
           "actual": 24.1,
           "strict": true,
-          "floor": true
+          "floor": true,
+          "roundedEquivalent": true
         },
         {
           "name": "Fiber",
           "target": 1.5,
           "actual": 0.956,
           "strict": false,
-          "floor": false
+          "floor": false,
+          "roundedEquivalent": false
         },
         {
           "name": "Protein",
           "target": 4,
           "actual": 3.957,
           "strict": true,
-          "floor": true
+          "floor": true,
+          "roundedEquivalent": true
         }
-      ]
+      ],
+      "assumptions": "Use canned unsalted puree, first listed option. Convert 2 tbsp to 1/8 cup.",
+      "referenceCaveat": null
     },
     {
       "id": "va-pdf-125",
       "title": "Chocolate-Raspberry Banana Sorbet",
-      "assumptions": "Use raw banana for frozen bananas; unsweetened raspberries assumed; semisweet chips 168g/cup.",
       "stats": [
         {
           "name": "Calories",
           "target": 100,
           "actual": 108.332,
           "strict": false,
-          "floor": false
+          "floor": false,
+          "roundedEquivalent": false
         },
         {
           "name": "Fat",
           "target": 2,
           "actual": 2.479,
           "strict": false,
-          "floor": true
+          "floor": true,
+          "roundedEquivalent": false
         },
         {
           "name": "Saturated Fat",
           "target": 1,
           "actual": 1.28,
           "strict": false,
-          "floor": true
+          "floor": true,
+          "roundedEquivalent": false
         },
         {
           "name": "Sodium",
           "target": 10,
           "actual": 9.703,
           "strict": true,
-          "floor": true
+          "floor": true,
+          "roundedEquivalent": true
         },
         {
           "name": "Carbohydrates",
           "target": 22,
           "actual": 23.156,
           "strict": false,
-          "floor": false
+          "floor": false,
+          "roundedEquivalent": false
         },
         {
           "name": "Fiber",
           "target": 4.5,
           "actual": 4.098,
           "strict": false,
-          "floor": true
+          "floor": true,
+          "roundedEquivalent": false
         },
         {
           "name": "Protein",
           "target": 2,
           "actual": 2.177,
           "strict": false,
-          "floor": true
+          "floor": true,
+          "roundedEquivalent": true
         }
-      ]
+      ],
+      "assumptions": "Use raw banana for frozen bananas; unsweetened raspberries assumed; semisweet chips 168g/cup.",
+      "referenceCaveat": null
     },
     {
       "id": "va-pdf-114",
       "title": "Caramelized Bananas",
-      "assumptions": "Assume medium bananas, honey first listed, minimum of cinnamon range; cooking retention and pan losses not modeled.",
       "stats": [
         {
           "name": "Calories",
           "target": 150,
           "actual": 163.999,
           "strict": false,
-          "floor": false
+          "floor": false,
+          "roundedEquivalent": false
         },
         {
           "name": "Fat",
           "target": 3.5,
           "actual": 3.277,
           "strict": false,
-          "floor": true
+          "floor": true,
+          "roundedEquivalent": true
         },
         {
           "name": "Saturated Fat",
           "target": 2,
           "actual": 1.927,
           "strict": true,
-          "floor": true
+          "floor": true,
+          "roundedEquivalent": true
         },
         {
           "name": "Sodium",
           "target": 25,
           "actual": 2.055,
           "strict": false,
-          "floor": false
+          "floor": false,
+          "roundedEquivalent": false
         },
         {
           "name": "Carbohydrates",
           "target": 32,
           "actual": 36.129,
           "strict": false,
-          "floor": false
+          "floor": false,
+          "roundedEquivalent": false
         },
         {
           "name": "Fiber",
           "target": 3.5,
           "actual": 3.434,
           "strict": true,
-          "floor": true
+          "floor": true,
+          "roundedEquivalent": false
         },
         {
           "name": "Protein",
           "target": 1.5,
           "actual": 1.374,
           "strict": false,
-          "floor": true
+          "floor": true,
+          "roundedEquivalent": false
         }
-      ]
+      ],
+      "assumptions": "Assume medium bananas, honey first listed, minimum of cinnamon range; cooking retention and pan losses not modeled.",
+      "referenceCaveat": null
     }
   ]
 }

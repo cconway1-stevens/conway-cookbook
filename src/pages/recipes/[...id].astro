@@ -3,6 +3,9 @@ import type { InferGetStaticPropsType } from 'astro';
 import { render } from 'astro:content';
 import Converter from '../../components/Converter.astro';
 import UnitChoice from '../../components/UnitChoice.astro';
+import { printEssentialExplanation } from '../../lib/print-explanations';
+import PrintRecipeNotes from '../../components/PrintRecipeNotes.astro';
+import PrintOptions from '../../components/PrintOptions.astro';
 import Cookbook from '../../layouts/Cookbook.astro';
 import RecipeCard from '../../components/RecipeCard.astro';
 import Spot from '../../components/Spot.astro';
@@ -11,6 +14,7 @@ import AllergenNotice from '../../components/AllergenNotice.astro';
 import { nutritionDisplayFor } from '../../lib/nutrition';
 import RecipeExtras from '../../components/RecipeExtras.astro';
 import Parts from '../../components/Parts.astro';
+import NutritionContribution from '../../components/NutritionContribution.astro';
 import CookMode from '../../components/CookMode.astro';
 import { allRecipes, base, directions, ingredients, isSample, json, linkOf, recipeUrl } from '../../lib/recipes';
 
@@ -84,6 +88,7 @@ const q = (key: string, value: string) => `${base}recipes/?${key}=${encodeURICom
             <div><dt>Serves</dt><dd>{data.servings}</dd></div>
             {data.difficulty && <div><dt>Difficulty</dt><dd>{data.difficulty}</dd></div>}
           </dl>
+          {data.source && data.author !== 'Adam Wolfe (@adamwolfefitness)' && <p class="print-recipe-source">Adapted from <a href={data.source.url}>{data.source.name}</a>.</p>}
 
           <div class="recipe-actions">
             <button type="button" class="button" data-cook hidden>Start cooking</button>
@@ -126,7 +131,7 @@ const q = (key: string, value: string) => `${base}recipes/?${key}=${encodeURICom
             <ol role="list">{steps.map((step, si) => (
               <li>
                 <p class="step-text">{step.title && <strong class="step-title">{step.title}</strong>}{' '}<Parts parts={link!.steps[si].parts} entries={link!.data.entries} emphasizeTiming /></p>
-                {step.why && <details class="why">
+                {step.why && <details class="why" data-print-essential={printEssentialExplanation(recipe.id,step.why) ? "true" : undefined}>
                   <summary><span class="why-mark" aria-hidden="true">?</span>Why?<span class="vh"> (step {si + 1})</span></summary>
                   <p><Parts parts={link!.steps[si].whyParts} /></p>
                 </details>}
@@ -136,12 +141,9 @@ const q = (key: string, value: string) => `${base}recipes/?${key}=${encodeURICom
           <script type="application/json" id="ing-data" set:html={json(link!.data)} />
         </>}
       </div>
+      <PrintRecipeNotes recipe={recipe} />
       </div>
-    <dialog id="recipe-print"><form method="dialog"><h2>Print recipe</h2><p>Choose what to include on your recipe sheet.</p>
-      {data.image && <label><input type="checkbox" id="print-photo" /> Recipe photo</label>}
-      {!!data.familyNotes?.length && <label><input type="checkbox" id="print-notes" /> Family notes</label>}
-      {nutrition && <label><input type="checkbox" id="print-nutrition" /> Nutrition Facts</label>}
-      <div class="block-actions"><button value="print" class="button">Print</button><button value="cancel" class="button quiet">Cancel</button></div></form></dialog>
+    <PrintOptions id="recipe-print" title="Print recipe" recipe photo={!!data.image} notes={!!data.familyNotes?.length || !!data.story} nutrition={!!nutrition} />
 
     <div id="nutrition" role="tabpanel" aria-labelledby="tab-nutrition">
         {/* The label is printed on the side panel of a cardboard box, with the ingredients beside it. */}
@@ -165,7 +167,7 @@ const q = (key: string, value: string) => `${base}recipes/?${key}=${encodeURICom
               </tr>
             ))}</tbody>
           </table>
-          <p class="nutrition-note">The % Daily Value tells you how much a nutrient in a serving contributes to a daily diet. 2,000 calories a day is used for general nutrition advice. A dash means the estimate is unavailable. This is a recipe estimate, not a verified packaged-food label.{nutrition.kind === 'reported' && ' Creator-reported figures are shown as supplied; no unreported values or Daily Values are inferred.'}</p>
+          <p class="nutrition-note">The % Daily Value tells you how much a nutrient in a serving contributes to a daily diet. 2,000 calories a day is used for general nutrition advice. A dash means the estimate is unavailable. This is a recipe estimate, not a verified packaged-food label.{nutrition.kind === 'reported' && ' Calories and macros are creator-reported; ≈ marks a separate ingredient scenario estimate; known* is an incomplete subtotal, not a total. Daily Values are omitted for incomplete amounts.'}{nutrition.kind !== 'reported' && nutrition.supplementParts?.length > 0 && ' ≈ marks the named ingredient scenario; known* is an incomplete subtotal, not a total.'}</p>
         </section>
         <div class="box-side">
           <div class="box-panel box-copy">
@@ -222,9 +224,16 @@ const q = (key: string, value: string) => `${base}recipes/?${key}=${encodeURICom
           </>}
           {nutrition.reviewParts.length > 0 && <details class="nutrition-more">
             <summary>USDA food matches and ingredient weights</summary>
-            <ul class="counted">{nutrition.reviewParts.map(part => <li><strong>{part.line}</strong> → <a href={`https://fdc.nal.usda.gov/food-details/${part.fdc}/nutrients`}>{part.description}</a> ({Math.round(part.grams * 10) / 10} g per batch; {part.basis}){part.portionFood && <> · <a href={`https://fdc.nal.usda.gov/food-details/${part.portionFood}/nutrients`}>Weight proxy food</a></>}{part.note && <>. {part.note}</>}</li>)}</ul>
+            <ul class="counted">{nutrition.reviewParts.map(part => <li><strong>{part.line}</strong> → <a href={`https://fdc.nal.usda.gov/food-details/${part.fdc}/nutrients`}>{part.description}</a> ({Math.round(part.grams * 10) / 10} g per batch; {part.basis}){part.portionFood && <> · <a href={`https://fdc.nal.usda.gov/food-details/${part.portionFood}/nutrients`}>Weight proxy food</a></>}{part.note && <>. {part.note}</>}<NutritionContribution contributions={part.contributions}/></li>)}</ul>
             {nutrition.omitted.length > 0 && <><p><strong>Not counted:</strong></p><ul class="counted">{nutrition.omitted.map(item => <li>{item.line}: {item.reason}</li>)}</ul></>}
             {nutrition.unresolved.length > 0 && <><p><strong>Needed before a recipe total can be calculated:</strong></p><ul class="counted">{nutrition.unresolved.map(item => <li>{item.line}: {item.reason}</li>)}</ul></>}
+          </details>}
+          {nutrition.supplementParts?.length > 0 && <details class="nutrition-more">
+            <summary>Ingredient estimate sources and missing amounts</summary>
+            <p>All quantities below are reviewed input estimates. Actual package labels, drained weights, cooked yields and retained oil may change them.</p>
+            <ul class="counted">{nutrition.supplementParts.map(part=><li>{part.line} → <a href={part.source}>{part.food}</a> ({part.basis}) {part.note}
+              <NutritionContribution contributions={part.contributions}/></li>)}</ul>
+            {nutrition.supplementIssues.length > 0 && <><p><strong>Incomplete nutrients and exclusions</strong></p><ul class="counted">{nutrition.supplementIssues.map(item=><li>{item.name}: {item.reason}</li>)}</ul></>}
           </details>}
           {nutrition.sources?.length > 0 && <p>Data: {nutrition.sources.map(({ name, url }, i) => <>{i > 0 && ' · '}<a href={url}>{name}</a></>)}.</p>}
         </section>
@@ -249,6 +258,7 @@ const q = (key: string, value: string) => `${base}recipes/?${key}=${encodeURICom
 </Cookbook>
 <script>
   import '../../scripts/ingredient-hover';
+  import { bindPrintOptions } from '../../scripts/print';
   const card = document.querySelector<HTMLElement>('.wrap.recipe')!;
   const viewLinks = card.querySelectorAll<HTMLAnchorElement>('[data-card-link]');
   function showSection() {
@@ -318,12 +328,7 @@ const q = (key: string, value: string) => `${base}recipes/?${key}=${encodeURICom
   const print = document.querySelector<HTMLButtonElement>('.print-button')!;
   print.hidden = false;
   const options = document.querySelector<HTMLDialogElement>('#recipe-print')!;
-  print.addEventListener('click', () => { options.returnValue = ''; options.showModal(); });
-  options.addEventListener('close', () => {
-    if (options.returnValue !== 'print') return;
-    for (const key of ['photo', 'notes', 'nutrition']) document.body.classList.toggle('include-' + key, !!document.querySelector<HTMLInputElement>('#print-' + key)?.checked);
-    window.print();
-  });
+  bindPrintOptions(options,[{element:print,kind:'recipe',title:'Print recipe'}]);
 </script>
 
 <style>

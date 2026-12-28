@@ -243,3 +243,12 @@
   .box .catalog-toolbar:has(.more-filters:not([open])) { display: grid; grid-template-columns: minmax(0,1fr); }
   .box .catalog-toolbar .more-filters:not([open]) > summary { width: 100%; justify-content: space-between; }
 }
+
+@media screen {
+  .box .allergy-filter { border-top:1px solid var(--line); padding-top:.7rem; }
+  .box .allergy-filter > legend { float:none; width:auto; padding-bottom:.3rem; }
+  .box .allergy-filter-note { color:var(--ink); margin-block:.25rem .5rem; font-size:.9rem; line-height:1.4; }
+  .box .allergy-filter .fchips { flex-wrap:wrap; overflow:visible; }
+  .box .allergy-filter .fchip { max-width:100%; min-width:0; }
+  .box .allergy-filter .fchip span { min-height:44px; white-space:normal; overflow-wrap:anywhere; }
+}

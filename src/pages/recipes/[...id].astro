@@ -7,6 +7,7 @@ import Cookbook from '../../layouts/Cookbook.astro';
 import RecipeCard from '../../components/RecipeCard.astro';
 import Spot from '../../components/Spot.astro';
 import { academyLinksFor } from '../../lib/academy';
+import AllergenNotice from '../../components/AllergenNotice.astro';
 import { nutritionFor } from '../../lib/nutrition';
 import RecipeExtras from '../../components/RecipeExtras.astro';
 import Parts from '../../components/Parts.astro';
@@ -113,6 +114,7 @@ const q = (key: string, value: string) => `${base}recipes/?${key}=${encodeURICom
       <div id="recipe" role="tabpanel" aria-labelledby="tab-recipe">
       <div class="recipe-view-tools"><a class="ingredients-shortcut" href="#ingredients">Ingredients</a><a href="#directions">Directions ↓</a><button class="linkish" type="button" id="convert-open" hidden>Convert units</button></div>
       {!groups && <UnitChoice />}
+      <AllergenNotice recipe={recipe} />
       <div class="recipe-body">
         {Content && <Content />}
         {groups && <>
@@ -150,7 +152,9 @@ const q = (key: string, value: string) => `${base}recipes/?${key}=${encodeURICom
         <section class="nutrition-label" aria-labelledby="nutrition-title">
           <h2 id="nutrition-title">Nutrition Facts</h2>
           <a class="nutrition-info" href={base + 'nutrition/'} aria-label="How this label is calculated" title="How this label is calculated">i</a>
+          <p class="nutrition-basis"><strong>Recipe yield:</strong> {data.servings}</p>
           <p class="nutrition-basis"><strong>Serving size</strong> {nutrition.serving}</p>
+          <p class="nutrition-note">Prepared serving weight (g) not measured.</p>
           <p class="nutrition-estimate">Estimated amount per {nutrition.serving === 'Whole recipe' ? 'recipe' : 'serving'}</p>
           <p class="nutrition-calories"><strong>Calories</strong> <strong>{nutrition.rows[0].value}</strong></p>
           <table class="nutrition-table" aria-label="Estimated nutrients">
@@ -161,13 +165,13 @@ const q = (key: string, value: string) => `${base}recipes/?${key}=${encodeURICom
               </tr>
             ))}</tbody>
           </table>
-          <p class="nutrition-note">Daily Values use the FDA reference amounts for a 2,000-calorie diet. A dash means the estimate is unavailable.</p>
+          <p class="nutrition-note">The % Daily Value tells you how much a nutrient in a serving contributes to a daily diet. 2,000 calories a day is used for general nutrition advice. A dash means the estimate is unavailable. This is a recipe estimate, not a verified packaged-food label.</p>
         </section>
         <div class="box-side">
           <div class="box-panel box-copy">
             <p class="box-ingredients"><strong>Ingredients:</strong> {nutrition.statement.join(', ')}.</p>
-            {nutrition.allergens.length > 0 && <p class="box-contains"><strong>Contains:</strong> {nutrition.allergens.join(', ')}.</p>}
-            <p class="box-fine">Ingredients are listed by estimated weight, most first. Allergens are found by ingredient name; check the labels on the brands you use.</p>
+            <AllergenNotice recipe={recipe} />
+            <p class="box-fine">Ingredients are listed by estimated weight, most first. This is not a packaged-food ingredient declaration.</p>
           </div>
           {(nutrition.caloricBreakdown || nutrition.calorieSources.length > 0) && <section class="box-panel nutrition-more" aria-labelledby="calories-title"><h3 id="calories-title">Where the calories come from</h3>
             {nutrition.mismatch && <p class="notice">{nutrition.mismatch}</p>}
@@ -214,7 +218,7 @@ const q = (key: string, value: string) => `${base}recipes/?${key}=${encodeURICom
           </>}
           <p>Data: {nutrition.sources ? nutrition.sources.map(({ name, url }, i) => <>{i > 0 && ' · '}<a href={url}>{name}</a></>) : <a href="https://spoonacular.com/food-api">Spoonacular</a>}.</p>
         </section>
-      </> : <section class="nutrition-guide"><h2>Nutrition Facts</h2><p>An estimate for the current ingredients and yield is unavailable. It’s calculated again automatically the next time nutrition is saved.</p>
+      </> : <section class="nutrition-guide"><h2>Nutrition Facts</h2><AllergenNotice recipe={recipe} /><p>A verified estimate for the current ingredients and yield is unavailable. Nutrition figures are temporarily withheld while data provenance and publication rights are reviewed. Ingredient allergy information remains available.</p>
         {data.nutritionNote && <p>{data.nutritionNote}</p>}
         {data.nutritionAs && <>
           <p>To count what you eat rather than everything that goes in the pan, these lines are calculated differently:</p>

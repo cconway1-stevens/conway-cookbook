@@ -65,5 +65,5 @@ export function calculateUSDA(id, lines, yieldText, reviews, data, addedSugarRev
   const sodiumScenarios = !unresolved.length && !otherSodiumUnknown && saltTeaspoons > 0 && Number.isFinite(totals.Sodium) && saltReview?.brands?.length === 2
     ? saltReview.brands.map(b=>({name:b.name,mg:(totals.Sodium + saltTeaspoons*b.mgPerTeaspoon)/review.portionCount})) : [];
   const knownSodium = !unresolved.length && unknown.has('Sodium') && Number.isFinite(totals.Sodium) && totals.Sodium > 0 ? totals.Sodium/review.portionCount : null;
-  return {nutrients,parts,omitted,unresolved,portionCount:review.portionCount,assumptions:review.assumptions,knownAddedSugar,knownSodium,sodiumScenarios};
+  return {nutrients,parts,omitted,unresolved,portionCount:review.portionCount,servingDescription:review.servingDescription??null,assumptions:review.assumptions,knownAddedSugar,knownSodium,sodiumScenarios};
 }

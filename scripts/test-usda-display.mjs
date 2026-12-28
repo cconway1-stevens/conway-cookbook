@@ -7,4 +7,7 @@ assert.match(label('apple-crumble-pie'),/Includes Added Sugars At least 26\.6 g/
 assert.match(label('creamy-tomato-soup'),/Sodium ~379 mg counted/);
 assert.match(label('black-bean-tacos'),/Sodium ~732 mg counted/);
 assert.match(label('chicken-noodle-soup'),/Sodium — Not available/);
+assert.match(label('spaghetti-and-meatballs'),/Sodium ~1231–1565 mg/);
+const sausage=readFileSync('dist/recipes/sausage-balls/index.html','utf8');
+assert.match(sausage,/About 4 sausage balls/);
 console.log('Verified rendered numeric, two-brand, counted-only, and unavailable nutrition values.');

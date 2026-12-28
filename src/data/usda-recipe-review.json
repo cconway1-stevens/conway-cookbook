@@ -2558,7 +2558,7 @@
   "spaghetti-and-meatballs": {
     "yield": "6",
     "portionCount": 6,
-    "assumptions": "Generic 85%-lean beef, pork, Parmesan, bread and pasta; counts raw measured inputs, not measured fat runoff. Extra serving Parmesan omitted.",
+    "assumptions": "Generic 85%-lean beef, pork, Parmesan, bread and pasta; counts raw measured inputs, not measured fat runoff. Extra serving Parmesan and unquantified salt absorbed from the pasta cooking water are not counted.",
     "items": [
       {
         "line": "¾ cup fresh breadcrumbs",
@@ -2792,7 +2792,8 @@
   "sausage-balls": {
     "yield": "About 12",
     "portionCount": 12,
-    "assumptions": "Generic pork breakfast sausage, cheddar and purchased baking mix, raw-input estimate. Cooking fat runoff and brand composition not measured.",
+    "servingDescription": "About 4 sausage balls (1 of 12 servings; about 48 balls per batch)",
+    "assumptions": "Generic pork breakfast sausage, cheddar and purchased baking mix, raw-input estimate. Cooking fat runoff and brand composition not measured; ball yield is an estimate, not measured.",
     "items": [
       {
         "line": "2 pounds raw breakfast sausage, such as Jimmy Dean",

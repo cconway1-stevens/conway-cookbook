@@ -1,0 +1,23 @@
+---
+import { allergyFor } from '../lib/allergen-recipe';
+import { allergenName } from '../lib/allergens.mjs';
+import { base, type Recipe } from '../lib/recipes';
+const { recipe } = Astro.props as { recipe: Recipe };
+const result = allergyFor(recipe);
+const present = Object.entries(result.present);
+const possible = result.possible.map(allergenName);
+---
+<section class="allergy-notice" aria-label="Ingredient allergy information">
+  <h3>Allergen information</h3>
+  {!result.reviewed ? <p><strong>Ingredient review unavailable.</strong> All allergens are unverified.</p> : present.length > 0 ? <p><strong>Contains (listed ingredients):</strong> {present.map(([id, foods]) => `${allergenName(id)} (${foods})`).join('; ')}.</p> : <p><strong>No listed allergens identified in this review.</strong> This is not an allergen-free claim.</p>}
+  {possible.length > 0 && <p><strong>Possible / unverified:</strong> {possible.join(', ')}.</p>}
+  {result.check.length > 0 && <ul>{result.check.map(note => <li>{note}</li>)}</ul>}
+  <p>Check the exact packages, substitutions and preparation. Cross-contact is unknown; other allergens are possible. <a href={base + 'nutrition/#allergies'}>About this review</a>.</p>
+</section>
+<style>
+.allergy-notice { color:var(--ink); background:var(--card); border:1px solid var(--line); border-inline-start:4px solid var(--accent); border-radius:.4rem; margin-block:.8rem; padding:.65rem .8rem; line-height:1.45; font-size:.9rem; overflow-wrap:anywhere }
+.allergy-notice h3 { font-size:1.1rem; margin:0 0 .35rem; }
+.allergy-notice p { margin-block:.35rem; }
+.allergy-notice ul { padding-inline-start:1.1rem; list-style:disc; margin-block:.4rem; }
+@media print { .allergy-notice { break-inside:avoid; background:white; color:black; border:1pt solid black; font-size:9pt; }}
+</style>

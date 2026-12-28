@@ -1,7 +1,7 @@
 import { ingredients, type Recipe } from './recipes';
 import { nutritionInput } from './nutrition-input.mjs';
 import { labelNutrients } from './nutrition-label.mjs';
-import { allergensIn, caloriesPerGram, estimateGrams, ingredientStatement } from './ingredient-weight';
+import { caloriesPerGram, estimateGrams, ingredientStatement } from './ingredient-weight';
 
 interface Nutrient { name: string; amount: number; unit: string }
 interface Snapshot {
@@ -134,7 +134,6 @@ export function nutritionFor(recipe: Recipe) {
     caloricBreakdown: snapshot.caloricBreakdown,
     // Package-style lines, estimated from the recipe itself.
     statement: ingredientStatement(lines),
-    allergens: allergensIn(lines),
     sources: snapshot.sources, assumptions: snapshot.assumptions,
     note: recipe.data.nutritionNote,
     // Lines counted differently from how the recipe lists them, for the explanation.

@@ -1,0 +1,816 @@
+{
+  "apple-crumble-pie": {
+    "present": {
+      "milk": "butter",
+      "wheat": "flour",
+      "tree-nut": "walnuts"
+    },
+    "possible": [
+      "egg",
+      "soy",
+      "sesame",
+      "coconut"
+    ],
+    "check": [
+      "Check frozen pie dough and spray; oats may have wheat cross-contact."
+    ],
+    "lines": [
+      "1 cup all-purpose flour",
+      "½ cup old-fashioned rolled oats (not quick cooking)",
+      "½ cup packed light brown sugar",
+      "1 teaspoon ground cinnamon",
+      "¼ teaspoon ground nutmeg",
+      "½ teaspoon kosher salt",
+      "10 tablespoons unsalted butter, chilled and cut into ½-inch pieces",
+      "1 cup walnuts, shelled and chopped",
+      "1 frozen pie dough, thawed to room temperature (enough for one crust)",
+      "Cooking spray, for the pie pan",
+      "6 small Granny Smith apples (about 2 pounds)",
+      "3 large red apples, such as Honeycrisp or Fuji (about 1½ pounds)",
+      "2 firm pears (about ¾ pound)",
+      "1 tablespoon fresh lemon juice (juice of about half a lemon)",
+      "½ teaspoon finely grated lemon zest",
+      "½ cup packed light brown sugar",
+      "3 tablespoons cornstarch",
+      "2 teaspoons ground cinnamon",
+      "¼ teaspoon ground nutmeg",
+      "½ teaspoon kosher salt",
+      "2 tablespoons unsalted butter, chilled and cut into ½-inch pieces"
+    ]
+  },
+  "bourbon-bread-pudding": {
+    "present": {
+      "milk": "butter, milk, cream",
+      "egg": "eggs",
+      "wheat": "French bread"
+    },
+    "possible": [
+      "soy",
+      "sesame",
+      "tree-nut"
+    ],
+    "check": [
+      "Check the actual bread label."
+    ],
+    "lines": [
+      "1 tablespoon unsalted butter, for the pan",
+      "10 ounces day-old French bread, cut in 1-inch cubes (about 8 cups)",
+      "4 large eggs",
+      "2 cups whole milk",
+      "1 cup heavy cream",
+      "¾ cup packed light brown sugar",
+      "2 teaspoons vanilla extract",
+      "1 teaspoon ground cinnamon",
+      "¼ teaspoon ground nutmeg",
+      "½ teaspoon fine salt",
+      "4 tablespoons unsalted butter",
+      "½ cup packed light brown sugar",
+      "½ cup heavy cream",
+      "Pinch of fine salt",
+      "2 tablespoons bourbon"
+    ]
+  },
+  "buttermilk-pancakes": {
+    "present": {
+      "milk": "buttermilk, butter",
+      "egg": "egg",
+      "wheat": "flour"
+    },
+    "possible": [],
+    "check": [],
+    "lines": [
+      "1½ cups all-purpose flour",
+      "2 tablespoons sugar",
+      "1½ teaspoons baking powder",
+      "½ teaspoon baking soda",
+      "½ teaspoon fine salt",
+      "1¼ cups buttermilk",
+      "1 large egg",
+      "3 tablespoons unsalted butter, melted and cooled, plus more for the skillet",
+      "Maple syrup, for serving"
+    ]
+  },
+  "chicken-shawarma-bowls": {
+    "present": {
+      "milk": "butter, Greek yogurt"
+    },
+    "possible": [
+      "egg",
+      "fish",
+      "shellfish",
+      "tree-nut",
+      "peanut",
+      "wheat",
+      "soy",
+      "sesame",
+      "coconut"
+    ],
+    "check": [
+      "Chicken bouillon is a formula-dependent blend; verify every ingredient."
+    ],
+    "lines": [
+      "1½ pounds boneless, skinless chicken thighs",
+      "½ tablespoon ground cumin",
+      "½ tablespoon onion powder",
+      "½ tablespoon olive oil",
+      "½ tablespoon minced garlic",
+      "2 teaspoons turmeric",
+      "2 teaspoons chicken bouillon",
+      "1 teaspoon ground allspice",
+      "1 teaspoon salt",
+      "1 teaspoon black pepper",
+      "Juice of ½ lemon",
+      "1 cup jasmine rice",
+      "2 cups water",
+      "1 tablespoon butter",
+      "½ yellow onion, chopped",
+      "1 tablespoon turmeric",
+      "2 teaspoons garlic powder",
+      "1 teaspoon black pepper",
+      "½ red onion, sliced",
+      "½ cucumber, chopped",
+      "24 cherry tomatoes, halved",
+      "Juice of ½ lemon",
+      "Salt and black pepper, to taste",
+      "½ cup nonfat plain Greek yogurt",
+      "½ tablespoon minced garlic",
+      "1 tablespoon chopped parsley",
+      "1 teaspoon salt",
+      "1 teaspoon black pepper",
+      "Juice of ½ lemon",
+      "½ tablespoon olive oil"
+    ]
+  },
+  "christmas-coquito": {
+    "present": {
+      "milk": "evaporated and condensed milk",
+      "coconut": "coconut milk, cream of coconut"
+    },
+    "possible": [],
+    "check": [
+      "Check the canned product labels."
+    ],
+    "lines": [
+      "1 (13.5-ounce) can unsweetened coconut milk",
+      "1 (15-ounce) can sweetened cream of coconut",
+      "1 (12-ounce) can evaporated milk",
+      "1 (14-ounce) can sweetened condensed milk",
+      "1 cup Puerto Rican white rum",
+      "1 teaspoon vanilla extract",
+      "1 teaspoon ground cinnamon, plus more for serving"
+    ]
+  },
+  "classic-daiquiri": {
+    "present": {},
+    "possible": [],
+    "check": [
+      "Check any flavored rum or prepared syrup."
+    ],
+    "lines": [
+      "2 fluid ounces white rum",
+      "1 fluid ounce fresh lime juice",
+      "¾ fluid ounce simple syrup",
+      "Ice"
+    ]
+  },
+  "conway-ginger-gin-buck": {
+    "present": {},
+    "possible": [
+      "wheat",
+      "milk",
+      "soy"
+    ],
+    "check": [
+      "Check ginger beer and flavored gin labels."
+    ],
+    "lines": [
+      "2 fluid ounces London dry gin",
+      "½ fluid ounce fresh lime juice",
+      "4 fluid ounces ginger beer, chilled",
+      "1 lime wedge",
+      "Ice"
+    ]
+  },
+  "cranberry-orange-spritz": {
+    "present": {},
+    "possible": [],
+    "check": [
+      "Use plain juices and soda; check blends."
+    ],
+    "lines": [
+      "½ cup unsweetened cranberry juice",
+      "½ cup orange juice",
+      "1 cup chilled sparkling water",
+      "2 orange slices",
+      "Ice"
+    ]
+  },
+  "creamy-tomato-soup": {
+    "present": {
+      "milk": "butter, heavy cream"
+    },
+    "possible": [
+      "egg",
+      "fish",
+      "shellfish",
+      "tree-nut",
+      "peanut",
+      "wheat",
+      "soy",
+      "sesame",
+      "coconut"
+    ],
+    "check": [
+      "Check vegetable broth. If serving with buttery toast as suggested, check bread ingredients."
+    ],
+    "lines": [
+      "2 tablespoons unsalted butter",
+      "1 small yellow onion, diced",
+      "2 garlic cloves, minced",
+      "1 tablespoon tomato paste",
+      "1 (28-ounce) can crushed tomatoes",
+      "1½ cups low-sodium vegetable broth",
+      "⅓ cup heavy cream",
+      "Kosher salt and black pepper, to taste"
+    ]
+  },
+  "dark-rum-bread-pudding": {
+    "present": {
+      "milk": "butter, milk, cream",
+      "egg": "eggs",
+      "wheat": "French bread"
+    },
+    "possible": [
+      "soy",
+      "sesame",
+      "tree-nut"
+    ],
+    "check": [
+      "Check the bread label."
+    ],
+    "lines": [
+      "1 tablespoon unsalted butter, for the pan",
+      "10 ounces day-old French bread, cut in 1-inch cubes (about 8 cups)",
+      "4 large eggs",
+      "2 cups whole milk",
+      "1 cup heavy cream",
+      "¾ cup packed light brown sugar",
+      "2 teaspoons vanilla extract",
+      "1 teaspoon ground cinnamon",
+      "¼ teaspoon ground nutmeg",
+      "½ teaspoon fine salt",
+      "4 tablespoons unsalted butter",
+      "½ cup packed light brown sugar",
+      "½ cup heavy cream",
+      "Pinch of fine salt",
+      "2 tablespoons dark rum"
+    ]
+  },
+  "franks-potato-salad": {
+    "present": {
+      "egg": "mayonnaise"
+    },
+    "possible": [
+      "soy",
+      "peanut",
+      "milk"
+    ],
+    "check": [
+      "Check mayonnaise and unspecified vegetable oil."
+    ],
+    "lines": [
+      "3½ pounds red or Yukon Gold potatoes",
+      "¼ cup vegetable oil",
+      "¼ cup sugar",
+      "¼ cup water",
+      "¼ cup vinegar",
+      "3¼ teaspoons salt",
+      "1 teaspoon white pepper",
+      "½ cup grated onion",
+      "¾ cup mayonnaise"
+    ]
+  },
+  "fresh-lemonade": {
+    "present": {},
+    "possible": [],
+    "check": [],
+    "lines": [
+      "¾ cup packed light brown sugar, plus more to taste",
+      "5 cups water, divided",
+      "1 cup freshly squeezed lime juice (about 6–8 limes)",
+      "Ice",
+      "Lime wheels, optional"
+    ]
+  },
+  "frozen-banana-pina-colada": {
+    "present": {
+      "coconut": "cream of coconut"
+    },
+    "possible": [
+      "milk",
+      "soy"
+    ],
+    "check": [
+      "Check sweetened cream of coconut labels."
+    ],
+    "lines": [
+      "½ ripe banana, peeled, sliced, and frozen",
+      "½ cup frozen pineapple chunks",
+      "2 fluid ounces white rum",
+      "2 fluid ounces pineapple juice",
+      "1½ fluid ounces sweetened cream of coconut",
+      "½ cup ice",
+      "1 pineapple wedge, optional"
+    ]
+  },
+  "grandpa-and-grandmas-pique": {
+    "present": {},
+    "possible": [],
+    "check": [],
+    "lines": [
+      "8 to 10 small hot chiles, such as ají caballero or Thai chiles",
+      "3 garlic cloves, peeled",
+      "1 cup distilled white vinegar (5% acidity), plus more if needed to cover"
+    ]
+  },
+  "hersheys-chocolate-cake": {
+    "present": {
+      "milk": "milk, butter",
+      "egg": "eggs",
+      "wheat": "flour"
+    },
+    "possible": [
+      "soy",
+      "peanut",
+      "tree-nut"
+    ],
+    "check": [
+      "Check oil and cocoa labels."
+    ],
+    "lines": [
+      "2 cups granulated sugar",
+      "1¾ cups all-purpose flour",
+      "¾ cup Hershey’s unsweetened cocoa powder",
+      "1½ teaspoons baking powder",
+      "1½ teaspoons baking soda",
+      "1 teaspoon fine salt",
+      "2 large eggs",
+      "1 cup milk",
+      "½ cup vegetable oil",
+      "2 teaspoons vanilla extract",
+      "1 cup boiling water",
+      "½ cup unsalted butter",
+      "⅔ cup Hershey’s unsweetened cocoa powder",
+      "3 cups powdered sugar",
+      "⅓ cup milk, plus more if needed",
+      "1 teaspoon vanilla extract"
+    ]
+  },
+  "lemon-herb-chicken": {
+    "present": {},
+    "possible": [
+      "milk",
+      "egg",
+      "fish",
+      "shellfish",
+      "tree-nut",
+      "peanut",
+      "wheat",
+      "soy",
+      "sesame",
+      "coconut"
+    ],
+    "check": [
+      "Chicken broth formula varies; check complete label."
+    ],
+    "lines": [
+      "4 bone-in, skin-on chicken thighs",
+      "1 teaspoon kosher salt",
+      "½ teaspoon black pepper",
+      "1 tablespoon olive oil",
+      "3 garlic cloves, lightly crushed",
+      "½ cup low-sodium chicken broth",
+      "1 lemon, half juiced and half thinly sliced",
+      "4 sprigs fresh thyme"
+    ]
+  },
+  "marbled-chocolate-chip-cookies": {
+    "present": {
+      "milk": "butter",
+      "egg": "eggs",
+      "wheat": "flour"
+    },
+    "possible": [
+      "soy",
+      "tree-nut",
+      "peanut",
+      "coconut"
+    ],
+    "check": [
+      "Check chocolate chips and bars, including soy lecithin and nuts."
+    ],
+    "lines": [
+      "2¼ cups all-purpose flour",
+      "1 teaspoon baking soda",
+      "½ teaspoon fine salt",
+      "1 cup unsalted butter, divided; soften half",
+      "1 tablespoon water",
+      "¾ cup packed light brown sugar",
+      "¾ cup granulated sugar",
+      "2 large eggs",
+      "2 teaspoons vanilla extract",
+      "¾ cup semisweet chocolate chips, assorted sizes if available",
+      "½ cup dark chocolate chips (about 60% cacao)",
+      "¾ cup chopped dark or semisweet chocolate bar, including its fine shavings (about 4 ounces)"
+    ]
+  },
+  "moms-french-toast": {
+    "present": {
+      "milk": "butter, half-and-half, milk",
+      "egg": "eggs",
+      "wheat": "French bread",
+      "tree-nut": "pecans or walnuts"
+    },
+    "possible": [
+      "soy",
+      "sesame"
+    ],
+    "check": [
+      "Check bread; either nut option still contains tree nuts."
+    ],
+    "lines": [
+      "Butter, for the pan",
+      "1 loaf French bread (13 to 16 ounces)",
+      "8 large eggs",
+      "2 cups half-and-half",
+      "1 cup milk",
+      "2 tablespoons sugar",
+      "1 tablespoon vanilla extract",
+      "½ teaspoon ground cinnamon",
+      "½ teaspoon ground nutmeg",
+      "Dash of salt",
+      "½ pound (2 sticks) butter, softened",
+      "1 cup packed light brown sugar",
+      "1 cup chopped pecans or walnuts",
+      "2 tablespoons light corn syrup",
+      "½ teaspoon ground cinnamon",
+      "½ teaspoon ground nutmeg",
+      "1 cup pure maple syrup",
+      "3 tablespoons butter"
+    ]
+  },
+  "our-best-cheesecake": {
+    "present": {
+      "milk": "cream cheese, sour cream",
+      "egg": "eggs",
+      "wheat": "graham crumbs"
+    },
+    "possible": [
+      "soy",
+      "coconut",
+      "sesame",
+      "tree-nut"
+    ],
+    "check": [
+      "Check graham crumbs, margarine or butter, optional pie filling."
+    ],
+    "lines": [
+      "1¾ cups HONEY MAID Graham Cracker Crumbs",
+      "⅓ cup margarine or butter, melted",
+      "¼ cup sugar (from the 1¼ cups total)",
+      "3 packages (8 ounces each) PHILADELPHIA Cream Cheese, softened",
+      "1 cup sugar (remaining from the 1¼ cups total)",
+      "2 teaspoons vanilla",
+      "3 eggs",
+      "1 cup BREAKSTONE'S or KNUDSEN Sour Cream",
+      "1 can (21 ounces) cherry pie filling"
+    ]
+  },
+  "pineapple-lime-agua-fresca": {
+    "present": {},
+    "possible": [],
+    "check": [],
+    "lines": [
+      "3 cups ripe pineapple chunks",
+      "2 cups cold water",
+      "2 tablespoons fresh lime juice",
+      "Ice"
+    ]
+  },
+  "roasted-garlic-spaghetti-al-pomodoro": {
+    "present": {
+      "milk": "Parmigiano-Reggiano",
+      "wheat": "spaghetti"
+    },
+    "possible": [
+      "egg",
+      "soy"
+    ],
+    "check": [
+      "Check pasta ingredients."
+    ],
+    "lines": [
+      "1½ pounds cherry or grape tomatoes",
+      "1 whole head garlic",
+      "¼ cup extra-virgin olive oil, divided",
+      "1 teaspoon dried oregano",
+      "1 teaspoon kosher salt, plus more for the pasta water and to taste",
+      "12 ounces dried spaghetti",
+      "½ cup finely grated Parmigiano-Reggiano"
+    ]
+  },
+  "roasted-long-hots-and-red-peppers": {
+    "present": {},
+    "possible": [],
+    "check": [],
+    "lines": [
+      "1 pound long hot peppers (10 to 12)",
+      "3 red bell peppers",
+      "⅓ cup extra-virgin olive oil, plus more for brushing",
+      "4 garlic cloves, thinly sliced",
+      "1 teaspoon kosher salt"
+    ]
+  },
+  "black-bean-tacos": {
+    "present": {
+      "milk": "cotija"
+    },
+    "possible": [
+      "wheat",
+      "soy",
+      "sesame"
+    ],
+    "check": [
+      "Check corn tortillas and canned beans."
+    ],
+    "lines": [
+      "1 small red onion, thinly sliced",
+      "3 tablespoons lime juice",
+      "1 tablespoon olive oil",
+      "2 garlic cloves, minced",
+      "1 teaspoon ground cumin",
+      "½ teaspoon smoked paprika",
+      "2 (15-ounce) cans black beans, drained",
+      "½ cup water",
+      "8 corn tortillas",
+      "1 avocado, sliced",
+      "½ cup crumbled cotija",
+      "Cilantro leaves",
+      "Kosher salt"
+    ]
+  },
+  "chicken-noodle-soup": {
+    "present": {
+      "egg": "egg noodles",
+      "wheat": "egg noodles"
+    },
+    "possible": [
+      "milk",
+      "fish",
+      "shellfish",
+      "tree-nut",
+      "peanut",
+      "soy",
+      "sesame",
+      "coconut"
+    ],
+    "check": [
+      "Chicken stock formula varies."
+    ],
+    "lines": [
+      "1 tablespoon olive oil",
+      "1 yellow onion, diced",
+      "3 carrots, sliced",
+      "3 celery stalks, sliced",
+      "2 garlic cloves, minced",
+      "8 cups chicken stock",
+      "1½ pounds bone-in chicken thighs, skin removed",
+      "2 thyme sprigs",
+      "1 bay leaf",
+      "6 ounces egg noodles",
+      "2 tablespoons chopped parsley",
+      "Salt and black pepper"
+    ]
+  },
+  "chocolate-pudding": {
+    "present": {
+      "milk": "milk, butter"
+    },
+    "possible": [
+      "soy",
+      "peanut",
+      "tree-nut",
+      "coconut"
+    ],
+    "check": [
+      "Check dark chocolate labels."
+    ],
+    "lines": [
+      "½ cup sugar",
+      "¼ cup unsweetened cocoa powder",
+      "3 tablespoons cornstarch",
+      "¼ teaspoon kosher salt",
+      "2¾ cups whole milk",
+      "4 ounces dark chocolate, chopped",
+      "1 tablespoon unsalted butter",
+      "1 teaspoon vanilla extract"
+    ]
+  },
+  "garlicky-green-beans": {
+    "present": {
+      "milk": "butter"
+    },
+    "possible": [],
+    "check": [],
+    "lines": [
+      "1 pound green beans, trimmed",
+      "2 tablespoons unsalted butter",
+      "2 garlic cloves, thinly sliced",
+      "1 teaspoon lemon juice",
+      "Salt and black pepper"
+    ]
+  },
+  "greek-salad": {
+    "present": {
+      "milk": "feta"
+    },
+    "possible": [],
+    "check": [],
+    "lines": [
+      "4 ripe tomatoes, cut into wedges",
+      "1 English cucumber, thickly sliced",
+      "1 green bell pepper, sliced into rings",
+      "½ small red onion, thinly sliced",
+      "½ cup Kalamata olives",
+      "7 ounces feta, in one block",
+      "¼ cup olive oil",
+      "1 tablespoon red wine vinegar",
+      "1 teaspoon dried oregano",
+      "Kosher salt"
+    ]
+  },
+  "skillet-cornbread": {
+    "present": {
+      "milk": "buttermilk, butter",
+      "egg": "eggs",
+      "wheat": "flour"
+    },
+    "possible": [
+      "soy"
+    ],
+    "check": [
+      "Check that cornmeal is plain rather than a prepared mix."
+    ],
+    "lines": [
+      "1½ cups yellow cornmeal",
+      "½ cup all-purpose flour",
+      "2 teaspoons baking powder",
+      "½ teaspoon baking soda",
+      "1 teaspoon kosher salt",
+      "1½ cups buttermilk",
+      "2 large eggs",
+      "6 tablespoons unsalted butter, divided"
+    ]
+  },
+  "spaghetti-and-meatballs": {
+    "present": {
+      "milk": "milk, Parmesan",
+      "egg": "egg",
+      "wheat": "breadcrumbs, spaghetti"
+    },
+    "possible": [
+      "soy",
+      "sesame"
+    ],
+    "check": [
+      "Check breadcrumbs and dried spaghetti."
+    ],
+    "lines": [
+      "¾ cup fresh breadcrumbs",
+      "⅓ cup whole milk",
+      "1 pound ground beef",
+      "½ pound ground pork",
+      "½ cup grated Parmesan, plus more to serve",
+      "1 large egg",
+      "2 garlic cloves, minced",
+      "2 tablespoons chopped parsley",
+      "1½ teaspoons kosher salt",
+      "3 tablespoons olive oil",
+      "3 garlic cloves, sliced",
+      "2 (28-ounce) cans crushed tomatoes",
+      "1 basil sprig",
+      "1 teaspoon kosher salt",
+      "1 pound spaghetti"
+    ]
+  },
+  "tomato-bruschetta": {
+    "present": {
+      "wheat": "country bread"
+    },
+    "possible": [
+      "milk",
+      "egg",
+      "soy",
+      "sesame",
+      "tree-nut"
+    ],
+    "check": [
+      "Check actual bread ingredients."
+    ],
+    "lines": [
+      "1 pound ripe tomatoes, diced",
+      "¼ cup fresh basil, torn",
+      "3 tablespoons olive oil, plus more for brushing",
+      "1 teaspoon red wine vinegar",
+      "½ teaspoon kosher salt",
+      "8 slices country bread",
+      "1 garlic clove, halved"
+    ]
+  },
+  "sausage-balls": {
+    "present": {
+      "milk": "cheddar",
+      "wheat": "Bisquick baking mix"
+    },
+    "possible": [
+      "egg",
+      "fish",
+      "shellfish",
+      "tree-nut",
+      "peanut",
+      "soy",
+      "sesame",
+      "coconut"
+    ],
+    "check": [
+      "Sausage and baking mix formulas vary; check both actual labels."
+    ],
+    "lines": [
+      "2 pounds raw breakfast sausage, such as Jimmy Dean",
+      "4 cups medium cheddar, freshly shredded from the block",
+      "1½ cups Bisquick baking mix"
+    ]
+  },
+  "shrimp-sausage-jambalaya": {
+    "present": {
+      "shellfish": "shrimp"
+    },
+    "possible": [
+      "milk",
+      "egg",
+      "fish",
+      "tree-nut",
+      "peanut",
+      "wheat",
+      "soy",
+      "sesame",
+      "coconut"
+    ],
+    "check": [
+      "Worcestershire may contain fish (often anchovies); sausage, chicken broth, Cajun seasoning and Worcestershire formulas vary. Check every actual label."
+    ],
+    "lines": [
+      "32 ounces raw shrimp, peeled, deveined and tails removed",
+      "12 ounces fully cooked Cajun chicken or turkey andouille sausage, sliced",
+      "1 cup uncooked jasmine rice",
+      "1¾ cups no-salt-added chicken broth",
+      "1 red bell pepper, diced",
+      "1 green bell pepper, diced",
+      "1 small white onion, diced",
+      "3 celery stalks, diced",
+      "1 tablespoon minced garlic",
+      "2 tablespoons tomato paste",
+      "2 tablespoons Worcestershire sauce",
+      "1 tablespoon Cajun seasoning",
+      "2 teaspoons smoked paprika",
+      "1 teaspoon garlic powder",
+      "1 teaspoon onion powder",
+      "1 teaspoon dried thyme",
+      "1 teaspoon dried oregano",
+      "½ teaspoon salt",
+      "½ teaspoon black pepper",
+      "½ teaspoon red pepper flakes"
+    ]
+  },
+  "vanilla-rice-krispies-treats": {
+    "present": {
+      "milk": "butter"
+    },
+    "possible": [
+      "wheat",
+      "soy",
+      "egg",
+      "coconut"
+    ],
+    "check": [
+      "Check marshmallows and cereal; barley malt may contain gluten, separate from wheat allergy."
+    ],
+    "lines": [
+      "4 tablespoons unsalted butter, plus more for the pan",
+      "10 ounces mini marshmallows",
+      "2 teaspoons vanilla extract",
+      "¼ teaspoon fine salt",
+      "6 cups Rice Krispies cereal"
+    ]
+  }
+}

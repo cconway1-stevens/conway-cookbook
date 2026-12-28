@@ -17,6 +17,7 @@ const drawerGroups = [
   { label: 'Desserts and drinks', drawers: drawers.filter(({ id }) => ['desserts', 'drinks'].includes(id)) },
 ].filter(group => group.drawers.length);
 const drawerAliases = Object.fromEntries(Object.entries(courseAliases).map(([alias, name]) => [`drawer-${alias}`, `drawer-${slug(name)}`]));
+import { allergens } from '../../lib/allergens.mjs';
 import '../../catalog.css';
 ---
 <Cookbook title="Recipe box" description="Search every recipe by meal, cuisine, time, or ingredient." current="recipes" showHeaderSearch={false}>
@@ -50,6 +51,13 @@ import '../../catalog.css';
           {tags.map(([t], i) => <label class:list={['fchip', { extra: i >= shortTags }]}><input type="checkbox" name="tag" value={t} /><span>{t}<small data-n></small></span></label>)}
           {tags.length > shortTags && <button type="button" class="fchip-more" id="more-tags" aria-controls="tag-chips" aria-expanded="false">+ {tags.length - shortTags} more</button>}
         </div></fieldset>
+        <fieldset class="frow allergy-filter"><legend>Allergy exclusions</legend>
+          <p class="allergy-filter-note">Hide recipes containing or possibly containing selected allergens, including unreviewed recipes. This is not a safety guarantee; verify labels and cross-contact. <a href="../nutrition/#allergies">Learn more</a>.</p>
+          <div class="fchips" aria-label="Exclude allergens">
+            {allergens.map(([id, name]) => <label class="fchip"><input type="checkbox" name="allergy" value={id} /><span>{name}</span></label>)}
+          </div>
+          <p class="allergy-filter-note">Selections stay in this browser tab; they are not included in shared links.</p>
+        </fieldset>
         <div class="ffoot">
           <button type="button" class="linkish" id="clear-filters">Clear filters</button>
           <button type="button" class="button" id="show-results">Show recipes</button>
@@ -97,6 +105,7 @@ import '../../catalog.css';
   </div>
 </Cookbook>
 <script>
+  import { matchesExclusions } from '../../lib/allergens.mjs';
   import { toCook } from '../../scripts/to-cook';
   import { replay } from '../../scripts/motion';
   const form = document.querySelector<HTMLFormElement>('#filters')!;
@@ -124,6 +133,7 @@ import '../../catalog.css';
   const fold = (text: string) => text.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
   const index = cards.map((card) => ({
     card, shelf: card.parentElement!, title: card.querySelector<HTMLAnchorElement>('.card-title a')!, text: fold(card.dataset.search!), minutes: Number(card.dataset.minutes) || Infinity,
+    allergies: card.dataset.allergens?.split('|').filter(Boolean) ?? ['milk','egg','fish','shellfish','tree-nut','peanut','wheat','soy','sesame','coconut'],
     meal: card.dataset.meal!.split('|'), cuisine: card.dataset.cuisine!.split('|'), tags: card.dataset.tags!.split('|'),
   }));
 
@@ -131,7 +141,7 @@ import '../../catalog.css';
     const data = new FormData(form);
     return {
       q: String(data.get('q') ?? '').trim(), meal: String(data.get('meal') ?? ''), ready: String(data.get('ready') ?? ''),
-      cuisine: data.getAll('cuisine').map(String), tag: data.getAll('tag').map(String),
+      cuisine: data.getAll('cuisine').map(String), tag: data.getAll('tag').map(String), allergy: data.getAll('allergy').map(String),
     };
   };
   type State = ReturnType<typeof read>;
@@ -141,6 +151,7 @@ import '../../catalog.css';
       ...(s.meal ? [{ name: 'meal', value: s.meal, label: s.meal }] : []),
       ...s.cuisine.map((value) => ({ name: 'cuisine', value, label: value })),
       ...s.tag.map((value) => ({ name: 'tag', value, label: value })),
+      ...s.allergy.map((value) => ({ name: 'allergy', value, label: `Exclude: ${chipText([...form.querySelectorAll<HTMLInputElement>('[name=allergy]')].find(input => input.value === value) ?? null)}` })),
       ...(s.ready ? [{ name: 'ready', value: s.ready, label: `Ready in ${chipText(form.querySelector<HTMLInputElement>('[name=ready]:checked'))}` }] : []),
     ];
     activeFilters.replaceChildren(...selected.map(({ name, value, label }) => {
@@ -158,7 +169,7 @@ import '../../catalog.css';
       return li;
     }));
     activeFilters.hidden = clear.hidden = !selected.length;
-    const advanced = Number(Boolean(s.meal)) + s.cuisine.length + s.tag.length + Number(Boolean(s.ready));
+    const advanced = Number(Boolean(s.meal)) + s.cuisine.length + s.tag.length + s.allergy.length + Number(Boolean(s.ready));
     filterCount.textContent = String(advanced);
     filterCount.hidden = !advanced;
   }
@@ -167,10 +178,11 @@ import '../../catalog.css';
     (!s.meal || row.meal.includes(s.meal)) &&
     (!s.cuisine.length || s.cuisine.some((c) => row.cuisine.includes(c))) &&
     s.tag.every((t) => row.tags.includes(t)) &&
-    (!s.ready || row.minutes <= Number(s.ready));
+    (!s.ready || row.minutes <= Number(s.ready)) && matchesExclusions(row.allergies, s.allergy);
 
   function apply(writeUrl = true) {
     const s = read();
+    try { sessionStorage.setItem('conway-allergy-exclusions', JSON.stringify(s.allergy)); } catch { /* client preference is optional */ }
     const shown = index.filter((row) => {
       const was = row.card.hidden;
       row.card.hidden = !matches(row, s) || (queuedOnly && !toCook(row.card.dataset.id!));
@@ -210,6 +222,7 @@ import '../../catalog.css';
     document.querySelectorAll<HTMLButtonElement>('[data-pull]').forEach((b) => (b.disabled = !shown));
     // Each chip counts the recipes you'd see if you picked it, and greys out at zero.
     for (const input of form.querySelectorAll<HTMLInputElement>('.fchip input')) {
+      if (input.name === 'allergy') continue;
       const next = input.name === 'cuisine' ? { ...s, cuisine: [input.value] }
         : input.name === 'tag' ? { ...s, tag: [...new Set([...s.tag, input.value])] }
         : { ...s, [input.name as 'meal' | 'ready']: input.value };
@@ -301,8 +314,12 @@ import '../../catalog.css';
     queuedOnly = params.get('view') === 'to-cook';
     search.value = params.get('q') ?? '';
     form.querySelectorAll<HTMLInputElement>('input[type=radio], input[type=checkbox]').forEach((input) => {
-      if (params.has(input.name)) input.checked = params.getAll(input.name).includes(input.value);
+      if (input.name !== 'allergy' && params.has(input.name)) input.checked = params.getAll(input.name).includes(input.value);
     });
+    try {
+      const selected = JSON.parse(sessionStorage.getItem('conway-allergy-exclusions') ?? '[]');
+      if (Array.isArray(selected)) form.querySelectorAll<HTMLInputElement>('[name=allergy]').forEach(input => { input.checked = selected.includes(input.value); });
+    } catch { /* no preference */ }
     for (const name of ['meal', 'ready']) {
       if (!form.querySelector(`[name=${name}]:checked`)) form.querySelector<HTMLInputElement>(`[name=${name}]`)!.checked = true;
     }

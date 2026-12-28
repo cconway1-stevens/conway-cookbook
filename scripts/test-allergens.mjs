@@ -1,0 +1,35 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync, readdirSync } from 'node:fs';
+import { assessAllergens, excludedAllergens, matchesExclusions, allergens } from '../src/lib/allergens.mjs';
+const audit = JSON.parse(readFileSync(new URL('../src/data/allergen-audit.json', import.meta.url)));
+const root = new URL('../src/content/recipes/', import.meta.url);
+test('every current recipe, including samples, has an exact current review', () => {
+  const files = readdirSync(root, { recursive:true }).filter(path => path.endsWith('.json'));
+  assert.equal(files.length, Object.keys(audit).length);
+  for (const path of files) {
+    const recipe = JSON.parse(readFileSync(new URL(path, root)));
+    const id = path.split('/').pop().replace(/\.json$/, '');
+    const lines = recipe.ingredients.flatMap(group => typeof group === 'string' ? [group] : group.items);
+    const assessment = assessAllergens(id, lines, audit);
+    assert.ok(assessment.reviewed, id);
+    assert.ok(excludedAllergens(assessment).every(id => allergens.some(([key])=>key===id)));
+  }
+});
+test('known and unknown ingredients are conservative; multiple selections exclude any match', () => {
+  const shrimp = assessAllergens('shrimp-sausage-jambalaya',audit['shrimp-sausage-jambalaya'].lines,audit);
+  assert.equal(shrimp.present.shellfish,'shrimp');
+  assert.ok(shrimp.possible.includes('fish'));
+  assert.equal(matchesExclusions(excludedAllergens(shrimp),['milk','fish']),false);
+  const toast = assessAllergens('moms-french-toast',audit['moms-french-toast'].lines,audit);
+  assert.ok(toast.present['tree-nut'].includes('pecans'));
+  assert.equal(matchesExclusions(excludedAllergens(toast),['egg','peanut']),false);
+  const coquito = assessAllergens('christmas-coquito',audit['christmas-coquito'].lines,audit);
+  assert.ok(coquito.present.coconut);
+  assert.equal(matchesExclusions(excludedAllergens(coquito),['tree-nut']),true);
+  assert.equal(matchesExclusions(excludedAllergens(coquito),['coconut']),false);
+  const unknown = assessAllergens('moms-french-toast',['new ingredient'],audit);
+  assert.equal(unknown.reviewed,false);
+  assert.equal(excludedAllergens(unknown).length,allergens.length);
+  assert.equal(matchesExclusions(excludedAllergens(unknown),['sesame']),false);
+});

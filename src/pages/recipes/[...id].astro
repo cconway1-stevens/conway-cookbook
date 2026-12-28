@@ -78,7 +78,7 @@ const q = (key: string, value: string) => `${base}recipes/?${key}=${encodeURICom
         <div>
           <h1>{data.title}</h1>
           <p class="description">{data.description}</p>
-          {data.author && <p class="credit">From the kitchen of {data.author}</p>}
+          {data.author && <p class="credit">{data.author === 'Adam Wolfe (@adamwolfefitness)' ? <>Adapted from {data.author}{data.source && <> · <a href={data.source.url}>Source reel</a></>}</> : <>From the kitchen of {data.author}</>}</p>}
           <dl class="facts">
             <div><dt>Time</dt><dd>{data.time}</dd></div>
             <div><dt>Serves</dt><dd>{data.servings}</dd></div>
@@ -153,7 +153,7 @@ const q = (key: string, value: string) => `${base}recipes/?${key}=${encodeURICom
           <a class="nutrition-info" href={base + 'nutrition/'} aria-label="How this label is calculated" title="How this label is calculated">i</a>
           <p class="nutrition-basis"><strong>Recipe yield:</strong> {data.servings}</p>
           <p class="nutrition-basis"><strong>Serving size</strong> {nutrition.serving}</p>
-          <p class="nutrition-note">Prepared serving weight (g) not measured.</p>
+          <p class="nutrition-note">Prepared serving weight{data.author === 'Adam Wolfe (@adamwolfefitness)' ? '' : ' (g)'} not measured.</p>
           <p class="nutrition-estimate">{nutrition.kind === 'reported' ? 'Creator-reported amount' : nutrition.kind === 'unavailable' ? 'Independent estimate not yet available' : nutrition.kind === 'usda' ? 'Estimated counted ingredients' : 'Estimated amount'} per {nutrition.serving === 'Whole recipe' ? 'recipe' : 'serving'}</p>
           <p class="nutrition-calories"><strong>Calories</strong> <strong>{nutrition.rows[0].value === '—' ? <><span aria-hidden="true">—</span><span class="vh">Not available</span></> : nutrition.rows[0].value}</strong></p>
           <table class="nutrition-table" aria-label="Estimated nutrients">

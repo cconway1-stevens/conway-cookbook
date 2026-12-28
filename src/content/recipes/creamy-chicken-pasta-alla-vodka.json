@@ -16,7 +16,7 @@
     "High protein",
     "Pasta"
   ],
-  "author": "Adapted from @adamwolfefitness",
+  "author": "Adam Wolfe (@adamwolfefitness)",
   "date": "2026-12-28",
   "time": "About 50 minutes",
   "minutes": 50,
@@ -48,14 +48,15 @@
         "1 teaspoon garlic powder",
         "1 teaspoon paprika",
         "½ teaspoon crushed red pepper",
-        "Salt and black pepper, to taste"
+        "Salt and black pepper, to taste",
+        "1 teaspoon onion powder, optional (sauce only; shown in video, not in caption)"
       ]
     }
   ],
   "steps": [
     {
       "title": "Start the roasted sauce",
-      "text": "Preheat the oven to 400°F. Put the Boursin, cherry tomatoes, shallot, garlic, tomato paste, vodka, olive oil and half of the seasoning blend in a baking dish. Stir to combine."
+      "text": "Preheat the oven to 400°F. Put the Boursin, cherry tomatoes, shallot, garlic, tomato paste, vodka, olive oil and half of the seasoning blend in a baking dish. Stir to combine. If using the optional onion powder, add it to the sauce only."
     },
     {
       "title": "Roast uncovered",
@@ -63,11 +64,11 @@
     },
     {
       "title": "Cook the chicken",
-      "text": "While the sauce roasts, dice the chicken breast and toss it with the remaining seasoning. Sear in a skillet until the thickest pieces reach 165°F (74°C) on a food thermometer."
+      "text": "While the sauce roasts, dice the chicken breast and toss it with the remaining seasoning. Sear in a skillet until the thickest pieces reach 165°F on a food thermometer."
     },
     {
       "title": "Boil the rigatoni",
-      "text": "Cook the rigatoni in salted water until al dente, following the package instructions. Reserve about 1 cup of pasta water before draining."
+      "text": "While the sauce roasts, cook the rigatoni in salted water until al dente, following the package instructions. Reserve about 1 cup of pasta water before draining."
     },
     {
       "title": "Make the creamy sauce",
@@ -82,16 +83,16 @@
       "text": "Finish with fresh basil and divide evenly into six meal-prep containers."
     }
   ],
-  "nutritionNote": "Creator-reported estimate supplied with the recipe, per one-sixth of the dish: 476 calories, 48 g protein, 16 g fat and 36 g carbohydrate. Actual values depend on brands and portion sizes; serving weight and other nutrient values are unavailable. Not an independently verified Nutrition Facts label.",
+  "nutritionNote": "Creator-reported estimates, not independently recalculated: 6 servings: 476 calories, 48 g protein, 16 g fat, 36 g carbohydrate per serving. Actual values vary with brands, substitutions and portions; other nutrients and serving weight are unavailable.",
   "notes": {
-    "Spice": "The crushed red pepper adds mild heat; increase or reduce to taste. For the variation described with the video, optionally add about 1 teaspoon onion powder to the sauce.",
-    "Texture": "Blend or purée the cottage cheese completely before adding. If the sauce is too generous, reduce the cottage cheese or use more pasta; nutrition will change.",
+    "Spice": "The crushed red pepper adds mild heat; adjust to taste. Adam adds onion powder to the sauce in the video, although it is absent from the caption blend. Optionally add 1 teaspoon to the sauce only.",
+    "Texture": "Blend or purée the cottage cheese completely smooth before adding. Comments note the sauce can be heavy for the pasta amount; reduce the cottage cheese or use more pasta. Nutrition will change.",
     "Substitutions": "Goat cheese or whipped garlic-herb cream cheese can replace Boursin. If avoiding alcohol, omit vodka or try a little balsamic vinegar; white wine is another alcoholic variation. Cooking does not guarantee all alcohol is removed. Prawns may replace chicken (cook seafood separately to 145°F); this adds a crustacean shellfish allergen.",
     "Allergens": "Contains milk (Boursin, cottage cheese and Parmesan) and wheat (ordinary rigatoni). Check package labels for additional allergens in pasta, cheese, seasonings and any substitutions. Cross-contact is unknown.",
-    "Meal prep": "Reserve a little pasta water to loosen portions when reheating. Refrigerate in shallow containers within 2 hours and reheat leftovers to 165°F (74°C)."
+    "Meal prep": "Reserve a little pasta water to loosen portions when reheating. Refrigerate in shallow containers within 2 hours and reheat leftovers to 165°F."
   },
   "source": {
-    "name": "Adam Wolfe | Fitness on Instagram",
-    "url": "https://www.instagram.com/reel/DgShgrLKi4Q/"
+    "name": "Adam Wolfe (@adamwolfefitness) | Instagram reel",
+    "url": "https://www.instagram.com/reel/DgShgrLKi4Q/?cnvx=MWdjdnVuajF5azF5OQ=="
   }
 }

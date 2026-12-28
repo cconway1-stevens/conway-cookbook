@@ -15,7 +15,7 @@
     "High protein",
     "Breakfast bake"
   ],
-  "author": "Adapted from @adamwolfefitness",
+  "author": "Adam Wolfe (@adamwolfefitness)",
   "date": "2026-12-28",
   "time": "About 1 hour 45 minutes",
   "minutes": 105,
@@ -62,7 +62,7 @@
     },
     {
       "title": "Cook the chorizo",
-      "text": "While the base bakes, crumble the turkey chorizo in a skillet over medium heat. If making the DIY version, use the separate seasoning in the notes. Cook the ground poultry to 165°F (74°C); drain extra liquid."
+      "text": "While the base bakes, crumble the turkey chorizo in a skillet over medium heat. If making the DIY version, use the separate seasoning in the notes. Cook the ground poultry to 165°F; drain extra liquid."
     },
     {
       "title": "Add the filling",
@@ -70,23 +70,23 @@
     },
     {
       "title": "Top and bake",
-      "text": "Scatter the dairy-free cheddar-style shreds evenly over the top. Bake uncovered 35–45 minutes, until the center is set and the poultry-containing casserole reaches 165°F (74°C)."
+      "text": "Scatter the dairy-free cheddar-style shreds evenly over the top. Bake uncovered 35–45 minutes, until the center is set and the poultry-containing casserole reaches 165°F."
     },
     {
       "title": "Finish and portion",
       "text": "Garnish with sliced green onions if desired and divide into six servings."
     }
   ],
-  "nutritionNote": "Creator-reported estimate per one-sixth of the bake: 419 calories, 27 g protein, 19 g fat, and 32 g carbohydrate. Actual values and allergens depend on brands, portion sizes and substitutions; other nutrients and serving weight are unavailable. Not an independently verified Nutrition Facts label.",
+  "nutritionNote": "Creator-reported estimates, not independently recalculated: 6 servings: 419 calories, 27 g protein, 19 g fat, 32 g carbohydrate per serving. Actual values vary with brands, substitutions and portions; other nutrients and serving weight are unavailable.",
   "notes": {
     "DIY chorizo": "Instead of the 8 ounces of purchased chorizo, use 8 ounces ground turkey or chicken, 1 tablespoon apple cider or white vinegar, 1 teaspoon smoked paprika, ½ teaspoon each paprika, cumin, garlic powder and oregano, ¼ teaspoon each ground coriander and cayenne, and ½ teaspoon salt. Mix into the raw meat, optionally rest 15–30 minutes in the refrigerator, then cook as directed. This is separate from the egg-seasoning blend.",
-    "Ingredient swaps": "Chicken chorizo works in place of turkey. Daiya is another dairy-free-style cheese option; real cheddar adds milk. Medium Hatch green chile adds extra flavor and heat. The cayenne is optional.",
+    "Ingredient swaps": "Store-bought turkey chorizo can be hard to find; use the DIY recipe above or chicken chorizo. Commenters suggested Daiya shreds melt better than Violife. Real cheddar can replace dairy-free shreds if dairy is not an issue, but adds milk. Medium Hatch green chile adds extra flavor and heat. The cayenne is optional.",
     "Allergens": "Contains eggs. Dairy- and gluten-free suitability depends on checking actual chorizo, egg-white product, dairy-free shreds, seasonings and spray labels and cross-contact. Cheese substitutes can contain coconut-derived or other ingredients; verify each package. Do not label the dish allergen-free.",
-    "Meal prep": "Refrigerate portions in shallow containers within two hours; reheat leftovers to 165°F (74°C)."
+    "Meal prep": "Refrigerate portions in shallow containers within two hours; reheat leftovers to 165°F."
   },
   "source": {
-    "name": "Adam Wolfe | Fitness on Instagram",
-    "url": "https://www.instagram.com/reel/DgDId7WKFMY/"
+    "name": "Adam Wolfe (@adamwolfefitness) | Instagram reel",
+    "url": "https://www.instagram.com/reel/DgDId7WKFMY/?fqnt=d3NuZGQ3c2pzejFo"
   },
   "image": "images/sweet-potato-chorizo-breakfast-bake.webp"
 }

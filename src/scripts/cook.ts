@@ -238,6 +238,8 @@ function open(from: HTMLElement) {
   micSession.enter({ listen, command, isOpen: () => dialog.open });
 }
 dialog.addEventListener('close', () => {
+  // The close event is queued. A rapid close/reopen must not tear down the new cook session.
+  if (dialog.open) return;
   hush(); kitchenTimers.place(); micSession.leave(); panel(false, false);
   lock?.release?.(); document.documentElement.classList.remove('cooking'); openedFrom?.focus(); label();
 });

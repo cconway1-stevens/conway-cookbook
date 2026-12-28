@@ -40,7 +40,13 @@ try {
   async function evaluate(expression){const r=await cdp('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true,userGesture:true});if(r.exceptionDetails)throw Error(r.exceptionDetails.text);return r.result.value}
   async function page(path,selector){await cdp('Page.navigate',{url:origin+path});await until(()=>evaluate(`location.pathname===${JSON.stringify(path)} && !!document.querySelector(${JSON.stringify(selector)}) && document.readyState!=='loading'`),'Loaded '+path)}
   async function click(selector){await until(()=>evaluate(`(()=>{const e=document.querySelector(${JSON.stringify(selector)});if(!e||e.hidden||e.disabled||!e.getClientRects().length)return false;e.click();return true})()`),'Click '+selector)}
-  async function check(expression,label){await until(()=>evaluate(expression),label)}
+  async function check(expression,label){
+    try { await until(()=>evaluate(expression),label); }
+    catch(error) {
+      console.error('Mic UI diagnostic:',await evaluate(`JSON.stringify({url:location.pathname,dialog:document.querySelector('#cook')?.open,hidden:document.hidden,armed:sessionStorage.getItem('conway-hands-free-mode'),started:sessionStorage.getItem('__testMicStarts'),aborted:sessionStorage.getItem('__testMicAborts'),indicators:[...document.querySelectorAll('[data-mic-indicator]')].map(e=>({scope:e.dataset.micIndicator,phase:e.dataset.phase,hidden:e.hidden,label:e.querySelector('[data-mic-label]')?.textContent,detail:e.querySelector('[data-mic-detail]')?.textContent}))})`).catch(()=>'(page inaccessible)'));
+      throw error;
+    }
+  }
   const starts=()=>evaluate("Number(sessionStorage.getItem('__testMicStarts')||0)");
   const aborts=()=>evaluate("Number(sessionStorage.getItem('__testMicAborts')||0)");
   const armed=()=>evaluate("sessionStorage.getItem('conway-hands-free-mode')");

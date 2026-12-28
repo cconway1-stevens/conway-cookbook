@@ -1,6 +1,8 @@
 {
   "title": "Shrimp & Sausage Jambalaya",
   "description": "A smoky, spicy, one-dish jambalaya with shrimp, chicken or turkey andouille, rice, peppers and celery.",
+  "image": "images/shrimp-sausage-jambalaya.webp",
+  "imageAlt": "Illustration of Cajun rice with curled shrimp, sliced andouille sausage and red and green peppers in a red floral serving bowl.",
   "category": "Mains",
   "meal": [
     "Dinner",

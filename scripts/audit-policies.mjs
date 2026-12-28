@@ -10,7 +10,13 @@ const attr = (tag, name) => tag.match(new RegExp('\\s' + name + '\\s*=\\s*(?:"([
 for (const file of files) {
   const path = join(file.parentPath ?? file.path, file.name), html = await readFile(path, 'utf8');
   const anchors = [...html.matchAll(/<a\b[^>]*>/gi)].map(([tag]) => attr(tag, 'href'));
-  for (const target of ['privacy/', 'terms/', 'nutrition/']) {
+  // The historical sausage-balls URL is only a local immediate redirect,
+  // not an interactive cookbook page. Verify its known destination.
+  const alias = /[\\/]recipes[\\/]ryan-seacrest-sausage-balls[\\/]index\.html$/.test(path);
+  const refresh = [...html.matchAll(/<meta\b[^>]*>/gi)].map(([tag]) => attr(tag, 'http-equiv').toLowerCase() === 'refresh' ? attr(tag, 'content') : '').find(Boolean);
+  if (alias) {
+    if (!/^0;url=\/(?:conway-cookbook\/)?recipes\/sausage-balls\/$/.test(refresh ?? '') || !anchors.some(href => href === (refresh ?? '').slice(6))) problems.push(path + ': historical alias is not the expected local redirect');
+  } else for (const target of ['privacy/', 'terms/', 'nutrition/']) {
     if (!anchors.some(href => href.endsWith('/' + target) || href === target)) problems.push(path + ': no link to ' + target);
   }
   // Check markup requests, not ordinary outbound links, JSON-LD, or click-to-load data-src.

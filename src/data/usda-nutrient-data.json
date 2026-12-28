@@ -1,0 +1,2472 @@
+{
+  "dataset": "USDA FoodData Central SR Legacy, April 2018",
+  "source": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+  "license": "CC0/public domain",
+  "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+  "units": {
+    "Calories": "kcal",
+    "Protein": "g",
+    "Fat": "g",
+    "Saturated Fat": "g",
+    "Trans Fat": "g",
+    "Cholesterol": "mg",
+    "Sodium": "mg",
+    "Carbohydrates": "g",
+    "Fiber": "g",
+    "Sugar": "g",
+    "Added Sugar": "g",
+    "Vitamin D": "mcg",
+    "Calcium": "mg",
+    "Iron": "mg",
+    "Potassium": "mg",
+    "Alcohol": "g"
+  },
+  "foods": {
+    "167747": {
+      "description": "Lemon juice, raw",
+      "nutrients": {
+        "Alcohol": 0,
+        "Cholesterol": 0,
+        "Vitamin D": 0,
+        "Protein": 0.35,
+        "Trans Fat": 0,
+        "Saturated Fat": 0.04,
+        "Fiber": 0.3,
+        "Iron": 0.08,
+        "Sodium": 1,
+        "Sugar": 2.52,
+        "Calcium": 6,
+        "Potassium": 103,
+        "Fat": 0.24,
+        "Carbohydrates": 6.9,
+        "Calories": 22
+      }
+    },
+    "167749": {
+      "description": "Lemon peel, raw",
+      "nutrients": {
+        "Sugar": 4.17,
+        "Alcohol": 0,
+        "Calories": 47,
+        "Trans Fat": 0,
+        "Saturated Fat": 0.039,
+        "Cholesterol": 0,
+        "Fiber": 10.6,
+        "Iron": 0.8,
+        "Sodium": 6,
+        "Protein": 1.5,
+        "Calcium": 134,
+        "Potassium": 160,
+        "Fat": 0.3,
+        "Carbohydrates": 16,
+        "Vitamin D": 0
+      }
+    },
+    "167902": {
+      "description": "Pork, fresh, ground, raw",
+      "nutrients": {
+        "Fiber": 0,
+        "Iron": 0.88,
+        "Sodium": 56,
+        "Protein": 16.88,
+        "Cholesterol": 72,
+        "Saturated Fat": 7.87,
+        "Fat": 21.19,
+        "Carbohydrates": 0,
+        "Calories": 263,
+        "Calcium": 14,
+        "Potassium": 287
+      }
+    },
+    "167976": {
+      "description": "Candies, semisweet chocolate",
+      "nutrients": {
+        "Cholesterol": 0,
+        "Alcohol": 0,
+        "Sugar": 54.5,
+        "Carbohydrates": 63.9,
+        "Calories": 480,
+        "Fiber": 5.9,
+        "Iron": 3.13,
+        "Sodium": 11,
+        "Protein": 4.2,
+        "Saturated Fat": 17.75,
+        "Calcium": 32,
+        "Potassium": 365,
+        "Fat": 30,
+        "Vitamin D": 0
+      }
+    },
+    "168156": {
+      "description": "Lime juice, raw",
+      "nutrients": {
+        "Protein": 0.42,
+        "Alcohol": 0,
+        "Fiber": 0.4,
+        "Iron": 0.09,
+        "Sodium": 2,
+        "Fat": 0.07,
+        "Sugar": 1.69,
+        "Calcium": 14,
+        "Potassium": 117,
+        "Saturated Fat": 0.008,
+        "Carbohydrates": 8.42,
+        "Calories": 25,
+        "Trans Fat": 0,
+        "Cholesterol": 0,
+        "Vitamin D": 0
+      }
+    },
+    "168409": {
+      "description": "Cucumber, with peel, raw",
+      "nutrients": {
+        "Carbohydrates": 3.63,
+        "Calories": 15,
+        "Sugar": 1.67,
+        "Saturated Fat": 0.037,
+        "Alcohol": 0,
+        "Trans Fat": 0,
+        "Cholesterol": 0,
+        "Sodium": 2,
+        "Calcium": 16,
+        "Potassium": 147,
+        "Fat": 0.11,
+        "Fiber": 0.5,
+        "Iron": 0.28,
+        "Protein": 0.65,
+        "Vitamin D": 0
+      }
+    },
+    "168824": {
+      "description": "Pie fillings, canned, cherry",
+      "nutrients": {
+        "Fat": 0.07,
+        "Carbohydrates": 28,
+        "Calories": 115,
+        "Sodium": 18,
+        "Protein": 0.37,
+        "Saturated Fat": 0.018,
+        "Vitamin D": 0,
+        "Calcium": 11,
+        "Potassium": 105,
+        "Cholesterol": 0,
+        "Fiber": 0.6,
+        "Iron": 0.24
+      }
+    },
+    "168833": {
+      "description": "Sugars, brown",
+      "nutrients": {
+        "Vitamin D": 0,
+        "Fat": 0,
+        "Carbohydrates": 98.09,
+        "Calories": 380,
+        "Sugar": 97.02,
+        "Calcium": 83,
+        "Potassium": 133,
+        "Cholesterol": 0,
+        "Saturated Fat": 0,
+        "Protein": 0.12,
+        "Alcohol": 0,
+        "Fiber": 0,
+        "Iron": 0.71,
+        "Sodium": 28
+      }
+    },
+    "168837": {
+      "description": "Syrups, corn, light",
+      "nutrients": {
+        "Cholesterol": 0,
+        "Calories": 283,
+        "Sugar": 76.77,
+        "Saturated Fat": 0,
+        "Fiber": 0,
+        "Alcohol": 0,
+        "Protein": 0,
+        "Vitamin D": 0,
+        "Fat": 0.2,
+        "Carbohydrates": 76.79,
+        "Calcium": 13,
+        "Potassium": 1,
+        "Iron": 0,
+        "Sodium": 62
+      }
+    },
+    "168894": {
+      "description": "Wheat flour, white, all-purpose, enriched, bleached",
+      "nutrients": {
+        "Alcohol": 0,
+        "Fiber": 2.7,
+        "Iron": 4.64,
+        "Sodium": 2,
+        "Protein": 10.33,
+        "Cholesterol": 0,
+        "Saturated Fat": 0.155,
+        "Fat": 0.98,
+        "Carbohydrates": 76.31,
+        "Calories": 364,
+        "Calcium": 15,
+        "Potassium": 107,
+        "Sugar": 0.27,
+        "Vitamin D": 0
+      }
+    },
+    "169094": {
+      "description": "Olives, ripe, canned (small-extra large)",
+      "nutrients": {
+        "Sodium": 735,
+        "Sugar": 0,
+        "Trans Fat": 0,
+        "Alcohol": 0,
+        "Calcium": 88,
+        "Potassium": 8,
+        "Protein": 0.84,
+        "Cholesterol": 0,
+        "Saturated Fat": 2.279,
+        "Fiber": 1.6,
+        "Iron": 6.28,
+        "Fat": 10.9,
+        "Carbohydrates": 6.04,
+        "Calories": 116,
+        "Vitamin D": 0
+      }
+    },
+    "169118": {
+      "description": "Pears, raw",
+      "nutrients": {
+        "Trans Fat": 0,
+        "Calcium": 9,
+        "Cholesterol": 0,
+        "Fat": 0.14,
+        "Carbohydrates": 15.23,
+        "Calories": 57,
+        "Potassium": 116,
+        "Sugar": 9.75,
+        "Saturated Fat": 0.022,
+        "Protein": 0.36,
+        "Iron": 0.18,
+        "Vitamin D": 0,
+        "Fiber": 3.1,
+        "Sodium": 1,
+        "Alcohol": 0
+      }
+    },
+    "169124": {
+      "description": "Pineapple, raw, all varieties",
+      "nutrients": {
+        "Protein": 0.54,
+        "Iron": 0.29,
+        "Sodium": 1,
+        "Sugar": 9.85,
+        "Calcium": 13,
+        "Potassium": 109,
+        "Fat": 0.12,
+        "Fiber": 1.4,
+        "Saturated Fat": 0.009,
+        "Carbohydrates": 13.12,
+        "Calories": 50,
+        "Alcohol": 0,
+        "Trans Fat": 0,
+        "Cholesterol": 0,
+        "Vitamin D": 0
+      }
+    },
+    "169230": {
+      "description": "Garlic, raw",
+      "nutrients": {
+        "Carbohydrates": 33.06,
+        "Calories": 149,
+        "Alcohol": 0,
+        "Sugar": 1,
+        "Trans Fat": 0,
+        "Saturated Fat": 0.089,
+        "Cholesterol": 0,
+        "Fiber": 2.1,
+        "Iron": 1.7,
+        "Sodium": 17,
+        "Protein": 6.36,
+        "Calcium": 181,
+        "Potassium": 401,
+        "Fat": 0.5,
+        "Vitamin D": 0
+      }
+    },
+    "169593": {
+      "description": "Cocoa, dry powder, unsweetened",
+      "nutrients": {
+        "Sugar": 1.75,
+        "Alcohol": 0,
+        "Carbohydrates": 57.9,
+        "Calories": 228,
+        "Fiber": 37,
+        "Cholesterol": 0,
+        "Saturated Fat": 8.07,
+        "Iron": 13.86,
+        "Sodium": 21,
+        "Protein": 19.6,
+        "Fat": 13.7,
+        "Calcium": 128,
+        "Potassium": 1524,
+        "Vitamin D": 0
+      }
+    },
+    "169655": {
+      "description": "Sugars, granulated",
+      "nutrients": {
+        "Protein": 0,
+        "Iron": 0.05,
+        "Sodium": 1,
+        "Fat": 0,
+        "Calories": 387,
+        "Calcium": 1,
+        "Potassium": 2,
+        "Alcohol": 0,
+        "Saturated Fat": 0,
+        "Sugar": 99.8,
+        "Carbohydrates": 99.98,
+        "Fiber": 0,
+        "Cholesterol": 0,
+        "Vitamin D": 0
+      }
+    },
+    "169656": {
+      "description": "Sugars, powdered",
+      "nutrients": {
+        "Fat": 0,
+        "Calories": 389,
+        "Calcium": 1,
+        "Potassium": 2,
+        "Saturated Fat": 0,
+        "Protein": 0,
+        "Iron": 0.06,
+        "Sodium": 2,
+        "Carbohydrates": 99.77,
+        "Sugar": 97.81,
+        "Cholesterol": 0,
+        "Fiber": 0,
+        "Vitamin D": 0,
+        "Alcohol": 0
+      }
+    },
+    "169661": {
+      "description": "Syrups, maple",
+      "nutrients": {
+        "Fiber": 0,
+        "Iron": 0.11,
+        "Sodium": 12,
+        "Cholesterol": 0,
+        "Saturated Fat": 0.007,
+        "Protein": 0.04,
+        "Calcium": 102,
+        "Potassium": 212,
+        "Fat": 0.06,
+        "Carbohydrates": 67.04,
+        "Calories": 260,
+        "Alcohol": 0,
+        "Sugar": 60.46,
+        "Vitamin D": 0
+      }
+    },
+    "169697": {
+      "description": "Cornmeal, whole-grain, yellow",
+      "nutrients": {
+        "Alcohol": 0,
+        "Sugar": 0.64,
+        "Fat": 3.59,
+        "Carbohydrates": 76.89,
+        "Calories": 362,
+        "Calcium": 6,
+        "Potassium": 287,
+        "Protein": 8.12,
+        "Fiber": 7.3,
+        "Iron": 3.45,
+        "Sodium": 35,
+        "Cholesterol": 0,
+        "Saturated Fat": 0.505,
+        "Vitamin D": 0
+      }
+    },
+    "169698": {
+      "description": "Cornstarch",
+      "nutrients": {
+        "Alcohol": 0,
+        "Sugar": 0,
+        "Fat": 0.05,
+        "Carbohydrates": 91.27,
+        "Calories": 381,
+        "Calcium": 2,
+        "Potassium": 3,
+        "Protein": 0.26,
+        "Fiber": 0.9,
+        "Iron": 0.47,
+        "Sodium": 9,
+        "Cholesterol": 0,
+        "Saturated Fat": 0.009,
+        "Vitamin D": 0
+      }
+    },
+    "169731": {
+      "description": "Noodles, egg, dry, enriched",
+      "nutrients": {
+        "Carbohydrates": 71.27,
+        "Calories": 384,
+        "Vitamin D": 0.3,
+        "Iron": 4.01,
+        "Trans Fat": 0.061,
+        "Saturated Fat": 1.18,
+        "Alcohol": 0,
+        "Cholesterol": 84,
+        "Fiber": 3.3,
+        "Sodium": 21,
+        "Protein": 14.16,
+        "Fat": 4.44,
+        "Sugar": 1.88,
+        "Calcium": 35,
+        "Potassium": 244
+      }
+    },
+    "169736": {
+      "description": "Pasta, dry, enriched",
+      "nutrients": {
+        "Alcohol": 0,
+        "Sodium": 6,
+        "Sugar": 2.67,
+        "Calcium": 21,
+        "Potassium": 223,
+        "Iron": 3.3,
+        "Trans Fat": 0,
+        "Saturated Fat": 0.277,
+        "Carbohydrates": 74.67,
+        "Calories": 371,
+        "Cholesterol": 0,
+        "Fat": 1.51,
+        "Fiber": 3.2,
+        "Protein": 13.04,
+        "Vitamin D": 0
+      }
+    },
+    "169947": {
+      "description": "Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid",
+      "nutrients": {
+        "Saturated Fat": 0.008,
+        "Carbohydrates": 12.87,
+        "Calories": 53,
+        "Alcohol": 0,
+        "Fat": 0.12,
+        "Sugar": 9.98,
+        "Calcium": 13,
+        "Potassium": 130,
+        "Fiber": 0.2,
+        "Iron": 0.31,
+        "Sodium": 2,
+        "Protein": 0.36,
+        "Trans Fat": 0,
+        "Cholesterol": 0,
+        "Vitamin D": 0
+      }
+    },
+    "169961": {
+      "description": "Beans, snap, green, raw",
+      "nutrients": {
+        "Alcohol": 0,
+        "Fat": 0.22,
+        "Sugar": 3.26,
+        "Calcium": 37,
+        "Potassium": 211,
+        "Protein": 1.83,
+        "Fiber": 2.7,
+        "Iron": 1.03,
+        "Sodium": 6,
+        "Carbohydrates": 6.97,
+        "Calories": 31,
+        "Cholesterol": 0,
+        "Trans Fat": 0,
+        "Saturated Fat": 0.05,
+        "Vitamin D": 0
+      }
+    },
+    "169988": {
+      "description": "Celery, raw",
+      "nutrients": {
+        "Trans Fat": 0,
+        "Calories": 14,
+        "Saturated Fat": 0.042,
+        "Alcohol": 0,
+        "Carbohydrates": 2.97,
+        "Fat": 0.17,
+        "Sugar": 1.34,
+        "Cholesterol": 0,
+        "Calcium": 40,
+        "Sodium": 80,
+        "Fiber": 1.6,
+        "Iron": 0.2,
+        "Protein": 0.69,
+        "Potassium": 260,
+        "Vitamin D": 0
+      }
+    },
+    "170000": {
+      "description": "Onions, raw",
+      "nutrients": {
+        "Sugar": 4.24,
+        "Calcium": 23,
+        "Potassium": 146,
+        "Fat": 0.1,
+        "Carbohydrates": 9.34,
+        "Calories": 40,
+        "Saturated Fat": 0.042,
+        "Protein": 1.1,
+        "Alcohol": 0,
+        "Fiber": 1.7,
+        "Iron": 0.21,
+        "Sodium": 4,
+        "Trans Fat": 0,
+        "Cholesterol": 0,
+        "Vitamin D": 0
+      }
+    },
+    "170029": {
+      "description": "Potatoes, red, flesh and skin, raw",
+      "nutrients": {
+        "Fat": 0.14,
+        "Calcium": 10,
+        "Potassium": 455,
+        "Protein": 1.89,
+        "Fiber": 1.7,
+        "Iron": 0.73,
+        "Trans Fat": 0,
+        "Sodium": 18,
+        "Alcohol": 0,
+        "Cholesterol": 0,
+        "Saturated Fat": 0.035,
+        "Carbohydrates": 15.9,
+        "Calories": 70,
+        "Sugar": 1.29,
+        "Vitamin D": 0
+      }
+    },
+    "170108": {
+      "description": "Peppers, sweet, red, raw",
+      "nutrients": {
+        "Fiber": 2.1,
+        "Calories": 26,
+        "Trans Fat": 0,
+        "Saturated Fat": 0.059,
+        "Alcohol": 0,
+        "Sodium": 4,
+        "Cholesterol": 0,
+        "Sugar": 4.2,
+        "Carbohydrates": 6.03,
+        "Iron": 0.43,
+        "Protein": 0.99,
+        "Calcium": 7,
+        "Potassium": 211,
+        "Fat": 0.3,
+        "Vitamin D": 0
+      }
+    },
+    "170171": {
+      "description": "Nuts, coconut cream, canned, sweetened",
+      "nutrients": {
+        "Vitamin D": 0,
+        "Alcohol": 0,
+        "Trans Fat": 0,
+        "Saturated Fat": 15.472,
+        "Fiber": 0.2,
+        "Iron": 0.13,
+        "Protein": 1.17,
+        "Sodium": 36,
+        "Sugar": 51.5,
+        "Calcium": 4,
+        "Fat": 16.31,
+        "Carbohydrates": 53.21,
+        "Calories": 357,
+        "Potassium": 101,
+        "Cholesterol": 0
+      }
+    },
+    "170173": {
+      "description": "Nuts, coconut milk, canned (liquid expressed from grated meat and water)",
+      "nutrients": {
+        "Vitamin D": 0,
+        "Calcium": 18,
+        "Potassium": 220,
+        "Fat": 21.33,
+        "Carbohydrates": 2.81,
+        "Calories": 197,
+        "Protein": 2.02,
+        "Iron": 3.3,
+        "Sodium": 13,
+        "Cholesterol": 0,
+        "Saturated Fat": 18.915
+      }
+    },
+    "170182": {
+      "description": "Nuts, pecans",
+      "nutrients": {
+        "Fat": 71.97,
+        "Calcium": 70,
+        "Potassium": 410,
+        "Protein": 9.17,
+        "Fiber": 9.6,
+        "Iron": 2.53,
+        "Sodium": 0,
+        "Saturated Fat": 6.18,
+        "Carbohydrates": 13.86,
+        "Calories": 691,
+        "Vitamin D": 0,
+        "Alcohol": 0,
+        "Sugar": 3.97,
+        "Cholesterol": 0
+      }
+    },
+    "170187": {
+      "description": "Nuts, walnuts, english",
+      "nutrients": {
+        "Calcium": 98,
+        "Carbohydrates": 13.71,
+        "Calories": 654,
+        "Saturated Fat": 6.126,
+        "Vitamin D": 0,
+        "Alcohol": 0,
+        "Sugar": 2.61,
+        "Cholesterol": 0,
+        "Protein": 15.23,
+        "Fiber": 6.7,
+        "Iron": 2.91,
+        "Sodium": 2,
+        "Potassium": 441,
+        "Fat": 65.21
+      }
+    },
+    "170272": {
+      "description": "Chocolate, dark, 60-69% cacao solids",
+      "nutrients": {
+        "Fat": 38.31,
+        "Carbohydrates": 52.42,
+        "Calories": 579,
+        "Cholesterol": 6,
+        "Protein": 6.12,
+        "Fiber": 8,
+        "Iron": 6.32,
+        "Sodium": 10,
+        "Trans Fat": 0.079,
+        "Saturated Fat": 22.031,
+        "Sugar": 36.71,
+        "Calcium": 62,
+        "Potassium": 567
+      }
+    },
+    "170393": {
+      "description": "Carrots, raw",
+      "nutrients": {
+        "Saturated Fat": 0.032,
+        "Alcohol": 0,
+        "Iron": 0.3,
+        "Sodium": 69,
+        "Protein": 0.93,
+        "Fat": 0.24,
+        "Calcium": 33,
+        "Potassium": 320,
+        "Cholesterol": 0,
+        "Sugar": 4.74,
+        "Carbohydrates": 9.58,
+        "Calories": 41,
+        "Trans Fat": 0,
+        "Fiber": 2.8,
+        "Vitamin D": 0
+      }
+    },
+    "170416": {
+      "description": "Parsley, fresh",
+      "nutrients": {
+        "Carbohydrates": 6.33,
+        "Calories": 36,
+        "Alcohol": 0,
+        "Trans Fat": 0,
+        "Calcium": 138,
+        "Potassium": 554,
+        "Fat": 0.79,
+        "Protein": 2.97,
+        "Fiber": 3.3,
+        "Iron": 6.2,
+        "Sodium": 56,
+        "Saturated Fat": 0.132,
+        "Cholesterol": 0,
+        "Sugar": 0.85,
+        "Vitamin D": 0
+      }
+    },
+    "170427": {
+      "description": "Peppers, sweet, green, raw",
+      "nutrients": {
+        "Calcium": 10,
+        "Potassium": 175,
+        "Fat": 0.17,
+        "Protein": 0.86,
+        "Fiber": 1.7,
+        "Iron": 0.34,
+        "Sodium": 3,
+        "Saturated Fat": 0.058,
+        "Alcohol": 0,
+        "Carbohydrates": 4.64,
+        "Calories": 20,
+        "Sugar": 2.4,
+        "Trans Fat": 0,
+        "Cholesterol": 0,
+        "Vitamin D": 0
+      }
+    },
+    "170457": {
+      "description": "Tomatoes, red, ripe, raw, year round average",
+      "nutrients": {
+        "Trans Fat": 0,
+        "Alcohol": 0,
+        "Cholesterol": 0,
+        "Sugar": 2.63,
+        "Carbohydrates": 3.89,
+        "Calories": 18,
+        "Saturated Fat": 0.028,
+        "Calcium": 10,
+        "Potassium": 237,
+        "Fat": 0.2,
+        "Fiber": 1.2,
+        "Iron": 0.27,
+        "Sodium": 5,
+        "Protein": 0.88,
+        "Vitamin D": 0
+      }
+    },
+    "170459": {
+      "description": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+      "nutrients": {
+        "Alcohol": 0,
+        "Cholesterol": 0,
+        "Trans Fat": 0,
+        "Saturated Fat": 0.1,
+        "Carbohydrates": 18.91,
+        "Calories": 82,
+        "Sugar": 12.18,
+        "Sodium": 59,
+        "Calcium": 36,
+        "Potassium": 1014,
+        "Fat": 0.47,
+        "Iron": 2.98,
+        "Protein": 4.32,
+        "Vitamin D": 0,
+        "Fiber": 4.1
+      }
+    },
+    "170497": {
+      "description": "Peppers, hot chili, green, raw",
+      "nutrients": {
+        "Alcohol": 0,
+        "Trans Fat": 0,
+        "Fat": 0.2,
+        "Carbohydrates": 9.46,
+        "Calories": 40,
+        "Calcium": 18,
+        "Potassium": 340,
+        "Saturated Fat": 0.021,
+        "Cholesterol": 0,
+        "Fiber": 1.5,
+        "Iron": 1.2,
+        "Sodium": 7,
+        "Protein": 2,
+        "Sugar": 5.1,
+        "Vitamin D": 0
+      }
+    },
+    "170501": {
+      "description": "Tomatoes, crushed, canned",
+      "nutrients": {
+        "Sodium": 186,
+        "Fat": 0.28,
+        "Carbohydrates": 7.29,
+        "Calories": 32,
+        "Calcium": 34,
+        "Potassium": 293,
+        "Alcohol": 0,
+        "Fiber": 1.9,
+        "Iron": 1.3,
+        "Protein": 1.64,
+        "Saturated Fat": 0.04,
+        "Cholesterol": 0,
+        "Sugar": 4.4,
+        "Trans Fat": 0,
+        "Vitamin D": 0
+      }
+    },
+    "170859": {
+      "description": "Cream, fluid, heavy whipping",
+      "nutrients": {
+        "Fat": 36.08,
+        "Calories": 340,
+        "Sugar": 2.92,
+        "Calcium": 66,
+        "Potassium": 95,
+        "Sodium": 27,
+        "Vitamin D": 1.6,
+        "Iron": 0.1,
+        "Cholesterol": 113,
+        "Trans Fat": 1.236,
+        "Protein": 2.84,
+        "Alcohol": 0,
+        "Saturated Fat": 23.032,
+        "Fiber": 0,
+        "Carbohydrates": 2.84
+      }
+    },
+    "170874": {
+      "description": "Milk, buttermilk, fluid, cultured, lowfat",
+      "nutrients": {
+        "Vitamin D": 0,
+        "Calories": 40,
+        "Alcohol": 0,
+        "Sodium": 148,
+        "Saturated Fat": 0.66,
+        "Fat": 1.07,
+        "Sugar": 5.36,
+        "Protein": 3.31,
+        "Fiber": 0,
+        "Iron": 0.05,
+        "Cholesterol": 4,
+        "Potassium": 151,
+        "Calcium": 116,
+        "Carbohydrates": 4.79
+      }
+    },
+    "170923": {
+      "description": "Spices, cumin seed",
+      "nutrients": {
+        "Protein": 17.81,
+        "Fiber": 10.5,
+        "Iron": 66.36,
+        "Sodium": 168,
+        "Cholesterol": 0,
+        "Fat": 22.27,
+        "Carbohydrates": 44.24,
+        "Calories": 375,
+        "Calcium": 931,
+        "Potassium": 1788,
+        "Saturated Fat": 1.535,
+        "Sugar": 2.25,
+        "Alcohol": 0,
+        "Vitamin D": 0
+      }
+    },
+    "170931": {
+      "description": "Spices, pepper, black",
+      "nutrients": {
+        "Cholesterol": 0,
+        "Fat": 3.26,
+        "Sugar": 0.64,
+        "Alcohol": 0,
+        "Carbohydrates": 63.95,
+        "Calories": 251,
+        "Calcium": 443,
+        "Potassium": 1329,
+        "Protein": 10.39,
+        "Fiber": 25.3,
+        "Iron": 9.71,
+        "Sodium": 20,
+        "Trans Fat": 0,
+        "Saturated Fat": 1.392,
+        "Vitamin D": 0
+      }
+    },
+    "170933": {
+      "description": "Spices, pepper, white",
+      "nutrients": {
+        "Protein": 10.4,
+        "Iron": 14.31,
+        "Sodium": 5,
+        "Cholesterol": 0,
+        "Fat": 2.12,
+        "Carbohydrates": 68.61,
+        "Calories": 296,
+        "Calcium": 265,
+        "Potassium": 73,
+        "Fiber": 26.2,
+        "Saturated Fat": 0.626,
+        "Alcohol": 0,
+        "Trans Fat": 0,
+        "Vitamin D": 0
+      }
+    },
+    "171009": {
+      "description": "Salad dressing, mayonnaise, regular",
+      "nutrients": {
+        "Vitamin D": 0.2,
+        "Alcohol": 0,
+        "Cholesterol": 42,
+        "Trans Fat": 0.187,
+        "Saturated Fat": 11.703,
+        "Iron": 0.21,
+        "Sodium": 635,
+        "Protein": 0.96,
+        "Fat": 74.85,
+        "Carbohydrates": 0.57,
+        "Calories": 680,
+        "Calcium": 8,
+        "Potassium": 20,
+        "Fiber": 0,
+        "Sugar": 0.57
+      }
+    },
+    "171055": {
+      "description": "Chicken, broilers or fryers, skin only, cooked, roasted",
+      "nutrients": {
+        "Vitamin D": 0.2,
+        "Protein": 20.36,
+        "Fiber": 0,
+        "Iron": 1.51,
+        "Sodium": 65,
+        "Cholesterol": 83,
+        "Saturated Fat": 11.42,
+        "Fat": 40.68,
+        "Carbohydrates": 0,
+        "Calories": 454,
+        "Calcium": 14,
+        "Potassium": 136,
+        "Sugar": 0,
+        "Alcohol": 0
+      }
+    },
+    "171247": {
+      "description": "Cheese, parmesan, grated",
+      "nutrients": {
+        "Vitamin D": 0.5,
+        "Alcohol": 0,
+        "Fat": 27.84,
+        "Carbohydrates": 13.91,
+        "Calories": 420,
+        "Sugar": 0.07,
+        "Calcium": 853,
+        "Potassium": 180,
+        "Protein": 28.42,
+        "Iron": 0.49,
+        "Sodium": 1804,
+        "Cholesterol": 86,
+        "Trans Fat": 0.876,
+        "Saturated Fat": 15.371,
+        "Fiber": 0
+      }
+    },
+    "171255": {
+      "description": "Cream, fluid, half and half",
+      "nutrients": {
+        "Sugar": 4.13,
+        "Calcium": 107,
+        "Potassium": 132,
+        "Iron": 0.05,
+        "Cholesterol": 35,
+        "Trans Fat": 0.464,
+        "Saturated Fat": 7.032,
+        "Protein": 3.13,
+        "Sodium": 61,
+        "Vitamin D": 0,
+        "Alcohol": 0,
+        "Fiber": 0,
+        "Fat": 11.5,
+        "Carbohydrates": 4.3,
+        "Calories": 131
+      }
+    },
+    "171257": {
+      "description": "Cream, sour, cultured",
+      "nutrients": {
+        "Iron": 0.07,
+        "Vitamin D": 0,
+        "Sodium": 31,
+        "Protein": 2.44,
+        "Cholesterol": 59,
+        "Trans Fat": 0.796,
+        "Saturated Fat": 10.14,
+        "Sugar": 3.41,
+        "Calcium": 101,
+        "Potassium": 125,
+        "Fat": 19.35,
+        "Carbohydrates": 4.63,
+        "Calories": 198,
+        "Alcohol": 0,
+        "Fiber": 0
+      }
+    },
+    "171265": {
+      "description": "Milk, whole, 3.25% milkfat, with added vitamin D",
+      "nutrients": {
+        "Cholesterol": 10,
+        "Fat": 3.25,
+        "Alcohol": 0,
+        "Sugar": 5.05,
+        "Carbohydrates": 4.8,
+        "Calories": 61,
+        "Saturated Fat": 1.865,
+        "Vitamin D": 1.3,
+        "Fiber": 0,
+        "Iron": 0.03,
+        "Sodium": 43,
+        "Protein": 3.15,
+        "Calcium": 113,
+        "Potassium": 132
+      }
+    },
+    "171275": {
+      "description": "Milk, canned, condensed, sweetened",
+      "nutrients": {
+        "Vitamin D": 0.2,
+        "Calories": 321,
+        "Sugar": 54.4,
+        "Alcohol": 0,
+        "Fat": 8.7,
+        "Carbohydrates": 54.4,
+        "Calcium": 284,
+        "Potassium": 371,
+        "Protein": 7.91,
+        "Fiber": 0,
+        "Iron": 0.19,
+        "Sodium": 127,
+        "Cholesterol": 34,
+        "Saturated Fat": 5.486
+      }
+    },
+    "171276": {
+      "description": "Milk, canned, evaporated, with added vitamin D and without added vitamin A",
+      "nutrients": {
+        "Calories": 134,
+        "Vitamin D": 2,
+        "Alcohol": 0,
+        "Protein": 6.81,
+        "Fiber": 0,
+        "Iron": 0.19,
+        "Sodium": 106,
+        "Cholesterol": 29,
+        "Saturated Fat": 4.591,
+        "Fat": 7.56,
+        "Carbohydrates": 10.04,
+        "Calcium": 261,
+        "Potassium": 303,
+        "Sugar": 10.04
+      }
+    },
+    "171287": {
+      "description": "Egg, whole, raw, fresh",
+      "nutrients": {
+        "Calories": 143,
+        "Cholesterol": 372,
+        "Trans Fat": 0.038,
+        "Saturated Fat": 3.126,
+        "Protein": 12.56,
+        "Alcohol": 0,
+        "Iron": 1.75,
+        "Sodium": 142,
+        "Sugar": 0.37,
+        "Calcium": 56,
+        "Potassium": 138,
+        "Fat": 9.51,
+        "Carbohydrates": 0.72,
+        "Vitamin D": 2,
+        "Fiber": 0
+      }
+    },
+    "171320": {
+      "description": "Spices, cinnamon, ground",
+      "nutrients": {
+        "Cholesterol": 0,
+        "Sugar": 2.17,
+        "Iron": 8.32,
+        "Fiber": 53.1,
+        "Alcohol": 0,
+        "Protein": 3.99,
+        "Sodium": 10,
+        "Trans Fat": 0,
+        "Saturated Fat": 0.345,
+        "Calcium": 1002,
+        "Fat": 1.24,
+        "Carbohydrates": 80.59,
+        "Calories": 247,
+        "Potassium": 431,
+        "Vitamin D": 0
+      }
+    },
+    "171326": {
+      "description": "Spices, nutmeg, ground",
+      "nutrients": {
+        "Protein": 5.84,
+        "Iron": 3.04,
+        "Sodium": 16,
+        "Cholesterol": 0,
+        "Saturated Fat": 25.94,
+        "Fat": 36.31,
+        "Carbohydrates": 49.29,
+        "Calories": 525,
+        "Calcium": 184,
+        "Potassium": 350,
+        "Alcohol": 0,
+        "Sugar": 2.99,
+        "Fiber": 20.8,
+        "Vitamin D": 0
+      }
+    },
+    "171328": {
+      "description": "Spices, oregano, dried",
+      "nutrients": {
+        "Cholesterol": 0,
+        "Sugar": 4.09,
+        "Alcohol": 0,
+        "Fat": 4.28,
+        "Carbohydrates": 68.92,
+        "Calories": 265,
+        "Calcium": 1597,
+        "Potassium": 1260,
+        "Fiber": 42.5,
+        "Iron": 36.8,
+        "Sodium": 25,
+        "Trans Fat": 0,
+        "Saturated Fat": 1.551,
+        "Protein": 9,
+        "Vitamin D": 0
+      }
+    },
+    "171329": {
+      "description": "Spices, paprika",
+      "nutrients": {
+        "Cholesterol": 0,
+        "Trans Fat": 0,
+        "Sugar": 10.34,
+        "Alcohol": 0,
+        "Fiber": 34.9,
+        "Iron": 21.14,
+        "Sodium": 68,
+        "Protein": 14.14,
+        "Calcium": 229,
+        "Potassium": 2280,
+        "Fat": 12.89,
+        "Carbohydrates": 53.99,
+        "Calories": 282,
+        "Saturated Fat": 2.14,
+        "Vitamin D": 0
+      }
+    },
+    "171411": {
+      "description": "Oil, soybean, salad or cooking",
+      "nutrients": {
+        "Potassium": 0,
+        "Iron": 0.05,
+        "Sodium": 0,
+        "Trans Fat": 0.533,
+        "Saturated Fat": 15.65,
+        "Protein": 0,
+        "Cholesterol": 0,
+        "Fiber": 0,
+        "Calcium": 0,
+        "Fat": 100,
+        "Carbohydrates": 0,
+        "Calories": 884,
+        "Alcohol": 0,
+        "Sugar": 0,
+        "Vitamin D": 0
+      }
+    },
+    "171413": {
+      "description": "Oil, olive, salad or cooking",
+      "nutrients": {
+        "Fat": 100,
+        "Carbohydrates": 0,
+        "Calories": 884,
+        "Calcium": 1,
+        "Potassium": 1,
+        "Iron": 0.56,
+        "Sodium": 2,
+        "Protein": 0,
+        "Saturated Fat": 13.808,
+        "Alcohol": 0,
+        "Cholesterol": 0,
+        "Fiber": 0,
+        "Sugar": 0,
+        "Vitamin D": 0
+      }
+    },
+    "171583": {
+      "description": "Soup, vegetable broth, ready to serve",
+      "nutrients": {
+        "Trans Fat": 0,
+        "Saturated Fat": 0.028,
+        "Protein": 0.24,
+        "Alcohol": 0,
+        "Fiber": 0,
+        "Iron": 0.06,
+        "Sodium": 296,
+        "Vitamin D": 0,
+        "Cholesterol": 0,
+        "Fat": 0.07,
+        "Carbohydrates": 0.93,
+        "Calories": 5,
+        "Sugar": 0.55,
+        "Calcium": 3,
+        "Potassium": 19
+      }
+    },
+    "171609": {
+      "description": "Soup, chicken broth, low sodium, canned",
+      "nutrients": {
+        "Carbohydrates": 1.2,
+        "Fat": 0.6,
+        "Calories": 16,
+        "Calcium": 4,
+        "Potassium": 86,
+        "Protein": 2,
+        "Alcohol": 0,
+        "Fiber": 0,
+        "Iron": 0.21,
+        "Sodium": 30,
+        "Cholesterol": 0,
+        "Saturated Fat": 0.179,
+        "Sugar": 0.13,
+        "Vitamin D": 0
+      }
+    },
+    "171689": {
+      "description": "Apples, raw, without skin",
+      "nutrients": {
+        "Saturated Fat": 0.021,
+        "Carbohydrates": 12.76,
+        "Calories": 48,
+        "Trans Fat": 0,
+        "Iron": 0.07,
+        "Sodium": 0,
+        "Cholesterol": 0,
+        "Fiber": 1.3,
+        "Protein": 0.27,
+        "Alcohol": 0,
+        "Sugar": 10.1,
+        "Calcium": 5,
+        "Potassium": 90,
+        "Fat": 0.13,
+        "Vitamin D": 0
+      }
+    },
+    "171705": {
+      "description": "Avocados, raw, all commercial varieties",
+      "nutrients": {
+        "Trans Fat": 0,
+        "Protein": 2,
+        "Fiber": 6.7,
+        "Iron": 0.55,
+        "Sodium": 7,
+        "Fat": 14.66,
+        "Sugar": 0.66,
+        "Calcium": 12,
+        "Potassium": 485,
+        "Alcohol": 0,
+        "Cholesterol": 0,
+        "Saturated Fat": 2.126,
+        "Carbohydrates": 8.53,
+        "Calories": 160,
+        "Vitamin D": 0
+      }
+    },
+    "171796": {
+      "description": "Beef, ground, 85% lean meat / 15% fat, raw (Includes foods for USDA's Food Distribution Program)",
+      "nutrients": {
+        "Sugar": 0,
+        "Fiber": 0,
+        "Alcohol": 0,
+        "Vitamin D": 0.1,
+        "Calcium": 15,
+        "Potassium": 295,
+        "Fat": 15,
+        "Protein": 18.59,
+        "Iron": 2.09,
+        "Sodium": 66,
+        "Cholesterol": 68,
+        "Carbohydrates": 0,
+        "Trans Fat": 0.86,
+        "Saturated Fat": 5.715,
+        "Calories": 215
+      }
+    },
+    "172232": {
+      "description": "Basil, fresh",
+      "nutrients": {
+        "Iron": 3.17,
+        "Saturated Fat": 0.041,
+        "Cholesterol": 0,
+        "Sugar": 0.3,
+        "Trans Fat": 0,
+        "Alcohol": 0,
+        "Vitamin D": 0,
+        "Fat": 0.64,
+        "Carbohydrates": 2.65,
+        "Calories": 23,
+        "Calcium": 177,
+        "Potassium": 295,
+        "Fiber": 1.6,
+        "Sodium": 4,
+        "Protein": 3.15
+      }
+    },
+    "172237": {
+      "description": "Vinegar, distilled",
+      "nutrients": {
+        "Fat": 0,
+        "Sugar": 0.04,
+        "Protein": 0,
+        "Iron": 0.03,
+        "Cholesterol": 0,
+        "Trans Fat": 0,
+        "Saturated Fat": 0,
+        "Sodium": 2,
+        "Alcohol": 0,
+        "Fiber": 0,
+        "Carbohydrates": 0.04,
+        "Calories": 18,
+        "Calcium": 6,
+        "Potassium": 2,
+        "Vitamin D": 0
+      }
+    },
+    "172240": {
+      "description": "Vinegar, red wine",
+      "nutrients": {
+        "Fat": 0,
+        "Carbohydrates": 0.27,
+        "Calories": 19,
+        "Sugar": 0,
+        "Calcium": 6,
+        "Potassium": 39,
+        "Protein": 0.04,
+        "Fiber": 0,
+        "Iron": 0.45,
+        "Sodium": 8,
+        "Trans Fat": 0,
+        "Saturated Fat": 0
+      }
+    },
+    "172388": {
+      "description": "Chicken, broilers or fryers, thigh, meat only, cooked, roasted",
+      "nutrients": {
+        "Sodium": 106,
+        "Protein": 24.76,
+        "Iron": 1.13,
+        "Cholesterol": 133,
+        "Trans Fat": 0.044,
+        "Saturated Fat": 2.311,
+        "Fat": 8.15,
+        "Calories": 179,
+        "Calcium": 9,
+        "Potassium": 269,
+        "Vitamin D": 0.2,
+        "Carbohydrates": 0,
+        "Fiber": 0,
+        "Alcohol": 0,
+        "Sugar": 0
+      }
+    },
+    "172675": {
+      "description": "Bread, french or vienna (includes sourdough)",
+      "nutrients": {
+        "Protein": 10.75,
+        "Fiber": 2.2,
+        "Iron": 3.91,
+        "Sodium": 602,
+        "Trans Fat": 0.005,
+        "Saturated Fat": 0.529,
+        "Fat": 2.42,
+        "Carbohydrates": 51.88,
+        "Calories": 272,
+        "Sugar": 4.62,
+        "Calcium": 52,
+        "Potassium": 117,
+        "Alcohol": 0,
+        "Cholesterol": 0,
+        "Vitamin D": 0
+      }
+    },
+    "172803": {
+      "description": "Leavening agents, baking powder, double-acting, sodium aluminum sulfate",
+      "nutrients": {
+        "Saturated Fat": 0,
+        "Alcohol": 0,
+        "Fiber": 0.2,
+        "Protein": 0,
+        "Iron": 11.02,
+        "Sodium": 10600,
+        "Cholesterol": 0,
+        "Fat": 0,
+        "Carbohydrates": 27.7,
+        "Calories": 53,
+        "Calcium": 5876,
+        "Potassium": 20,
+        "Sugar": 0,
+        "Vitamin D": 0
+      }
+    },
+    "172884": {
+      "description": "Soup, stock, chicken, home-prepared",
+      "nutrients": {
+        "Sugar": 1.58,
+        "Fat": 1.2,
+        "Carbohydrates": 3.53,
+        "Calories": 36,
+        "Calcium": 3,
+        "Potassium": 105,
+        "Protein": 2.52,
+        "Alcohol": 0,
+        "Fiber": 0,
+        "Iron": 0.21,
+        "Sodium": 143,
+        "Cholesterol": 3,
+        "Saturated Fat": 0.321,
+        "Vitamin D": 0
+      }
+    },
+    "172934": {
+      "description": "Pork sausage, link/patty, unprepared",
+      "nutrients": {
+        "Alcohol": 0,
+        "Iron": 1.02,
+        "Cholesterol": 70,
+        "Trans Fat": 0.101,
+        "Sugar": 0.93,
+        "Calcium": 8,
+        "Potassium": 307,
+        "Vitamin D": 1.4,
+        "Carbohydrates": 0.93,
+        "Calories": 288,
+        "Fat": 24.8,
+        "Protein": 15.39,
+        "Sodium": 739,
+        "Saturated Fat": 7.57,
+        "Fiber": 0
+      }
+    },
+    "173414": {
+      "description": "Cheese, cheddar (Includes foods for USDA's Food Distribution Program)",
+      "nutrients": {
+        "Calcium": 710,
+        "Potassium": 76,
+        "Carbohydrates": 3.37,
+        "Calories": 403,
+        "Protein": 22.87,
+        "Alcohol": 0,
+        "Fat": 33.31,
+        "Sugar": 0.48,
+        "Cholesterol": 99,
+        "Saturated Fat": 18.867,
+        "Sodium": 653,
+        "Iron": 0.14,
+        "Fiber": 0,
+        "Vitamin D": 0.6
+      }
+    },
+    "173418": {
+      "description": "Cheese, cream",
+      "nutrients": {
+        "Trans Fat": 1.173,
+        "Iron": 0.11,
+        "Vitamin D": 0,
+        "Protein": 6.15,
+        "Saturated Fat": 20.213,
+        "Cholesterol": 101,
+        "Fat": 34.44,
+        "Carbohydrates": 5.52,
+        "Calories": 350,
+        "Sugar": 3.76,
+        "Calcium": 97,
+        "Potassium": 132,
+        "Alcohol": 0,
+        "Sodium": 314,
+        "Fiber": 0
+      }
+    },
+    "173420": {
+      "description": "Cheese, feta",
+      "nutrients": {
+        "Vitamin D": 0.4,
+        "Alcohol": 0,
+        "Sugar": 0,
+        "Fat": 21.49,
+        "Carbohydrates": 3.88,
+        "Calories": 265,
+        "Saturated Fat": 13.3,
+        "Sodium": 1139,
+        "Calcium": 493,
+        "Potassium": 62,
+        "Cholesterol": 89,
+        "Protein": 14.21,
+        "Fiber": 0,
+        "Iron": 0.65
+      }
+    },
+    "173430": {
+      "description": "Butter, without salt",
+      "nutrients": {
+        "Sugar": 0.06,
+        "Calcium": 24,
+        "Calories": 717,
+        "Iron": 0.02,
+        "Cholesterol": 215,
+        "Potassium": 24,
+        "Alcohol": 0,
+        "Vitamin D": 0,
+        "Saturated Fat": 50.489,
+        "Fat": 81.11,
+        "Carbohydrates": 0.06,
+        "Protein": 0.85,
+        "Fiber": 0,
+        "Sodium": 11
+      }
+    },
+    "173468": {
+      "description": "Salt, table",
+      "nutrients": {
+        "Fiber": 0,
+        "Iron": 0.33,
+        "Sodium": 38758,
+        "Saturated Fat": 0,
+        "Cholesterol": 0,
+        "Protein": 0,
+        "Alcohol": 0,
+        "Fat": 0,
+        "Carbohydrates": 0,
+        "Calories": 0,
+        "Calcium": 24,
+        "Potassium": 8,
+        "Trans Fat": 0,
+        "Sugar": 0,
+        "Vitamin D": 0
+      }
+    },
+    "173471": {
+      "description": "Vanilla extract",
+      "nutrients": {
+        "Calcium": 11,
+        "Potassium": 148,
+        "Fat": 0.06,
+        "Carbohydrates": 12.65,
+        "Calories": 288,
+        "Protein": 0.06,
+        "Alcohol": 34.4,
+        "Fiber": 0,
+        "Iron": 0.12,
+        "Sodium": 9,
+        "Cholesterol": 0,
+        "Saturated Fat": 0.01,
+        "Trans Fat": 0,
+        "Sugar": 12.65,
+        "Vitamin D": 0
+      }
+    },
+    "173904": {
+      "description": "Cereals, oats, regular and quick, not fortified, dry",
+      "nutrients": {
+        "Alcohol": 0,
+        "Cholesterol": 0,
+        "Saturated Fat": 1.11,
+        "Fiber": 10.1,
+        "Iron": 4.25,
+        "Sugar": 0.99,
+        "Potassium": 362,
+        "Fat": 6.52,
+        "Carbohydrates": 67.7,
+        "Calories": 379,
+        "Calcium": 52,
+        "Sodium": 6,
+        "Protein": 13.15,
+        "Vitamin D": 0
+      }
+    },
+    "173944": {
+      "description": "Bananas, raw",
+      "nutrients": {
+        "Alcohol": 0,
+        "Saturated Fat": 0.112,
+        "Carbohydrates": 22.84,
+        "Calories": 89,
+        "Trans Fat": 0,
+        "Cholesterol": 0,
+        "Vitamin D": 0,
+        "Fiber": 2.6,
+        "Iron": 0.26,
+        "Sodium": 1,
+        "Protein": 1.09,
+        "Sugar": 12.23,
+        "Calcium": 5,
+        "Potassium": 358,
+        "Fat": 0.33
+      }
+    },
+    "174158": {
+      "description": "Water, bottled, generic",
+      "nutrients": {
+        "Saturated Fat": 0,
+        "Protein": 0,
+        "Alcohol": 0,
+        "Fiber": 0,
+        "Iron": 0,
+        "Sodium": 2,
+        "Cholesterol": 0,
+        "Fat": 0,
+        "Carbohydrates": 0,
+        "Calories": 0,
+        "Sugar": 0,
+        "Calcium": 10,
+        "Potassium": 0,
+        "Trans Fat": 0,
+        "Vitamin D": 0
+      }
+    },
+    "174815": {
+      "description": "Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",
+      "nutrients": {
+        "Calcium": 0,
+        "Potassium": 2,
+        "Fat": 0,
+        "Carbohydrates": 0,
+        "Calories": 231,
+        "Fiber": 0,
+        "Iron": 0.04,
+        "Sodium": 1,
+        "Protein": 0,
+        "Alcohol": 33.4,
+        "Cholesterol": 0,
+        "Saturated Fat": 0,
+        "Trans Fat": 0,
+        "Sugar": 0,
+        "Vitamin D": 0
+      }
+    },
+    "174817": {
+      "description": "Alcoholic beverage, distilled, rum, 80 proof",
+      "nutrients": {
+        "Fiber": 0,
+        "Iron": 0.12,
+        "Sodium": 1,
+        "Protein": 0,
+        "Alcohol": 33.4,
+        "Cholesterol": 0,
+        "Saturated Fat": 0,
+        "Fat": 0,
+        "Carbohydrates": 0,
+        "Calories": 231,
+        "Calcium": 0,
+        "Potassium": 2,
+        "Trans Fat": 0,
+        "Sugar": 0,
+        "Vitamin D": 0
+      }
+    },
+    "174902": {
+      "description": "Biscuits, plain or buttermilk, dry mix",
+      "nutrients": {
+        "Fiber": 2.1,
+        "Sugar": 11.65,
+        "Alcohol": 0,
+        "Carbohydrates": 63.4,
+        "Fat": 15.4,
+        "Calcium": 179,
+        "Potassium": 163,
+        "Protein": 8,
+        "Iron": 2.77,
+        "Sodium": 1276,
+        "Calories": 428,
+        "Cholesterol": 2,
+        "Saturated Fat": 3.965,
+        "Vitamin D": 0
+      }
+    },
+    "174913": {
+      "description": "Bread, Italian",
+      "nutrients": {
+        "Cholesterol": 0,
+        "Trans Fat": 0.017,
+        "Saturated Fat": 0.544,
+        "Protein": 9.49,
+        "Alcohol": 0,
+        "Fiber": 2.1,
+        "Iron": 3.45,
+        "Sodium": 618,
+        "Fat": 2.73,
+        "Carbohydrates": 48.11,
+        "Calories": 259,
+        "Sugar": 4.69,
+        "Calcium": 105,
+        "Potassium": 124,
+        "Vitamin D": 0
+      }
+    },
+    "174924": {
+      "description": "Bread, white, commercially prepared (includes soft bread crumbs)",
+      "nutrients": {
+        "Trans Fat": 0.027,
+        "Saturated Fat": 0.698,
+        "Fiber": 2.7,
+        "Fat": 3.33,
+        "Carbohydrates": 49.42,
+        "Calories": 266,
+        "Sugar": 5.67,
+        "Calcium": 144,
+        "Potassium": 126,
+        "Protein": 8.85,
+        "Iron": 3.61,
+        "Sodium": 490,
+        "Vitamin D": 0,
+        "Cholesterol": 0,
+        "Alcohol": 0
+      }
+    },
+    "174957": {
+      "description": "Cookies, graham crackers, plain or honey (includes cinnamon)",
+      "nutrients": {
+        "Fat": 10.6,
+        "Carbohydrates": 77.66,
+        "Calories": 430,
+        "Sugar": 24.85,
+        "Calcium": 77,
+        "Potassium": 170,
+        "Protein": 6.69,
+        "Alcohol": 0,
+        "Fiber": 3.4,
+        "Iron": 3.78,
+        "Cholesterol": 0,
+        "Trans Fat": 0.055,
+        "Saturated Fat": 1.633,
+        "Sodium": 516,
+        "Vitamin D": 0
+      }
+    },
+    "175024": {
+      "description": "Pie crust, standard-type, frozen, ready-to-bake, enriched",
+      "nutrients": {
+        "Saturated Fat": 8.159,
+        "Protein": 6.16,
+        "Alcohol": 0,
+        "Fiber": 2.5,
+        "Iron": 2.6,
+        "Sodium": 409,
+        "Fat": 26.07,
+        "Carbohydrates": 48.62,
+        "Calories": 457,
+        "Calcium": 19,
+        "Potassium": 97,
+        "Vitamin D": 0,
+        "Sugar": 3.72,
+        "Cholesterol": 0
+      }
+    },
+    "175036": {
+      "description": "Tortillas, ready-to-bake or -fry, corn",
+      "nutrients": {
+        "Saturated Fat": 0.453,
+        "Protein": 5.7,
+        "Fiber": 6.3,
+        "Iron": 1.23,
+        "Sodium": 45,
+        "Sugar": 0.88,
+        "Calcium": 81,
+        "Potassium": 186,
+        "Fat": 2.85,
+        "Carbohydrates": 44.64,
+        "Calories": 218,
+        "Alcohol": 0,
+        "Cholesterol": 0,
+        "Vitamin D": 0
+      }
+    },
+    "175040": {
+      "description": "Leavening agents, baking soda",
+      "nutrients": {
+        "Alcohol": 0,
+        "Fiber": 0,
+        "Saturated Fat": 0,
+        "Fat": 0,
+        "Carbohydrates": 0,
+        "Calories": 0,
+        "Calcium": 0,
+        "Potassium": 0,
+        "Cholesterol": 0,
+        "Protein": 0,
+        "Iron": 0,
+        "Sodium": 27360,
+        "Sugar": 0,
+        "Vitamin D": 0
+      }
+    }
+  },
+  "portions": {
+    "81887": {
+      "fdc": 167747,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup",
+      "description": "",
+      "grams": 244
+    },
+    "81889": {
+      "fdc": 167747,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "lemon yields",
+      "description": "",
+      "grams": 48
+    },
+    "81896": {
+      "fdc": 167749,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "tsp",
+      "description": "",
+      "grams": 2
+    },
+    "82319": {
+      "fdc": 167976,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup chips (6 oz package)",
+      "description": "",
+      "grams": 168
+    },
+    "82572": {
+      "fdc": 168156,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup",
+      "description": "",
+      "grams": 242
+    },
+    "82573": {
+      "fdc": 168156,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "fl oz",
+      "description": "",
+      "grams": 30.8
+    },
+    "83050": {
+      "fdc": 168409,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cucumber (8-1/4\")",
+      "description": "",
+      "grams": 301
+    },
+    "83855": {
+      "fdc": 168833,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup packed",
+      "description": "",
+      "grams": 220
+    },
+    "83865": {
+      "fdc": 168837,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "tbsp",
+      "description": "",
+      "grams": 22
+    },
+    "83944": {
+      "fdc": 168894,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup",
+      "description": "",
+      "grams": 125
+    },
+    "84221": {
+      "fdc": 169094,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "tbsp",
+      "description": "",
+      "grams": 8.4
+    },
+    "84287": {
+      "fdc": 169124,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup, chunks",
+      "description": "",
+      "grams": 165
+    },
+    "84480": {
+      "fdc": 169230,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "clove",
+      "description": "",
+      "grams": 3
+    },
+    "85186": {
+      "fdc": 169593,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup",
+      "description": "",
+      "grams": 86
+    },
+    "85287": {
+      "fdc": 169655,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "tsp",
+      "description": "",
+      "grams": 4.2
+    },
+    "85288": {
+      "fdc": 169655,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup",
+      "description": "",
+      "grams": 200
+    },
+    "85290": {
+      "fdc": 169656,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup unsifted",
+      "description": "",
+      "grams": 120
+    },
+    "85305": {
+      "fdc": 169661,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup",
+      "description": "",
+      "grams": 315
+    },
+    "85369": {
+      "fdc": 169697,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup",
+      "description": "",
+      "grams": 122
+    },
+    "85370": {
+      "fdc": 169698,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup",
+      "description": "",
+      "grams": 128
+    },
+    "85732": {
+      "fdc": 169947,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "fl oz",
+      "description": "",
+      "grams": 31.3
+    },
+    "85828": {
+      "fdc": 169988,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "stalk, medium (7-1/2\" - 8\" long)",
+      "description": "",
+      "grams": 40
+    },
+    "85855": {
+      "fdc": 170000,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup, chopped",
+      "description": "",
+      "grams": 160
+    },
+    "85860": {
+      "fdc": 170000,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "medium (2-1/2\" dia)",
+      "description": "",
+      "grams": 110
+    },
+    "85862": {
+      "fdc": 170000,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "small",
+      "description": "",
+      "grams": 70
+    },
+    "86066": {
+      "fdc": 170108,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "medium (approx 2-3/4\" long, 2-1/2 dia.)",
+      "description": "",
+      "grams": 119
+    },
+    "86168": {
+      "fdc": 170171,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup",
+      "description": "",
+      "grams": 296
+    },
+    "86188": {
+      "fdc": 170182,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup, chopped",
+      "description": "",
+      "grams": 109
+    },
+    "86201": {
+      "fdc": 170187,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup, chopped",
+      "description": "",
+      "grams": 117
+    },
+    "86559": {
+      "fdc": 170393,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "medium",
+      "description": "",
+      "grams": 61
+    },
+    "86608": {
+      "fdc": 170416,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "tbsp",
+      "description": "",
+      "grams": 3.8
+    },
+    "86627": {
+      "fdc": 170427,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "medium (approx 2-3/4\" long, 2-1/2\" dia)",
+      "description": "",
+      "grams": 119
+    },
+    "86686": {
+      "fdc": 170457,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "medium whole (2-3/5\" dia)",
+      "description": "",
+      "grams": 123
+    },
+    "86698": {
+      "fdc": 170459,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "tbsp",
+      "description": "",
+      "grams": 16
+    },
+    "87433": {
+      "fdc": 170859,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup, fluid (yields 2 cups whipped)",
+      "description": "",
+      "grams": 238
+    },
+    "87464": {
+      "fdc": 170874,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup",
+      "description": "",
+      "grams": 245
+    },
+    "87544": {
+      "fdc": 170923,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "tsp, whole",
+      "description": "",
+      "grams": 2.1
+    },
+    "87560": {
+      "fdc": 170931,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "tsp, ground",
+      "description": "",
+      "grams": 2.3
+    },
+    "87566": {
+      "fdc": 170933,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "tsp, ground",
+      "description": "",
+      "grams": 2.4
+    },
+    "87759": {
+      "fdc": 171009,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup",
+      "description": "",
+      "grams": 220
+    },
+    "88261": {
+      "fdc": 171247,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup",
+      "description": "",
+      "grams": 100
+    },
+    "88292": {
+      "fdc": 171255,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup",
+      "description": "",
+      "grams": 242
+    },
+    "88297": {
+      "fdc": 171257,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup",
+      "description": "",
+      "grams": 230
+    },
+    "88314": {
+      "fdc": 171265,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup",
+      "description": "",
+      "grams": 244
+    },
+    "88374": {
+      "fdc": 171287,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "large",
+      "description": "",
+      "grams": 50
+    },
+    "88429": {
+      "fdc": 171320,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "tsp",
+      "description": "",
+      "grams": 2.6
+    },
+    "88441": {
+      "fdc": 171326,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "tsp",
+      "description": "",
+      "grams": 2.2
+    },
+    "88445": {
+      "fdc": 171328,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "tsp, leaves",
+      "description": "",
+      "grams": 1
+    },
+    "88447": {
+      "fdc": 171329,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "tsp",
+      "description": "",
+      "grams": 2.3
+    },
+    "88661": {
+      "fdc": 171411,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "tbsp",
+      "description": "",
+      "grams": 13.6
+    },
+    "88662": {
+      "fdc": 171411,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup",
+      "description": "",
+      "grams": 218
+    },
+    "88667": {
+      "fdc": 171413,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "tablespoon",
+      "description": "",
+      "grams": 13.5
+    },
+    "88668": {
+      "fdc": 171413,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup",
+      "description": "",
+      "grams": 216
+    },
+    "88669": {
+      "fdc": 171413,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "tsp",
+      "description": "",
+      "grams": 4.5
+    },
+    "89026": {
+      "fdc": 171583,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup",
+      "description": "",
+      "grams": 221
+    },
+    "89069": {
+      "fdc": 171609,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup",
+      "description": "",
+      "grams": 240
+    },
+    "89198": {
+      "fdc": 171689,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "large (3-1/4\" dia)",
+      "description": "",
+      "grams": 216
+    },
+    "89200": {
+      "fdc": 171689,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "small (2-3/4\" dia)",
+      "description": "",
+      "grams": 132
+    },
+    "89226": {
+      "fdc": 171705,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "avocado, NS as to Florida or California",
+      "description": "",
+      "grams": 201
+    },
+    "90127": {
+      "fdc": 172232,
+      "amount": 0.25,
+      "unit": "undetermined",
+      "modifier": "cup leaves, whole",
+      "description": "",
+      "grams": 6
+    },
+    "90137": {
+      "fdc": 172237,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup",
+      "description": "",
+      "grams": 238
+    },
+    "90142": {
+      "fdc": 172240,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "tbsp",
+      "description": "",
+      "grams": 14.9
+    },
+    "90144": {
+      "fdc": 172240,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "tsp",
+      "description": "",
+      "grams": 5
+    },
+    "91437": {
+      "fdc": 172803,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "tsp",
+      "description": "",
+      "grams": 4.6
+    },
+    "91631": {
+      "fdc": 172884,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup",
+      "description": "",
+      "grams": 240
+    },
+    "92469": {
+      "fdc": 173414,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup, shredded",
+      "description": "",
+      "grams": 113
+    },
+    "92512": {
+      "fdc": 173430,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "tbsp",
+      "description": "",
+      "grams": 14.2
+    },
+    "92513": {
+      "fdc": 173430,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup",
+      "description": "",
+      "grams": 227
+    },
+    "92594": {
+      "fdc": 173468,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "tsp",
+      "description": "",
+      "grams": 6
+    },
+    "92597": {
+      "fdc": 173468,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "dash",
+      "description": "",
+      "grams": 0.4
+    },
+    "92603": {
+      "fdc": 173471,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "tsp",
+      "description": "",
+      "grams": 4.2
+    },
+    "92604": {
+      "fdc": 173471,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "tbsp",
+      "description": "",
+      "grams": 13
+    },
+    "93454": {
+      "fdc": 173904,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup",
+      "description": "",
+      "grams": 81
+    },
+    "93515": {
+      "fdc": 173944,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "medium (7\" to 7-7/8\" long)",
+      "description": "",
+      "grams": 118
+    },
+    "93846": {
+      "fdc": 174158,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup",
+      "description": "",
+      "grams": 237
+    },
+    "94945": {
+      "fdc": 174815,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "fl oz",
+      "description": "",
+      "grams": 27.8
+    },
+    "94948": {
+      "fdc": 174817,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "fl oz",
+      "description": "",
+      "grams": 27.8
+    },
+    "95113": {
+      "fdc": 174902,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup, purchased",
+      "description": "",
+      "grams": 120
+    },
+    "95142": {
+      "fdc": 174913,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "slice",
+      "description": "",
+      "grams": 29
+    },
+    "95171": {
+      "fdc": 174924,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup, crumbs",
+      "description": "",
+      "grams": 45
+    },
+    "95263": {
+      "fdc": 174957,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup, crushed",
+      "description": "",
+      "grams": 84
+    },
+    "95447": {
+      "fdc": 175024,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "pie crust (average weight of 1 frozen crust)",
+      "description": "",
+      "grams": 173
+    },
+    "95472": {
+      "fdc": 175036,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "tortilla",
+      "description": "",
+      "grams": 24
+    },
+    "95484": {
+      "fdc": 175040,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "tsp",
+      "description": "",
+      "grams": 4.6
+    }
+  }
+}

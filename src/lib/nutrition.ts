@@ -2,6 +2,9 @@ import { ingredients, type Recipe } from './recipes';
 import { nutritionInput } from './nutrition-input.mjs';
 import { reportedNutrition, reportedNutrientName } from './nutrition-creator.mjs';
 import creatorReviews from '../data/creator-nutrition.json';
+import { calculateUSDA } from './nutrition-usda.mjs';
+import usdaReviews from '../data/usda-recipe-review.json';
+import usdaData from '../data/usda-nutrient-data.json';
 import { labelNutrients } from './nutrition-label.mjs';
 import { caloriesPerGram, estimateGrams, ingredientStatement } from './ingredient-weight';
 
@@ -48,6 +51,8 @@ export function dailyValue(name: string, amount: number, daily: number) {
 
 export type Check = { name: string; status: 'pass' | 'flag' | 'skip'; detail: string };
 
+type USDAReviewPart = { line: string; fdc: number; description: string; grams: number; basis: string; portionFood?: number; note?: string; calories: number|null };
+type USDAReviewIssue = { line: string; reason: string };
 type PortionEstimate = { portions: number; calories: number; protein?: number; fat?: number; carbs?: number };
 const unavailableRows = () => labelNutrients.map(({ name, indent }) => ({ name, value: '—', indent, daily: '' }));
 const noChecks = (reason: string): Check[] => ['Calories match protein, carbs, and fat', 'Label equals its ingredients', 'Each ingredient looks right for its amount'].map(name => ({ name, status: 'skip', detail: reason }));
@@ -64,7 +69,7 @@ const blankPanel = (recipe: Recipe, reason: string) => ({
   sources: [] as {name: string; url: string}[], assumptions: reason,
   note: recipe.data.nutritionNote,
   counted: [] as {line: string; as: string}[],
-  alternatives: [] as PortionEstimate[],
+  alternatives: [] as PortionEstimate[], reviewParts: [] as USDAReviewPart[], omitted: [] as USDAReviewIssue[], unresolved: [] as USDAReviewIssue[],
 });
 
 export function nutritionFor(recipe: Recipe) {
@@ -84,6 +89,37 @@ export function nutritionFor(recipe: Recipe) {
       }),
     };
   }
+
+  const usda = calculateUSDA(recipe.id, lines, yieldText, usdaReviews, usdaData);
+  if (usda) {
+    const panel = blankPanel(recipe, usda.assumptions);
+    const partial = usda.unresolved.length > 0;
+    const total = usda.nutrients.Calories;
+    const byLine = new Map<string, number>();
+    for (const part of usda.parts) if (part.calories !== null) byLine.set(part.line, (byLine.get(part.line) ?? 0) + part.calories);
+    const calorieSources = !partial && total !== null && total > 0 ? [...byLine].filter(([,v])=>v>0)
+      .sort((a,b)=>b[1]-a[1]).map(([name,calories])=>({name,calories:Math.round(calories),share:Math.round(calories/total*100)})) : [];
+    return {
+      ...panel, kind: partial ? 'unavailable' as const : 'usda' as const,
+      serving: `1 of ${usda.portionCount} portions (recipe yield: ${yieldText})`,
+      assumptions: (partial ? 'Not enough information to calculate a full recipe estimate. ' : 'Estimated from quantified listed ingredients only; cooked serving weight and actual prepared yield not measured. ') + usda.assumptions,
+      rows: labelNutrients.map(({ name, source, unit, daily, indent }) => {
+        const amount = usda.nutrients[source ?? name] ?? null;
+        return {name,indent,value:amount===null?'—':labelValue(name,amount,unit),daily:daily && amount!==null?dailyValue(name,amount,daily):''};
+      }),
+      calorieSources,
+      reviewParts: usda.parts as USDAReviewPart[],
+      omitted: usda.omitted as USDAReviewIssue[],
+      unresolved: usda.unresolved as USDAReviewIssue[],
+      sources: [{name:'USDA FoodData Central SR Legacy, April 2018 (CC0)',url:'https://fdc.nal.usda.gov/download-datasets/'}],
+      checks: partial ? noChecks('Required ingredient information is missing; no full total estimated.') : [
+        {name:'Calories match protein, carbs, and fat',status:'skip' as const,detail:'Database energy may differ from simple macro arithmetic; alcohol, fiber, and food-specific energy factors can contribute.'},
+        {name:'Label equals its ingredients',status:'pass' as const,detail:'Available nutrient totals are computed directly from the listed source foods and quantities divided by the stated yield.'},
+        {name:'Each ingredient looks right for its amount',status:'skip' as const,detail:'Generic food matches and quantity assumptions are shown below; actual weights and nutrients have not been measured.'}
+      ]
+    };
+  }
+
   const input = nutritionInput(lines, yieldText, recipe.data.nutritionAs);
   const snapshot = snapshots[`../data/nutrition/${recipe.id}.json`];
   // Public display is limited to separately verified snapshots. Provider-derived or unknown data is quarantined pending rights review.
@@ -168,7 +204,7 @@ export function nutritionFor(recipe: Recipe) {
   } else checks.push({ name: 'Each ingredient looks right for its amount', status: 'skip', detail: 'Needs the per-ingredient breakdown, saved on the next nutrition run.' });
 
   return {
-    kind: 'independent' as const, serving, rows, more, calorieSources, mismatch, checks, alternatives: [] as PortionEstimate[],
+    kind: 'independent' as const, serving, rows, more, calorieSources, mismatch, checks, alternatives: [] as PortionEstimate[], reviewParts: [] as USDAReviewPart[], omitted: [] as USDAReviewIssue[], unresolved: [] as USDAReviewIssue[],
     caloricBreakdown: snapshot.caloricBreakdown,
     // Package-style lines, estimated from the recipe itself.
     statement: ingredientStatement(lines),

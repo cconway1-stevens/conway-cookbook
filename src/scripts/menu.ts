@@ -1,4 +1,4 @@
-import { replay } from './motion';
+import { calm, replay } from './motion';
 import { decodeMenuPayload, encodeMenu, type Menu, type MenuItem } from '../lib/menu-link';
 import { book, clean, load, save, toast } from './menu-store';
 import { groceryList, totalText, useText } from '../lib/grocery';
@@ -56,7 +56,10 @@ let dragged = '', known = new Set(listed().map((i) => i.id)), paper = menu.paper
 function endDrag() {
   dragged = '';
   card.classList.remove('lifting-any');
-  for (const node of courses.querySelectorAll('.over, .lifting')) node.classList.remove('over', 'lifting');
+  for (const node of courses.querySelectorAll<HTMLElement>('.over, .lifting')) {
+    node.classList.remove('over', 'lifting');
+    node.style.removeProperty('--craft-tilt');
+  }
 }
 function render() {
   if (!shared) menu = load();
@@ -103,7 +106,9 @@ function render() {
       const dish = byId.get(item.id)!;
       const li = el('li', 'dish'); li.dataset.dish = item.id; li.draggable = true;
       if (!known.has(item.id)) { li.classList.add('fresh'); li.style.setProperty('--i', String(fresh++)); }
+      let lastX = 0, lastTime = 0;
       li.addEventListener('dragstart', (event) => {
+        lastX = event.clientX; lastTime = performance.now();
         dragged = item.id;
         event.dataTransfer!.effectAllowed = 'move';
         event.dataTransfer!.setData('text/plain', dish.title);
@@ -112,6 +117,14 @@ function render() {
           li.classList.add('lifting');
           card.classList.add('lifting-any');
         });
+      });
+      li.addEventListener('drag', event => {
+        if (calm() || !dragged || !event.clientX) { li.style.removeProperty('--craft-tilt'); return; }
+        const now = performance.now();
+        const elapsed = Math.max(16, now - lastTime);
+        const tilt = Math.max(-3, Math.min(3, (event.clientX - lastX) / elapsed * 1.4));
+        li.style.setProperty('--craft-tilt', `${tilt.toFixed(2)}deg`);
+        lastX = event.clientX; lastTime = now;
       });
       li.addEventListener('dragend', endDrag);
       const body = el('div'), link = el('a', 'dish-name', dish.title) as HTMLAnchorElement;
@@ -213,12 +226,44 @@ async function shopping(items: MenuItem[]) {
   const box = $('shop');
   const buttons = ['print-shop', 'copy-shop'].map(id => $<HTMLButtonElement>(id));
   buttons.forEach(button => button.disabled = true);
-  box.textContent = items.length ? 'Gathering ingredients…' : 'Add a dish to start your shopping list.';
-  if (!items.length) return;
+  const status = $('shop-status');
+  box.classList.remove('craft-shop-ready');
+  box.setAttribute('aria-busy', String(Boolean(items.length)));
+  if (!items.length) {
+    box.textContent = 'Add a dish to start your shopping list.';
+    status.textContent = '';
+    shoppingText = '';
+    return;
+  }
+  const loading = el('div', 'shop-loading');
+  const message = el('span', '', 'Gathering ingredients…');
+  const progress = document.createElement('progress');
+  progress.max = items.length; progress.value = 0;
+  progress.setAttribute('aria-label', 'Recipes loaded');
+  const skeleton = el('div', 'shop-skeleton');
+  skeleton.setAttribute('aria-hidden', 'true');
+  for (const width of ['68%', '88%', '52%', '76%']) {
+    const bar = el('i'); bar.style.setProperty('--w', width); skeleton.append(bar);
+  }
+  loading.append(message, progress, skeleton);
+  status.textContent = 'Gathering shopping list ingredients.';
+  // Cached requests resolve before a placeholder is shown, so there is no fake wait or flash.
+  const delay = window.setTimeout(() => { if (revision === shoppingRevision) box.replaceChildren(loading); }, 140);
+  let completed = 0;
   try {
-    const data = await Promise.all(items.map(item => detail(item.id)));
+    const data = await Promise.all(items.map(async item => {
+      const result = await detail(item.id);
+      if (revision === shoppingRevision) {
+        progress.value = ++completed;
+        message.textContent = `Gathering ingredients · ${completed} of ${items.length} recipes`;
+      }
+      return result;
+    }));
     if (revision !== shoppingRevision) return;
     box.replaceChildren();
+    box.setAttribute('aria-busy', 'false');
+    status.textContent = 'Shopping list ready.';
+    replay(box, 'craft-shop-ready');
     box.dataset.view = shopView;
     if (shopView === 'grocery') {
       groceryView(box, items, data);
@@ -263,10 +308,12 @@ async function shopping(items: MenuItem[]) {
     buttons.forEach(button => button.disabled = false);
   } catch {
     if (revision !== shoppingRevision) return;
+    box.setAttribute('aria-busy', 'false');
+    status.textContent = 'Shopping list could not load.';
     box.textContent = 'Couldn’t load the ingredient list. ';
     const retry = document.createElement('button');
     retry.textContent = 'Try again'; retry.onclick = () => void shopping(listed()); box.append(retry);
-  }
+  } finally { clearTimeout(delay); }
 }
 
 /* ---------- Tabs ---------- */
@@ -340,7 +387,18 @@ $('deal').addEventListener('click', () => {
   const picks = SECTIONS.flatMap((s) => { const pool = dishes.filter((d) => d.section === s.id); return pool.length ? [{ id: pool[Math.floor(Math.random() * pool.length)].id }] : []; });
   replaceItems(picks, 'Dealt you a menu.');
 });
-$('empty').addEventListener('click', () => { replaceItems([], 'Menu cleared.'); $('menu-pick').focus(); });
+const clearDialog = $<HTMLDialogElement>('clear-menu-dialog');
+$('empty').addEventListener('click', () => {
+  if (!menu.items.length) return;
+  clearDialog.returnValue = 'cancel';
+  clearDialog.showModal();
+});
+clearDialog.addEventListener('close', () => {
+  if (clearDialog.returnValue === 'clear' && menu.items.length) {
+    replaceItems([], 'Menu cleared.');
+    $('menu-pick').focus();
+  } else $('empty').focus();
+});
 $('keep').addEventListener('click', () => {
   const kept = menu;
   undo = null; shared = null;
@@ -357,12 +415,35 @@ $('mine').addEventListener('click', () => {
   toast('Back to your menu.');
 });
 
-const copy = async (text: string, ok: string) => {
-  try { await navigator.clipboard.writeText(text); toast(ok); }
-  catch { const area = el('textarea') as HTMLTextAreaElement; area.value = text; document.body.append(area); area.select(); const did = document.execCommand('copy'); area.remove(); toast(did ? ok : 'Couldn’t copy. Your browser blocked the clipboard.'); }
+const copy = async (button: HTMLButtonElement, text: string, ok: string) => {
+  if (button.getAttribute('aria-busy') === 'true' || button.disabled) return;
+  const label = button.dataset.copyLabel ?? button.textContent ?? 'Copy';
+  button.dataset.copyLabel = label;
+  const revision = (Number(button.dataset.copyRevision) || 0) + 1;
+  button.dataset.copyRevision = String(revision);
+  button.setAttribute('aria-busy', 'true');
+  button.setAttribute('aria-disabled', 'true');
+  button.textContent = 'Copying…';
+  let did = false;
+  try { await navigator.clipboard.writeText(text); did = true; }
+  catch {
+    const area = el('textarea') as HTMLTextAreaElement;
+    area.value = text; area.style.position = 'fixed'; area.style.opacity = '0';
+    document.body.append(area); area.select();
+    try { did = document.execCommand('copy'); } catch { /* no clipboard access */ }
+    area.remove(); button.focus({ preventScroll: true });
+  }
+  button.removeAttribute('aria-busy');
+  button.removeAttribute('aria-disabled');
+  button.textContent = did ? 'Copied ✓' : label;
+  toast(did ? ok : 'Couldn’t copy. Your browser blocked the clipboard.');
+  if (did) window.setTimeout(() => {
+    if (button.dataset.copyRevision === String(revision)) button.textContent = label;
+  }, 1600);
 };
-$('share').addEventListener('click', () => copy(location.origin + location.pathname + '#m=' + encodeMenu(menu), 'Link copied.'));
-$('copy-shop').addEventListener('click', () => copy(shoppingText, 'Shopping list copied.'));
+const shareButton = $<HTMLButtonElement>('share'), copyShopButton = $<HTMLButtonElement>('copy-shop');
+shareButton.addEventListener('click', () => void copy(shareButton, location.origin + location.pathname + '#m=' + encodeMenu(menu), 'Link copied.'));
+copyShopButton.addEventListener('click', () => void copy(copyShopButton, shoppingText, 'Shopping list copied.'));
 const print = (what: 'menu' | 'shop') => { document.body.dataset.print = what; window.print(); };
 window.addEventListener('afterprint', () => { delete document.body.dataset.print; });
 $('print-menu').addEventListener('click', () => print('menu'));

@@ -1,0 +1,103 @@
+/* Craft: restrained feedback on existing controls; nothing is required to move. */
+@media screen {
+  .work-tabs, .shop-views, .rolodex-tabs { position: relative; }
+  .work-tabs:has(.craft-glider) [aria-selected=true] { box-shadow: none; }
+  .reader-links:not(.recipe .reader-links) { position: relative; }
+  .craft-glider {
+    position: absolute; inset: 0 auto auto 0; z-index: 2;
+    pointer-events: none; height: 3px; width: var(--glide-width, 0px);
+    transform: translate(var(--glide-x, 0px), var(--glide-y, 0px));
+    border-radius: 99px; background: var(--accent); box-shadow: 0 0 0 1px var(--card);
+  }
+  .shop-views .craft-glider { background: var(--highlight); box-shadow: none; }
+  .craft-glider[hidden] { display: none !important; }
+  .craft-glide-ready { transition: transform 230ms cubic-bezier(.18,.78,.25,1), width 230ms cubic-bezier(.18,.78,.25,1); }
+
+  /* Press feedback stays inside the target and never shifts layout. */
+  .to-cook-button, [data-add], .fchip span, input[role=switch]::before {
+    transition: scale 150ms cubic-bezier(.25,.8,.3,1), background-color 150ms, border-color 150ms;
+  }
+  input[role=switch]::before { transition: translate 170ms cubic-bezier(.25,.8,.3,1), scale 150ms, background-color 150ms; }
+  input[role=switch]:active::before { scale: 1.2 .87; }
+  .to-cook-button:not(:disabled):active, [data-add]:not(:disabled):active, .fchip:active span { scale: .96 .91; }
+
+  .to-cook-button { display: inline-flex; align-items: center; justify-content: center; gap: .35em; }
+  .to-cook-button[hidden] { display: none !important; }
+  .craft-heart { width: 1em; height: 1em; flex: none; overflow: visible; }
+  .craft-heart-outline { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linejoin: round; }
+  .craft-heart-fill { fill: var(--accent); clip-path: inset(100% 0 0 0); }
+  .to-cook-button[aria-pressed=true] .craft-heart-fill { clip-path: inset(0); }
+  .to-cook-button[aria-pressed=true] .craft-heart-fill.fill-slosh { animation: fill-slosh 430ms cubic-bezier(.24,.75,.35,1) both; }
+  .to-cook-button[aria-pressed=false] .craft-heart-fill { transition: clip-path 160ms ease-out; }
+  @keyframes fill-slosh {
+    0% { clip-path: polygon(0 100%,100% 100%,100% 100%,0 100%); }
+    55% { clip-path: polygon(0 10%,28% 23%,68% 2%,100% 16%,100% 100%,0 100%); }
+    78% { clip-path: polygon(0 5%,38% 0%,70% 6%,100% 0%,100% 100%,0 100%); }
+    100% { clip-path: polygon(0 0,100% 0,100% 100%,0 100%); }
+  }
+
+  /* Search gains a little space only when the header already has room. */
+  .header-search, .catalog-toolbar .search input, .pick-find input[type=search] {
+    transition: box-shadow 160ms ease, border-color 160ms ease, flex-basis 220ms cubic-bezier(.2,.8,.25,1);
+  }
+  .header-search:focus-within, .catalog-toolbar .search input:focus, .pick-find input[type=search]:focus {
+    border-color: var(--second); box-shadow: 0 0 0 2px var(--card), 0 0 0 4px var(--second);
+  }
+  .header-search button span { translate: var(--mag-x, 0px) var(--mag-y, 0px); transition: translate 160ms ease-out; }
+  @media (min-width: 1280px) {
+    .site-header-inner .header-search:focus-within { flex-basis: 19rem; }
+    .catalog-toolbar .search:focus-within { flex-basis: 32rem; }
+  }
+
+  .craft-copy { display: inline-flex; align-items: center; justify-content: center; gap: .5em; min-width: 9rem; }
+  .craft-copy[aria-busy=true]::before, [data-reading-help][aria-busy=true]::before {
+    content: ''; width: .8em; height: .8em; border: 2px solid currentColor;
+    border-inline-end-color: transparent; border-radius: 50%; flex: none; animation: craft-spin .75s linear infinite;
+  }
+  [data-reading-help][aria-busy=true] { display: inline-flex; align-items: center; justify-content: center; gap: .2em; }
+  [data-reading-help][aria-busy=true] svg { display: none; }
+  @keyframes craft-spin { to { rotate: 360deg; } }
+
+  /* A placeholder represents actual recipe-detail requests; it is absent from
+     the accessibility tree. The live status/progress text carries meaning. */
+  .shop-loading { display: grid; gap: .5rem; padding-block: .4rem; }
+  .shop-loading progress { display: block; width: 100%; height: .7rem; accent-color: var(--second); }
+  .shop-skeleton { display: grid; gap: .65rem; padding-block: .25rem; }
+  .shop-skeleton i {
+    display: block; height: 1.4rem; width: var(--w);
+    border-radius: .3rem; background: linear-gradient(100deg, var(--tint) 15%, var(--card) 45%, var(--tint) 75%);
+    background-size: 220% 100%; animation: craft-shimmer 1.1s ease-in-out 2; border: 1px solid var(--line);
+  }
+  @keyframes craft-shimmer { from { background-position: 100% 0; } to { background-position: -100% 0; } }
+  #shop.craft-shop-ready { animation: craft-settle 180ms ease-out; }
+  @keyframes craft-settle { from { opacity: .55; } to { opacity: 1; } }
+  .dish.lifting { rotate: var(--craft-tilt, 0deg); transition: rotate .12s ease-out; }
+
+  .craft-confirm {
+    width: min(90vw, 28rem); color: var(--ink); background: var(--card); border: 1px solid var(--line);
+    border-top: 5px solid var(--accent); border-radius: .5rem; padding: 1.35rem; box-shadow: 0 10px 26px var(--shade);
+  }
+  .craft-confirm h2 { margin-block-end: .55rem; }
+  .craft-confirm p { margin-block-end: 1rem; }
+  .craft-confirm::backdrop { background: #14292199; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .craft-glider, .craft-heart-fill, .header-search, .header-search button span,
+    .craft-copy::before, [data-reading-help]::before, .shop-skeleton i, #shop.craft-shop-ready,
+    .dish.lifting, .to-cook-button, [data-add], .fchip span, input[role=switch]::before {
+      animation: none !important; transition: none !important;
+    }
+    .header-search button span { translate: none !important; }
+    .dish.lifting { rotate: none !important; }
+    .to-cook-button:active, [data-add]:active, .fchip:active span, input[role=switch]:active::before { scale: none !important; }
+  }
+  .acc-pause-motion :is(.craft-glider, .craft-heart-fill, .header-search, .header-search button span, .shop-skeleton i, #shop.craft-shop-ready, .dish.lifting, .to-cook-button, [data-add], .fchip span),
+  .acc-pause-motion :is(.craft-copy, [data-reading-help], input[role=switch])::before {
+    animation: none !important; transition: none !important;
+  }
+  .acc-pause-motion .header-search button span { translate: none !important; }
+  .acc-pause-motion .dish.lifting { rotate: none !important; }
+  .acc-pause-motion :is(.to-cook-button:active, [data-add]:active, .fchip:active span),
+  .acc-pause-motion input[role=switch]:active::before { scale: none !important; }
+}
+@media print { .craft-glider, .craft-confirm, .shop-loading { display: none !important; } }

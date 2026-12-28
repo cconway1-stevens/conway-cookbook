@@ -1,0 +1,116 @@
+{
+  "title": "Chicken Shawarma Bowls",
+  "description": "Golden, warmly spiced chicken thighs, turmeric jasmine rice, fresh cucumber-tomato salad and a creamy lemon-yogurt sauce.",
+  "category": "Mains",
+  "meal": [
+    "Dinner",
+    "Lunch"
+  ],
+  "cuisine": [
+    "Middle Eastern inspired"
+  ],
+  "tags": [
+    "Meal prep",
+    "High protein"
+  ],
+  "author": "Adapted from @adamwolfefitness",
+  "date": "2026-12-28",
+  "time": "45 minutes",
+  "minutes": 45,
+  "servings": "4",
+  "difficulty": "Easy",
+  "story": "A shawarma-inspired meal-prep bowl adapted from the recipe shared by @adamwolfefitness.",
+  "ingredients": [
+    {
+      "group": "Chicken",
+      "items": [
+        "1½ pounds boneless, skinless chicken thighs",
+        "½ tablespoon ground cumin",
+        "½ tablespoon onion powder",
+        "½ tablespoon olive oil",
+        "½ tablespoon minced garlic",
+        "2 teaspoons turmeric",
+        "2 teaspoons chicken bouillon",
+        "1 teaspoon ground allspice",
+        "1 teaspoon salt",
+        "1 teaspoon black pepper",
+        "Juice of ½ lemon"
+      ]
+    },
+    {
+      "group": "Rice",
+      "items": [
+        "1 cup jasmine rice",
+        "2 cups water",
+        "1 tablespoon butter",
+        "½ yellow onion, chopped",
+        "1 tablespoon turmeric",
+        "2 teaspoons garlic powder",
+        "1 teaspoon black pepper"
+      ]
+    },
+    {
+      "group": "Salad",
+      "items": [
+        "½ red onion, sliced",
+        "½ cucumber, chopped",
+        "24 cherry tomatoes, halved",
+        "Juice of ½ lemon",
+        "Salt and black pepper, to taste"
+      ]
+    },
+    {
+      "group": "Yogurt sauce",
+      "items": [
+        "½ cup nonfat plain Greek yogurt",
+        "½ tablespoon minced garlic",
+        "1 tablespoon chopped parsley",
+        "1 teaspoon salt",
+        "1 teaspoon black pepper",
+        "Juice of ½ lemon",
+        "½ tablespoon olive oil"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Season and cook the chicken",
+      "group": "Chicken",
+      "text": "Toss the chicken with the cumin, onion powder, olive oil, minced garlic, turmeric, bouillon, allspice, salt, pepper and lemon juice. Cook in a skillet over medium-high heat for roughly 5 minutes per side, or until the thickest part reaches 165°F. Transfer to a plate."
+    },
+    {
+      "title": "Start the rice",
+      "group": "Rice",
+      "text": "In the same skillet, melt the butter. Add the yellow onion and sauté until softened, scraping up the browned bits."
+    },
+    {
+      "title": "Toast and simmer",
+      "group": "Rice",
+      "text": "Stir in the turmeric, garlic powder, black pepper and rice. Coat the grains, pour in the water and bring it to a simmer."
+    },
+    {
+      "title": "Cook the rice",
+      "group": "Rice",
+      "text": "Cover, lower the heat and let the rice cook for 15–20 minutes, until tender and the liquid has been absorbed."
+    },
+    {
+      "title": "Mix the salad",
+      "group": "Salad",
+      "text": "Combine the red onion, cucumber and cherry tomatoes with lemon juice, salt and pepper."
+    },
+    {
+      "title": "Make the sauce",
+      "group": "Yogurt sauce",
+      "text": "Whisk together the Greek yogurt, garlic, parsley, salt, pepper, lemon juice and olive oil until smooth."
+    },
+    {
+      "title": "Assemble four meals",
+      "text": "Divide chicken and rice between four containers. Keep the salad and sauce separate. Reheat the chicken and rice, then finish each bowl with one-quarter of the salad and sauce."
+    }
+  ],
+  "nutritionNote": "The supplied recipe reports an estimated 496 calories and 42 g protein per bowl (four portions); actual nutrition depends on ingredient brands and amounts, and the cookbook’s calculation may differ.",
+  "notes": {
+    "Spice": "The generous seasoning is intentional. If sensitive to pepper, halve the black pepper in the rice and sauce. Add 1 teaspoon smoked paprika to the chicken if desired.",
+    "Meal prep": "Keep the cucumber-tomato salad and yogurt sauce chilled separately so they stay fresh when reheating the chicken and rice."
+  }
+}

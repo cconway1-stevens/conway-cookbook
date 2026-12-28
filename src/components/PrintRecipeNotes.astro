@@ -3,7 +3,7 @@ import type { Recipe } from '../lib/recipes';
 const { recipe } = Astro.props as { recipe: Recipe };
 const { data } = recipe;
 const notes = Object.entries(data.notes ?? {});
-const family = data.familyNotes ?? [];
+const family: {text:string;by?:string;date?:Date}[] = data.familyNotes ?? [];
 const when = (date?: Date) => date?.toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric',timeZone:'UTC'});
 ---
 {(notes.length > 0 || family.length > 0 || data.story) && <section class="print-recipe-notes" aria-label="Recipe notes">

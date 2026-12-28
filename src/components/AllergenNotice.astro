@@ -11,7 +11,7 @@ const possible = result.possible.map(allergenName);
   <h3>Allergen information</h3>
   {!result.reviewed ? <p><strong>Ingredient review unavailable.</strong> All allergens are unverified.</p> : present.length > 0 ? <p><strong>Contains (listed ingredients):</strong> {present.map(([id, foods]) => `${allergenName(id)} (${foods})`).join('; ')}.</p> : <p><strong>No listed allergens identified in this review.</strong> This is not an allergen-free claim.</p>}
   {possible.length > 0 && <p><strong>Possible / unverified:</strong> {possible.join(', ')}.</p>}
-  {result.check.length > 0 && <ul>{result.check.map(note => <li>{note}</li>)}</ul>}
+  {result.check.length > 0 && <ul>{result.check.map((note:string) => <li>{note}</li>)}</ul>}
   <p>Check the exact packages, substitutions and preparation. Cross-contact is unknown; other allergens are possible. <a href={base + 'nutrition/#allergies'}>About this review</a>.</p>
 </section>
 <style>

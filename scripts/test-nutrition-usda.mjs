@@ -19,8 +19,12 @@ test('reviewed USDA foods and portions are pinned and match exact recipe ingredi
     assert.equal(calculateUSDA(id,[...lines,'changed'],recipe.servings.trim(),reviews,data),null);
     assert.equal(calculateUSDA(id,lines,'99',reviews,data),null);
     if(result.unresolved.length){partial++;assert.ok(Object.values(result.nutrients).every(v=>v===null));}
-    else {estimated++;assert.ok(result.nutrients.Calories>0,id);
-      assert.ok(Math.abs(result.parts.reduce((s,p)=>s+p.calories,0)-result.nutrients.Calories)<1e-7,id);}
+    else {estimated++;
+      const extras=review.items.some(i=>i.mask?.includes('Calories')||i.extraUnknown?.includes('Calories'));
+      if(extras)assert.equal(result.nutrients.Calories,null,id);
+      const counted=extras?result.subtotals.Calories:result.nutrients.Calories;
+      assert.ok(counted>0,id);
+      assert.ok(Math.abs(result.parts.reduce((s,p)=>s+p.calories,0)-counted)<1e-7,id);}
   }
   assert.equal(estimated,26);assert.equal(partial,2);
   assert.equal(survey.archiveSHA256,'dfb06ae7ddc397ccd570b91c14b75438ab2ba39f64f22d321f61d4a52a77f3eb');

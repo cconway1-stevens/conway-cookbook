@@ -1,0 +1,3178 @@
+[
+  {
+    "id": "2705868",
+    "title": "Pork, chop, lean only eaten",
+    "inputs": [
+      {
+        "fdc": "168364",
+        "line": "30.0 g Pork, fresh, loin, top loin (chops), boneless, separable lean only, with added solution, cooked, broiled"
+      },
+      {
+        "fdc": "168253",
+        "line": "70.0 g Pork, fresh, loin, top loin (chops), boneless, separable lean only, cooked, broiled"
+      },
+      {
+        "fdc": "173468",
+        "line": "0.6 g Salt, table"
+      }
+    ],
+    "reference": {
+      "Calories": 171.0,
+      "Protein": 28.03,
+      "Fat": 5.94,
+      "Carbohydrates": 0.0,
+      "Sodium": 356.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 2.029
+    }
+  },
+  {
+    "id": "2706420",
+    "title": "Venison or deer with gravy",
+    "inputs": [
+      {
+        "fdc": "172605",
+        "line": "70.0 g Game meat, deer, shoulder clod, separable lean only, cooked, braised"
+      },
+      {
+        "fdc": "171566",
+        "line": "30.0 g Gravy, chicken, canned or bottled, ready-to-serve"
+      },
+      {
+        "fdc": "173468",
+        "line": "0.5 g Salt, table"
+      }
+    ],
+    "reference": {
+      "Calories": 147.0,
+      "Protein": 25.48,
+      "Fat": 3.53,
+      "Carbohydrates": 1.58,
+      "Sodium": 345.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 1.75
+    }
+  },
+  {
+    "id": "2706105",
+    "title": "Turkey, light meat, skin not eaten",
+    "inputs": [
+      {
+        "fdc": "172865",
+        "line": "34.0 g Turkey from whole, light meat, meat only, with added solution, cooked, roasted"
+      },
+      {
+        "fdc": "173468",
+        "line": "0.84 g Salt, table"
+      },
+      {
+        "fdc": "171491",
+        "line": "66.0 g Turkey, all classes, light meat, cooked, roasted"
+      }
+    ],
+    "reference": {
+      "Calories": 139.0,
+      "Protein": 28.81,
+      "Fat": 2.06,
+      "Carbohydrates": 0.0,
+      "Sodium": 467.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 0.588
+    }
+  },
+  {
+    "id": "2707427",
+    "title": "Dal",
+    "inputs": [
+      {
+        "fdc": "172421",
+        "line": "96.0 g Lentils, mature seeds, cooked, boiled, without salt"
+      },
+      {
+        "fdc": "173412",
+        "line": "4.0 g Butter oil, anhydrous"
+      },
+      {
+        "fdc": "173468",
+        "line": "0.8 g Salt, table"
+      }
+    ],
+    "reference": {
+      "Calories": 145.0,
+      "Protein": 8.6,
+      "Fat": 4.31,
+      "Carbohydrates": 19.17,
+      "Sodium": 309.0,
+      "Fiber": 7.5,
+      "Saturated Fat": 2.508
+    }
+  },
+  {
+    "id": "2705867",
+    "title": "Pork, chop, lean and fat eaten",
+    "inputs": [
+      {
+        "fdc": "169183",
+        "line": "30.0 g Pork, fresh, loin, top loin (chops), boneless, separable lean and fat, with added solution, cooked, broiled"
+      },
+      {
+        "fdc": "167841",
+        "line": "70.0 g Pork, fresh, loin, top loin (chops), boneless, separable lean and fat, cooked, broiled"
+      },
+      {
+        "fdc": "173468",
+        "line": "0.6 g Salt, table"
+      }
+    ],
+    "reference": {
+      "Calories": 195.0,
+      "Protein": 26.97,
+      "Fat": 9.17,
+      "Carbohydrates": 0.01,
+      "Sodium": 351.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 3.176
+    }
+  },
+  {
+    "id": "2708418",
+    "title": "Congee",
+    "inputs": [
+      {
+        "fdc": "168878",
+        "line": "30.0 g Rice, white, long-grain, regular, enriched, cooked"
+      },
+      {
+        "fdc": "173647",
+        "line": "70.0 g Beverages, water, tap, drinking"
+      },
+      {
+        "fdc": "173468",
+        "line": "0.6 g Salt, table"
+      }
+    ],
+    "reference": {
+      "Calories": 39.0,
+      "Protein": 0.8,
+      "Fat": 0.08,
+      "Carbohydrates": 8.4,
+      "Sodium": 234.0,
+      "Fiber": 0.1,
+      "Saturated Fat": 0.023
+    }
+  },
+  {
+    "id": "2710455",
+    "title": "Coffee, instant, decaffeinated, pre-lightened and pre-sweetened with sugar, reconsitituted",
+    "inputs": [
+      {
+        "fdc": "174133",
+        "line": "1.5 g Beverages, coffee, instant, decaffeinated, powder"
+      },
+      {
+        "fdc": "173647",
+        "line": "177.75 g Beverages, water, tap, drinking"
+      },
+      {
+        "fdc": "171263",
+        "line": "3.917 g Cream substitute, powdered"
+      },
+      {
+        "fdc": "169655",
+        "line": "6.25 g Sugars, granulated"
+      }
+    ],
+    "reference": {
+      "Calories": 27.0,
+      "Protein": 0.14,
+      "Fat": 0.69,
+      "Carbohydrates": 5.11,
+      "Sodium": 7.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 0.397
+    }
+  },
+  {
+    "id": "2706648",
+    "title": "Pork chow mein or chop suey with noodles",
+    "inputs": [
+      {
+        "fdc": "168233",
+        "line": "335.0 g Pork, fresh, loin, whole, separable lean only, cooked, roasted"
+      },
+      {
+        "fdc": "168905",
+        "line": "141.75 g Noodles, chinese, chow mein"
+      },
+      {
+        "fdc": "168084",
+        "line": "680.4 g Restaurant, Chinese, vegetable chow mein, without meat or noodles"
+      }
+    ],
+    "reference": {
+      "Calories": 143.0,
+      "Protein": 10.41,
+      "Fat": 6.38,
+      "Carbohydrates": 11.17,
+      "Sodium": 325.0,
+      "Fiber": 1.5,
+      "Saturated Fat": 2.014
+    }
+  },
+  {
+    "id": "2709044",
+    "title": "Rice, brown, with carrots, no added fat",
+    "inputs": [
+      {
+        "fdc": "169704",
+        "line": "195.0 g Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)"
+      },
+      {
+        "fdc": "170394",
+        "line": "52.026 g Carrots, cooked, boiled, drained, without salt"
+      },
+      {
+        "fdc": "173468",
+        "line": "1.002 g Salt, table"
+      }
+    ],
+    "reference": {
+      "Calories": 104.0,
+      "Protein": 2.31,
+      "Fat": 0.8,
+      "Carbohydrates": 21.84,
+      "Sodium": 172.0,
+      "Fiber": 1.9,
+      "Saturated Fat": 0.211
+    }
+  },
+  {
+    "id": "2706601",
+    "title": "Beef, potatoes, and vegetables including carrots, broccoli, and/or dark-green leafy; cheese sauce",
+    "inputs": [
+      {
+        "fdc": "169531",
+        "line": "15.0 g Beef, round, top round steak, separable lean and fat, trimmed to 1/8\" fat, all grades, cooked, broiled"
+      },
+      {
+        "fdc": "172200",
+        "line": "30.0 g Cheese sauce, prepared from recipe"
+      },
+      {
+        "fdc": "170440",
+        "line": "50.0 g Potatoes, boiled, cooked without skin, flesh, without salt"
+      },
+      {
+        "fdc": "169984",
+        "line": "10.0 g Carrots, frozen, cooked, boiled, drained, without salt"
+      },
+      {
+        "fdc": "169969",
+        "line": "10.0 g Broccoli, frozen, chopped, cooked, boiled, drained, without salt"
+      },
+      {
+        "fdc": "173468",
+        "line": "0.44 g Salt, table"
+      }
+    ],
+    "reference": {
+      "Calories": 127.0,
+      "Protein": 8.14,
+      "Fat": 5.43,
+      "Carbohydrates": 11.82,
+      "Sodium": 304.0,
+      "Fiber": 1.4,
+      "Saturated Fat": 2.689
+    }
+  },
+  {
+    "id": "2709737",
+    "title": "Salsa, pico de gallo",
+    "inputs": [
+      {
+        "fdc": "170457",
+        "line": "123.0 g Tomatoes, red, ripe, raw, year round average"
+      },
+      {
+        "fdc": "170000",
+        "line": "40.0 g Onions, raw"
+      },
+      {
+        "fdc": "169997",
+        "line": "2.0 g Coriander (cilantro) leaves, raw"
+      },
+      {
+        "fdc": "169395",
+        "line": "18.3 g Peppers, serrano, raw"
+      },
+      {
+        "fdc": "173468",
+        "line": "3.0 g Salt, table"
+      },
+      {
+        "fdc": "173647",
+        "line": "78.921 g Beverages, water, tap, drinking"
+      }
+    ],
+    "reference": {
+      "Calories": 17.0,
+      "Protein": 0.71,
+      "Fat": 0.14,
+      "Carbohydrates": 3.7,
+      "Sodium": 443.0,
+      "Fiber": 1.1,
+      "Saturated Fat": 0.023
+    }
+  },
+  {
+    "id": "2709000",
+    "title": "Rice, white, with peas, no added fat",
+    "inputs": [
+      {
+        "fdc": "168878",
+        "line": "158.0 g Rice, white, long-grain, regular, enriched, cooked"
+      },
+      {
+        "fdc": "170017",
+        "line": "53.0 g Peas, green, frozen, cooked, boiled, drained, without salt"
+      },
+      {
+        "fdc": "173468",
+        "line": "1.002 g Salt, table"
+      }
+    ],
+    "reference": {
+      "Calories": 116.0,
+      "Protein": 3.29,
+      "Fat": 0.28,
+      "Carbohydrates": 24.56,
+      "Sodium": 202.0,
+      "Fiber": 1.4,
+      "Saturated Fat": 0.07
+    }
+  },
+  {
+    "id": "2709744",
+    "title": "Hot Thai sauce",
+    "inputs": [
+      {
+        "fdc": "174528",
+        "line": "80.0 g Sauce, ready-to-serve, pepper, TABASCO"
+      },
+      {
+        "fdc": "169655",
+        "line": "16.0 g Sugars, granulated"
+      },
+      {
+        "fdc": "173468",
+        "line": "4.0 g Salt, table"
+      }
+    ],
+    "reference": {
+      "Calories": 74.0,
+      "Protein": 1.03,
+      "Fat": 0.66,
+      "Carbohydrates": 16.58,
+      "Sodium": 2055.0,
+      "Fiber": 0.5,
+      "Saturated Fat": 0.085
+    }
+  },
+  {
+    "id": "2710673",
+    "title": "White Russian",
+    "inputs": [
+      {
+        "fdc": "175097",
+        "line": "34.8 g Alcoholic beverage, liqueur, coffee, 53 proof"
+      },
+      {
+        "fdc": "174815",
+        "line": "28.0 g Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof"
+      },
+      {
+        "fdc": "171255",
+        "line": "135.0 g Cream, fluid, half and half"
+      }
+    ],
+    "reference": {
+      "Calories": 181.0,
+      "Protein": 2.15,
+      "Fat": 7.9,
+      "Carbohydrates": 11.17,
+      "Sodium": 43.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 4.818
+    }
+  },
+  {
+    "id": "2710514",
+    "title": "Iced Tea / Lemonade juice drink, diet",
+    "inputs": [
+      {
+        "fdc": "167681",
+        "line": "1.0 g Beverages, fruit-flavored drink, dry powdered mix, low calorie, with aspartame"
+      },
+      {
+        "fdc": "173647",
+        "line": "118.5 g Beverages, water, tap, drinking"
+      },
+      {
+        "fdc": "174129",
+        "line": "120.0 g Beverages, tea, ready-to-drink, lemon, diet"
+      }
+    ],
+    "reference": {
+      "Calories": 2.0,
+      "Protein": 0.0,
+      "Fat": 0.0,
+      "Carbohydrates": 0.57,
+      "Sodium": 4.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 0.0
+    }
+  },
+  {
+    "id": "2709003",
+    "title": "Rice, white, with carrots, no added fat",
+    "inputs": [
+      {
+        "fdc": "168878",
+        "line": "158.0 g Rice, white, long-grain, regular, enriched, cooked"
+      },
+      {
+        "fdc": "170394",
+        "line": "51.682 g Carrots, cooked, boiled, drained, without salt"
+      },
+      {
+        "fdc": "173468",
+        "line": "1.002 g Salt, table"
+      }
+    ],
+    "reference": {
+      "Calories": 106.0,
+      "Protein": 2.2,
+      "Fat": 0.25,
+      "Carbohydrates": 23.14,
+      "Sodium": 199.0,
+      "Fiber": 1.0,
+      "Saturated Fat": 0.065
+    }
+  },
+  {
+    "id": "2706930",
+    "title": "Hamburger, from fast food, 1 large patty",
+    "inputs": [
+      {
+        "fdc": "172796",
+        "line": "60.0 g Rolls, hamburger or hotdog, plain"
+      },
+      {
+        "fdc": "169447",
+        "line": "115.0 g Beef, ground, patties, frozen, cooked, broiled"
+      },
+      {
+        "fdc": "173468",
+        "line": "0.6 g Salt, table"
+      }
+    ],
+    "reference": {
+      "Calories": 289.0,
+      "Protein": 18.43,
+      "Fat": 15.63,
+      "Carbohydrates": 17.12,
+      "Sodium": 351.0,
+      "Fiber": 0.6,
+      "Saturated Fat": 6.054
+    }
+  },
+  {
+    "id": "2710646",
+    "title": "Old fashioned",
+    "inputs": [
+      {
+        "fdc": "169655",
+        "line": "2.083 g Sugars, granulated"
+      },
+      {
+        "fdc": "174815",
+        "line": "56.0 g Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof"
+      },
+      {
+        "fdc": "174842",
+        "line": "15.0 g Beverages, carbonated, club soda"
+      },
+      {
+        "fdc": "167766",
+        "line": "4.3 g Maraschino cherries, canned, drained"
+      },
+      {
+        "fdc": "169097",
+        "line": "15.0 g Oranges, raw, all commercial varieties"
+      }
+    ],
+    "reference": {
+      "Calories": 164.0,
+      "Protein": 0.16,
+      "Fat": 0.04,
+      "Carbohydrates": 6.11,
+      "Sodium": 4.0,
+      "Fiber": 0.5,
+      "Saturated Fat": 0.004
+    }
+  },
+  {
+    "id": "2709534",
+    "title": "Potato salad with egg, made with mayonnaise-type salad dressing",
+    "inputs": [
+      {
+        "fdc": "170440",
+        "line": "835.0 g Potatoes, boiled, cooked without skin, flesh, without salt"
+      },
+      {
+        "fdc": "169988",
+        "line": "40.0 g Celery, raw"
+      },
+      {
+        "fdc": "170000",
+        "line": "20.0 g Onions, raw"
+      },
+      {
+        "fdc": "171403",
+        "line": "176.25 g Salad dressing, mayonnaise type, regular, with salt"
+      },
+      {
+        "fdc": "172234",
+        "line": "15.625 g Mustard, prepared, yellow"
+      },
+      {
+        "fdc": "172237",
+        "line": "30.0 g Vinegar, distilled"
+      },
+      {
+        "fdc": "168561",
+        "line": "15.313 g Pickle relish, sweet"
+      },
+      {
+        "fdc": "173468",
+        "line": "1.5 g Salt, table"
+      },
+      {
+        "fdc": "173424",
+        "line": "150.0 g Egg, whole, cooked, hard-boiled"
+      }
+    ],
+    "reference": {
+      "Calories": 112.0,
+      "Protein": 2.76,
+      "Fat": 4.32,
+      "Carbohydrates": 15.91,
+      "Sodium": 179.0,
+      "Fiber": 1.3,
+      "Saturated Fat": 0.871
+    }
+  },
+  {
+    "id": "2706824",
+    "title": "Crab salad",
+    "inputs": [
+      {
+        "fdc": "174205",
+        "line": "270.0 g Crustaceans, crab, blue, cooked, moist heat"
+      },
+      {
+        "fdc": "169988",
+        "line": "120.0 g Celery, raw"
+      },
+      {
+        "fdc": "167747",
+        "line": "31.0 g Lemon juice, raw"
+      },
+      {
+        "fdc": "171009",
+        "line": "110.0 g Salad dressing, mayonnaise, regular"
+      },
+      {
+        "fdc": "173468",
+        "line": "1.5 g Salt, table"
+      }
+    ],
+    "reference": {
+      "Calories": 188.0,
+      "Protein": 9.4,
+      "Fat": 15.89,
+      "Carbohydrates": 1.27,
+      "Sodium": 462.0,
+      "Fiber": 0.4,
+      "Saturated Fat": 2.531
+    }
+  },
+  {
+    "id": "2708933",
+    "title": "Macaroni or pasta salad, made with light mayonnaise",
+    "inputs": [
+      {
+        "fdc": "169737",
+        "line": "1120.0 g Pasta, cooked, enriched, without added salt"
+      },
+      {
+        "fdc": "169988",
+        "line": "40.0 g Celery, raw"
+      },
+      {
+        "fdc": "170000",
+        "line": "17.5 g Onions, raw"
+      },
+      {
+        "fdc": "168561",
+        "line": "61.25 g Pickle relish, sweet"
+      },
+      {
+        "fdc": "167747",
+        "line": "62.0 g Lemon juice, raw"
+      },
+      {
+        "fdc": "173594",
+        "line": "240.0 g Salad dressing, mayonnaise, light"
+      },
+      {
+        "fdc": "173468",
+        "line": "3.0 g Salt, table"
+      }
+    ],
+    "reference": {
+      "Calories": 159.0,
+      "Protein": 4.32,
+      "Fat": 4.16,
+      "Carbohydrates": 25.68,
+      "Sodium": 239.0,
+      "Fiber": 1.4,
+      "Saturated Fat": 0.669
+    }
+  },
+  {
+    "id": "2708262",
+    "title": "Pretzels, hard, yogurt coated",
+    "inputs": [
+      {
+        "fdc": "170249",
+        "line": "100.0 g Snacks, pretzels, hard, plain, made with enriched flour, unsalted"
+      },
+      {
+        "fdc": "169655",
+        "line": "50.0 g Sugars, granulated"
+      },
+      {
+        "fdc": "173468",
+        "line": "2.0 g Salt, table"
+      },
+      {
+        "fdc": "167569",
+        "line": "100.0 g Candies, confectioner's coating, yogurt"
+      }
+    ],
+    "reference": {
+      "Calories": 438.0,
+      "Protein": 5.94,
+      "Fat": 12.17,
+      "Carbohydrates": 76.56,
+      "Sodium": 441.0,
+      "Fiber": 1.1,
+      "Saturated Fat": 9.863
+    }
+  },
+  {
+    "id": "2706104",
+    "title": "Turkey, NFS",
+    "inputs": [
+      {
+        "fdc": "172865",
+        "line": "34.0 g Turkey from whole, light meat, meat only, with added solution, cooked, roasted"
+      },
+      {
+        "fdc": "173468",
+        "line": "0.84 g Salt, table"
+      },
+      {
+        "fdc": "171491",
+        "line": "66.0 g Turkey, all classes, light meat, cooked, roasted"
+      }
+    ],
+    "reference": {
+      "Calories": 139.0,
+      "Protein": 28.81,
+      "Fat": 2.06,
+      "Carbohydrates": 0.0,
+      "Sodium": 467.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 0.588
+    }
+  },
+  {
+    "id": "2709545",
+    "title": "Potato salad, made with mayonnaise-type salad dressing",
+    "inputs": [
+      {
+        "fdc": "170440",
+        "line": "835.0 g Potatoes, boiled, cooked without skin, flesh, without salt"
+      },
+      {
+        "fdc": "169988",
+        "line": "40.0 g Celery, raw"
+      },
+      {
+        "fdc": "170000",
+        "line": "20.0 g Onions, raw"
+      },
+      {
+        "fdc": "172234",
+        "line": "15.625 g Mustard, prepared, yellow"
+      },
+      {
+        "fdc": "172237",
+        "line": "30.0 g Vinegar, distilled"
+      },
+      {
+        "fdc": "168561",
+        "line": "15.313 g Pickle relish, sweet"
+      },
+      {
+        "fdc": "171403",
+        "line": "176.25 g Salad dressing, mayonnaise type, regular, with salt"
+      },
+      {
+        "fdc": "173468",
+        "line": "1.5 g Salt, table"
+      }
+    ],
+    "reference": {
+      "Calories": 107.0,
+      "Protein": 1.46,
+      "Fat": 3.49,
+      "Carbohydrates": 17.86,
+      "Sodium": 186.0,
+      "Fiber": 1.5,
+      "Saturated Fat": 0.554
+    }
+  },
+  {
+    "id": "2710440",
+    "title": "Coffee, Iced Latte, decaffeinated, flavored",
+    "inputs": [
+      {
+        "fdc": "174125",
+        "line": "60.0 g Beverages, coffee, brewed, espresso, restaurant-prepared, decaffeinated"
+      },
+      {
+        "fdc": "171267",
+        "line": "183.0 g Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D"
+      },
+      {
+        "fdc": "175103",
+        "line": "111.0 g Beverages, water, tap, municipal"
+      },
+      {
+        "fdc": "169655",
+        "line": "12.5 g Sugars, granulated"
+      }
+    ],
+    "reference": {
+      "Calories": 40.0,
+      "Protein": 1.69,
+      "Fat": 0.99,
+      "Carbohydrates": 6.12,
+      "Sodium": 23.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 0.569
+    }
+  },
+  {
+    "id": "2709535",
+    "title": "Potato salad with egg, made with light mayonnaise-type salad dressing",
+    "inputs": [
+      {
+        "fdc": "170440",
+        "line": "835.0 g Potatoes, boiled, cooked without skin, flesh, without salt"
+      },
+      {
+        "fdc": "169988",
+        "line": "40.0 g Celery, raw"
+      },
+      {
+        "fdc": "170000",
+        "line": "20.0 g Onions, raw"
+      },
+      {
+        "fdc": "172234",
+        "line": "15.625 g Mustard, prepared, yellow"
+      },
+      {
+        "fdc": "172237",
+        "line": "30.0 g Vinegar, distilled"
+      },
+      {
+        "fdc": "168561",
+        "line": "15.313 g Pickle relish, sweet"
+      },
+      {
+        "fdc": "173594",
+        "line": "180.0 g Salad dressing, mayonnaise, light"
+      },
+      {
+        "fdc": "173468",
+        "line": "1.5 g Salt, table"
+      },
+      {
+        "fdc": "173424",
+        "line": "150.0 g Egg, whole, cooked, hard-boiled"
+      }
+    ],
+    "reference": {
+      "Calories": 111.0,
+      "Protein": 2.72,
+      "Fat": 4.46,
+      "Carbohydrates": 15.13,
+      "Sodium": 205.0,
+      "Fiber": 1.3,
+      "Saturated Fat": 0.885
+    }
+  },
+  {
+    "id": "2710602",
+    "title": "Horchata, made with water",
+    "inputs": [
+      {
+        "fdc": "168877",
+        "line": "185.0 g Rice, white, long-grain, regular, raw, enriched"
+      },
+      {
+        "fdc": "171320",
+        "line": "7.8 g Spices, cinnamon, ground"
+      },
+      {
+        "fdc": "169655",
+        "line": "100.0 g Sugars, granulated"
+      },
+      {
+        "fdc": "173647",
+        "line": "948.0 g Beverages, water, tap, drinking"
+      }
+    ],
+    "reference": {
+      "Calories": 88.0,
+      "Protein": 1.09,
+      "Fat": 0.13,
+      "Carbohydrates": 20.45,
+      "Sodium": 4.0,
+      "Fiber": 0.5,
+      "Saturated Fat": 0.029
+    }
+  },
+  {
+    "id": "2705830",
+    "title": "Beef, steak, ribeye, lean only eaten",
+    "inputs": [
+      {
+        "fdc": "171209",
+        "line": "70.0 g Beef, rib eye steak, boneless, lip-on, separable lean only, trimmed to 1/8\" fat, all grades, cooked, grilled"
+      },
+      {
+        "fdc": "173392",
+        "line": "30.0 g Beef, rib eye steak, boneless, lip-on, separable lean and fat, trimmed to 1/8\" fat, all grades, cooked, grilled"
+      },
+      {
+        "fdc": "173468",
+        "line": "0.8 g Salt, table"
+      }
+    ],
+    "reference": {
+      "Calories": 230.0,
+      "Protein": 26.47,
+      "Fat": 13.83,
+      "Carbohydrates": 0.0,
+      "Sodium": 364.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 5.799
+    }
+  },
+  {
+    "id": "2705852",
+    "title": "Beef, sandwich steak",
+    "inputs": [
+      {
+        "fdc": "168682",
+        "line": "80.0 g Beef, rib, large end (ribs 6-9), separable lean and fat, trimmed to 1/8\" fat, all grades, cooked, roasted"
+      },
+      {
+        "fdc": "171400",
+        "line": "5.0 g Fat, beef tallow"
+      },
+      {
+        "fdc": "173647",
+        "line": "15.0 g Beverages, water, tap, drinking"
+      },
+      {
+        "fdc": "173468",
+        "line": "0.8 g Salt, table"
+      }
+    ],
+    "reference": {
+      "Calories": 326.0,
+      "Protein": 18.26,
+      "Fat": 27.59,
+      "Carbohydrates": 0.0,
+      "Sodium": 359.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 11.597
+    }
+  },
+  {
+    "id": "2705840",
+    "title": "Beef, steak, T-bone, lean only eaten",
+    "inputs": [
+      {
+        "fdc": "168637",
+        "line": "70.0 g Beef, short loin, porterhouse steak, separable lean only,  trimmed to 1/8\" fat, all grades, cooked, grilled"
+      },
+      {
+        "fdc": "172115",
+        "line": "30.0 g Beef, short loin, porterhouse steak, separable lean and fat, trimmed to 1/8\" fat, all grades, cooked, grilled"
+      },
+      {
+        "fdc": "173468",
+        "line": "0.8 g Salt, table"
+      }
+    ],
+    "reference": {
+      "Calories": 230.0,
+      "Protein": 27.12,
+      "Fat": 12.69,
+      "Carbohydrates": 0.0,
+      "Sodium": 373.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 5.022
+    }
+  },
+  {
+    "id": "2705444",
+    "title": "Chipotle dip, yogurt based",
+    "inputs": [
+      {
+        "fdc": "171009",
+        "line": "20.0 g Salad dressing, mayonnaise, regular"
+      },
+      {
+        "fdc": "170903",
+        "line": "80.0 g Yogurt, Greek, plain, lowfat"
+      },
+      {
+        "fdc": "173468",
+        "line": "1.3 g Salt, table"
+      },
+      {
+        "fdc": "170106",
+        "line": "2.0 g Peppers, hot chili, red, raw"
+      }
+    ],
+    "reference": {
+      "Calories": 189.0,
+      "Protein": 7.93,
+      "Fat": 15.99,
+      "Carbohydrates": 3.33,
+      "Sodium": 636.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 3.219
+    }
+  },
+  {
+    "id": "2706398",
+    "title": "Ham or pork with gravy",
+    "inputs": [
+      {
+        "fdc": "168233",
+        "line": "70.0 g Pork, fresh, loin, whole, separable lean only, cooked, roasted"
+      },
+      {
+        "fdc": "171566",
+        "line": "30.0 g Gravy, chicken, canned or bottled, ready-to-serve"
+      },
+      {
+        "fdc": "173468",
+        "line": "0.5 g Salt, table"
+      }
+    ],
+    "reference": {
+      "Calories": 160.0,
+      "Protein": 20.15,
+      "Fat": 7.49,
+      "Carbohydrates": 1.58,
+      "Sodium": 349.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 2.636
+    }
+  },
+  {
+    "id": "2710495",
+    "title": "Tea, iced, instant, black, decaffeinated, pre-sweetened with sugar",
+    "inputs": [
+      {
+        "fdc": "174872",
+        "line": "0.7 g Beverages, tea, instant, decaffeinated, unsweetened"
+      },
+      {
+        "fdc": "173647",
+        "line": "237.0 g Beverages, water, tap, drinking"
+      },
+      {
+        "fdc": "169655",
+        "line": "20.0 g Sugars, granulated"
+      }
+    ],
+    "reference": {
+      "Calories": 32.0,
+      "Protein": 0.06,
+      "Fat": 0.02,
+      "Carbohydrates": 7.89,
+      "Sodium": 4.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 0.0
+    }
+  },
+  {
+    "id": "2708461",
+    "title": "Cereal, granola",
+    "inputs": [
+      {
+        "fdc": "173904",
+        "line": "65.0 g Cereals, oats, regular and quick, not fortified, dry"
+      },
+      {
+        "fdc": "169655",
+        "line": "18.0 g Sugars, granulated"
+      },
+      {
+        "fdc": "173468",
+        "line": "0.4 g Salt, table"
+      },
+      {
+        "fdc": "172336",
+        "line": "6.0 g Oil, canola"
+      },
+      {
+        "fdc": "168165",
+        "line": "5.0 g Raisins, dark, seedless (Includes foods for USDA's Food Distribution Program)"
+      },
+      {
+        "fdc": "170158",
+        "line": "5.0 g Nuts, almonds, dry roasted, without salt added"
+      }
+    ],
+    "reference": {
+      "Calories": 420.0,
+      "Protein": 9.82,
+      "Fat": 13.01,
+      "Carbohydrates": 67.35,
+      "Sodium": 161.0,
+      "Fiber": 7.4,
+      "Saturated Fat": 1.335
+    }
+  },
+  {
+    "id": "2705847",
+    "title": "Beef, roast",
+    "inputs": [
+      {
+        "fdc": "174007",
+        "line": "25.0 g Beef, round, top round roast, boneless, separable lean only, trimmed to 0\" fat, all grades, cooked, roasted"
+      },
+      {
+        "fdc": "171755",
+        "line": "25.0 g Beef, round, top round roast, boneless, separable lean and fat, trimmed to 0\" fat, all grades, cooked, roasted"
+      },
+      {
+        "fdc": "169444",
+        "line": "25.0 g Beef, chuck, under blade pot roast, boneless, separable lean only, trimmed to 0\" fat, all grades, cooked, braised"
+      },
+      {
+        "fdc": "171208",
+        "line": "25.0 g Beef, chuck, under blade pot roast, boneless, separable lean and fat, trimmed to 0\" fat, all grades, cooked, braised"
+      },
+      {
+        "fdc": "173468",
+        "line": "0.8 g Salt, table"
+      }
+    ],
+    "reference": {
+      "Calories": 206.0,
+      "Protein": 29.08,
+      "Fat": 9.72,
+      "Carbohydrates": 0.0,
+      "Sodium": 372.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 3.799
+    }
+  },
+  {
+    "id": "2706943",
+    "title": "Double hamburger, from fast food, 2 medium patties",
+    "inputs": [
+      {
+        "fdc": "172796",
+        "line": "60.0 g Rolls, hamburger or hotdog, plain"
+      },
+      {
+        "fdc": "169447",
+        "line": "170.0 g Beef, ground, patties, frozen, cooked, broiled"
+      },
+      {
+        "fdc": "173468",
+        "line": "0.9 g Salt, table"
+      }
+    ],
+    "reference": {
+      "Calories": 290.0,
+      "Protein": 19.51,
+      "Fat": 17.09,
+      "Carbohydrates": 13.02,
+      "Sodium": 336.0,
+      "Fiber": 0.5,
+      "Saturated Fat": 6.701
+    }
+  },
+  {
+    "id": "2709551",
+    "title": "Potato salad, made with any type of fat free dressing",
+    "inputs": [
+      {
+        "fdc": "170440",
+        "line": "835.0 g Potatoes, boiled, cooked without skin, flesh, without salt"
+      },
+      {
+        "fdc": "169988",
+        "line": "40.0 g Celery, raw"
+      },
+      {
+        "fdc": "170000",
+        "line": "20.0 g Onions, raw"
+      },
+      {
+        "fdc": "172234",
+        "line": "15.625 g Mustard, prepared, yellow"
+      },
+      {
+        "fdc": "172237",
+        "line": "30.0 g Vinegar, distilled"
+      },
+      {
+        "fdc": "168561",
+        "line": "15.313 g Pickle relish, sweet"
+      },
+      {
+        "fdc": "167700",
+        "line": "192.0 g Salad Dressing, mayonnaise-like, fat-free"
+      },
+      {
+        "fdc": "173468",
+        "line": "1.5 g Salt, table"
+      }
+    ],
+    "reference": {
+      "Calories": 81.0,
+      "Protein": 1.38,
+      "Fat": 0.58,
+      "Carbohydrates": 17.94,
+      "Sodium": 215.0,
+      "Fiber": 1.8,
+      "Saturated Fat": 0.125
+    }
+  },
+  {
+    "id": "2708076",
+    "title": "Doughnut, custard-filled, with icing",
+    "inputs": [
+      {
+        "fdc": "172758",
+        "line": "60.0 g Doughnuts, yeast-leavened, glazed, enriched (includes honey buns)"
+      },
+      {
+        "fdc": "169608",
+        "line": "15.0 g Puddings, vanilla, ready-to-eat"
+      },
+      {
+        "fdc": "168795",
+        "line": "15.0 g Frostings, chocolate, creamy, ready-to-eat"
+      }
+    ],
+    "reference": {
+      "Calories": 368.0,
+      "Protein": 4.52,
+      "Fat": 18.7,
+      "Carbohydrates": 46.25,
+      "Sodium": 270.0,
+      "Fiber": 1.6,
+      "Saturated Fat": 7.392
+    }
+  },
+  {
+    "id": "2708959",
+    "title": "Sushi, NFS",
+    "inputs": [
+      {
+        "fdc": "169711",
+        "line": "290.058 g Rice, white, glutinous, unenriched, cooked"
+      },
+      {
+        "fdc": "172237",
+        "line": "19.5 g Vinegar, distilled"
+      },
+      {
+        "fdc": "169655",
+        "line": "3.75 g Sugars, granulated"
+      },
+      {
+        "fdc": "173468",
+        "line": "3.6 g Salt, table"
+      },
+      {
+        "fdc": "168458",
+        "line": "5.2 g Seaweed, laver, raw"
+      },
+      {
+        "fdc": "174203",
+        "line": "78.0 g Crustaceans, crab, alaska king, imitation, made from surimi"
+      },
+      {
+        "fdc": "171705",
+        "line": "13.0 g Avocados, raw, all commercial varieties"
+      },
+      {
+        "fdc": "168409",
+        "line": "13.0 g Cucumber, with peel, raw"
+      }
+    ],
+    "reference": {
+      "Calories": 94.0,
+      "Protein": 2.92,
+      "Fat": 0.67,
+      "Carbohydrates": 18.39,
+      "Sodium": 428.0,
+      "Fiber": 1.0,
+      "Saturated Fat": 0.133
+    }
+  },
+  {
+    "id": "2709111",
+    "title": "Rice, white, with vegetables, cheese and/or cream based sauce, no added fat",
+    "inputs": [
+      {
+        "fdc": "168878",
+        "line": "158.0 g Rice, white, long-grain, regular, enriched, cooked"
+      },
+      {
+        "fdc": "173468",
+        "line": "1.0 g Salt, table"
+      },
+      {
+        "fdc": "170472",
+        "line": "60.697 g Vegetables, mixed, frozen, cooked, boiled, drained, without salt"
+      },
+      {
+        "fdc": "172200",
+        "line": "80.992 g Cheese sauce, prepared from recipe"
+      }
+    ],
+    "reference": {
+      "Calories": 134.0,
+      "Protein": 4.77,
+      "Fat": 4.2,
+      "Carbohydrates": 18.92,
+      "Sodium": 269.0,
+      "Fiber": 1.1,
+      "Saturated Fat": 2.211
+    }
+  },
+  {
+    "id": "2706463",
+    "title": "Ceviche",
+    "inputs": [
+      {
+        "fdc": "173698",
+        "line": "50.0 g Fish, snapper, mixed species, raw"
+      },
+      {
+        "fdc": "168156",
+        "line": "15.0 g Lime juice, raw"
+      },
+      {
+        "fdc": "167747",
+        "line": "15.0 g Lemon juice, raw"
+      },
+      {
+        "fdc": "170457",
+        "line": "8.0 g Tomatoes, red, ripe, raw, year round average"
+      },
+      {
+        "fdc": "170000",
+        "line": "7.0 g Onions, raw"
+      },
+      {
+        "fdc": "173468",
+        "line": "0.3 g Salt, table"
+      },
+      {
+        "fdc": "168576",
+        "line": "5.0 g Peppers, jalapeno, raw"
+      }
+    ],
+    "reference": {
+      "Calories": 63.0,
+      "Protein": 10.53,
+      "Fat": 0.76,
+      "Carbohydrates": 3.58,
+      "Sodium": 149.0,
+      "Fiber": 0.5,
+      "Saturated Fat": 0.159
+    }
+  },
+  {
+    "id": "2710632",
+    "title": "Gimlet",
+    "inputs": [
+      {
+        "fdc": "174815",
+        "line": "98.0 g Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof"
+      },
+      {
+        "fdc": "168156",
+        "line": "31.0 g Lime juice, raw"
+      },
+      {
+        "fdc": "169655",
+        "line": "4.167 g Sugars, granulated"
+      }
+    ],
+    "reference": {
+      "Calories": 188.0,
+      "Protein": 0.1,
+      "Fat": 0.03,
+      "Carbohydrates": 5.08,
+      "Sodium": 1.0,
+      "Fiber": 0.1,
+      "Saturated Fat": 0.002
+    }
+  },
+  {
+    "id": "2708068",
+    "title": "Doughnut, chocolate, with chocolate icing",
+    "inputs": [
+      {
+        "fdc": "174990",
+        "line": "55.0 g Doughnuts, cake-type, plain (includes unsugared, old-fashioned)"
+      },
+      {
+        "fdc": "169593",
+        "line": "5.0 g Cocoa, dry powder, unsweetened"
+      },
+      {
+        "fdc": "168795",
+        "line": "15.0 g Frostings, chocolate, creamy, ready-to-eat"
+      }
+    ],
+    "reference": {
+      "Calories": 413.0,
+      "Protein": 5.42,
+      "Fat": 22.72,
+      "Carbohydrates": 51.01,
+      "Sodium": 388.0,
+      "Fiber": 3.9,
+      "Saturated Fat": 9.787
+    }
+  },
+  {
+    "id": "2707187",
+    "title": "Egg salad, made with light creamy dressing",
+    "inputs": [
+      {
+        "fdc": "173424",
+        "line": "300.0 g Egg, whole, cooked, hard-boiled"
+      },
+      {
+        "fdc": "173468",
+        "line": "1.5 g Salt, table"
+      },
+      {
+        "fdc": "167684",
+        "line": "81.659 g Creamy dressing, made with sour cream and/or buttermilk and oil, reduced calorie"
+      }
+    ],
+    "reference": {
+      "Calories": 155.0,
+      "Protein": 10.17,
+      "Fat": 11.29,
+      "Carbohydrates": 2.37,
+      "Sodium": 426.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 3.009
+    }
+  },
+  {
+    "id": "2706110",
+    "title": "Turkey, light meat, roasted, skin eaten",
+    "inputs": [
+      {
+        "fdc": "174512",
+        "line": "34.0 g Turkey from whole, light meat, meat and skin, with added solution, cooked, roasted"
+      },
+      {
+        "fdc": "173468",
+        "line": "0.84 g Salt, table"
+      },
+      {
+        "fdc": "171089",
+        "line": "66.0 g Turkey, whole, light meat, meat and skin, cooked, roasted"
+      }
+    ],
+    "reference": {
+      "Calories": 169.0,
+      "Protein": 28.28,
+      "Fat": 5.55,
+      "Carbohydrates": 0.03,
+      "Sodium": 468.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 1.586
+    }
+  },
+  {
+    "id": "2706111",
+    "title": "Turkey, dark meat, roasted, skin not eaten",
+    "inputs": [
+      {
+        "fdc": "174508",
+        "line": "34.0 g Turkey, dark meat, meat only, with added solution, cooked, roasted"
+      },
+      {
+        "fdc": "173468",
+        "line": "0.84 g Salt, table"
+      },
+      {
+        "fdc": "171091",
+        "line": "66.0 g Turkey, whole, dark meat, cooked, roasted"
+      }
+    ],
+    "reference": {
+      "Calories": 167.0,
+      "Protein": 26.94,
+      "Fat": 5.98,
+      "Carbohydrates": 0.0,
+      "Sodium": 458.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 1.792
+    }
+  },
+  {
+    "id": "2707148",
+    "title": "Gravy, made with soy sauce",
+    "inputs": [
+      {
+        "fdc": "171560",
+        "line": "3.6 g Soup, beef broth or bouillon, powder, dry"
+      },
+      {
+        "fdc": "169698",
+        "line": "8.0 g Cornstarch"
+      },
+      {
+        "fdc": "169655",
+        "line": "4.167 g Sugars, granulated"
+      },
+      {
+        "fdc": "174277",
+        "line": "5.3 g Soy sauce made from soy and wheat (shoyu)"
+      },
+      {
+        "fdc": "173647",
+        "line": "118.5 g Beverages, water, tap, drinking"
+      }
+    ],
+    "reference": {
+      "Calories": 46.0,
+      "Protein": 0.82,
+      "Fat": 0.29,
+      "Carbohydrates": 9.82,
+      "Sodium": 981.0,
+      "Fiber": 0.1,
+      "Saturated Fat": 0.127
+    }
+  },
+  {
+    "id": "2710417",
+    "title": "Frozen mocha coffee drink, nonfat",
+    "inputs": [
+      {
+        "fdc": "171891",
+        "line": "62.0 g Beverages, coffee, brewed, espresso, restaurant-prepared"
+      },
+      {
+        "fdc": "171269",
+        "line": "183.0 g Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)"
+      },
+      {
+        "fdc": "170681",
+        "line": "37.5 g Syrup, NESTLE, chocolate"
+      },
+      {
+        "fdc": "169655",
+        "line": "18.75 g Sugars, granulated"
+      },
+      {
+        "fdc": "175103",
+        "line": "111.0 g Beverages, water, tap, municipal"
+      }
+    ],
+    "reference": {
+      "Calories": 59.0,
+      "Protein": 1.54,
+      "Fat": 0.08,
+      "Carbohydrates": 13.08,
+      "Sodium": 35.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 0.036
+    }
+  },
+  {
+    "id": "2710512",
+    "title": "Iced Tea / Lemonade juice drink",
+    "inputs": [
+      {
+        "fdc": "173227",
+        "line": "207.0 g Beverages, tea, black, brewed, prepared with tap water"
+      },
+      {
+        "fdc": "167748",
+        "line": "186.0 g Lemon juice from concentrate, canned or bottled"
+      },
+      {
+        "fdc": "169655",
+        "line": "27.5 g Sugars, granulated"
+      }
+    ],
+    "reference": {
+      "Calories": 34.0,
+      "Protein": 0.2,
+      "Fat": 0.05,
+      "Carbohydrates": 9.15,
+      "Sodium": 12.0,
+      "Fiber": 0.3,
+      "Saturated Fat": 0.013
+    }
+  },
+  {
+    "id": "2710460",
+    "title": "Coffee, pre-lightened and pre-sweetened with sugar",
+    "inputs": [
+      {
+        "fdc": "171893",
+        "line": "1.5 g Beverages, coffee, instant, regular, powder"
+      },
+      {
+        "fdc": "173647",
+        "line": "177.75 g Beverages, water, tap, drinking"
+      },
+      {
+        "fdc": "169655",
+        "line": "6.25 g Sugars, granulated"
+      },
+      {
+        "fdc": "171263",
+        "line": "3.917 g Cream substitute, powdered"
+      }
+    ],
+    "reference": {
+      "Calories": 27.0,
+      "Protein": 0.15,
+      "Fat": 0.7,
+      "Carbohydrates": 5.11,
+      "Sodium": 7.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 0.397
+    }
+  },
+  {
+    "id": "2709314",
+    "title": "Sorbet",
+    "inputs": [
+      {
+        "fdc": "169632",
+        "line": "50.0 g Frozen novelties, fruit and juice bars"
+      },
+      {
+        "fdc": "169638",
+        "line": "50.0 g Frozen novelties, ice type, lime"
+      },
+      {
+        "fdc": "169655",
+        "line": "1.0 g Sugars, granulated"
+      }
+    ],
+    "reference": {
+      "Calories": 110.0,
+      "Protein": 0.79,
+      "Fat": 0.05,
+      "Carbohydrates": 27.12,
+      "Sodium": 13.0,
+      "Fiber": 0.5,
+      "Saturated Fat": 0.0
+    }
+  },
+  {
+    "id": "2710479",
+    "title": "Coffee, bottled/canned, light",
+    "inputs": [
+      {
+        "fdc": "171890",
+        "line": "180.0 g Beverages, coffee, brewed, prepared with tap water"
+      },
+      {
+        "fdc": "171267",
+        "line": "106.75 g Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D"
+      },
+      {
+        "fdc": "169655",
+        "line": "12.5 g Sugars, granulated"
+      }
+    ],
+    "reference": {
+      "Calories": 35.0,
+      "Protein": 1.27,
+      "Fat": 0.7,
+      "Carbohydrates": 5.91,
+      "Sodium": 15.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 0.397
+    }
+  },
+  {
+    "id": "2709348",
+    "title": "Passion fruit nectar",
+    "inputs": [
+      {
+        "fdc": "169109",
+        "line": "40.0 g Passion-fruit juice, purple, raw"
+      },
+      {
+        "fdc": "169655",
+        "line": "12.0 g Sugars, granulated"
+      },
+      {
+        "fdc": "175103",
+        "line": "48.0 g Beverages, water, tap, municipal"
+      }
+    ],
+    "reference": {
+      "Calories": 69.0,
+      "Protein": 0.16,
+      "Fat": 0.06,
+      "Carbohydrates": 17.39,
+      "Sodium": 4.0,
+      "Fiber": 0.1,
+      "Saturated Fat": 0.002
+    }
+  },
+  {
+    "id": "2706558",
+    "title": "Shrimp and noodles with cheese sauce",
+    "inputs": [
+      {
+        "fdc": "171971",
+        "line": "15.0 g Crustaceans, shrimp, mixed species, cooked, moist heat (may contain additives to retain moisture)"
+      },
+      {
+        "fdc": "172200",
+        "line": "30.0 g Cheese sauce, prepared from recipe"
+      },
+      {
+        "fdc": "169732",
+        "line": "50.0 g Noodles, egg, enriched, cooked"
+      },
+      {
+        "fdc": "173647",
+        "line": "18.0 g Beverages, water, tap, drinking"
+      },
+      {
+        "fdc": "173468",
+        "line": "0.1 g Salt, table"
+      }
+    ],
+    "reference": {
+      "Calories": 136.0,
+      "Protein": 8.18,
+      "Fat": 5.37,
+      "Carbohydrates": 13.45,
+      "Sodium": 192.0,
+      "Fiber": 0.6,
+      "Saturated Fat": 2.511
+    }
+  },
+  {
+    "id": "2707182",
+    "title": "Egg salad, made with mayonnaise",
+    "inputs": [
+      {
+        "fdc": "173424",
+        "line": "300.0 g Egg, whole, cooked, hard-boiled"
+      },
+      {
+        "fdc": "171009",
+        "line": "73.326 g Salad dressing, mayonnaise, regular"
+      },
+      {
+        "fdc": "173468",
+        "line": "1.5 g Salt, table"
+      }
+    ],
+    "reference": {
+      "Calories": 257.0,
+      "Protein": 10.26,
+      "Fat": 23.14,
+      "Carbohydrates": 1.01,
+      "Sodium": 378.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 4.904
+    }
+  },
+  {
+    "id": "2708057",
+    "title": "Empanada, fruit",
+    "inputs": [
+      {
+        "fdc": "175025",
+        "line": "40.0 g Pie crust, standard-type, frozen, ready-to-bake, enriched, baked"
+      },
+      {
+        "fdc": "173647",
+        "line": "10.0 g Beverages, water, tap, drinking"
+      },
+      {
+        "fdc": "171695",
+        "line": "40.0 g Applesauce, canned, unsweetened, without added ascorbic acid (Includes foods for USDA's Food Distribution Program)"
+      },
+      {
+        "fdc": "169655",
+        "line": "10.0 g Sugars, granulated"
+      }
+    ],
+    "reference": {
+      "Calories": 260.0,
+      "Protein": 2.67,
+      "Fat": 11.51,
+      "Carbohydrates": 36.96,
+      "Sodium": 188.0,
+      "Fiber": 1.8,
+      "Saturated Fat": 3.714
+    }
+  },
+  {
+    "id": "2710404",
+    "title": "Frozen coffee drink, decaffeinated",
+    "inputs": [
+      {
+        "fdc": "174125",
+        "line": "60.0 g Beverages, coffee, brewed, espresso, restaurant-prepared, decaffeinated"
+      },
+      {
+        "fdc": "171267",
+        "line": "183.0 g Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D"
+      },
+      {
+        "fdc": "169655",
+        "line": "43.75 g Sugars, granulated"
+      },
+      {
+        "fdc": "175103",
+        "line": "111.0 g Beverages, water, tap, municipal"
+      }
+    ],
+    "reference": {
+      "Calories": 68.0,
+      "Protein": 1.56,
+      "Fat": 0.94,
+      "Carbohydrates": 13.46,
+      "Sodium": 21.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 0.525
+    }
+  },
+  {
+    "id": "2708967",
+    "title": "Sushi, topped with crab",
+    "inputs": [
+      {
+        "fdc": "169711",
+        "line": "290.058 g Rice, white, glutinous, unenriched, cooked"
+      },
+      {
+        "fdc": "172237",
+        "line": "19.5 g Vinegar, distilled"
+      },
+      {
+        "fdc": "169655",
+        "line": "3.75 g Sugars, granulated"
+      },
+      {
+        "fdc": "173468",
+        "line": "3.6 g Salt, table"
+      },
+      {
+        "fdc": "174203",
+        "line": "168.0 g Crustaceans, crab, alaska king, imitation, made from surimi"
+      }
+    ],
+    "reference": {
+      "Calories": 95.0,
+      "Protein": 3.85,
+      "Fat": 0.28,
+      "Carbohydrates": 18.58,
+      "Sodium": 474.0,
+      "Fiber": 0.8,
+      "Saturated Fat": 0.098
+    }
+  },
+  {
+    "id": "2706636",
+    "title": "Ham or pork, noodles and vegetables excluding carrots, broccoli, and dark-green leafy; cheese sauce",
+    "inputs": [
+      {
+        "fdc": "168233",
+        "line": "15.0 g Pork, fresh, loin, whole, separable lean only, cooked, roasted"
+      },
+      {
+        "fdc": "172200",
+        "line": "30.0 g Cheese sauce, prepared from recipe"
+      },
+      {
+        "fdc": "169732",
+        "line": "50.0 g Noodles, egg, enriched, cooked"
+      },
+      {
+        "fdc": "168399",
+        "line": "10.0 g Corn, sweet, yellow, frozen, kernels cut off cob, boiled, drained, without salt"
+      },
+      {
+        "fdc": "169963",
+        "line": "10.0 g Beans, snap, green, frozen, cooked, boiled, drained without salt"
+      },
+      {
+        "fdc": "173468",
+        "line": "0.44 g Salt, table"
+      }
+    ],
+    "reference": {
+      "Calories": 155.0,
+      "Protein": 9.18,
+      "Fat": 6.42,
+      "Carbohydrates": 15.32,
+      "Sodium": 301.0,
+      "Fiber": 1.1,
+      "Saturated Fat": 2.882
+    }
+  },
+  {
+    "id": "2706223",
+    "title": "Fish, raw",
+    "inputs": [
+      {
+        "fdc": "174191",
+        "line": "25.0 g Fish, cod, Pacific, raw (may have been previously frozen)"
+      },
+      {
+        "fdc": "173713",
+        "line": "25.0 g Fish, whiting, mixed species, raw"
+      },
+      {
+        "fdc": "175176",
+        "line": "25.0 g Fish, tilapia, raw"
+      },
+      {
+        "fdc": "175165",
+        "line": "25.0 g Fish, catfish, channel, farmed, raw"
+      }
+    ],
+    "reference": {
+      "Calories": 94.0,
+      "Protein": 17.22,
+      "Fat": 2.34,
+      "Carbohydrates": 0.0,
+      "Sodium": 83.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 0.557
+    }
+  },
+  {
+    "id": "2710682",
+    "title": "Frozen daiquiri",
+    "inputs": [
+      {
+        "fdc": "174817",
+        "line": "55.6 g Alcoholic beverage, distilled, rum, 80 proof"
+      },
+      {
+        "fdc": "174811",
+        "line": "170.5 g Beverages, Whiskey sour mix, bottled"
+      },
+      {
+        "fdc": "169655",
+        "line": "4.167 g Sugars, granulated"
+      }
+    ],
+    "reference": {
+      "Calories": 127.0,
+      "Protein": 0.07,
+      "Fat": 0.08,
+      "Carbohydrates": 17.65,
+      "Sodium": 76.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 0.006
+    }
+  },
+  {
+    "id": "2710627",
+    "title": "Brandy Alexander",
+    "inputs": [
+      {
+        "fdc": "174815",
+        "line": "28.0 g Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof"
+      },
+      {
+        "fdc": "175097",
+        "line": "34.8 g Alcoholic beverage, liqueur, coffee, 53 proof"
+      },
+      {
+        "fdc": "171255",
+        "line": "30.0 g Cream, fluid, half and half"
+      }
+    ],
+    "reference": {
+      "Calories": 238.0,
+      "Protein": 1.05,
+      "Fat": 3.83,
+      "Carbohydrates": 18.94,
+      "Sodium": 23.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 2.313
+    }
+  },
+  {
+    "id": "2709308",
+    "title": "Guacamole with tomatoes",
+    "inputs": [
+      {
+        "fdc": "171705",
+        "line": "400.0 g Avocados, raw, all commercial varieties"
+      },
+      {
+        "fdc": "170000",
+        "line": "5.0 g Onions, raw"
+      },
+      {
+        "fdc": "167747",
+        "line": "5.0 g Lemon juice, raw"
+      },
+      {
+        "fdc": "173468",
+        "line": "3.6 g Salt, table"
+      },
+      {
+        "fdc": "170457",
+        "line": "35.0 g Tomatoes, red, ripe, raw, year round average"
+      }
+    ],
+    "reference": {
+      "Calories": 145.0,
+      "Protein": 1.87,
+      "Fat": 13.09,
+      "Carbohydrates": 8.09,
+      "Sodium": 317.0,
+      "Fiber": 6.1,
+      "Saturated Fat": 1.899
+    }
+  },
+  {
+    "id": "2708970",
+    "title": "Sushi, topped with shrimp",
+    "inputs": [
+      {
+        "fdc": "169711",
+        "line": "290.058 g Rice, white, glutinous, unenriched, cooked"
+      },
+      {
+        "fdc": "172237",
+        "line": "19.5 g Vinegar, distilled"
+      },
+      {
+        "fdc": "169655",
+        "line": "3.75 g Sugars, granulated"
+      },
+      {
+        "fdc": "173468",
+        "line": "3.6 g Salt, table"
+      },
+      {
+        "fdc": "171971",
+        "line": "168.0 g Crustaceans, shrimp, mixed species, cooked, moist heat (may contain additives to retain moisture)"
+      }
+    ],
+    "reference": {
+      "Calories": 103.0,
+      "Protein": 9.1,
+      "Fat": 0.7,
+      "Carbohydrates": 13.91,
+      "Sodium": 329.0,
+      "Fiber": 0.6,
+      "Saturated Fat": 0.204
+    }
+  },
+  {
+    "id": "2706413",
+    "title": "Lamb or mutton with gravy",
+    "inputs": [
+      {
+        "fdc": "172480",
+        "line": "70.0 g Lamb, composite of trimmed retail cuts, separable lean and fat, trimmed to 1/4\" fat, choice, cooked"
+      },
+      {
+        "fdc": "171566",
+        "line": "30.0 g Gravy, chicken, canned or bottled, ready-to-serve"
+      },
+      {
+        "fdc": "173468",
+        "line": "0.5 g Salt, table"
+      }
+    ],
+    "reference": {
+      "Calories": 219.0,
+      "Protein": 17.29,
+      "Fat": 15.37,
+      "Carbohydrates": 1.58,
+      "Sodium": 359.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 6.341
+    }
+  },
+  {
+    "id": "2705930",
+    "title": "Chicken, NS as to part and cooking method, skin eaten",
+    "inputs": [
+      {
+        "fdc": "171125",
+        "line": "50.0 g Chicken, broiler, rotisserie, BBQ, breast, meat and skin"
+      },
+      {
+        "fdc": "171127",
+        "line": "30.0 g Chicken, broiler, rotisserie, BBQ, thigh, meat and skin"
+      },
+      {
+        "fdc": "171126",
+        "line": "20.0 g Chicken, broiler, rotisserie, BBQ, drumstick, meat and skin"
+      }
+    ],
+    "reference": {
+      "Calories": 196.0,
+      "Protein": 25.07,
+      "Fat": 10.65,
+      "Carbohydrates": 0.1,
+      "Sodium": 343.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 2.728
+    }
+  },
+  {
+    "id": "2708964",
+    "title": "Sushi roll, shrimp",
+    "inputs": [
+      {
+        "fdc": "169711",
+        "line": "290.058 g Rice, white, glutinous, unenriched, cooked"
+      },
+      {
+        "fdc": "172237",
+        "line": "19.5 g Vinegar, distilled"
+      },
+      {
+        "fdc": "169655",
+        "line": "3.75 g Sugars, granulated"
+      },
+      {
+        "fdc": "173468",
+        "line": "3.6 g Salt, table"
+      },
+      {
+        "fdc": "168458",
+        "line": "5.2 g Seaweed, laver, raw"
+      },
+      {
+        "fdc": "171971",
+        "line": "104.0 g Crustaceans, shrimp, mixed species, cooked, moist heat (may contain additives to retain moisture)"
+      }
+    ],
+    "reference": {
+      "Calories": 100.0,
+      "Protein": 7.01,
+      "Fat": 0.55,
+      "Carbohydrates": 15.67,
+      "Sodium": 358.0,
+      "Fiber": 0.7,
+      "Saturated Fat": 0.154
+    }
+  },
+  {
+    "id": "2708961",
+    "title": "Sushi roll, California",
+    "inputs": [
+      {
+        "fdc": "169711",
+        "line": "290.058 g Rice, white, glutinous, unenriched, cooked"
+      },
+      {
+        "fdc": "172237",
+        "line": "19.5 g Vinegar, distilled"
+      },
+      {
+        "fdc": "169655",
+        "line": "3.75 g Sugars, granulated"
+      },
+      {
+        "fdc": "173468",
+        "line": "3.6 g Salt, table"
+      },
+      {
+        "fdc": "168458",
+        "line": "5.2 g Seaweed, laver, raw"
+      },
+      {
+        "fdc": "174203",
+        "line": "78.0 g Crustaceans, crab, alaska king, imitation, made from surimi"
+      },
+      {
+        "fdc": "171705",
+        "line": "13.0 g Avocados, raw, all commercial varieties"
+      },
+      {
+        "fdc": "168409",
+        "line": "13.0 g Cucumber, with peel, raw"
+      }
+    ],
+    "reference": {
+      "Calories": 94.0,
+      "Protein": 2.92,
+      "Fat": 0.67,
+      "Carbohydrates": 18.39,
+      "Sodium": 428.0,
+      "Fiber": 1.0,
+      "Saturated Fat": 0.133
+    }
+  },
+  {
+    "id": "2710469",
+    "title": "Coffee, decaffeinated, pre-sweetened with low calorie sweetener",
+    "inputs": [
+      {
+        "fdc": "174133",
+        "line": "1.5 g Beverages, coffee, instant, decaffeinated, powder"
+      },
+      {
+        "fdc": "173647",
+        "line": "177.6 g Beverages, water, tap, drinking"
+      },
+      {
+        "fdc": "170257",
+        "line": "1.0 g Sweeteners, tabletop, sucralose, SPLENDA packets"
+      }
+    ],
+    "reference": {
+      "Calories": 5.0,
+      "Protein": 0.1,
+      "Fat": 0.0,
+      "Carbohydrates": 1.14,
+      "Sodium": 4.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 0.001
+    }
+  },
+  {
+    "id": "2710466",
+    "title": "Coffee, pre-sweetened with sugar",
+    "inputs": [
+      {
+        "fdc": "171893",
+        "line": "1.5 g Beverages, coffee, instant, regular, powder"
+      },
+      {
+        "fdc": "173647",
+        "line": "177.75 g Beverages, water, tap, drinking"
+      },
+      {
+        "fdc": "169655",
+        "line": "6.25 g Sugars, granulated"
+      }
+    ],
+    "reference": {
+      "Calories": 16.0,
+      "Protein": 0.1,
+      "Fat": 0.02,
+      "Carbohydrates": 3.96,
+      "Sodium": 4.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 0.002
+    }
+  },
+  {
+    "id": "2709540",
+    "title": "Potato salad with egg, made with any type of fat free dressing",
+    "inputs": [
+      {
+        "fdc": "170440",
+        "line": "835.0 g Potatoes, boiled, cooked without skin, flesh, without salt"
+      },
+      {
+        "fdc": "169988",
+        "line": "40.0 g Celery, raw"
+      },
+      {
+        "fdc": "170000",
+        "line": "20.0 g Onions, raw"
+      },
+      {
+        "fdc": "167700",
+        "line": "192.0 g Salad Dressing, mayonnaise-like, fat-free"
+      },
+      {
+        "fdc": "172234",
+        "line": "15.625 g Mustard, prepared, yellow"
+      },
+      {
+        "fdc": "172237",
+        "line": "30.0 g Vinegar, distilled"
+      },
+      {
+        "fdc": "173468",
+        "line": "1.5 g Salt, table"
+      },
+      {
+        "fdc": "173424",
+        "line": "150.0 g Egg, whole, cooked, hard-boiled"
+      },
+      {
+        "fdc": "168561",
+        "line": "15.313 g Pickle relish, sweet"
+      }
+    ],
+    "reference": {
+      "Calories": 89.0,
+      "Protein": 2.67,
+      "Fat": 1.74,
+      "Carbohydrates": 16.0,
+      "Sodium": 205.0,
+      "Fiber": 1.6,
+      "Saturated Fat": 0.488
+    }
+  },
+  {
+    "id": "2707395",
+    "title": "Black bean salad",
+    "inputs": [
+      {
+        "fdc": "175188",
+        "line": "555.0 g Beans, black turtle, mature seeds, canned"
+      },
+      {
+        "fdc": "169214",
+        "line": "247.5 g Corn, sweet, yellow, canned, whole kernel, drained solids"
+      },
+      {
+        "fdc": "170457",
+        "line": "226.8 g Tomatoes, red, ripe, raw, year round average"
+      },
+      {
+        "fdc": "170000",
+        "line": "160.0 g Onions, raw"
+      },
+      {
+        "fdc": "171019",
+        "line": "235.0 g Salad dressing, italian dressing, commercial, regular"
+      }
+    ],
+    "reference": {
+      "Calories": 94.0,
+      "Protein": 3.08,
+      "Fat": 3.85,
+      "Carbohydrates": 12.61,
+      "Sodium": 350.0,
+      "Fiber": 3.4,
+      "Saturated Fat": 0.567
+    }
+  },
+  {
+    "id": "2706624",
+    "title": "Beef, rice, and vegetables including carrots, broccoli, and/or dark-green leafy; cheese sauce",
+    "inputs": [
+      {
+        "fdc": "169531",
+        "line": "15.0 g Beef, round, top round steak, separable lean and fat, trimmed to 1/8\" fat, all grades, cooked, broiled"
+      },
+      {
+        "fdc": "172200",
+        "line": "30.0 g Cheese sauce, prepared from recipe"
+      },
+      {
+        "fdc": "168878",
+        "line": "50.0 g Rice, white, long-grain, regular, enriched, cooked"
+      },
+      {
+        "fdc": "169984",
+        "line": "10.0 g Carrots, frozen, cooked, boiled, drained, without salt"
+      },
+      {
+        "fdc": "169969",
+        "line": "10.0 g Broccoli, frozen, chopped, cooked, boiled, drained, without salt"
+      },
+      {
+        "fdc": "173468",
+        "line": "0.44 g Salt, table"
+      }
+    ],
+    "reference": {
+      "Calories": 147.0,
+      "Protein": 8.58,
+      "Fat": 5.51,
+      "Carbohydrates": 15.54,
+      "Sodium": 303.0,
+      "Fiber": 0.8,
+      "Saturated Fat": 2.713
+    }
+  },
+  {
+    "id": "2706114",
+    "title": "Turkey, light and dark meat, roasted, skin eaten",
+    "inputs": [
+      {
+        "fdc": "172871",
+        "line": "34.0 g Turkey, whole, meat and skin, with added solution, roasted"
+      },
+      {
+        "fdc": "173468",
+        "line": "0.84 g Salt, table"
+      },
+      {
+        "fdc": "171479",
+        "line": "66.0 g Turkey, whole, meat and skin, cooked, roasted"
+      }
+    ],
+    "reference": {
+      "Calories": 183.0,
+      "Protein": 27.48,
+      "Fat": 7.54,
+      "Carbohydrates": 0.04,
+      "Sodium": 465.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 2.186
+    }
+  },
+  {
+    "id": "2709548",
+    "title": "Potato salad, made with light creamy dressing",
+    "inputs": [
+      {
+        "fdc": "170440",
+        "line": "835.0 g Potatoes, boiled, cooked without skin, flesh, without salt"
+      },
+      {
+        "fdc": "169988",
+        "line": "40.0 g Celery, raw"
+      },
+      {
+        "fdc": "170000",
+        "line": "20.0 g Onions, raw"
+      },
+      {
+        "fdc": "167684",
+        "line": "183.75 g Creamy dressing, made with sour cream and/or buttermilk and oil, reduced calorie"
+      },
+      {
+        "fdc": "173468",
+        "line": "1.5 g Salt, table"
+      }
+    ],
+    "reference": {
+      "Calories": 95.0,
+      "Protein": 1.62,
+      "Fat": 2.47,
+      "Carbohydrates": 16.95,
+      "Sodium": 203.0,
+      "Fiber": 1.5,
+      "Saturated Fat": 0.382
+    }
+  },
+  {
+    "id": "2709821",
+    "title": "Cucumber salad made with cucumber and vinegar",
+    "inputs": [
+      {
+        "fdc": "168409",
+        "line": "301.0 g Cucumber, with peel, raw"
+      },
+      {
+        "fdc": "173469",
+        "line": "120.0 g Vinegar, cider"
+      },
+      {
+        "fdc": "169655",
+        "line": "18.75 g Sugars, granulated"
+      },
+      {
+        "fdc": "173468",
+        "line": "3.0 g Salt, table"
+      },
+      {
+        "fdc": "170000",
+        "line": "55.0 g Onions, raw"
+      }
+    ],
+    "reference": {
+      "Calories": 34.0,
+      "Protein": 0.5,
+      "Fat": 0.13,
+      "Carbohydrates": 6.79,
+      "Sodium": 236.0,
+      "Fiber": 0.5,
+      "Saturated Fat": 0.027
+    }
+  },
+  {
+    "id": "2710031",
+    "title": "Broccoli and cauliflower, cooked, no added fat",
+    "inputs": [
+      {
+        "fdc": "169969",
+        "line": "50.0 g Broccoli, frozen, chopped, cooked, boiled, drained, without salt"
+      },
+      {
+        "fdc": "170399",
+        "line": "50.0 g Cauliflower, frozen, cooked, boiled, drained, without salt"
+      },
+      {
+        "fdc": "173468",
+        "line": "0.3 g Salt, table"
+      }
+    ],
+    "reference": {
+      "Calories": 23.0,
+      "Protein": 2.35,
+      "Fat": 0.17,
+      "Carbohydrates": 4.54,
+      "Sodium": 130.0,
+      "Fiber": 2.8,
+      "Saturated Fat": 0.026
+    }
+  },
+  {
+    "id": "2710463",
+    "title": "Coffee, decaffeinated, pre-lightened and pre-sweetened with low calorie sweetener",
+    "inputs": [
+      {
+        "fdc": "174133",
+        "line": "1.5 g Beverages, coffee, instant, decaffeinated, powder"
+      },
+      {
+        "fdc": "173647",
+        "line": "177.75 g Beverages, water, tap, drinking"
+      },
+      {
+        "fdc": "170257",
+        "line": "1.0 g Sweeteners, tabletop, sucralose, SPLENDA packets"
+      },
+      {
+        "fdc": "171263",
+        "line": "3.917 g Cream substitute, powdered"
+      }
+    ],
+    "reference": {
+      "Calories": 16.0,
+      "Protein": 0.15,
+      "Fat": 0.7,
+      "Carbohydrates": 2.38,
+      "Sodium": 7.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 0.408
+    }
+  },
+  {
+    "id": "2710430",
+    "title": "Iced Coffee, pre-lightened and pre-sweetened",
+    "inputs": [
+      {
+        "fdc": "171890",
+        "line": "360.0 g Beverages, coffee, brewed, prepared with tap water"
+      },
+      {
+        "fdc": "175103",
+        "line": "111.0 g Beverages, water, tap, municipal"
+      },
+      {
+        "fdc": "170857",
+        "line": "30.0 g Cream, fluid, light (coffee cream or table cream)"
+      },
+      {
+        "fdc": "169655",
+        "line": "25.0 g Sugars, granulated"
+      }
+    ],
+    "reference": {
+      "Calories": 31.0,
+      "Protein": 0.25,
+      "Fat": 1.12,
+      "Carbohydrates": 4.94,
+      "Sodium": 6.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 0.582
+    }
+  },
+  {
+    "id": "2710459",
+    "title": "Coffee, instant, decaffeinated, pre-lightened and pre-sweetened with low calorie sweetener, reconstituted",
+    "inputs": [
+      {
+        "fdc": "174133",
+        "line": "1.5 g Beverages, coffee, instant, decaffeinated, powder"
+      },
+      {
+        "fdc": "173647",
+        "line": "177.6 g Beverages, water, tap, drinking"
+      },
+      {
+        "fdc": "171263",
+        "line": "3.917 g Cream substitute, powdered"
+      },
+      {
+        "fdc": "170257",
+        "line": "1.0 g Sweeteners, tabletop, sucralose, SPLENDA packets"
+      }
+    ],
+    "reference": {
+      "Calories": 16.0,
+      "Protein": 0.15,
+      "Fat": 0.7,
+      "Carbohydrates": 2.38,
+      "Sodium": 7.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 0.408
+    }
+  },
+  {
+    "id": "2706134",
+    "title": "Turkey, nuggets",
+    "inputs": [
+      {
+        "fdc": "172869",
+        "line": "75.0 g Turkey, whole, meat only, with added solution, roasted"
+      },
+      {
+        "fdc": "174928",
+        "line": "25.0 g Bread, crumbs, dry, grated, plain"
+      },
+      {
+        "fdc": "173584",
+        "line": "5.0 g Shortening, vegetable, household, composite"
+      }
+    ],
+    "reference": {
+      "Calories": 236.0,
+      "Protein": 22.19,
+      "Fat": 8.66,
+      "Carbohydrates": 17.14,
+      "Sodium": 334.0,
+      "Fiber": 1.1,
+      "Saturated Fat": 2.257
+    }
+  },
+  {
+    "id": "2709547",
+    "title": "Potato salad, made with creamy dressing",
+    "inputs": [
+      {
+        "fdc": "170440",
+        "line": "835.0 g Potatoes, boiled, cooked without skin, flesh, without salt"
+      },
+      {
+        "fdc": "169988",
+        "line": "40.0 g Celery, raw"
+      },
+      {
+        "fdc": "170000",
+        "line": "20.0 g Onions, raw"
+      },
+      {
+        "fdc": "173592",
+        "line": "180.0 g Salad dressing, ranch dressing, regular"
+      },
+      {
+        "fdc": "173468",
+        "line": "1.5 g Salt, table"
+      }
+    ],
+    "reference": {
+      "Calories": 140.0,
+      "Protein": 1.59,
+      "Fat": 7.53,
+      "Carbohydrates": 16.8,
+      "Sodium": 197.0,
+      "Fiber": 1.5,
+      "Saturated Fat": 1.187
+    }
+  },
+  {
+    "id": "2706837",
+    "title": "Shrimp salad",
+    "inputs": [
+      {
+        "fdc": "171972",
+        "line": "270.0 g Crustaceans, shrimp, mixed species, canned"
+      },
+      {
+        "fdc": "169988",
+        "line": "120.0 g Celery, raw"
+      },
+      {
+        "fdc": "167747",
+        "line": "31.0 g Lemon juice, raw"
+      },
+      {
+        "fdc": "173468",
+        "line": "1.5 g Salt, table"
+      },
+      {
+        "fdc": "171009",
+        "line": "110.0 g Salad dressing, mayonnaise, regular"
+      }
+    ],
+    "reference": {
+      "Calories": 196.0,
+      "Protein": 10.68,
+      "Fat": 16.2,
+      "Carbohydrates": 1.27,
+      "Sodium": 703.0,
+      "Fiber": 0.4,
+      "Saturated Fat": 2.525
+    }
+  },
+  {
+    "id": "2707190",
+    "title": "Egg Salad, made with any type of fat free dressing",
+    "inputs": [
+      {
+        "fdc": "173424",
+        "line": "300.0 g Egg, whole, cooked, hard-boiled"
+      },
+      {
+        "fdc": "173468",
+        "line": "1.5 g Salt, table"
+      },
+      {
+        "fdc": "167700",
+        "line": "85.325 g Salad Dressing, mayonnaise-like, fat-free"
+      }
+    ],
+    "reference": {
+      "Calories": 139.0,
+      "Protein": 9.8,
+      "Fat": 8.82,
+      "Carbohydrates": 4.29,
+      "Sodium": 420.0,
+      "Fiber": 0.4,
+      "Saturated Fat": 2.666
+    }
+  },
+  {
+    "id": "2710416",
+    "title": "Frozen mocha coffee drink",
+    "inputs": [
+      {
+        "fdc": "171891",
+        "line": "62.0 g Beverages, coffee, brewed, espresso, restaurant-prepared"
+      },
+      {
+        "fdc": "171267",
+        "line": "183.0 g Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D"
+      },
+      {
+        "fdc": "170681",
+        "line": "37.5 g Syrup, NESTLE, chocolate"
+      },
+      {
+        "fdc": "169655",
+        "line": "18.75 g Sugars, granulated"
+      },
+      {
+        "fdc": "175103",
+        "line": "111.0 g Beverages, water, tap, municipal"
+      }
+    ],
+    "reference": {
+      "Calories": 66.0,
+      "Protein": 1.51,
+      "Fat": 0.88,
+      "Carbohydrates": 13.07,
+      "Sodium": 34.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 0.507
+    }
+  },
+  {
+    "id": "2705950",
+    "title": "Chicken, NS as to part, fried, coated, skin / coating not eaten",
+    "inputs": [
+      {
+        "fdc": "170356",
+        "line": "50.0 g Fast Foods, Fried Chicken, Breast, meat only, skin and breading removed"
+      },
+      {
+        "fdc": "170358",
+        "line": "30.0 g Fast Foods, Fried Chicken, Thigh, meat only, skin and breading removed"
+      },
+      {
+        "fdc": "170357",
+        "line": "20.0 g Fast Foods, Fried Chicken, Drumstick, meat only, skin and breading removed"
+      }
+    ],
+    "reference": {
+      "Calories": 164.0,
+      "Protein": 26.18,
+      "Fat": 6.58,
+      "Carbohydrates": 0.07,
+      "Sodium": 528.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 1.736
+    }
+  },
+  {
+    "id": "2705848",
+    "title": "Beef, pot roast",
+    "inputs": [
+      {
+        "fdc": "169444",
+        "line": "50.0 g Beef, chuck, under blade pot roast, boneless, separable lean only, trimmed to 0\" fat, all grades, cooked, braised"
+      },
+      {
+        "fdc": "171208",
+        "line": "50.0 g Beef, chuck, under blade pot roast, boneless, separable lean and fat, trimmed to 0\" fat, all grades, cooked, braised"
+      },
+      {
+        "fdc": "173468",
+        "line": "0.8 g Salt, table"
+      }
+    ],
+    "reference": {
+      "Calories": 251.0,
+      "Protein": 28.39,
+      "Fat": 15.35,
+      "Carbohydrates": 0.0,
+      "Sodium": 370.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 6.083
+    }
+  },
+  {
+    "id": "2705935",
+    "title": "Chicken, NS as to part, rotisserie, NS as to skin eaten",
+    "inputs": [
+      {
+        "fdc": "171445",
+        "line": "50.0 g Chicken, broiler, rotisserie, BBQ, breast, meat only"
+      },
+      {
+        "fdc": "171118",
+        "line": "30.0 g Chicken, broiler, rotisserie, BBQ, thigh, meat only"
+      },
+      {
+        "fdc": "171114",
+        "line": "20.0 g Chicken, broiler, rotisserie, BBQ, drumstick, meat only"
+      }
+    ],
+    "reference": {
+      "Calories": 164.0,
+      "Protein": 26.79,
+      "Fat": 6.36,
+      "Carbohydrates": 0.0,
+      "Sodium": 345.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 1.579
+    }
+  },
+  {
+    "id": "2708547",
+    "title": "Burrito, with beans, no cheese",
+    "inputs": [
+      {
+        "fdc": "175037",
+        "line": "40.0 g Tortillas, ready-to-bake or -fry, flour, refrigerated"
+      },
+      {
+        "fdc": "174298",
+        "line": "30.0 g Refried beans, canned, traditional, reduced sodium"
+      },
+      {
+        "fdc": "173735",
+        "line": "30.0 g Beans, black, mature seeds, cooked, boiled, without salt"
+      },
+      {
+        "fdc": "173468",
+        "line": "0.3 g Salt, table"
+      }
+    ],
+    "reference": {
+      "Calories": 188.0,
+      "Protein": 7.41,
+      "Fat": 3.95,
+      "Carbohydrates": 30.84,
+      "Sodium": 436.0,
+      "Fiber": 5.1,
+      "Saturated Fat": 1.396
+    }
+  },
+  {
+    "id": "2706113",
+    "title": "Turkey, light and dark meat, roasted, skin not eaten",
+    "inputs": [
+      {
+        "fdc": "172869",
+        "line": "34.0 g Turkey, whole, meat only, with added solution, roasted"
+      },
+      {
+        "fdc": "173468",
+        "line": "0.84 g Salt, table"
+      },
+      {
+        "fdc": "171481",
+        "line": "66.0 g Turkey, whole, meat only, cooked, roasted"
+      }
+    ],
+    "reference": {
+      "Calories": 151.0,
+      "Protein": 27.99,
+      "Fat": 3.76,
+      "Carbohydrates": 0.0,
+      "Sodium": 464.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 1.109
+    }
+  },
+  {
+    "id": "2706602",
+    "title": "Beef, potatoes, and vegetables excluding carrots, broccoli, and dark-green leafy; cheese sauce",
+    "inputs": [
+      {
+        "fdc": "169531",
+        "line": "15.0 g Beef, round, top round steak, separable lean and fat, trimmed to 1/8\" fat, all grades, cooked, broiled"
+      },
+      {
+        "fdc": "172200",
+        "line": "30.0 g Cheese sauce, prepared from recipe"
+      },
+      {
+        "fdc": "170440",
+        "line": "50.0 g Potatoes, boiled, cooked without skin, flesh, without salt"
+      },
+      {
+        "fdc": "168399",
+        "line": "10.0 g Corn, sweet, yellow, frozen, kernels cut off cob, boiled, drained, without salt"
+      },
+      {
+        "fdc": "169963",
+        "line": "10.0 g Beans, snap, green, frozen, cooked, boiled, drained without salt"
+      },
+      {
+        "fdc": "173468",
+        "line": "0.46 g Salt, table"
+      }
+    ],
+    "reference": {
+      "Calories": 131.0,
+      "Protein": 8.17,
+      "Fat": 5.43,
+      "Carbohydrates": 12.97,
+      "Sodium": 305.0,
+      "Fiber": 1.3,
+      "Saturated Fat": 2.69
+    }
+  },
+  {
+    "id": "2710454",
+    "title": "Coffee, instant, pre-lightened and pre-sweetened with sugar, reconstituted",
+    "inputs": [
+      {
+        "fdc": "171893",
+        "line": "1.5 g Beverages, coffee, instant, regular, powder"
+      },
+      {
+        "fdc": "173647",
+        "line": "177.75 g Beverages, water, tap, drinking"
+      },
+      {
+        "fdc": "171263",
+        "line": "3.917 g Cream substitute, powdered"
+      },
+      {
+        "fdc": "169655",
+        "line": "6.25 g Sugars, granulated"
+      }
+    ],
+    "reference": {
+      "Calories": 27.0,
+      "Protein": 0.15,
+      "Fat": 0.7,
+      "Carbohydrates": 5.11,
+      "Sodium": 7.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 0.397
+    }
+  },
+  {
+    "id": "2705854",
+    "title": "Beef, ground",
+    "inputs": [
+      {
+        "fdc": "174038",
+        "line": "40.0 g Beef, ground, 75% lean meat / 25% fat, patty, cooked, broiled"
+      },
+      {
+        "fdc": "171797",
+        "line": "30.0 g Beef, ground, 80% lean meat / 20% fat, patty, cooked, broiled"
+      },
+      {
+        "fdc": "174032",
+        "line": "15.0 g Beef, ground, 85% lean meat / 15% fat, patty, cooked, broiled"
+      },
+      {
+        "fdc": "174031",
+        "line": "15.0 g Beef, ground, 90% lean meat / 10% fat, patty, cooked, broiled"
+      },
+      {
+        "fdc": "173468",
+        "line": "0.8 g Salt, table"
+      }
+    ],
+    "reference": {
+      "Calories": 261.0,
+      "Protein": 25.55,
+      "Fat": 16.82,
+      "Carbohydrates": 0.0,
+      "Sodium": 381.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 6.455
+    }
+  },
+  {
+    "id": "2706453",
+    "title": "Spaghetti sauce with seafood",
+    "inputs": [
+      {
+        "fdc": "171192",
+        "line": "260.0 g Sauce, pasta, spaghetti/marinara, ready-to-serve"
+      },
+      {
+        "fdc": "171972",
+        "line": "30.0 g Crustaceans, shrimp, mixed species, canned"
+      },
+      {
+        "fdc": "171976",
+        "line": "30.0 g Mollusks, clam, mixed species, canned, drained solids"
+      }
+    ],
+    "reference": {
+      "Calories": 64.0,
+      "Protein": 5.33,
+      "Fat": 1.48,
+      "Carbohydrates": 7.09,
+      "Sodium": 432.0,
+      "Fiber": 1.5,
+      "Saturated Fat": 0.185
+    }
+  },
+  {
+    "id": "2705988",
+    "title": "Chicken leg, drumstick and thigh, stewed, skin eaten",
+    "inputs": [
+      {
+        "fdc": "174497",
+        "line": "40.0 g Chicken, broilers or fryers, dark meat, drumstick, meat and skin, cooked, braised"
+      },
+      {
+        "fdc": "174498",
+        "line": "60.0 g Chicken, broilers or fryers, dark meat, thigh, meat and skin, cooked, braised"
+      },
+      {
+        "fdc": "173468",
+        "line": "0.8 g Salt, table"
+      }
+    ],
+    "reference": {
+      "Calories": 211.0,
+      "Protein": 22.45,
+      "Fat": 13.44,
+      "Carbohydrates": 0.0,
+      "Sodium": 396.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 3.698
+    }
+  },
+  {
+    "id": "2708963",
+    "title": "Sushi roll, salmon",
+    "inputs": [
+      {
+        "fdc": "169711",
+        "line": "290.058 g Rice, white, glutinous, unenriched, cooked"
+      },
+      {
+        "fdc": "172237",
+        "line": "19.5 g Vinegar, distilled"
+      },
+      {
+        "fdc": "169655",
+        "line": "3.75 g Sugars, granulated"
+      },
+      {
+        "fdc": "173468",
+        "line": "3.6 g Salt, table"
+      },
+      {
+        "fdc": "168458",
+        "line": "5.2 g Seaweed, laver, raw"
+      },
+      {
+        "fdc": "173691",
+        "line": "104.0 g Fish, salmon, sockeye, raw"
+      }
+    ],
+    "reference": {
+      "Calories": 103.0,
+      "Protein": 6.88,
+      "Fat": 1.28,
+      "Carbohydrates": 15.3,
+      "Sodium": 350.0,
+      "Fiber": 0.7,
+      "Saturated Fat": 0.226
+    }
+  },
+  {
+    "id": "2706938",
+    "title": "Double hamburger, on white bun, 2 medium patties",
+    "inputs": [
+      {
+        "fdc": "172796",
+        "line": "60.0 g Rolls, hamburger or hotdog, plain"
+      },
+      {
+        "fdc": "169447",
+        "line": "170.0 g Beef, ground, patties, frozen, cooked, broiled"
+      },
+      {
+        "fdc": "173468",
+        "line": "0.9 g Salt, table"
+      }
+    ],
+    "reference": {
+      "Calories": 290.0,
+      "Protein": 19.51,
+      "Fat": 17.09,
+      "Carbohydrates": 13.02,
+      "Sodium": 336.0,
+      "Fiber": 0.5,
+      "Saturated Fat": 6.701
+    }
+  },
+  {
+    "id": "2708070",
+    "title": "Churros",
+    "inputs": [
+      {
+        "fdc": "172758",
+        "line": "44.0 g Doughnuts, yeast-leavened, glazed, enriched (includes honey buns)"
+      },
+      {
+        "fdc": "169655",
+        "line": "0.5 g Sugars, granulated"
+      },
+      {
+        "fdc": "171320",
+        "line": "0.5 g Spices, cinnamon, ground"
+      }
+    ],
+    "reference": {
+      "Calories": 419.0,
+      "Protein": 6.05,
+      "Fat": 22.21,
+      "Carbohydrates": 48.87,
+      "Sodium": 309.0,
+      "Fiber": 2.6,
+      "Saturated Fat": 9.247
+    }
+  },
+  {
+    "id": "2706129",
+    "title": "Turkey, wing, cooked, skin eaten",
+    "inputs": [
+      {
+        "fdc": "171527",
+        "line": "31.0 g Turkey, wing, from whole bird, meat only, with added solution, roasted"
+      },
+      {
+        "fdc": "173468",
+        "line": "0.84 g Salt, table"
+      },
+      {
+        "fdc": "172867",
+        "line": "3.0 g Turkey, skin from whole, (light and dark), with added solution, roasted"
+      },
+      {
+        "fdc": "171094",
+        "line": "66.0 g Turkey, all classes, wing, meat and skin, cooked, roasted"
+      }
+    ],
+    "reference": {
+      "Calories": 202.0,
+      "Protein": 26.87,
+      "Fat": 9.97,
+      "Carbohydrates": 0.0,
+      "Sodium": 442.0,
+      "Fiber": 0.0,
+      "Saturated Fat": 2.739
+    }
+  },
+  {
+    "id": "2706927",
+    "title": "Hamburger, on white bun, 1 small patty",
+    "inputs": [
+      {
+        "fdc": "172796",
+        "line": "52.0 g Rolls, hamburger or hotdog, plain"
+      },
+      {
+        "fdc": "169447",
+        "line": "65.0 g Beef, ground, patties, frozen, cooked, broiled"
+      },
+      {
+        "fdc": "173468",
+        "line": "0.3 g Salt, table"
+      }
+    ],
+    "reference": {
+      "Calories": 287.0,
+      "Protein": 17.1,
+      "Fat": 13.83,
+      "Carbohydrates": 22.22,
+      "Sodium": 361.0,
+      "Fiber": 0.8,
+      "Saturated Fat": 5.252
+    }
+  }
+]

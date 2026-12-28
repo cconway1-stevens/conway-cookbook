@@ -1,0 +1,353 @@
+[
+  {
+    "input": "100 g raw enriched long-grain white rice",
+    "servings": 1,
+    "expected_fdc": 168877,
+    "expected_batch_g": 100,
+    "expected_per_serving": {
+      "Calories": 365.0,
+      "Protein": 7.13,
+      "Fat": 0.66,
+      "Carbohydrates": 79.95,
+      "Sodium": 5.0
+    }
+  },
+  {
+    "input": "100 g raw enriched long-grain white rice",
+    "servings": 4,
+    "expected_fdc": 168877,
+    "expected_batch_g": 100,
+    "expected_per_serving": {
+      "Calories": 91.25,
+      "Protein": 1.7825,
+      "Fat": 0.165,
+      "Carbohydrates": 19.9875,
+      "Sodium": 1.25
+    }
+  },
+  {
+    "input": "100 g raw enriched long-grain white rice",
+    "servings": 6,
+    "expected_fdc": 168877,
+    "expected_batch_g": 100,
+    "expected_per_serving": {
+      "Calories": 60.833333333333336,
+      "Protein": 1.1883333333333332,
+      "Fat": 0.11,
+      "Carbohydrates": 13.325000000000001,
+      "Sodium": 0.8333333333333334
+    }
+  },
+  {
+    "input": "100 g cooked enriched long-grain white rice",
+    "servings": 1,
+    "expected_fdc": 168878,
+    "expected_batch_g": 100,
+    "expected_per_serving": {
+      "Calories": 130.0,
+      "Protein": 2.69,
+      "Fat": 0.28,
+      "Carbohydrates": 28.17,
+      "Sodium": 1.0
+    }
+  },
+  {
+    "input": "100 g cooked enriched long-grain white rice",
+    "servings": 4,
+    "expected_fdc": 168878,
+    "expected_batch_g": 100,
+    "expected_per_serving": {
+      "Calories": 32.5,
+      "Protein": 0.6725,
+      "Fat": 0.07,
+      "Carbohydrates": 7.0425,
+      "Sodium": 0.25
+    }
+  },
+  {
+    "input": "100 g cooked enriched long-grain white rice",
+    "servings": 6,
+    "expected_fdc": 168878,
+    "expected_batch_g": 100,
+    "expected_per_serving": {
+      "Calories": 21.666666666666668,
+      "Protein": 0.4483333333333333,
+      "Fat": 0.04666666666666667,
+      "Carbohydrates": 4.695,
+      "Sodium": 0.16666666666666666
+    }
+  },
+  {
+    "input": "8 oz dry enriched pasta",
+    "servings": 1,
+    "expected_fdc": 169736,
+    "expected_batch_g": 226.796185,
+    "expected_per_serving": {
+      "Calories": 841.4138463500001,
+      "Protein": 29.574222523999996,
+      "Fat": 3.4246223935,
+      "Carbohydrates": 169.3487113395,
+      "Sodium": 13.6077711
+    }
+  },
+  {
+    "input": "8 oz dry enriched pasta",
+    "servings": 4,
+    "expected_fdc": 169736,
+    "expected_batch_g": 226.796185,
+    "expected_per_serving": {
+      "Calories": 210.35346158750002,
+      "Protein": 7.393555630999999,
+      "Fat": 0.856155598375,
+      "Carbohydrates": 42.337177834875,
+      "Sodium": 3.401942775
+    }
+  },
+  {
+    "input": "8 oz dry enriched pasta",
+    "servings": 6,
+    "expected_fdc": 169736,
+    "expected_batch_g": 226.796185,
+    "expected_per_serving": {
+      "Calories": 140.23564105833336,
+      "Protein": 4.929037087333333,
+      "Fat": 0.5707703989166667,
+      "Carbohydrates": 28.22478522325,
+      "Sodium": 2.2679618500000003
+    }
+  },
+  {
+    "input": "8 oz cooked enriched pasta without salt",
+    "servings": 1,
+    "expected_fdc": 169737,
+    "expected_batch_g": 226.796185,
+    "expected_per_serving": {
+      "Calories": 358.33797230000005,
+      "Protein": 13.154178730000002,
+      "Fat": 2.1092045205,
+      "Carbohydrates": 69.989302691,
+      "Sodium": 2.2679618500000003
+    }
+  },
+  {
+    "input": "8 oz cooked enriched pasta without salt",
+    "servings": 4,
+    "expected_fdc": 169737,
+    "expected_batch_g": 226.796185,
+    "expected_per_serving": {
+      "Calories": 89.58449307500001,
+      "Protein": 3.2885446825000004,
+      "Fat": 0.527301130125,
+      "Carbohydrates": 17.49732567275,
+      "Sodium": 0.5669904625000001
+    }
+  },
+  {
+    "input": "8 oz cooked enriched pasta without salt",
+    "servings": 6,
+    "expected_fdc": 169737,
+    "expected_batch_g": 226.796185,
+    "expected_per_serving": {
+      "Calories": 59.72299538333334,
+      "Protein": 2.192363121666667,
+      "Fat": 0.35153408675000003,
+      "Carbohydrates": 11.664883781833334,
+      "Sodium": 0.3779936416666667
+    }
+  },
+  {
+    "input": "2 lb raw skinless boneless chicken breast",
+    "servings": 1,
+    "expected_fdc": 171077,
+    "expected_batch_g": 907.18474,
+    "expected_per_serving": {
+      "Calories": 1088.621688,
+      "Protein": 204.1165665,
+      "Fat": 23.768240188,
+      "Carbohydrates": 0.0,
+      "Sodium": 408.233133
+    }
+  },
+  {
+    "input": "2 lb raw skinless boneless chicken breast",
+    "servings": 4,
+    "expected_fdc": 171077,
+    "expected_batch_g": 907.18474,
+    "expected_per_serving": {
+      "Calories": 272.155422,
+      "Protein": 51.029141625,
+      "Fat": 5.942060047,
+      "Carbohydrates": 0.0,
+      "Sodium": 102.05828325
+    }
+  },
+  {
+    "input": "2 lb raw skinless boneless chicken breast",
+    "servings": 6,
+    "expected_fdc": 171077,
+    "expected_batch_g": 907.18474,
+    "expected_per_serving": {
+      "Calories": 181.436948,
+      "Protein": 34.01942775,
+      "Fat": 3.9613733646666667,
+      "Carbohydrates": 0.0,
+      "Sodium": 68.0388555
+    }
+  },
+  {
+    "input": "2 lb roasted chicken breast meat only",
+    "servings": 1,
+    "expected_fdc": 171477,
+    "expected_batch_g": 907.18474,
+    "expected_per_serving": {
+      "Calories": 1496.854821,
+      "Protein": 281.408706348,
+      "Fat": 32.386495218,
+      "Carbohydrates": 0.0,
+      "Sodium": 671.3167076000001
+    }
+  },
+  {
+    "input": "2 lb roasted chicken breast meat only",
+    "servings": 4,
+    "expected_fdc": 171477,
+    "expected_batch_g": 907.18474,
+    "expected_per_serving": {
+      "Calories": 374.21370525,
+      "Protein": 70.352176587,
+      "Fat": 8.0966238045,
+      "Carbohydrates": 0.0,
+      "Sodium": 167.82917690000002
+    }
+  },
+  {
+    "input": "2 lb roasted chicken breast meat only",
+    "servings": 6,
+    "expected_fdc": 171477,
+    "expected_batch_g": 907.18474,
+    "expected_per_serving": {
+      "Calories": 249.47580349999998,
+      "Protein": 46.901451058,
+      "Fat": 5.397749203,
+      "Carbohydrates": 0.0,
+      "Sodium": 111.88611793333335
+    }
+  },
+  {
+    "input": "13.5 g olive oil retained",
+    "servings": 1,
+    "expected_fdc": 171413,
+    "expected_batch_g": 13.5,
+    "expected_per_serving": {
+      "Calories": 119.34,
+      "Protein": 0.0,
+      "Fat": 13.5,
+      "Carbohydrates": 0.0,
+      "Sodium": 0.27
+    }
+  },
+  {
+    "input": "13.5 g olive oil retained",
+    "servings": 4,
+    "expected_fdc": 171413,
+    "expected_batch_g": 13.5,
+    "expected_per_serving": {
+      "Calories": 29.835,
+      "Protein": 0.0,
+      "Fat": 3.375,
+      "Carbohydrates": 0.0,
+      "Sodium": 0.0675
+    }
+  },
+  {
+    "input": "13.5 g olive oil retained",
+    "servings": 6,
+    "expected_fdc": 171413,
+    "expected_batch_g": 13.5,
+    "expected_per_serving": {
+      "Calories": 19.89,
+      "Protein": 0.0,
+      "Fat": 2.25,
+      "Carbohydrates": 0.0,
+      "Sodium": 0.045000000000000005
+    }
+  },
+  {
+    "input": "4.5 g olive oil retained",
+    "servings": 1,
+    "expected_fdc": 171413,
+    "expected_batch_g": 4.5,
+    "expected_per_serving": {
+      "Calories": 39.78,
+      "Protein": 0.0,
+      "Fat": 4.5,
+      "Carbohydrates": 0.0,
+      "Sodium": 0.09
+    }
+  },
+  {
+    "input": "4.5 g olive oil retained",
+    "servings": 4,
+    "expected_fdc": 171413,
+    "expected_batch_g": 4.5,
+    "expected_per_serving": {
+      "Calories": 9.945,
+      "Protein": 0.0,
+      "Fat": 1.125,
+      "Carbohydrates": 0.0,
+      "Sodium": 0.0225
+    }
+  },
+  {
+    "input": "4.5 g olive oil retained",
+    "servings": 6,
+    "expected_fdc": 171413,
+    "expected_batch_g": 4.5,
+    "expected_per_serving": {
+      "Calories": 6.63,
+      "Protein": 0.0,
+      "Fat": 0.75,
+      "Carbohydrates": 0.0,
+      "Sodium": 0.015
+    }
+  },
+  {
+    "input": "1 g table salt",
+    "servings": 1,
+    "expected_fdc": 173468,
+    "expected_batch_g": 1,
+    "expected_per_serving": {
+      "Calories": 0.0,
+      "Protein": 0.0,
+      "Fat": 0.0,
+      "Carbohydrates": 0.0,
+      "Sodium": 387.58
+    }
+  },
+  {
+    "input": "1 g table salt",
+    "servings": 4,
+    "expected_fdc": 173468,
+    "expected_batch_g": 1,
+    "expected_per_serving": {
+      "Calories": 0.0,
+      "Protein": 0.0,
+      "Fat": 0.0,
+      "Carbohydrates": 0.0,
+      "Sodium": 96.895
+    }
+  },
+  {
+    "input": "1 g table salt",
+    "servings": 6,
+    "expected_fdc": 173468,
+    "expected_batch_g": 1,
+    "expected_per_serving": {
+      "Calories": 0.0,
+      "Protein": 0.0,
+      "Fat": 0.0,
+      "Carbohydrates": 0.0,
+      "Sodium": 64.59666666666666
+    }
+  }
+]

@@ -1,3 +1,4 @@
+import {importNutrition} from '../src/lib/import-nutrition.mjs';
 import { readFileSync,readdirSync } from 'node:fs';
 import { generateReviewedNutrition,adaptUSDAReview } from '../src/lib/reviewed-nutrition-generator.mjs';
 import { independentNutrition } from '../src/lib/nutrition-provenance.mjs';
@@ -20,7 +21,7 @@ for(const path of files){
  else if(old[id]){const a=adaptUSDAReview(old[id],oldData,addedSugar);res=generateReviewedNutrition({lines,yieldText,...a});}
  else{
   // The generator runs every recipe even when no reviewed map exists; existing independently reviewed snapshots are NOT copied into its inputs.
-  res=generateReviewedNutrition({lines,yieldText,review:null,data});
+  res=importNutrition({lines,yieldText});
   try{const s=read('../src/data/nutrition/'+id+'.json');res.legacyVerified=independentNutrition(id,s)&&s.fingerprint===nutritionInput(lines,yieldText,recipe.nutritionAs).fingerprint;}catch{}
  }
  const entry={id,status:res.status,reason:res.reason??null,legacyVerified:res.legacyVerified??false,creatorReported:creator[id]?.portions??null,
@@ -37,4 +38,4 @@ else{
  console.log('Recipes processed:',output.length);
 }
 
-if(args.includes('--check')){const failures=output.filter(e=>e.status==='unreviewed');if(failures.length){console.error('Nutrition review needed for: '+failures.map(f=>f.id).join(', '));process.exitCode=1}else console.log('Verified every selected recipe has current reviewed inputs (uncertainty stays explicit).')}
+if(args.includes('--check')){const failures=output.filter(e=>e.status==='unreviewed'||e.result.automatic);if(failures.length){console.error('Nutrition review needed for: '+failures.map(f=>f.id).join(', '));process.exitCode=1}else console.log('Verified every selected recipe has current reviewed inputs (uncertainty stays explicit).')}

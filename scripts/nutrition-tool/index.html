@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recipe calculator • The Conway Cookbook</title>
+<style>
+*{box-sizing:border-box}body{background:#f8f6ed;color:#203b32;font:16px/1.5 system-ui;margin:0}main{max-width:1100px;margin:auto;padding:4vw}header{border-bottom:2px solid;padding-bottom:12px;margin-bottom:25px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+b,small{letter-spacing:.08em;font-size:12px;text-transform:uppercase}h1,h2{font-family:Georgia,serif;margin:0 0 12px;font-weight:normal;line-height:1.15}h1{font-size:clamp(34px,5vw,54px)}h2{font-size:28px}section,aside,article{background:white;border:1px solid #d4d9ce;border-radius:12px;padding:22px;margin-bottom:18px;min-width:0}article{padding:15px;margin-bottom:8px;overflow-wrap:anywhere}p{margin:6px 0 12px}.grid{display:grid;grid-template-columns:1.4fr 1fr;gap:22px;align-items:start}
+input,textarea,button,select{font:inherit;padding:10px;border-radius:6px;border:1px solid #a6b3a9;max-width:100%;color:inherit;background:white}button{cursor:pointer;font-weight:600;padding:9px 14px}button:hover{background:#e5eee6}.primary{background:#205540;color:white}.primary:hover{background:#103b2a}textarea,select,input{width:100%;margin:5px 0 12px}textarea{resize:vertical}label{font-size:14px;font-weight:600}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.row>*{flex:1;min-width:105px}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td{border-top:1px solid #dfe2de;padding:7px 0}td:last-child{text-align:right}tr:first-child{font-weight:bold;font-size:21px}.warn{background:#fff2da;color:#723b13;padding:10px;border-radius:6px}summary{cursor:pointer;font-weight:600}a{color:#205540}#detail{font-size:14px}button:disabled{opacity:.5;cursor:default}footer{font-size:14px;margin:18px 0} @media(max-width:730px){.grid{display:block}main{padding:16px}section,aside{padding:16px}}
+</style>
+<main>
+<header><b>The Conway Cookbook</b><small>Offline · USDA FoodData Central</small></header>
+<h1>Recipe calculator</h1>
+<p>Enter one ingredient per line. Check the food and weight for each match before using the estimate.</p>
+<div class="grid"><div>
+<section>
+<label>Ingredients<textarea id="lines" rows="6" placeholder="100 g dry enriched pasta&#10;1 tablespoon olive oil"></textarea></label>
+<label>Portion method<select id="mode"><option value="count">Equal servings</option><option value="weight">Measured cooked weight</option></select></label>
+<div id="count"><label>Servings<input id="servings" type="number" value="4" min="0.01" step="any"></label></div>
+<div id="weight" hidden><div class="row"><label>Cooked batch (g)<input id="batch" type="number"></label><label>Portion (g)<input id="portion" type="number"></label></div></div>
+<div class="row"><button class="primary" id="calc">Calculate</button><button id="sample">Load example</button></div>
+</section>
+<h2>Ingredient review</h2><div id="detail">Matches will appear here.</div>
+</div><aside>
+<h2>Per serving</h2><p role="status" id="state">Waiting for ingredients.</p>
+<table aria-label="Nutrition per serving"><tbody id="values"></tbody></table>
+<p id="note">Unknown nutrients appear as a dash. A subtotal includes only ingredients with known amounts.</p>
+<button id="save" disabled>Export calculation</button></aside></div>
+<footer>Estimates use <a href="https://fdc.nal.usda.gov/data-documentation.html">USDA SR Legacy</a> generic foods and assume all entered amounts are consumed. For drained ingredients and cooking fats, use the weight actually eaten. No data is sent online.</footer>
+</main><script>/*BUNDLE*/</script></html>

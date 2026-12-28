@@ -1,11 +1,16 @@
+import {sameLines} from './nutrition-text.mjs';
 // Compatibility adapter for earlier USDA recipe reviews, backed by the same
 // reviewed generator used by brand and creator supplemental labels.
 import {adaptUSDAReview,generateReviewedNutrition} from './reviewed-nutrition-generator.mjs';
 
+/**
+ * @param {object|null} [addedSugarReview]
+ * @param {{brands:Array<{name:string,mgPerTeaspoon:number}>,teaspoonsByExactLine:Record<string,number>}|null} [saltReview]
+ */
 export function calculateUSDA(id, lines, yieldText, reviews, data, addedSugarReview = null, saltReview = null) {
   const review=reviews[id];
   if(!review||yieldText!==review.yield||!Number.isInteger(review.portionCount)||review.portionCount<1||
-    JSON.stringify(lines)!==JSON.stringify(review.items.map(item=>item.line)))return null;
+    !sameLines(lines,review.items))return null;
   let result;
   try {
     const adapted=adaptUSDAReview(review,data,addedSugarReview);
@@ -44,6 +49,7 @@ export function calculateUSDA(id, lines, yieldText, reviews, data, addedSugarRev
     Number.isFinite(sodium?.low)&&saltReview?.brands?.length===2
       ? saltReview.brands.map(b=>({name:b.name,mg:sodium.low+saltTeaspoons*b.mgPerTeaspoon/review.portionCount}))
       : [];
-  return {nutrients,parts,omitted,unresolved,portionCount:review.portionCount,servingDescription:review.servingDescription??null,
+  const subtotals=Object.fromEntries(Object.entries(result.nutrients).filter(([,v])=>v.status==="partial" && v.low!==null).map(([k,v])=>[k,v.low]));
+  return {nutrients,subtotals,parts,omitted,unresolved,portionCount:review.portionCount,servingDescription:review.servingDescription??null,
     assumptions:review.assumptions,knownAddedSugar,knownSodium,sodiumScenarios};
 }

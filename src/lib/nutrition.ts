@@ -1,3 +1,4 @@
+import { importNutrition } from './import-nutrition.mjs';
 import { ingredients, type Recipe } from './recipes';
 import { nutritionInput } from './nutrition-input.mjs';
 import { reportedNutrition, reportedNutrientName } from './nutrition-creator.mjs';
@@ -73,9 +74,9 @@ export function nutritionFor(recipe: Recipe) {
   if (reported) {
     const primary: PortionEstimate = reported.primary;
     const reviewed = ingredientReviews[recipe.id as keyof typeof ingredientReviews];
-    const supplement = reviewed && reviewed.source === recipe.data.source?.url
+    const supplement = reviewed && 'source' in reviewed && reviewed.source === recipe.data.source?.url
       ? generateReviewedNutrition({lines,yieldText,review:reviewed,data:ingredientSources,portionCount:primary.portions}) : null;
-    const computed = supplement && 'nutrients' in supplement ? supplement : null;
+    const computed = supplement?.nutrients ? supplement : null;
     const panel = blankPanel(recipe, computed
       ? 'Calories, protein, fat and carbohydrate are the creator’s reported figures; all ≈ values and values marked “known” are separate calculated ingredient estimates for the stated scenario. ' + computed.assumptions
       : 'Creator-reported estimates supplied with this recipe; not an independent calculation. Unreported nutrients are unavailable.');
@@ -91,7 +92,7 @@ export function nutritionFor(recipe: Recipe) {
     const variants = computed && 'variants' in reviewed ? reviewed.variants?.map(v=>{
       const changed={...reviewed,items:reviewed.items.map(i=>v.replace[i.line as keyof typeof v.replace]?{line:i.line,components:v.replace[i.line as keyof typeof v.replace]}:i)};
       const result=generateReviewedNutrition({lines,yieldText,review:changed,data:ingredientSources,portionCount:primary.portions});
-      if(!('nutrients' in result))return '';
+      if(!result.nutrients)return '';
       return v.name+': '+['Calories','Fat','Protein','Carbohydrates','Sodium'].map(k=>{const x=result.nutrients[k];return k+' '+(x.low===null?'unknown':(x.status==='partial'?'known subtotal ':'≈ ')+x.low.toFixed(k==='Calories'||k==='Sodium'?0:1)+' '+x.unit)}).join(' · ')+'. '+v.assumptions;
     }) : [];
     return {
@@ -105,7 +106,7 @@ export function nutritionFor(recipe: Recipe) {
         const amount = key ? primary[key] : undefined;
         if(typeof amount==='number' && Number.isFinite(amount))return {name,indent,value:name==='Calories'?String(amount):`${amount} ${unit}`,daily:daily?dailyValue(name,amount,daily):''};
         const estimate = computed?.nutrients[source ?? name];
-        if(!estimate || estimate.low===null || (estimate.status==='partial'&&estimate.low===0))return {name,indent,value:'—',daily:''};
+        if(!estimate || estimate.low===null || estimate.high===null || (estimate.status==='partial'&&estimate.low===0))return {name,indent,value:'—',daily:''};
         const value=estimate.low===estimate.high ? amountText(estimate.low,unit,name) : amountText(estimate.low,unit,name)+'–'+amountText(estimate.high,unit,name);
         return {name,indent,value:estimate.status==='partial' ? value+' known*' : '≈ '+value,daily:daily&&estimate.status==='estimate'?dailyValue(name,estimate.low,daily):''};
       }),
@@ -116,15 +117,22 @@ export function nutritionFor(recipe: Recipe) {
   // the recipe has no creator macro report. Existing reviewed USDA snapshots are
   // kept as-is until explicitly remapped.
   const newReview = ingredientReviews[recipe.id as keyof typeof ingredientReviews];
-  if(newReview && (!('source' in newReview) || !newReview.source || newReview.source===recipe.data.source?.url)){
-    const generated=generateReviewedNutrition({lines,yieldText,review:newReview,data:ingredientSources});
+  if(newReview || (!(recipe.id in usdaReviews) && !snapshots[`../data/nutrition/${recipe.id}.json`])){
+    const generated = newReview
+      ? (!('source' in newReview) || !newReview.source || newReview.source===recipe.data.source?.url
+        ? generateReviewedNutrition({lines,yieldText,review:newReview,data:ingredientSources}) : null)
+      : importNutrition({lines,yieldText});
+    if (!generated || !('nutrients' in generated) || !generated.nutrients) {
+      return blankPanel(recipe,generated?.reason ?? 'Review the changed recipe source or ingredient list.');
+    }
+    if (!generated.parts.length) return blankPanel(recipe,'No reliable food matches. Confirm edible weights, food state and product labels.');
     if('nutrients' in generated){
       const panel=blankPanel(recipe,generated.assumptions);
       return {...panel,kind:'usda' as const,supplementParts:generated.parts as SupplementPart[],
         supplementIssues:[...Object.entries(generated.nutrients).flatMap(([name,v])=>v.unknown.length?[{name,reason:v.unknown.join('; ')}]:[]),...generated.omissions.map(i=>({name:i.line,reason:i.reason}))],
         rows:labelNutrients.map(({name,source,unit,indent,daily})=>{
           const est=generated.nutrients[source??name];
-          if(!est||est.low===null||(est.status==='partial'&&est.low===0))return{name,indent,value:'—',daily:''};
+          if(!est||est.low===null||est.high===null||(est.status==='partial'&&est.low===0))return{name,indent,value:'—',daily:''};
           const val=est.low===est.high?name==='Calories'?String(Math.round(est.low)):amountText(est.low,unit,name):amountText(est.low,unit,name)+'–'+amountText(est.high,unit,name);
           return{name,indent,value:est.status==='partial'?val+' known*':'≈ '+val,daily:daily&&est.status==='estimate'?dailyValue(name,est.low,daily):''};
         })
@@ -147,6 +155,10 @@ export function nutritionFor(recipe: Recipe) {
       assumptions: (partial ? 'Not enough information to calculate a full recipe estimate. ' : 'Estimated from quantified listed ingredients only; cooked serving weight and actual prepared yield not measured. ') + usda.assumptions + ' Added sugar counts reviewed plain ingredients and added sweeteners; "At least" means only quantified added sugars are counted, with others unknown.' + (usda.sodiumScenarios.length ? ' Sodium is a two-brand estimate (Diamond Crystal vs Morton kosher salt, all measured salt retained); other brands and cooking losses may differ. Unmeasured salt, including salt absorbed from cooking water, is not counted.' : usda.knownSodium !== null ? ' Sodium marked counted excludes unquantified or unmatched sodium sources; it is not the full recipe total.' : ''),
       rows: labelNutrients.map(({ name, source, unit, daily, indent }) => {
         const amount = usda.nutrients[source ?? name] ?? null;
+        const subtotal = usda.subtotals[source ?? name];
+        if (amount===null && subtotal!=null && subtotal>0 && (name==='Calories' || name.endsWith('Fat'))) {
+          return {name,indent,value:labelValue(name,subtotal,unit)+' counted',daily:''};
+        }
         // Lower bounds are intentionally rounded down and never presented as total or %DV.
         const lower = source === 'Added Sugar' && amount === null && usda.knownAddedSugar !== null && usda.knownAddedSugar >= .1
           ? `At least ${Math.floor(usda.knownAddedSugar * 10) / 10} g` : null;
@@ -173,7 +185,7 @@ export function nutritionFor(recipe: Recipe) {
   const input = nutritionInput(lines, yieldText, recipe.data.nutritionAs);
   const snapshot = snapshots[`../data/nutrition/${recipe.id}.json`];
   // Public display is limited to separately verified snapshots. Provider-derived or unknown data is quarantined pending rights review.
-  if (!snapshot || !independentNutrition(recipe.id, snapshot) || snapshot.fingerprint !== input.fingerprint || !snapshot.rows.length) return null;
+  if (!input.servings || !snapshot || !independentNutrition(recipe.id, snapshot) || snapshot.fingerprint !== input.fingerprint || !snapshot.rows.length) return null;
 
   // Any yield that isn't a bare number ("About 8", "4 to 6", "6–8", "About 36 cookies",
   // "48 servings (1 teaspoon each)") was calculated as one whole batch. Split it here,
@@ -190,7 +202,8 @@ export function nutritionFor(recipe: Recipe) {
     : piece ? `1 ${piece}`
     : each ? `${each} (1 of ${portionCount})`
     : portionCount === 1 ? '1 serving (entire recipe)' : `1 of ${portionCount} servings`;
-  const scale = portionCount / input.servings;
+  const servings = input.servings;
+  const scale = portionCount / servings;
 
   const rows = labelNutrients.map(({ name, source, unit, daily, indent }) => {
     const saved = snapshot.rows.find((item) => item.name === (source ?? name) || item.name === name);
@@ -245,7 +258,7 @@ export function nutritionFor(recipe: Recipe) {
       const line = input.ingredients[i];
       const g = estimateGrams(line), per = caloriesPerGram(line);
       if (g === null || per === null || g < 10) return [];
-      const expected = g * per * (/\bbone-in\b/i.test(line) ? .75 : 1), actual = calories * input.servings;
+      const expected = g * per * (/\bbone-in\b/i.test(line) ? .75 : 1), actual = calories * servings;
       const off = expected > 30 ? actual / expected : 1;
       return off < .5 || off > 2 ? [`${line}: ${Math.round(actual / portionCount)} calories per serving, where about ${Math.round(expected / portionCount)} is typical`] : [];
     });
@@ -258,7 +271,7 @@ export function nutritionFor(recipe: Recipe) {
     caloricBreakdown: snapshot.caloricBreakdown,
     // Package-style lines, estimated from the recipe itself.
     statement: ingredientStatement(lines),
-    sources: snapshot.sources, assumptions: snapshot.assumptions,
+    sources: snapshot.sources ?? [], assumptions: snapshot.assumptions,
     note: recipe.data.nutritionNote,
     // Lines counted differently from how the recipe lists them, for the explanation.
     counted: Object.entries(recipe.data.nutritionAs ?? {}).filter(([line]) => lines.includes(line)).map(([line, as]) => ({ line, as })),

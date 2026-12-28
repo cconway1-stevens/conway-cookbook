@@ -96,7 +96,12 @@
       {
         "line": "Cooking spray, for the pie pan",
         "excluded": "Unmeasured cooking spray omitted.",
-        "mask": []
+        "mask": [
+          "Calories",
+          "Fat",
+          "Saturated Fat",
+          "Trans Fat"
+        ]
       },
       {
         "line": "6 small Granny Smith apples (about 2 pounds)",
@@ -613,6 +618,12 @@
             "portion": 92512,
             "factor": 3
           }
+        ],
+        "extraUnknown": [
+          "Calories",
+          "Fat",
+          "Saturated Fat",
+          "Trans Fat"
         ]
       },
       {
@@ -1503,7 +1514,12 @@
       {
         "line": "Butter, for the pan",
         "excluded": "Unmeasured butter for pan omitted.",
-        "mask": []
+        "mask": [
+          "Calories",
+          "Fat",
+          "Saturated Fat",
+          "Trans Fat"
+        ]
       },
       {
         "line": "1 loaf French bread (13 to 16 ounces)",
@@ -1959,6 +1975,12 @@
             "factor": 3,
             "note": "Recipe estimates three tablespoons consumed; extra brushing oil unmeasured."
           }
+        ],
+        "extraUnknown": [
+          "Calories",
+          "Fat",
+          "Saturated Fat",
+          "Trans Fat"
         ]
       },
       {
@@ -2773,6 +2795,12 @@
             "portion": 88667,
             "factor": 3
           }
+        ],
+        "extraUnknown": [
+          "Calories",
+          "Fat",
+          "Saturated Fat",
+          "Trans Fat"
         ]
       },
       {

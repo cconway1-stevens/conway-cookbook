@@ -63,6 +63,20 @@ jobs:
           path=$(python3 scripts/import-recipe.py --url "$RECIPE_URL" --category "$RECIPE_CATEGORY")
           [[ "$path" =~ ^src/content/recipes/[a-z0-9-]+\.json$ && -f "$path" ]]
           echo "file=${path##*/}" >> "$GITHUB_OUTPUT"
+      - name: Calculate nutrition and identify missing evidence
+        env:
+          FILE: ${{ steps.recipe.outputs.file }}
+        run: |
+          node scripts/nutrition-import.mjs "src/content/recipes/$FILE" > nutrition-review.json || {
+            status=$?
+            if [ "$status" -ne 2 ]; then exit "$status"; fi
+            echo "::warning::Nutrition needs ingredient or portion review. See nutrition-review.json"
+          }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nutrition-review-${{ github.run_attempt }}
+          path: nutrition-review.json
+          retention-days: 7
       - run: npm ci --omit=dev
       - run: npm run build
       - uses: actions/upload-artifact@v4

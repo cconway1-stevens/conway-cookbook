@@ -2,6 +2,7 @@
 // "armed" is a preference, not permission or capture. No audio is used outside active scope.
 export const MIC_PREFERENCE_KEY = 'conway-hands-free-mode';
 const validMode = mode => mode === 'local' || mode === 'browser';
+/** @param {{initialMode?:string|null,save?:(mode:string|null)=>void,visible?:()=>boolean,changed?:(state:unknown)=>void}} [options] */
 export function createMicSession({ initialMode, save, visible = () => true, changed = () => {} } = {}) {
   let mode = validMode(initialMode) ? initialMode : null;
   let phase = mode ? 'ready' : 'off', message = '', scope = null, generation = 0, stopCapture = null;

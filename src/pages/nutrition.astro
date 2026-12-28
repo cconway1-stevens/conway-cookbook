@@ -30,7 +30,7 @@ const daily = labelNutrients.filter((n) => n.daily);
 <article class="wrap how">
   <p class="how-kicker">The Nutrition Facts on our recipes</p>
   <h1>How nutrition is calculated</h1>
-  <p class="how-lede">Every label in the cookbook is an <strong>estimate worked out from the ingredient list</strong>, the same way most recipe sites and many food companies do it. Nothing is sent to a lab. This page shows each step, what can go wrong, and the checks that run on every recipe so you don’t have to take the numbers on faith.</p>
+  <p class="how-lede">Nutrition values are ingredient-based estimates, not measured in a lab. <strong>Some labels are temporarily unavailable while we verify data provenance and publication rights.</strong> This page explains the method and checks for independently verified nutrition estimates.</p>
 
   <nav class="how-toc" aria-label="On this page">
     <a href="#steps">The six steps</a><a href="#example">A worked example</a><a href="#usda">How USDA does it</a><a href="#adjust">What we adjust</a><a href="#rounding">Rounding</a><a href="#accuracy">How accurate?</a><a href="#checks">Automatic checks</a><a href="#yourself">Check it yourself</a><a href="#allergies">Food allergies</a>
@@ -47,7 +47,7 @@ const daily = labelNutrients.filter((n) => n.daily);
     <h2 id="steps-title">The six steps</h2>
     <ol class="flow">
       <li><b>1</b><h3>Read the recipe</h3><p>Each ingredient line, like <q>4 cups medium cheddar</q>, and the yield, like <q>About 12</q>.</p></li>
-      <li><b>2</b><h3>Match each food</h3><p><a href="https://spoonacular.com/food-api">Spoonacular</a> reads the amount, unit, and food, converts it to grams, and looks it up in nutrient data built on USDA’s food tables.</p></li>
+      <li><b>2</b><h3>Match each food</h3><p>Use independently verified ingredient composition data (for example, USDA FoodData Central or the actual manufacturer label) to identify the food and measured amount. Automatic third-party estimates are paused pending a rights review.</p></li>
       <li><b>3</b><h3>Count what you eat</h3><p>Where cooking changes a food or some of it stays in the pan, the recipe says what to count instead. <a href="#adjust">See how.</a></p></li>
       <li><b>4</b><h3>Add up the batch</h3><p>Every nutrient from every ingredient is added together for the whole recipe.</p></li>
       <li><b>5</b><h3>Divide by servings</h3><p>The batch total is split by the yield. For a range like <q>6 to 8</q>, it uses 8, the smaller portion.</p></li>
@@ -84,7 +84,7 @@ const daily = labelNutrients.filter((n) => n.daily);
     <ul class="bars" aria-label="Share of alcohol left after cooking">
       {alcohol.map(([how, left]) => <li><span class="bar-label">{how}</span><span class="bar"><span style={`width: ${left}%`}></span></span><b>{left}%</b></li>)}
     </ul>
-    <p class="how-small">Our bread puddings stir their bourbon or rum into the sauce off the heat, and the coquito is never heated, so their labels count all of it.</p>
+    <p class="how-small">Our bread puddings stir their bourbon or rum into the sauce off the heat, and the coquito is never heated, so a future estimate should account for alcohol.</p>
   </section>
 
   <section id="adjust" aria-labelledby="adjust-title">
@@ -95,7 +95,7 @@ const daily = labelNutrients.filter((n) => n.daily);
         <ul>{Object.entries(r.data.nutritionAs!).map(([line, as]) => <li>{line} → <strong>{as || 'left out'}</strong></li>)}</ul>
       </li>)}
     </ul>
-    <p>Where USDA has data for the cooked food, like roasted chicken thighs, we use that. Otherwise the share we count is an estimate, and the recipe says so.</p>
+    <p>Where USDA has data for the cooked food, like roasted chicken thighs, a permitted estimate may use that. Otherwise the share counted is an estimate.</p>
   </section>
 
   <section id="rounding" aria-labelledby="rounding-title">
@@ -125,7 +125,7 @@ const daily = labelNutrients.filter((n) => n.daily);
       <li><strong>Cooking.</strong> Fat and water cook out, and some ingredients stay behind. See <a href="#adjust">what we adjust</a>.</li>
       <li><strong>Portions.</strong> A serving is the recipe divided evenly. Your slice may be bigger.</li>
     </ul>
-    <p>When we checked the <a href={recipeUrl('hersheys-chocolate-cake')}>chocolate cake</a> against Hershey’s own label, carbohydrate, sugar, and protein matched within a gram, and the ingredients add up to 514 calories against Hershey’s 530, about 3% apart.</p>
+    <p>Compare estimates against an independently published manufacturer label when the recipe, ingredients and portions match. Differences should be investigated before publication.</p>
   </section>
 
   <section id="checks" aria-labelledby="checks-title">
@@ -134,10 +134,10 @@ const daily = labelNutrients.filter((n) => n.daily);
     <div class="how-cards three">
       <div class="how-card"><h3>Calories match the nutrients</h3><p>Protein and carbohydrate carry 4 calories a gram, fat 9, alcohol 7. Those should add up to the calories within 15%.</p>
         <p class="atwater" aria-hidden="true"><span class="a-p">4</span><span class="a-c">4</span><span class="a-f">9</span><span class="a-a">7</span></p></div>
-      <div class="how-card"><h3>Label equals its ingredients</h3><p>The label is the sum of the ingredients, so the two must agree within 5%. This is how the cake’s missing oil came to light.</p></div>
-      <div class="how-card"><h3>Each ingredient looks right</h3><p>Each match is compared with typical calories for its estimated weight. A half cup of oil should be close to 960 calories; if it comes back at 16, it’s flagged.</p></div>
+      <div class="how-card"><h3>Label equals its ingredients</h3><p>The label is the sum of the ingredients, so the two must agree within 5%. Large differences should be investigated.</p></div>
+      <div class="how-card"><h3>Each ingredient looks right</h3><p>Each match is compared with typical calories for its estimated weight. A half cup of oil should be close to 960 calories; an unexpectedly low value should be flagged.</p></div>
     </div>
-    <p class="how-tally"><b class="t-pass">{count('pass')}</b> passed · <b class="t-flag">{count('flag')}</b> {count('flag') === 1 ? 'needs' : 'need'} a look · <b class="t-skip">{count('skip')}</b> waiting for the next nutrition run</p>
+    <p class="how-tally"><b class="t-pass">{count('pass')}</b> passed · <b class="t-flag">{count('flag')}</b> {count('flag') === 1 ? 'needs' : 'need'} a look · <b class="t-skip">{count('skip')}</b> unavailable or awaiting verification</p>
     <div class="audit-wrap"><table class="how-table audit">
       <thead><tr><th scope="col">Recipe</th><th scope="col">Calories per serving</th><th scope="col">Matches nutrients</th><th scope="col">Equals ingredients</th><th scope="col">Each ingredient</th></tr></thead>
       <tbody>{audit.map(({ recipe, nutrition }) => <tr>
@@ -145,7 +145,7 @@ const daily = labelNutrients.filter((n) => n.daily);
         {nutrition ? <>
           <td>{nutrition.rows[0].value}</td>
           {nutrition.checks.map(({ status, detail }) => <td class={`is-${status}`} title={detail}><span aria-hidden="true">{status === 'pass' ? '✓' : status === 'flag' ? '!' : '–'}</span><span class="vh">{status === 'pass' ? 'Passed' : status === 'flag' ? 'Needs a look' : 'Not checked yet'}: {detail}</span></td>)}
-        </> : <td colspan="4" class="is-skip">Being recalculated</td>}
+        </> : <td colspan="4" class="is-skip">Estimate unavailable</td>}
       </tr>)}</tbody>
     </table></div>
   </section>
@@ -168,7 +168,7 @@ const daily = labelNutrients.filter((n) => n.daily);
       <li><a href="https://www.law.cornell.edu/cfr/text/21/101.9">21 CFR 101.9, Nutrition labeling of food</a></li>
       <li><a href="https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels">FDA: Daily Value on the Nutrition and Supplement Facts labels</a></li>
       <li><a href="https://fdc.nal.usda.gov/">USDA FoodData Central</a></li>
-      <li><a href="https://spoonacular.com/food-api/docs">Spoonacular food API</a></li>
+      <li><a href="https://fdc.nal.usda.gov/">USDA FoodData Central</a></li>
     </ul>
   </section>
 </article>

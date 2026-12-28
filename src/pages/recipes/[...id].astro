@@ -218,7 +218,7 @@ const q = (key: string, value: string) => `${base}recipes/?${key}=${encodeURICom
           </>}
           <p>Data: {nutrition.sources ? nutrition.sources.map(({ name, url }, i) => <>{i > 0 && ' · '}<a href={url}>{name}</a></>) : <a href="https://spoonacular.com/food-api">Spoonacular</a>}.</p>
         </section>
-      </> : <section class="nutrition-guide"><h2>Nutrition Facts</h2><AllergenNotice recipe={recipe} /><p>An estimate for the current ingredients and yield is unavailable. It’s calculated again automatically the next time nutrition is saved.</p>
+      </> : <section class="nutrition-guide"><h2>Nutrition Facts</h2><AllergenNotice recipe={recipe} /><p>A verified estimate for the current ingredients and yield is unavailable. Nutrition figures are temporarily withheld while data provenance and publication rights are reviewed. Ingredient allergy information remains available.</p>
         {data.nutritionNote && <p>{data.nutritionNote}</p>}
         {data.nutritionAs && <>
           <p>To count what you eat rather than everything that goes in the pan, these lines are calculated differently:</p>

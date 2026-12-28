@@ -6,6 +6,7 @@ import { caloriesPerGram, estimateGrams, ingredientStatement } from './ingredien
 interface Nutrient { name: string; amount: number; unit: string }
 interface Snapshot {
   fingerprint: string;
+  provenance?: 'independent';
   rows: Nutrient[];
   // Saved by scripts/save-nutrition.mjs from version 2 on.
   version?: number;
@@ -15,6 +16,7 @@ interface Snapshot {
   sources?: { name: string; url: string }[];
   assumptions?: string;
 }
+import { independentNutrition } from './nutrition-provenance.mjs';
 const snapshots = import.meta.glob<Snapshot>('../data/nutrition/*.json', { eager: true, import: 'default' });
 
 const amountText = (amount: number, unit: string, name = '') =>
@@ -49,7 +51,8 @@ export function nutritionFor(recipe: Recipe) {
   const lines = ingredients(recipe).flatMap(group => group.items);
   const input = nutritionInput(lines, yieldText, recipe.data.nutritionAs);
   const snapshot = snapshots[`../data/nutrition/${recipe.id}.json`];
-  if (snapshot?.fingerprint !== input.fingerprint || !snapshot.rows.length) return null;
+  // Public display is limited to separately verified snapshots. Provider-derived or unknown data is quarantined pending rights review.
+  if (!snapshot || !independentNutrition(recipe.id, snapshot) || snapshot.fingerprint !== input.fingerprint || !snapshot.rows.length) return null;
 
   // Any yield that isn't a bare number ("About 8", "4 to 6", "6–8", "About 36 cookies",
   // "48 servings (1 teaspoon each)") was calculated as one whole batch. Split it here,

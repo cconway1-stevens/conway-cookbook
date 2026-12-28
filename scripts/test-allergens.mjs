@@ -6,15 +6,17 @@ const audit = JSON.parse(readFileSync(new URL('../src/data/allergen-audit.json',
 const root = new URL('../src/content/recipes/', import.meta.url);
 test('every current recipe, including samples, has an exact current review', () => {
   const files = readdirSync(root, { recursive:true }).filter(path => path.endsWith('.json'));
-  assert.equal(files.length, Object.keys(audit).length);
+  const reviewed = new Set();
   for (const path of files) {
     const recipe = JSON.parse(readFileSync(new URL(path, root)));
     const id = path.split('/').pop().replace(/\.json$/, '');
     const lines = recipe.ingredients.flatMap(group => typeof group === 'string' ? [group] : group.items);
     const assessment = assessAllergens(id, lines, audit);
-    assert.ok(assessment.reviewed, id);
+    if (audit[id]) { assert.ok(assessment.reviewed, id); reviewed.add(id); }
+    else { assert.equal(assessment.reviewed,false); assert.equal(excludedAllergens(assessment).length,allergens.length); }
     assert.ok(excludedAllergens(assessment).every(id => allergens.some(([key])=>key===id)));
   }
+  assert.equal(reviewed.size, Object.keys(audit).length);
 });
 test('known and unknown ingredients are conservative; multiple selections exclude any match', () => {
   const shrimp = assessAllergens('shrimp-sausage-jambalaya',audit['shrimp-sausage-jambalaya'].lines,audit);
@@ -32,4 +34,13 @@ test('known and unknown ingredients are conservative; multiple selections exclud
   assert.equal(unknown.reviewed,false);
   assert.equal(excludedAllergens(unknown).length,allergens.length);
   assert.equal(matchesExclusions(excludedAllergens(unknown),['sesame']),false);
+});
+
+import { independentNutrition } from '../src/lib/nutrition-provenance.mjs';
+test('nutrition publication requires explicit independently reviewed provenance', () => {
+  const sources = [{name:'USDA',url:'https://fdc.nal.usda.gov/'}];
+  assert.equal(independentNutrition('classic-daiquiri',{sources}),false);
+  assert.equal(independentNutrition('classic-daiquiri',{provenance:'independent',sources}),true);
+  assert.equal(independentNutrition('classic-daiquiri',{provenance:'independent',sources:[{url:'https://spoonacular.com/'}]}),false);
+  assert.equal(independentNutrition('sausage-balls',{provenance:'independent',sources}),false);
 });

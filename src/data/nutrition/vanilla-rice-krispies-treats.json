@@ -1,7 +1,177 @@
 {
   "fingerprint": "ad429eee7750b072541089a5a2f7774ee88f7112a1345dd51b762a1b83188b6e",
   "version": 3,
-  "rows": [],
+  "rows": [
+    {
+      "name": "Calories",
+      "amount": 122.88,
+      "unit": "kcal"
+    },
+    {
+      "name": "Fat",
+      "amount": 3.1,
+      "unit": "g"
+    },
+    {
+      "name": "Saturated Fat",
+      "amount": 1.86,
+      "unit": "g"
+    },
+    {
+      "name": "Cholesterol",
+      "amount": 7.53,
+      "unit": "mg"
+    },
+    {
+      "name": "Sodium",
+      "amount": 106.27,
+      "unit": "mg"
+    },
+    {
+      "name": "Carbohydrates",
+      "amount": 23.4,
+      "unit": "g"
+    },
+    {
+      "name": "Sugar",
+      "amount": 11.31,
+      "unit": "g"
+    },
+    {
+      "name": "Protein",
+      "amount": 1.06,
+      "unit": "g"
+    },
+    {
+      "name": "Vitamin D",
+      "amount": 0.7,
+      "unit": "µg"
+    },
+    {
+      "name": "Iron",
+      "amount": 3.23,
+      "unit": "mg"
+    },
+    {
+      "name": "Fiber",
+      "amount": 0,
+      "unit": "g"
+    }
+  ],
+  "more": [
+    {
+      "name": "Net Carbohydrates",
+      "amount": 23.33,
+      "unit": "g"
+    },
+    {
+      "name": "Alcohol",
+      "amount": 0.17,
+      "unit": "g"
+    },
+    {
+      "name": "Alcohol %",
+      "amount": 0.67,
+      "unit": "%"
+    },
+    {
+      "name": "Vitamin E",
+      "amount": 2.87,
+      "unit": "mg"
+    },
+    {
+      "name": "Folate",
+      "amount": 64.33,
+      "unit": "µg"
+    },
+    {
+      "name": "Vitamin A",
+      "amount": 785.92,
+      "unit": "IU"
+    },
+    {
+      "name": "Vitamin B12",
+      "amount": 0.77,
+      "unit": "µg"
+    },
+    {
+      "name": "Vitamin B1",
+      "amount": 0.19,
+      "unit": "mg"
+    },
+    {
+      "name": "Vitamin B6",
+      "amount": 0.25,
+      "unit": "mg"
+    },
+    {
+      "name": "Vitamin B3",
+      "amount": 1.9,
+      "unit": "mg"
+    },
+    {
+      "name": "Vitamin B2",
+      "amount": 0.14,
+      "unit": "mg"
+    },
+    {
+      "name": "Vitamin C",
+      "amount": 6.65,
+      "unit": "mg"
+    },
+    {
+      "name": "Manganese",
+      "amount": 0.14,
+      "unit": "mg"
+    },
+    {
+      "name": "Selenium",
+      "amount": 2.4,
+      "unit": "µg"
+    },
+    {
+      "name": "Copper",
+      "amount": 0.04,
+      "unit": "mg"
+    },
+    {
+      "name": "Phosphorus",
+      "amount": 15.42,
+      "unit": "mg"
+    },
+    {
+      "name": "Zinc",
+      "amount": 0.16,
+      "unit": "mg"
+    }
+  ],
+  "caloricBreakdown": {
+    "percentProtein": 3.4,
+    "percentFat": 22.2,
+    "percentCarbs": 74.4
+  },
+  "ingredients": [
+    {
+      "name": "butter",
+      "calories": 25.09
+    },
+    {
+      "name": "marshmallows",
+      "calories": 56.34
+    },
+    {
+      "name": "vanilla extract",
+      "calories": 1.44
+    },
+    {
+      "name": "salt",
+      "calories": 0
+    },
+    {
+      "name": "rice krispies cereal",
+      "calories": 40.01
+    }
+  ],
   "sources": [
     {
       "name": "Kellogg’s original cereal label",

@@ -1,8 +1,133 @@
 {
   "fingerprint": "cc0fae280e75feeb6c62053b472be4e911884fef7a02ae17269ec9365db786c0",
   "version": 3,
-  "rows": [],
-  "unmatched": [],
+  "rows": [
+    {
+      "name": "Calories",
+      "amount": 262.46,
+      "unit": "kcal"
+    },
+    {
+      "name": "Fat",
+      "amount": 0.02,
+      "unit": "g"
+    },
+    {
+      "name": "Saturated Fat",
+      "amount": 0,
+      "unit": "g"
+    },
+    {
+      "name": "Cholesterol",
+      "amount": 0,
+      "unit": "mg"
+    },
+    {
+      "name": "Sodium",
+      "amount": 21.74,
+      "unit": "mg"
+    },
+    {
+      "name": "Carbohydrates",
+      "amount": 25.69,
+      "unit": "g"
+    },
+    {
+      "name": "Sugar",
+      "amount": 23.64,
+      "unit": "g"
+    },
+    {
+      "name": "Protein",
+      "amount": 0.13,
+      "unit": "g"
+    },
+    {
+      "name": "Calcium",
+      "amount": 10.1,
+      "unit": "mg"
+    },
+    {
+      "name": "Iron",
+      "amount": 1.17,
+      "unit": "mg"
+    },
+    {
+      "name": "Potassium",
+      "amount": 55.94,
+      "unit": "mg"
+    },
+    {
+      "name": "Fiber",
+      "amount": 0,
+      "unit": "g"
+    }
+  ],
+  "more": [
+    {
+      "name": "Net Carbohydrates",
+      "amount": 25.57,
+      "unit": "g"
+    },
+    {
+      "name": "Alcohol",
+      "amount": 24,
+      "unit": "g"
+    },
+    {
+      "name": "Alcohol %",
+      "amount": 17.05,
+      "unit": "%"
+    },
+    {
+      "name": "Vitamin C",
+      "amount": 9.24,
+      "unit": "mg"
+    },
+    {
+      "name": "Vitamin B1",
+      "amount": 0.05,
+      "unit": "mg"
+    },
+    {
+      "name": "Magnesium",
+      "amount": 6.18,
+      "unit": "mg"
+    },
+    {
+      "name": "Vitamin B2",
+      "amount": 0.02,
+      "unit": "mg"
+    },
+    {
+      "name": "Copper",
+      "amount": 0.03,
+      "unit": "mg"
+    }
+  ],
+  "caloricBreakdown": {
+    "percentProtein": 0.5,
+    "percentFat": 0.2,
+    "percentCarbs": 99.3
+  },
+  "ingredients": [
+    {
+      "name": "rum",
+      "calories": 169.78
+    },
+    {
+      "name": "lime juice",
+      "calories": 7.7
+    },
+    {
+      "name": "simple syrup",
+      "calories": 84.98
+    },
+    {
+      "name": "ice",
+      "calories": 0
+    }
+  ],
   "sources": [
     {
       "name": "TTB spirits serving reference",

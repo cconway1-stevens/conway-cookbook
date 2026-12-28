@@ -1,0 +1,260 @@
+{
+  "fingerprint": "988d073a4ac8ebce89329c71720ddea325fa8cab3ccbc81635c94c2634df50e6",
+  "version": 3,
+  "rows": [
+    {
+      "name": "Calories",
+      "amount": 889.21,
+      "unit": "kcal"
+    },
+    {
+      "name": "Fat",
+      "amount": 56.27,
+      "unit": "g"
+    },
+    {
+      "name": "Saturated Fat",
+      "amount": 13.07,
+      "unit": "g"
+    },
+    {
+      "name": "Cholesterol",
+      "amount": 239.27,
+      "unit": "mg"
+    },
+    {
+      "name": "Sodium",
+      "amount": 1646.94,
+      "unit": "mg"
+    },
+    {
+      "name": "Carbohydrates",
+      "amount": 51.58,
+      "unit": "g"
+    },
+    {
+      "name": "Fiber",
+      "amount": 6.43,
+      "unit": "g"
+    },
+    {
+      "name": "Sugar",
+      "amount": 11.87,
+      "unit": "g"
+    },
+    {
+      "name": "Protein",
+      "amount": 51.25,
+      "unit": "g"
+    },
+    {
+      "name": "Vitamin D",
+      "amount": 0.94,
+      "unit": "µg"
+    },
+    {
+      "name": "Calcium",
+      "amount": 164.94,
+      "unit": "mg"
+    },
+    {
+      "name": "Iron",
+      "amount": 4.01,
+      "unit": "mg"
+    },
+    {
+      "name": "Potassium",
+      "amount": 1085.89,
+      "unit": "mg"
+    }
+  ],
+  "more": [
+    {
+      "name": "Net Carbohydrates",
+      "amount": 45.15,
+      "unit": "g"
+    },
+    {
+      "name": "Alcohol",
+      "amount": 0,
+      "unit": "g"
+    },
+    {
+      "name": "Alcohol %",
+      "amount": 0,
+      "unit": "%"
+    },
+    {
+      "name": "Selenium",
+      "amount": 65.16,
+      "unit": "µg"
+    },
+    {
+      "name": "Vitamin B3",
+      "amount": 17.26,
+      "unit": "mg"
+    },
+    {
+      "name": "Manganese",
+      "amount": 1.66,
+      "unit": "mg"
+    },
+    {
+      "name": "Phosphorus",
+      "amount": 774.28,
+      "unit": "mg"
+    },
+    {
+      "name": "Vitamin E",
+      "amount": 10.66,
+      "unit": "mg"
+    },
+    {
+      "name": "Vitamin C",
+      "amount": 44.86,
+      "unit": "mg"
+    },
+    {
+      "name": "Magnesium",
+      "amount": 191.35,
+      "unit": "mg"
+    },
+    {
+      "name": "Vitamin B6",
+      "amount": 0.91,
+      "unit": "mg"
+    },
+    {
+      "name": "Vitamin A",
+      "amount": 2070.16,
+      "unit": "IU"
+    },
+    {
+      "name": "Copper",
+      "amount": 0.76,
+      "unit": "mg"
+    },
+    {
+      "name": "Vitamin B12",
+      "amount": 2.24,
+      "unit": "µg"
+    },
+    {
+      "name": "Zinc",
+      "amount": 5.37,
+      "unit": "mg"
+    },
+    {
+      "name": "Folate",
+      "amount": 115.21,
+      "unit": "µg"
+    },
+    {
+      "name": "Vitamin B1",
+      "amount": 0.34,
+      "unit": "mg"
+    },
+    {
+      "name": "Vitamin B5",
+      "amount": 2.15,
+      "unit": "mg"
+    },
+    {
+      "name": "Vitamin B2",
+      "amount": 0.35,
+      "unit": "mg"
+    },
+    {
+      "name": "Vitamin K",
+      "amount": 11.3,
+      "unit": "µg"
+    }
+  ],
+  "caloricBreakdown": {
+    "percentProtein": 22.3,
+    "percentFat": 55.2,
+    "percentCarbs": 22.5
+  },
+  "ingredients": [
+    {
+      "name": "shrimp",
+      "calories": 107.35
+    },
+    {
+      "name": "turkey andouille sausage",
+      "calories": 184.27
+    },
+    {
+      "name": "jasmine rice",
+      "calories": 112.54
+    },
+    {
+      "name": "no-salt-added chicken broth",
+      "calories": 449.99
+    },
+    {
+      "name": "bell pepper",
+      "calories": 5.16
+    },
+    {
+      "name": "bell pepper",
+      "calories": 3.97
+    },
+    {
+      "name": "onion",
+      "calories": 4.67
+    },
+    {
+      "name": "celery stalks",
+      "calories": 0.28
+    },
+    {
+      "name": "garlic",
+      "calories": 1.99
+    },
+    {
+      "name": "tomato paste",
+      "calories": 4.37
+    },
+    {
+      "name": "worcestershire sauce",
+      "calories": 4.36
+    },
+    {
+      "name": "cajun seasoning",
+      "calories": 3.29
+    },
+    {
+      "name": "paprika",
+      "calories": 1.88
+    },
+    {
+      "name": "garlic powder",
+      "calories": 1.66
+    },
+    {
+      "name": "onion powder",
+      "calories": 1.14
+    },
+    {
+      "name": "thyme",
+      "calories": 0.46
+    },
+    {
+      "name": "oregano",
+      "calories": 0.88
+    },
+    {
+      "name": "salt",
+      "calories": 0
+    },
+    {
+      "name": "pepper",
+      "calories": 0.42
+    },
+    {
+      "name": "pepper flakes",
+      "calories": 0.53
+    }
+  ]
+}

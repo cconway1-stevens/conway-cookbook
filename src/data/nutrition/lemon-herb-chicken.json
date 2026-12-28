@@ -1,5 +1,5 @@
 {
-  "fingerprint": "c711a45db9c73add9cd4ee2a20f4d392aa6fec0ce8db783ff3e841bb783a1b1e",
+  "fingerprint": "3cd5b49617e04e5f00bf1bcf50890a01b155a184915e050cc4eb90d81085e8fd",
   "version": 3,
   "rows": [
     {
@@ -39,12 +39,12 @@
     },
     {
       "name": "Sugar",
-      "amount": 0.74,
+      "amount": 0.75,
       "unit": "g"
     },
     {
       "name": "Protein",
-      "amount": 24.16,
+      "amount": 24.17,
       "unit": "g"
     },
     {
@@ -101,12 +101,12 @@
     },
     {
       "name": "Phosphorus",
-      "amount": 194.97,
+      "amount": 194.98,
       "unit": "mg"
     },
     {
       "name": "Zinc",
-      "amount": 1.5,
+      "amount": 1.51,
       "unit": "mg"
     },
     {
@@ -116,7 +116,7 @@
     },
     {
       "name": "Vitamin B2",
-      "amount": 0.16,
+      "amount": 0.15,
       "unit": "mg"
     },
     {
@@ -126,7 +126,7 @@
     },
     {
       "name": "Manganese",
-      "amount": 0.12,
+      "amount": 0.11,
       "unit": "mg"
     },
     {
@@ -151,7 +151,7 @@
     },
     {
       "name": "Vitamin A",
-      "amount": 92.8,
+      "amount": 92.79,
       "unit": "IU"
     },
     {
@@ -168,7 +168,11 @@
   "ingredients": [
     {
       "name": "roasted chicken thigh meat",
-      "calories": 153.87
+      "calories": 130.2
+    },
+    {
+      "name": "roasted chicken skin",
+      "calories": 23.67
     },
     {
       "name": "kosher salt",

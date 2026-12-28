@@ -1,0 +1,90 @@
+{
+  "title": "Shrimp & Sausage Jambalaya",
+  "description": "A smoky, spicy, one-dish jambalaya with shrimp, chicken or turkey andouille, rice, peppers and celery.",
+  "category": "Mains",
+  "meal": [
+    "Dinner",
+    "Lunch"
+  ],
+  "cuisine": [
+    "Cajun",
+    "American"
+  ],
+  "tags": [
+    "Meal prep",
+    "High protein",
+    "One pan",
+    "Seafood"
+  ],
+  "author": "Adapted from @adamwolfefitness",
+  "date": "2026-12-28",
+  "time": "About 1 hour 10 minutes",
+  "minutes": 70,
+  "servings": "6",
+  "difficulty": "Easy",
+  "story": "An oven-baked meal-prep take on jambalaya, adapted from the recipe shared by @adamwolfefitness. Use chicken or turkey andouille.",
+  "ingredients": [
+    {
+      "group": "Jambalaya",
+      "items": [
+        "32 ounces raw shrimp, peeled, deveined and tails removed",
+        "12 ounces fully cooked Cajun chicken or turkey andouille sausage, sliced",
+        "1 cup uncooked jasmine rice",
+        "1¾ cups no-salt-added chicken broth",
+        "1 red bell pepper, diced",
+        "1 green bell pepper, diced",
+        "1 small white onion, diced",
+        "3 celery stalks, diced",
+        "1 tablespoon minced garlic",
+        "2 tablespoons tomato paste",
+        "2 tablespoons Worcestershire sauce"
+      ]
+    },
+    {
+      "group": "Seasoning",
+      "items": [
+        "1 tablespoon Cajun seasoning",
+        "2 teaspoons smoked paprika",
+        "1 teaspoon garlic powder",
+        "1 teaspoon onion powder",
+        "1 teaspoon dried thyme",
+        "1 teaspoon dried oregano",
+        "½ teaspoon salt",
+        "½ teaspoon black pepper",
+        "½ teaspoon red pepper flakes"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Heat the oven",
+      "text": "Preheat the oven to 400°F. Set out a 9 × 13-inch baking dish."
+    },
+    {
+      "title": "Assemble the rice",
+      "text": "Put the uncooked rice, sliced sausage, diced peppers, onion, celery, garlic, tomato paste, Worcestershire sauce, broth and seasonings into the dish. Stir until evenly mixed and the rice is fully under the liquid."
+    },
+    {
+      "title": "Bake covered",
+      "text": "Seal the dish with foil. Bake for 35–45 minutes, until the rice is almost tender."
+    },
+    {
+      "title": "Prepare the shrimp",
+      "text": "Thaw, drain and pat the shrimp dry while the rice cooks."
+    },
+    {
+      "title": "Finish the jambalaya",
+      "text": "Stir the shrimp into the dish and spread them evenly. Bake uncovered for another 10–12 minutes, until the shrimp are opaque and reach 145°F and the rice is tender."
+    },
+    {
+      "title": "Portion",
+      "text": "Divide into six meal-prep containers, or four for larger servings."
+    }
+  ],
+  "nutritionNote": "The supplied recipe reports about 347 calories and 30 g protein for each of six servings, or 521 calories and 45 g protein for each of four. These are source estimates, not verified for the specific chicken or turkey andouille used. The cookbook’s calculated nutrition may differ.",
+  "notes": {
+    "Heat": "This is quite spicy as written. Greek yogurt or sour cream can help cool it down; add two diced jalapeños for more heat.",
+    "Meal prep": "Refrigerate promptly in separate containers. The listed yield is six standard portions; four larger portions are also an option.",
+    "Sausage": "Choose fully cooked chicken or turkey andouille for this version."
+  }
+}

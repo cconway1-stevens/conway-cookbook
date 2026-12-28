@@ -33,7 +33,7 @@ import '../../catalog.css';
       <div class="catalog-toolbar">
       <div class="search">
         <label class="vh" for="q">Search by dish, ingredient, or tag</label>
-        <input id="q" name="q" type="search" placeholder="Find a dish or ingredient" autocomplete="off" enterkeyhint="search" />
+        <input id="q" name="q" type="search" placeholder="Search recipes" autocomplete="off" enterkeyhint="search" />
       </div>
       <details class="more-filters"><summary><svg class="fsliders" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 5h8M15 5h2M3 10h2M9 10h8M3 15h10" /><circle cx="13" cy="5" r="2" /><circle cx="7" cy="10" r="2" /><circle cx="15" cy="15" r="2" /></svg>Filters <span id="filter-count" hidden></span></summary><div class="filter-options">
         {/* Every choice is a chip. The small number is how many recipes you'd see if you picked it. */}
@@ -57,6 +57,10 @@ import '../../catalog.css';
       </div></details>
       </div>
     </form>
+    <div class="category-picker" hidden>
+      <label for="category-jump">Jump to category</label>
+      <select id="category-jump"><option value="">Choose a category</option>{drawers.map(drawer => <option value={drawer.id}>{drawer.name} ({drawer.recipes.length})</option>)}</select>
+    </div>
     <nav class="drawer-index" aria-label="Jump to a category">
       {drawerGroups.map(group => (
         <div class="drawer-group" role="group" aria-label={group.label}>
@@ -185,7 +189,14 @@ import '../../catalog.css';
       const link = box.querySelector<HTMLAnchorElement>(`[data-drawer-link="${drawer.dataset.drawer}"]`)!;
       link.querySelector('small')!.textContent = String(total);
       drawer.hidden = link.hidden = !!sort.value || !total;
+      const option = [...categorySelect.options].find(item => item.value === drawer.dataset.drawer);
+      if (option) {
+        option.hidden = option.disabled = drawer.hidden;
+        option.textContent = `${drawer.querySelector('h2')?.textContent?.trim()} (${total})`;
+      }
     }
+    categoryPicker.hidden = !!sort.value || !shown;
+    nav.hidden = !!sort.value || !shown;
     const words = `${shown} ${shown === 1 ? 'recipe' : 'recipes'}`;
     if (count.textContent !== words) { count.textContent = words; replay(count, 'bump'); }
     none.hidden = shown > 0;
@@ -226,6 +237,16 @@ import '../../catalog.css';
   // so a jump lands below it rather than underneath it.
   const bar = document.querySelector<HTMLElement>('#catalog-bar')!;
   const nav = bar.querySelector<HTMLElement>('.drawer-index')!;
+  const categoryPicker = bar.querySelector<HTMLElement>('.category-picker')!;
+  const categorySelect = bar.querySelector<HTMLSelectElement>('#category-jump')!;
+  categoryPicker.hidden = false;
+  categorySelect.addEventListener('change', () => {
+    const drawer = drawers.find(item => item.dataset.drawer === categorySelect.value);
+    if (drawer && !drawer.hidden) {
+      history.replaceState(null, '', location.pathname + location.search + '#' + drawer.id);
+      drawer.scrollIntoView({ block: 'start' });
+    }
+  });
   const barHeight = () => bar.getBoundingClientRect().height;
   const sizeBar = () => box.style.setProperty('--catalog-bar', `${Math.round(barHeight())}px`);
   new ResizeObserver(sizeBar).observe(bar);
@@ -239,6 +260,7 @@ import '../../catalog.css';
     // Measure from the folder's tab, which rises above the folder itself.
     const here = open.findLast((drawer) => (drawer.querySelector('h2') ?? drawer).getBoundingClientRect().top <= line) ?? null;
     const link = here && box.querySelector<HTMLAnchorElement>(`[data-drawer-link="${here.dataset.drawer}"]`);
+    categorySelect.value = here?.dataset.drawer ?? '';
     if (link === current) return;
     current?.removeAttribute('aria-current');
     current = link;
@@ -372,7 +394,9 @@ import '../../catalog.css';
   });
   showResults.addEventListener('click', () => {
     form.querySelector<HTMLDetailsElement>('.more-filters')!.open = false;
-    count.scrollIntoView({ block: 'start', behavior: 'smooth' });
+    sizeBar();
+    count.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+    form.querySelector<HTMLElement>('.more-filters summary')?.focus({ preventScroll: true });
   });
   document.querySelector('#clear2')!.addEventListener('click', () => { queuedOnly = false; reset(); });
   window.addEventListener('pageshow', fromUrl);

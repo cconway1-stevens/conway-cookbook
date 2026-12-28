@@ -812,5 +812,156 @@
       "¼ teaspoon fine salt",
       "6 cups Rice Krispies cereal"
     ]
+  },
+  "italian-chicken-orzo-bake": {
+    "present": {
+      "milk": "garlic and fine herbs Boursin, Parmesan",
+      "wheat": "ordinary orzo"
+    },
+    "possible": [
+      "egg",
+      "fish",
+      "shellfish",
+      "tree-nut",
+      "peanut",
+      "soy",
+      "sesame",
+      "coconut"
+    ],
+    "check": [
+      "Unsalted chicken broth and any bone-broth substitute have formula-dependent ingredients: check the actual labels. Check orzo, cheeses, sun-dried tomatoes and Italian seasoning. Feta substitution still contains milk."
+    ],
+    "lines": [
+      "32 ounces boneless, skinless chicken breast, cubed",
+      "8 ounces dry orzo",
+      "20 ounces cherry tomatoes",
+      "1 wheel garlic and fine herbs Boursin cheese",
+      "¼ cup julienne-cut sun-dried tomatoes",
+      "2 handfuls chopped spinach",
+      "1½ cups unsalted chicken broth",
+      "½ cup freshly grated Parmesan cheese",
+      "1 tablespoon minced garlic",
+      "2 teaspoons Italian seasoning",
+      "1 teaspoon smoked paprika",
+      "1 teaspoon garlic powder",
+      "1 teaspoon onion powder",
+      "½ teaspoon salt",
+      "½ teaspoon black pepper"
+    ]
+  },
+  "creamy-chicken-pasta-alla-vodka": {
+    "present": {
+      "milk": "Boursin, cottage cheese, Parmesan",
+      "wheat": "ordinary rigatoni"
+    },
+    "possible": [
+      "egg",
+      "soy",
+      "sesame",
+      "shellfish"
+    ],
+    "check": [
+      "Check pasta, cheeses and seasonings for ingredients and allergens. Prawns are an optional substitute for chicken; they introduce Crustacean shellfish and are not in the original recipe. Goat cheese or garlic-herb cream cheese substitutions still contain milk."
+    ],
+    "lines": [
+      "32 ounces boneless, skinless chicken breast",
+      "8 ounces dry rigatoni",
+      "20 ounces cherry tomatoes",
+      "1 package garlic and fine herbs Boursin cheese",
+      "1 shallot, diced",
+      "4 cloves garlic, minced",
+      "3 tablespoons tomato paste",
+      "¼ cup vodka",
+      "1 cup fat-free cottage cheese, blended smooth",
+      "½ cup grated Parmesan cheese",
+      "1 tablespoon olive oil",
+      "Fresh basil",
+      "2 teaspoons Italian seasoning",
+      "1 teaspoon garlic powder",
+      "1 teaspoon paprika",
+      "½ teaspoon crushed red pepper",
+      "Salt and black pepper, to taste"
+    ]
+  },
+  "sweet-potato-chorizo-breakfast-bake": {
+    "present": {
+      "egg": "whole eggs and liquid egg whites"
+    },
+    "possible": [
+      "milk",
+      "fish",
+      "shellfish",
+      "tree-nut",
+      "peanut",
+      "wheat",
+      "soy",
+      "sesame",
+      "coconut"
+    ],
+    "check": [
+      "Turkey chorizo is a packaged formula: verify ingredients and allergen labels. Check liquid egg whites, dairy-free cheddar-style shreds (Violife suggested; coconut-derived ingredients may vary by formula), seasoning blends, canned chiles and cooking spray. Dairy-free-style shreds are not a guarantee against milk or cross-contact. Daiya is another formula-dependent substitute; real cheddar adds milk. DIY or chicken chorizo variation also requires ingredient and preparation checks."
+    ],
+    "lines": [
+      "28 ounces sweet potatoes",
+      "6 whole eggs",
+      "2 cups liquid egg whites",
+      "8 ounces ground turkey chorizo (or use DIY variation)",
+      "1 red bell pepper, diced",
+      "1 can (4 ounces) diced green chiles, drained",
+      "1 cup dairy-free cheddar-style shreds (Violife suggested)",
+      "Green onions, optional garnish",
+      "Cooking spray, salt and black pepper, as needed for crust",
+      "2 teaspoons smoked paprika",
+      "1 teaspoon paprika",
+      "1½ teaspoons ground cumin",
+      "1 teaspoon dried oregano",
+      "½ teaspoon ground coriander",
+      "½ teaspoon black pepper",
+      "¾ teaspoon salt, adjust to taste",
+      "¼ teaspoon cayenne pepper, optional"
+    ]
+  },
+  "roasted-street-corn-chicken-pasta": {
+    "present": {
+      "milk": "butter, Greek yogurt, cotija",
+      "wheat": "ordinary tri-color rotini"
+    },
+    "possible": [
+      "egg",
+      "soy",
+      "peanut",
+      "sesame"
+    ],
+    "check": [
+      "Light mayonnaise commonly contains egg and may contain soy or other oils; check the exact brand (egg-free mayonnaise is not specified). Check rotini, canned corn, Tajín and seasoning blends, cheeses and yogurt. Chickpeas may replace chicken; check the actual substitution."
+    ],
+    "lines": [
+      "2 pounds boneless, skinless chicken breast",
+      "10 ounces tri-color rotini",
+      "2 cans whole-kernel corn, drained (about 15 ounces each, assumed)",
+      "½ tablespoon butter",
+      "¼ cup chopped cilantro",
+      "½ medium red onion, diced",
+      "100 grams cotija cheese",
+      "Juice of 2 limes",
+      "300 grams Greek yogurt",
+      "100 grams light mayonnaise",
+      "Tajín seasoning, to taste",
+      "2 teaspoons chili powder",
+      "1 teaspoon smoked paprika",
+      "1 teaspoon garlic powder",
+      "1 teaspoon onion powder",
+      "1 teaspoon salt",
+      "½ teaspoon black pepper",
+      "½ teaspoon ground cumin",
+      "¼ teaspoon dried oregano",
+      "1 teaspoon chili powder",
+      "1 teaspoon smoked paprika",
+      "1 teaspoon garlic powder",
+      "1 teaspoon onion powder",
+      "½ teaspoon ground cumin",
+      "1 teaspoon salt",
+      "½ teaspoon black pepper"
+    ]
   }
 }

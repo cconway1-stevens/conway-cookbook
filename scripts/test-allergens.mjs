@@ -44,3 +44,17 @@ test('nutrition publication requires explicit independently reviewed provenance'
   assert.equal(independentNutrition('classic-daiquiri',{provenance:'independent',sources:[{url:'https://spoonacular.com/'}]}),false);
   assert.equal(independentNutrition('sausage-balls',{provenance:'independent',sources}),false);
 });
+
+test('new meal-prep recipes account for known ingredients and optional substitutions', () => {
+  const assessment = id => assessAllergens(id, audit[id].lines, audit);
+  const orzo = assessment('italian-chicken-orzo-bake');
+  assert.ok(orzo.present.milk && orzo.present.wheat && orzo.possible.includes('soy'));
+  assert.equal(matchesExclusions(excludedAllergens(orzo), ['milk','soy']), false);
+  const vodka = assessment('creamy-chicken-pasta-alla-vodka');
+  assert.ok(vodka.present.milk && vodka.present.wheat && vodka.possible.includes('shellfish'));
+  const breakfast = assessment('sweet-potato-chorizo-breakfast-bake');
+  assert.ok(breakfast.present.egg && breakfast.possible.includes('milk') && breakfast.possible.includes('coconut'));
+  const corn = assessment('roasted-street-corn-chicken-pasta');
+  assert.ok(corn.present.milk && corn.present.wheat && corn.possible.includes('egg'));
+  assert.equal(matchesExclusions(excludedAllergens(corn), ['egg']), false);
+});

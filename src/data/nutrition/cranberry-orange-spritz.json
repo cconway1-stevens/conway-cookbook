@@ -1,182 +1,38 @@
 {
   "fingerprint": "30a3675ebd1fe17dd449b888f645ee106d550854b89ff0689d089400d80fd5ca",
-  "version": 3,
   "rows": [
     {
       "name": "Calories",
-      "amount": 57.46,
+      "amount": 42.9,
       "unit": "kcal"
     },
     {
       "name": "Fat",
-      "amount": 0.2,
+      "amount": 0.124,
       "unit": "g"
-    },
-    {
-      "name": "Saturated Fat",
-      "amount": 0.02,
-      "unit": "g"
-    },
-    {
-      "name": "Cholesterol",
-      "amount": 0,
-      "unit": "mg"
-    },
-    {
-      "name": "Sodium",
-      "amount": 29.52,
-      "unit": "mg"
     },
     {
       "name": "Carbohydrates",
-      "amount": 14.29,
+      "amount": 10.198,
       "unit": "g"
     },
     {
-      "name": "Sugar",
-      "amount": 12.95,
+      "name": "Fiber",
+      "amount": 0.124,
+      "unit": "g"
+    },
+    {
+      "name": "Added Sugar",
+      "amount": 0,
       "unit": "g"
     },
     {
       "name": "Protein",
-      "amount": 0.69,
-      "unit": "g"
-    },
-    {
-      "name": "Calcium",
-      "amount": 19.87,
-      "unit": "mg"
-    },
-    {
-      "name": "Iron",
-      "amount": 0.29,
-      "unit": "mg"
-    },
-    {
-      "name": "Potassium",
-      "amount": 176.88,
-      "unit": "mg"
-    },
-    {
-      "name": "Fiber",
-      "amount": 0,
+      "amount": 0.434,
       "unit": "g"
     }
   ],
-  "more": [
-    {
-      "name": "Net Carbohydrates",
-      "amount": 14.06,
-      "unit": "g"
-    },
-    {
-      "name": "Alcohol",
-      "amount": 0,
-      "unit": "g"
-    },
-    {
-      "name": "Alcohol %",
-      "amount": 0,
-      "unit": "%"
-    },
-    {
-      "name": "Vitamin C",
-      "amount": 37.41,
-      "unit": "mg"
-    },
-    {
-      "name": "Vitamin E",
-      "amount": 0.78,
-      "unit": "mg"
-    },
-    {
-      "name": "Folate",
-      "amount": 19.53,
-      "unit": "µg"
-    },
-    {
-      "name": "Vitamin B1",
-      "amount": 0.07,
-      "unit": "mg"
-    },
-    {
-      "name": "Copper",
-      "amount": 0.08,
-      "unit": "mg"
-    },
-    {
-      "name": "Vitamin K",
-      "amount": 3.29,
-      "unit": "µg"
-    },
-    {
-      "name": "Magnesium",
-      "amount": 12.46,
-      "unit": "mg"
-    },
-    {
-      "name": "Vitamin A",
-      "amount": 154.71,
-      "unit": "IU"
-    },
-    {
-      "name": "Vitamin B6",
-      "amount": 0.05,
-      "unit": "mg"
-    },
-    {
-      "name": "Phosphorus",
-      "amount": 18.9,
-      "unit": "mg"
-    },
-    {
-      "name": "Vitamin B2",
-      "amount": 0.03,
-      "unit": "mg"
-    },
-    {
-      "name": "Vitamin B3",
-      "amount": 0.31,
-      "unit": "mg"
-    },
-    {
-      "name": "Zinc",
-      "amount": 0.22,
-      "unit": "mg"
-    },
-    {
-      "name": "Vitamin B5",
-      "amount": 0.12,
-      "unit": "mg"
-    }
-  ],
-  "caloricBreakdown": {
-    "percentProtein": 4.5,
-    "percentFat": 2.9,
-    "percentCarbs": 92.6
-  },
-  "ingredients": [
-    {
-      "name": "cranberry juice",
-      "calories": 29.09
-    },
-    {
-      "name": "orange juice",
-      "calories": 27.9
-    },
-    {
-      "name": "sparkling water",
-      "calories": 0
-    },
-    {
-      "name": "orange",
-      "calories": 0.47
-    },
-    {
-      "name": "ice",
-      "calories": 0
-    }
-  ],
+  "assumptions": "Per glass, using unsweetened cranberry juice and plain sparkling water. Orange slices are treated as garnish. Cranberry contribution to total carbohydrate is approximate, based on the juice’s energy.",
   "sources": [
     {
       "name": "Ocean Spray pure cranberry juice",
@@ -187,5 +43,5 @@
       "url": "https://fdc.nal.usda.gov/food-details/169098/nutrients"
     }
   ],
-  "assumptions": "Per glass, using unsweetened cranberry juice and plain sparkling water. Orange slices are treated as garnish. Cranberry contribution to total carbohydrate is approximate, based on the juice’s energy."
+  "provenance": "independent"
 }

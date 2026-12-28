@@ -69,6 +69,7 @@ const bars = Object.fromEntries(book.themes.map((t) => [t.id, t.bar]));
           <a href={base + 'terms/#accessibility'}>Accessibility</a>
         </nav>
         <span>Made by Cameron Conway</span>
+        {book.repo && <a href={`https://github.com/${book.repo}/blob/${book.branch}/docs/README.md`}>How this site works</a>}
         {book.repo && (
           <a class="footer-source" href={`https://github.com/${book.repo}`}>
             <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m8 6-6 6 6 6m8-12 6 6-6 6" /></svg>

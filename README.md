@@ -2,7 +2,7 @@
 
 A family recipe box for the dishes we make again, the notes we leave on the cards, and the meals we share.
 
-**[Open the cookbook](https://cconway1-stevens.github.io/conway-cookbook/)** · [Browse recipes](https://cconway1-stevens.github.io/conway-cookbook/recipes/) · [Browse menus](https://cconway1-stevens.github.io/conway-cookbook/menus/) · [Add a recipe](#add-a-recipe)
+**[Open the cookbook](https://cconway1-stevens.github.io/conway-cookbook/)** · [Browse recipes](https://cconway1-stevens.github.io/conway-cookbook/recipes/) · [Browse menus](https://cconway1-stevens.github.io/conway-cookbook/menus/) · [Add a recipe](#add-a-recipe) · [How this site works](docs/README.md)
 
 <a href="https://cconway1-stevens.github.io/conway-cookbook/"><img src="public/images/cookbook-cover.jpg" width="320" alt="Illustrated cookbook cover with apple crumble pie, apple blossoms, and gingham"></a>
 
@@ -12,6 +12,22 @@ A family recipe box for the dishes we make again, the notes we leave on the card
 - Open a complete meal from the menu library, or build your own. Print it, share it, or make a shopping list.
 - Follow a recipe step by step in cook mode, with read-aloud directions and timers.
 - Pick **Blue Plate** or **Heirloom** in Settings. Open the reading-help button for larger text, contrast controls, or less motion.
+
+## How this site works
+
+The [site guide](docs/README.md) explains the cookbook in two layers. It opens with a plain-language tour for family, then goes into the developer detail, with diagrams you can read right on GitHub.
+
+| Guide | What it covers |
+| --- | --- |
+| [Start here](docs/README.md) | How the site works in five points, and where everything lives |
+| [Architecture](docs/architecture.md) | The arc42 template with C4 context, container and component diagrams, decisions, risks and a glossary |
+| [Data flow](docs/data-flow.md) | Flow and sequence diagrams for building, importing, nutrition, narration, cook mode, menus and shopping lists |
+| [Data model](docs/data-model.md) | Class diagrams, every recipe field, file formats and what the browser stores |
+| [API reference](docs/api.md) | Pages, query parameters, `cookbook.json`, dish data, image endpoints, workflows and scripts |
+| [Pages and wireframes](docs/pages.md) | A site map and a wireframe for every page |
+| [Tech stack](docs/tech-stack.md) | Languages, libraries, services, formats, running locally, deploying and troubleshooting |
+
+The diagrams are written in [Mermaid](https://mermaid.js.org/), so GitHub draws them and anyone can edit them as text.
 
 ## Add a recipe
 

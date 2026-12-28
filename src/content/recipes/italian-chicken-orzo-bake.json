@@ -1,0 +1,90 @@
+{
+  "title": "Italian Chicken Orzo Bake",
+  "description": "Creamy garlic-herb orzo with chicken breast, burst cherry tomatoes, sun-dried tomatoes, spinach and a golden Parmesan topping.",
+  "image": "images/italian-chicken-orzo-bake.webp",
+  "imageAlt": "Illustration of creamy orzo pasta with cubed chicken, burst cherry tomatoes, spinach and Parmesan in a red floral casserole dish.",
+  "category": "Mains",
+  "meal": [
+    "Dinner",
+    "Lunch"
+  ],
+  "cuisine": [
+    "Italian inspired"
+  ],
+  "tags": [
+    "Meal prep",
+    "High protein",
+    "One pan"
+  ],
+  "author": "Adapted from @adamwolfefitness",
+  "date": "2026-12-28",
+  "time": "About 1 hour",
+  "minutes": 60,
+  "servings": "6",
+  "difficulty": "Easy",
+  "story": "A mild Italian-inspired one-dish chicken and orzo meal-prep bake adapted from the recipe shared by Adam Wolfe. Garlic-herb soft cheese melts into the sauce.",
+  "ingredients": [
+    {
+      "group": "Chicken and orzo",
+      "items": [
+        "32 ounces boneless, skinless chicken breast, cubed",
+        "8 ounces dry orzo",
+        "20 ounces cherry tomatoes",
+        "1 wheel garlic and fine herbs Boursin cheese",
+        "¼ cup julienne-cut sun-dried tomatoes",
+        "2 handfuls chopped spinach",
+        "1½ cups unsalted chicken broth",
+        "½ cup freshly grated Parmesan cheese",
+        "1 tablespoon minced garlic"
+      ]
+    },
+    {
+      "group": "Seasoning blend",
+      "items": [
+        "2 teaspoons Italian seasoning",
+        "1 teaspoon smoked paprika",
+        "1 teaspoon garlic powder",
+        "1 teaspoon onion powder",
+        "½ teaspoon salt",
+        "½ teaspoon black pepper"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Heat the oven",
+      "text": "Preheat the oven to 400°F. Choose a broiler-safe baking dish."
+    },
+    {
+      "title": "Assemble the bake",
+      "text": "Add the dry orzo, both kinds of tomatoes, cubed chicken, minced garlic, seasoning, spinach and broth. Stir well so the pasta and sun-dried tomatoes are covered with liquid. Nestle the Boursin cheese in the middle and press it into the mixture."
+    },
+    {
+      "title": "Bake",
+      "text": "Cover with foil and bake for 35–45 minutes total, uncovering for the last 15 minutes. Check the thickest chicken pieces with a food thermometer; they must reach 165°F (74°C). Continue baking if needed until the chicken is cooked through and the orzo is tender."
+    },
+    {
+      "title": "Make it creamy",
+      "text": "Carefully crush the soft cherry tomatoes and stir the melted cheese into the pasta. The sauce thickens as it rests."
+    },
+    {
+      "title": "Broil the topping",
+      "text": "Scatter Parmesan evenly over the bake. Broil for 2–3 minutes, keeping an eye on it, until the top is golden."
+    },
+    {
+      "title": "Rest and portion",
+      "text": "Rest for 5 minutes and divide into six containers, or four larger portions."
+    }
+  ],
+  "nutritionNote": "Creator-reported estimates from the supplied recipe, not a laboratory-tested or independently verified Nutrition Facts label: 6 portions, 467 calories, 45 g protein, 14 g fat and 41 g carbohydrate each; 4 portions, 701 calories, 67 g protein, 21 g fat and 62 g carbohydrate each. Actual values vary with portions and product brands; other nutrients and serving weight are unavailable.",
+  "notes": {
+    "Flavor": "The seasoning is mild and herb-forward, with no chili in the recipe.",
+    "Variations": "The original recipe uses garlic and herb Boursin; feta may be substituted, but the sauce may differ. Unsalted chicken bone broth can be substituted for added protein; verify the actual nutrition on the product label.",
+    "Allergens": "Contains milk (Boursin and Parmesan) and wheat (ordinary orzo). Check package ingredient lists for other allergens in orzo, broth, cheeses, sun-dried tomatoes and seasoning; cross-contact is unknown.",
+    "Meal prep": "Refrigerate in shallow containers within 2 hours of cooking and reheat leftovers to 165°F (74°C)."
+  },
+  "source": {
+    "name": "Adam Wolfe | Fitness on Instagram",
+    "url": "https://www.instagram.com/reel/DhVe3QRqFnU/"
+  }
+}

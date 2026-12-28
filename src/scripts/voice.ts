@@ -73,71 +73,95 @@ export const micStatus = async (): Promise<MicMode> => {
   }
   return 'browser';
 };
-export async function listen(mode: MicMode, onHeard: (text: string) => void, onFail: (why: string) => void, onState: (state: string) => void, wanted: () => boolean) {
-  if (!wanted() || mode === 'unavailable' || !SR) return;
+export type MicPhase = 'starting' | 'listening' | 'processing' | 'paused';
+export async function listen(
+  mode: MicMode, onHeard: (text: string) => void, onFail: (why: string) => void,
+  onState: (phase: MicPhase, message: string) => void, wanted: () => boolean,
+  registerStop?: (stop: () => void) => void,
+) {
+  if (!wanted()) return;
+  if (mode === 'unavailable' || !SR) { onFail('Speech recognition is unavailable. Use step buttons or try Safari.'); return; }
   if (mode === 'local') {
     try {
       let status = await SR.available(local);
       if (!wanted()) return;
       if (status !== 'available' && typeof SR.install === 'function') {
-        onState('Preparing on-device listening…');
+        onState('starting', 'Preparing on-device listening…');
         await SR.install(local);
         status = await SR.available(local);
       }
       if (!wanted()) return;
       if (status !== 'available') throw Error('No local language pack');
     } catch {
-      if (wanted()) onFail('On-device listening could not be set up. Try again or use the step buttons.');
+      if (wanted()) onFail('On-device listening is unavailable. Try again or deliberately choose browser listening in Voice settings.');
       return;
     }
   }
-  // In browser mode there was no await: start directly from the user gesture.
   if (!wanted()) return;
   let rec: any;
   try { rec = new SR(); } catch { onFail('Speech recognition is not available here. Try Safari or use the step buttons.'); return; }
   rec.lang = 'en-US';
   if (mode === 'local') rec.processLocally = true;
   rec.continuous = true; rec.interimResults = false;
-  let dead = false, retry: ReturnType<typeof setTimeout> | undefined;
-  let openedAt = 0, rapidEnds = 0;
+  let dead = false, captured = false, received = false;
+  let retry: ReturnType<typeof setTimeout> | undefined, watchdog: ReturnType<typeof setTimeout> | undefined;
   const stop = () => {
-    dead = true; clearTimeout(retry);
-    try { rec.abort(); } catch { /* already ended */ }
+    if (dead) return;
+    dead = true; clearTimeout(retry); clearTimeout(watchdog);
+    // abort (unlike stop) drops pending recognition. Fall back to stop only if abort throws.
+    try { rec.abort(); } catch { try { rec.stop(); } catch { /* already ended */ } }
   };
+  // Expose stop synchronously before requesting permission or starting capture.
+  registerStop?.(stop);
   const fail = (message: string) => {
     if (dead || !wanted()) return;
     stop(); onFail(message);
   };
+  const active = () => !dead && wanted();
   rec.onresult = (e: any) => {
-    if (!dead && wanted()) for (let i = e.resultIndex; i < e.results.length; i++) {
-      if (e.results[i].isFinal) { rapidEnds = 0; onHeard(e.results[i][0].transcript); }
+    if (active()) for (let i = e.resultIndex; i < e.results.length; i++) {
+      if (e.results[i].isFinal) { received = true; onHeard(e.results[i][0].transcript); }
     }
   };
-  rec.onstart = () => { if (!dead && wanted()) onState('Listening. Try saying “next”, “back” or “redo”.'); };
+  rec.onstart = () => { if (active() && !captured) onState('starting', 'Starting microphone…'); };
+  rec.onaudiostart = () => {
+    if (!active()) { stop(); return; }
+    clearTimeout(watchdog); captured = true;
+    onState('listening', 'Listening. Say “next”, “back” or “redo”.');
+  };
+  rec.onaudioend = () => {
+    if (!active()) return;
+    captured = false; onState('processing', 'Microphone off; finishing recognition…');
+    clearTimeout(watchdog);
+    watchdog = setTimeout(() => fail('Recognition did not finish. Tap Resume to try again.'), 10000);
+  };
   rec.onerror = (e: any) => {
-    if (['no-speech', 'aborted'].includes(e.error)) return;
+    if (!active()) return;
     fail(e.error === 'not-allowed' || e.error === 'service-not-allowed'
-      ? 'Listening is blocked. Allow microphone access in your browser. On iPhone, open in Safari and enable Siri or Dictation in Settings.'
-      : e.error === 'audio-capture' ? 'No microphone is available. Check access and try again.'
-      : 'Speech recognition stopped. Try again, or use the step buttons.');
+      ? 'Listening blocked. Check microphone permission and Siri or Dictation in iPhone Settings.'
+      : e.error === 'audio-capture' ? 'No microphone is available. Check access and tap Resume.'
+      : 'Listening paused. Tap Resume to try again, or use the step buttons.');
   };
   const start = () => {
-    if (dead || !wanted()) return;
-    openedAt = Date.now();
-    onState('Starting microphone…');
-    try { rec.start(); }
-    catch { fail('Listening could not start. Allow microphone access, then switch it on again.'); }
+    if (!active()) return;
+    received = captured = false;
+    onState('starting', 'Starting microphone…');
+    clearTimeout(watchdog);
+    watchdog = setTimeout(() => fail('No microphone capture was reported. Check permission and tap Resume.'), 30000);
+    try { rec.start(); } catch { fail('Listening could not start. Check microphone permission, then tap Resume.'); }
   };
   rec.onend = () => {
-    if (dead || !wanted()) return;
-    // Some engines end recognition after one phrase. Resume gently, but
-    // stop a fast permission/service failure loop that emits only end.
-    if (Date.now() - openedAt < 1000 && ++rapidEnds >= 3) {
-      fail('Listening keeps stopping. Check microphone access (and Siri or Dictation on iPhone), then try again.');
-      return;
+    if (!active()) return;
+    clearTimeout(watchdog); captured = false;
+    // A successful phrase may end a Safari session. Reconnect only inside the same
+    // active cook session; if no phrase arrived, do not loop or falsely claim capture.
+    if (received) {
+      onState('starting', 'Reconnecting microphone…');
+      clearTimeout(retry); retry = setTimeout(start, 400);
+    } else {
+      stop();
+      onState('paused', 'Listening paused. Tap Resume to continue.');
     }
-    if (Date.now() - openedAt >= 1000) rapidEnds = 0;
-    retry = setTimeout(start, 400);
   };
   start();
   return stop;

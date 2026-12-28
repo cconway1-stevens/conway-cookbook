@@ -18,6 +18,7 @@ import '../motion.css';
 import '../craft.css';
 import '../responsive.css';
 import { allRecipes, base, json } from '../lib/recipes';
+import MicStatus from '../components/MicStatus.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import { book } from '../lib/cookbook';
 const everything = await allRecipes();
@@ -54,6 +55,7 @@ const bars = Object.fromEntries(book.themes.map((t) => [t.id, t.bar]));
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <SiteHeader current={current} names={names} showSearch={showHeaderSearch} />
+  <MicStatus scope="page" />
   <main id="main"><slot /></main>
   <footer class="footer">
     <div class="wrap footer-inner">

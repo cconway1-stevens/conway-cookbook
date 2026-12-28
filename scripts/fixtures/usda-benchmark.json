@@ -1,0 +1,792 @@
+{
+  "dataset": "USDA FoodData Central SR Legacy, April 2018",
+  "source": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+  "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+  "units": {
+    "Calories": "kcal",
+    "Protein": "g",
+    "Fat": "g",
+    "Carbohydrates": "g",
+    "Sodium": "mg",
+    "Fiber": "g",
+    "Saturated Fat": "g"
+  },
+  "recipes": {
+    "carrot-raisin-salad": {
+      "yield": "25",
+      "portionCount": 25,
+      "source": "https://theicn.org/cnrb/pdfs/cacfp/Carrot-Raisin-Salad_25-50_centers.pdf",
+      "serving": "½ cup",
+      "reference": {
+        "Calories": 170,
+        "Fat": 3,
+        "Carbohydrates": 36,
+        "Protein": 2,
+        "Sodium": 196,
+        "Fiber": 2,
+        "Saturated Fat": 1
+      },
+      "assumptions": "Use listed batch weights in preference to volume, generic low-fat yogurt, light mayonnaise, generic unpeeled apple, unsweetened shredded coconut (sweetness not specified); all recipe quantities retained, notwithstanding published yield inconsistency.",
+      "items": [
+        {
+          "line": "20 oz low-fat plain yogurt",
+          "components": [
+            {
+              "fdc": 170886,
+              "mass": {
+                "amount": 20,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "8 oz low-fat mayonnaise",
+          "components": [
+            {
+              "fdc": 173594,
+              "mass": {
+                "amount": 8,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "¾ tsp salt",
+          "components": [
+            {
+              "fdc": 173468,
+              "portion": 92594,
+              "factor": 0.75
+            }
+          ]
+        },
+        {
+          "line": "½ tsp nutmeg",
+          "components": [
+            {
+              "fdc": 171326,
+              "portion": 88441,
+              "factor": 0.5
+            }
+          ]
+        },
+        {
+          "line": "⅓ cup plus 2 tsp cider vinegar",
+          "components": [
+            {
+              "fdc": 173469,
+              "portion": 92599,
+              "factor": 0.375
+            }
+          ]
+        },
+        {
+          "line": "1 cup honey",
+          "components": [
+            {
+              "fdc": 169640,
+              "portion": 85264,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "26 oz fresh carrots",
+          "components": [
+            {
+              "fdc": 170393,
+              "mass": {
+                "amount": 26,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "31 oz drained pineapple in juice",
+          "components": [
+            {
+              "fdc": 167767,
+              "mass": {
+                "amount": 31,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "16 oz cored unpeeled apples",
+          "components": [
+            {
+              "fdc": 171688,
+              "mass": {
+                "amount": 16,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "9½ oz golden raisins",
+          "components": [
+            {
+              "fdc": 168164,
+              "mass": {
+                "amount": 9.5,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "2 oz shredded coconut",
+          "components": [
+            {
+              "fdc": 170170,
+              "mass": {
+                "amount": 2,
+                "unit": "oz"
+              },
+              "note": "Unsweetened dried coconut, sweetness not specified"
+            }
+          ]
+        }
+      ]
+    },
+    "honey-lime-chicken": {
+      "yield": "25",
+      "portionCount": 25,
+      "source": "https://theicn.org/cnrb/pdfs/cacfp/adult/Honey_Lime_Chicken_25_Servings.pdf",
+      "serving": "½ cup",
+      "reference": {
+        "Calories": 310,
+        "Fat": 12,
+        "Carbohydrates": 20,
+        "Protein": 30,
+        "Sodium": 371,
+        "Fiber": 0.2,
+        "Saturated Fat": 3
+      },
+      "assumptions": "Raw boneless skinless thigh as specified, all honey/lime glaze counted; actual draining and cooking losses unknown. Lime zest uses explicitly documented lemon peel proxy; raw chicken generic.",
+      "items": [
+        {
+          "line": "9 lb raw boneless skinless thighs",
+          "components": [
+            {
+              "fdc": 173627,
+              "mass": {
+                "amount": 9,
+                "unit": "lb"
+              }
+            }
+          ]
+        },
+        {
+          "line": "21 oz honey",
+          "components": [
+            {
+              "fdc": 169640,
+              "mass": {
+                "amount": 21,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "½ cup lime juice",
+          "components": [
+            {
+              "fdc": 168156,
+              "portion": 82572,
+              "factor": 0.5
+            }
+          ]
+        },
+        {
+          "line": "1 tbsp salt",
+          "components": [
+            {
+              "fdc": 173468,
+              "portion": 92594,
+              "factor": 3
+            }
+          ]
+        },
+        {
+          "line": "1½ tsp black pepper",
+          "components": [
+            {
+              "fdc": 170931,
+              "portion": 87560,
+              "factor": 1.5
+            }
+          ]
+        },
+        {
+          "line": "⅓ cup lime zest",
+          "components": [
+            {
+              "fdc": 167749,
+              "portion": 81896,
+              "factor": 16,
+              "note": "lemon peel weight and composition proxy; lime peel unavailable in SR Legacy"
+            }
+          ]
+        }
+      ]
+    },
+    "sweet-apples-and-carrots": {
+      "yield": "50",
+      "portionCount": 50,
+      "source": "https://theicn.org/cnrb/pdfs/state_developed_recipes/michigan/Sweet_Apples_and_Carrots.pdf",
+      "serving": "¾ cup",
+      "reference": {
+        "Calories": 65,
+        "Fat": {
+          "lessThan": 1
+        },
+        "Carbohydrates": 15,
+        "Protein": {
+          "lessThan": 1
+        },
+        "Sodium": 56,
+        "Fiber": 2,
+        "Saturated Fat": {
+          "lessThan": 1
+        }
+      },
+      "assumptions": "State-developed recipe published by USDA (not independently USDA tested); generic peeled raw apple and carrot, all sauce counted, cooking spray excluded unmeasured. Raw produce nutrition, blanching losses not measured.",
+      "items": [
+        {
+          "line": "7 lb peeled carrots",
+          "components": [
+            {
+              "fdc": 170393,
+              "mass": {
+                "amount": 7,
+                "unit": "lb"
+              }
+            }
+          ]
+        },
+        {
+          "line": "75 oz peeled cored Granny Smith apples",
+          "components": [
+            {
+              "fdc": 171689,
+              "mass": {
+                "amount": 75,
+                "unit": "oz"
+              },
+              "note": "Generic peeled apple"
+            }
+          ]
+        },
+        {
+          "line": "½ oz unsalted butter",
+          "components": [
+            {
+              "fdc": 173430,
+              "mass": {
+                "amount": 0.5,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "½ cup brown sugar",
+          "components": [
+            {
+              "fdc": 168833,
+              "portion": 83855,
+              "factor": 0.5
+            }
+          ]
+        },
+        {
+          "line": "2 tsp cinnamon",
+          "components": [
+            {
+              "fdc": 171320,
+              "portion": 88429,
+              "factor": 2
+            }
+          ]
+        },
+        {
+          "line": "1 tsp nutmeg",
+          "components": [
+            {
+              "fdc": 171326,
+              "portion": 88441,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "½ tsp cloves",
+          "components": [
+            {
+              "fdc": 171321,
+              "portion": 88431,
+              "factor": 0.5
+            }
+          ]
+        },
+        {
+          "line": "½ tsp ginger",
+          "components": [
+            {
+              "fdc": 170926,
+              "portion": 87550,
+              "factor": 0.5
+            }
+          ]
+        },
+        {
+          "line": "2 tbsp vanilla",
+          "components": [
+            {
+              "fdc": 173471,
+              "portion": 92604,
+              "factor": 2
+            }
+          ]
+        },
+        {
+          "line": "1½ cups buttermilk",
+          "components": [
+            {
+              "fdc": 170874,
+              "portion": 87464,
+              "factor": 1.5
+            }
+          ]
+        },
+        {
+          "line": "1½ cups apple juice",
+          "components": [
+            {
+              "fdc": 173933,
+              "portion": 93494,
+              "factor": 1.5
+            }
+          ]
+        },
+        {
+          "line": "Cooking spray",
+          "excluded": "Unmeasured spray",
+          "mask": []
+        }
+      ]
+    }
+  },
+  "foods": {
+    "167749": {
+      "description": "Lemon peel, raw",
+      "nutrients": {
+        "Calories": 47,
+        "Protein": 1.5,
+        "Fat": 0.3,
+        "Carbohydrates": 16,
+        "Saturated Fat": 0.039,
+        "Fiber": 10.6,
+        "Sodium": 6
+      }
+    },
+    "167767": {
+      "description": "Pineapple, canned, juice pack, drained",
+      "nutrients": {
+        "Calories": 60,
+        "Protein": 0.51,
+        "Fat": 0.11,
+        "Carbohydrates": 15.56,
+        "Fiber": 1.3,
+        "Sodium": 1,
+        "Saturated Fat": 0.008
+      }
+    },
+    "168156": {
+      "description": "Lime juice, raw",
+      "nutrients": {
+        "Calories": 25,
+        "Protein": 0.42,
+        "Fat": 0.07,
+        "Carbohydrates": 8.42,
+        "Fiber": 0.4,
+        "Sodium": 2,
+        "Saturated Fat": 0.008
+      }
+    },
+    "168164": {
+      "description": "Raisins, golden, seedless",
+      "nutrients": {
+        "Calories": 301,
+        "Protein": 3.28,
+        "Fat": 0.2,
+        "Carbohydrates": 80.02,
+        "Fiber": 3.3,
+        "Sodium": 24,
+        "Saturated Fat": 0.065
+      }
+    },
+    "168833": {
+      "description": "Sugars, brown",
+      "nutrients": {
+        "Calories": 380,
+        "Protein": 0.12,
+        "Fat": 0,
+        "Carbohydrates": 98.09,
+        "Saturated Fat": 0,
+        "Fiber": 0,
+        "Sodium": 28
+      }
+    },
+    "169640": {
+      "description": "Honey",
+      "nutrients": {
+        "Calories": 304,
+        "Protein": 0.3,
+        "Fat": 0,
+        "Carbohydrates": 82.4,
+        "Saturated Fat": 0,
+        "Fiber": 0.2,
+        "Sodium": 4
+      }
+    },
+    "170170": {
+      "description": "Nuts, coconut meat, dried (desiccated), not sweetened",
+      "nutrients": {
+        "Calories": 660,
+        "Protein": 6.88,
+        "Fat": 64.53,
+        "Carbohydrates": 23.65,
+        "Fiber": 16.3,
+        "Sodium": 37,
+        "Saturated Fat": 57.218
+      }
+    },
+    "170393": {
+      "description": "Carrots, raw",
+      "nutrients": {
+        "Calories": 41,
+        "Protein": 0.93,
+        "Fat": 0.24,
+        "Carbohydrates": 9.58,
+        "Saturated Fat": 0.032,
+        "Sodium": 69,
+        "Fiber": 2.8
+      }
+    },
+    "170874": {
+      "description": "Milk, buttermilk, fluid, cultured, lowfat",
+      "nutrients": {
+        "Calories": 40,
+        "Protein": 3.31,
+        "Fat": 1.07,
+        "Carbohydrates": 4.79,
+        "Sodium": 148,
+        "Saturated Fat": 0.66,
+        "Fiber": 0
+      }
+    },
+    "170886": {
+      "description": "Yogurt, plain, low fat",
+      "nutrients": {
+        "Calories": 63,
+        "Protein": 5.25,
+        "Fat": 1.55,
+        "Carbohydrates": 7.04,
+        "Fiber": 0,
+        "Sodium": 70,
+        "Saturated Fat": 1
+      }
+    },
+    "170926": {
+      "description": "Spices, ginger, ground",
+      "nutrients": {
+        "Calories": 335,
+        "Protein": 8.98,
+        "Fat": 4.24,
+        "Carbohydrates": 71.62,
+        "Saturated Fat": 2.599,
+        "Fiber": 14.1,
+        "Sodium": 27
+      }
+    },
+    "170931": {
+      "description": "Spices, pepper, black",
+      "nutrients": {
+        "Calories": 251,
+        "Protein": 10.39,
+        "Fat": 3.26,
+        "Carbohydrates": 63.95,
+        "Fiber": 25.3,
+        "Sodium": 20,
+        "Saturated Fat": 1.392
+      }
+    },
+    "171320": {
+      "description": "Spices, cinnamon, ground",
+      "nutrients": {
+        "Calories": 247,
+        "Protein": 3.99,
+        "Fat": 1.24,
+        "Carbohydrates": 80.59,
+        "Fiber": 53.1,
+        "Sodium": 10,
+        "Saturated Fat": 0.345
+      }
+    },
+    "171321": {
+      "description": "Spices, cloves, ground",
+      "nutrients": {
+        "Calories": 274,
+        "Protein": 5.97,
+        "Fat": 13,
+        "Carbohydrates": 65.53,
+        "Fiber": 33.9,
+        "Sodium": 277,
+        "Saturated Fat": 3.952
+      }
+    },
+    "171326": {
+      "description": "Spices, nutmeg, ground",
+      "nutrients": {
+        "Calories": 525,
+        "Protein": 5.84,
+        "Fat": 36.31,
+        "Carbohydrates": 49.29,
+        "Sodium": 16,
+        "Saturated Fat": 25.94,
+        "Fiber": 20.8
+      }
+    },
+    "171688": {
+      "description": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
+      "nutrients": {
+        "Calories": 52,
+        "Protein": 0.26,
+        "Fat": 0.17,
+        "Carbohydrates": 13.81,
+        "Saturated Fat": 0.028,
+        "Fiber": 2.4,
+        "Sodium": 1
+      }
+    },
+    "171689": {
+      "description": "Apples, raw, without skin",
+      "nutrients": {
+        "Calories": 48,
+        "Protein": 0.27,
+        "Fat": 0.13,
+        "Carbohydrates": 12.76,
+        "Saturated Fat": 0.021,
+        "Sodium": 0,
+        "Fiber": 1.3
+      }
+    },
+    "173430": {
+      "description": "Butter, without salt",
+      "nutrients": {
+        "Calories": 717,
+        "Protein": 0.85,
+        "Fat": 81.11,
+        "Carbohydrates": 0.06,
+        "Saturated Fat": 50.489,
+        "Fiber": 0,
+        "Sodium": 11
+      }
+    },
+    "173468": {
+      "description": "Salt, table",
+      "nutrients": {
+        "Calories": 0,
+        "Protein": 0,
+        "Fat": 0,
+        "Carbohydrates": 0,
+        "Fiber": 0,
+        "Sodium": 38758,
+        "Saturated Fat": 0
+      }
+    },
+    "173469": {
+      "description": "Vinegar, cider",
+      "nutrients": {
+        "Calories": 21,
+        "Protein": 0,
+        "Fat": 0,
+        "Carbohydrates": 0.93,
+        "Saturated Fat": 0,
+        "Fiber": 0,
+        "Sodium": 5
+      }
+    },
+    "173471": {
+      "description": "Vanilla extract",
+      "nutrients": {
+        "Calories": 288,
+        "Protein": 0.06,
+        "Fat": 0.06,
+        "Carbohydrates": 12.65,
+        "Fiber": 0,
+        "Sodium": 9,
+        "Saturated Fat": 0.01
+      }
+    },
+    "173594": {
+      "description": "Salad dressing, mayonnaise, light",
+      "nutrients": {
+        "Calories": 238,
+        "Protein": 0.37,
+        "Fat": 22.22,
+        "Carbohydrates": 9.23,
+        "Fiber": 0,
+        "Saturated Fat": 3.446,
+        "Sodium": 827
+      }
+    },
+    "173627": {
+      "description": "Chicken, broilers or fryers, dark meat, thigh, meat only, raw",
+      "nutrients": {
+        "Calories": 121,
+        "Protein": 19.66,
+        "Fat": 4.12,
+        "Carbohydrates": 0,
+        "Sodium": 95,
+        "Saturated Fat": 1.097,
+        "Fiber": 0
+      }
+    },
+    "173933": {
+      "description": "Apple juice, canned or bottled, unsweetened, without added ascorbic acid",
+      "nutrients": {
+        "Calories": 46,
+        "Protein": 0.1,
+        "Fat": 0.13,
+        "Carbohydrates": 11.3,
+        "Saturated Fat": 0.022,
+        "Fiber": 0.2,
+        "Sodium": 4
+      }
+    }
+  },
+  "portions": {
+    "81896": {
+      "fdc": 167749,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "tsp",
+      "description": "",
+      "grams": 2
+    },
+    "82572": {
+      "fdc": 168156,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup",
+      "description": "",
+      "grams": 242
+    },
+    "83855": {
+      "fdc": 168833,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup packed",
+      "description": "",
+      "grams": 220
+    },
+    "85264": {
+      "fdc": 169640,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup",
+      "description": "",
+      "grams": 339
+    },
+    "87464": {
+      "fdc": 170874,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup",
+      "description": "",
+      "grams": 245
+    },
+    "87550": {
+      "fdc": 170926,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "tsp",
+      "description": "",
+      "grams": 1.8
+    },
+    "87560": {
+      "fdc": 170931,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "tsp, ground",
+      "description": "",
+      "grams": 2.3
+    },
+    "88429": {
+      "fdc": 171320,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "tsp",
+      "description": "",
+      "grams": 2.6
+    },
+    "88431": {
+      "fdc": 171321,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "tsp",
+      "description": "",
+      "grams": 2.1
+    },
+    "88441": {
+      "fdc": 171326,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "tsp",
+      "description": "",
+      "grams": 2.2
+    },
+    "92594": {
+      "fdc": 173468,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "tsp",
+      "description": "",
+      "grams": 6
+    },
+    "92599": {
+      "fdc": 173469,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup",
+      "description": "",
+      "grams": 239
+    },
+    "92604": {
+      "fdc": 173471,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "tbsp",
+      "description": "",
+      "grams": 13
+    },
+    "93494": {
+      "fdc": 173933,
+      "amount": 1,
+      "unit": "undetermined",
+      "modifier": "cup",
+      "description": "",
+      "grams": 248
+    }
+  }
+}

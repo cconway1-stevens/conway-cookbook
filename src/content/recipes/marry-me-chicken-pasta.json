@@ -1,0 +1,109 @@
+{
+  "title": "Marry Me Chicken Pasta",
+  "description": "Golden seared chicken thighs and penne tossed in creamy roasted cherry tomato and garlic-herb cheese sauce with sun-dried tomatoes, spinach and fresh basil.",
+  "image": "images/marry-me-chicken-pasta.webp",
+  "imageAlt": "Vintage cookbook illustration of penne, golden chicken thighs, roasted cherry tomatoes, spinach and basil in a creamy tomato sauce on red floral china.",
+  "category": "Mains",
+  "meal": [
+    "Dinner",
+    "Lunch"
+  ],
+  "cuisine": [
+    "Italian inspired"
+  ],
+  "tags": [
+    "Meal prep",
+    "High protein",
+    "Pasta"
+  ],
+  "author": "Adam Wolfe (@adamwolfefitness)",
+  "date": "2026-12-28",
+  "time": "About 50 minutes",
+  "minutes": 50,
+  "servings": "6",
+  "difficulty": "Easy",
+  "story": "A protein-forward pasta recipe adapted from Adam Wolfe's shared reel. Roasted tomatoes, garlic and Boursin create the creamy sauce, while sun-dried tomatoes and fresh basil bring a bright, savory finish.",
+  "ingredients": [
+    {
+      "group": "Pasta and sauce",
+      "items": [
+        "2 pounds boneless, skinless chicken thighs",
+        "8 ounces dry penne pasta",
+        "4 cups cherry tomatoes",
+        "1 (5.3-ounce) package Garlic & Fine Herbs Boursin",
+        "½ cup sun-dried tomatoes, drained well",
+        "1 shallot, thinly sliced",
+        "6 garlic cloves, peeled",
+        "2 cups baby spinach",
+        "½ cup freshly grated Parmesan",
+        "1 tablespoon olive oil",
+        "½ cup fresh basil, chopped"
+      ]
+    },
+    {
+      "group": "Sauce and tomato seasoning",
+      "items": [
+        "2 teaspoons Italian seasoning",
+        "½ teaspoon red pepper flakes",
+        "½ teaspoon salt",
+        "½ teaspoon black pepper"
+      ]
+    },
+    {
+      "group": "Chicken seasoning",
+      "items": [
+        "1½ teaspoons garlic powder",
+        "1 teaspoon smoked paprika",
+        "½ teaspoon salt",
+        "½ teaspoon black pepper"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Prepare the sauce",
+      "text": "Preheat the oven to 400°F. Add the Boursin, cherry tomatoes, sliced shallot and garlic cloves to a 9×13-inch baking dish."
+    },
+    {
+      "title": "Season the tomatoes",
+      "text": "Drizzle with olive oil and season with the Italian seasoning, red pepper flakes, ½ teaspoon salt and ½ teaspoon black pepper."
+    },
+    {
+      "title": "Roast uncovered",
+      "text": "Bake for 30–35 minutes, until the tomatoes are blistered and bursting."
+    },
+    {
+      "title": "Cook the chicken",
+      "text": "While the sauce roasts, season the thighs with the garlic powder, smoked paprika, ½ teaspoon salt and ½ teaspoon black pepper. Cook in a skillet over medium-high heat for about 5 minutes on each side, or until the thickest pieces reach 165°F on a food thermometer. Chop into bite-sized pieces."
+    },
+    {
+      "title": "Boil the penne",
+      "text": "While the sauce roasts, cook the penne in salted water until just al dente, about 10 minutes or according to the package instructions. Drain."
+    },
+    {
+      "title": "Finish the sauce",
+      "text": "Carefully burst the roasted tomatoes and mash them with the roasted garlic and Boursin. Drain any oil from the sun-dried tomatoes, then stir them into the sauce with the Parmesan."
+    },
+    {
+      "title": "Toss everything together",
+      "text": "Stir in the spinach until wilted. Add the cooked pasta, cooked chicken and ¼ cup of the fresh basil. Toss until evenly coated."
+    },
+    {
+      "title": "Garnish and portion",
+      "text": "Divide evenly into six meal-prep containers and top with the remaining ¼ cup basil."
+    }
+  ],
+  "nutritionNote": "Creator-reported estimates, not independently recalculated: 6 servings: 510 calories, 41 g protein, 21 g fat, 37 g carbohydrate per serving. Actual values vary with brands, substitutions and portions; other nutrients and serving weight are unavailable.",
+  "notes": {
+    "Caption correction": "Use 8 ounces dry penne as corrected in the creator's caption, rather than the 10 ounces weighed in the video.",
+    "Spice": "The ½ teaspoon red pepper flakes adds mild heat; adjust to taste.",
+    "Chicken texture": "Chicken thighs must reach at least 165°F; some cooks prefer taking thighs to 175°F for texture.",
+    "Substitutions": "Try spaghetti squash instead of penne for a different version; the nutrition will change. Check actual ingredients and package labels for any substitutions.",
+    "Allergens": "Contains milk (Boursin and Parmesan) and wheat (ordinary penne). Check packaged pasta, cheeses, sun-dried tomatoes, seasonings and substitutions for other allergens; cross-contact is unknown.",
+    "Meal prep": "Drain the sun-dried tomato oil well. Refrigerate in shallow containers within 2 hours; eat within 3–4 days or freeze extras. Reheat leftovers to 165°F."
+  },
+  "source": {
+    "name": "Adam Wolfe (@adamwolfefitness) | Instagram reel",
+    "url": "https://www.instagram.com/reel/DeZYh0ZqTUt/"
+  }
+}

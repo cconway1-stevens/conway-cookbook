@@ -1,0 +1,21 @@
+{
+  "basis": "Two measured common kosher salt label scenarios (not guaranteed bounds): assumes all of the specified salt is retained and consumed, and all other counted sodium is available. No estimate for unmeasured salt, salted cooking water, or a missing ingredient sodium value.",
+  "brands": [
+    {
+      "name": "Diamond Crystal Kosher Salt flakes",
+      "mgPerTeaspoon": 1120,
+      "source": "https://www.cargill.com/doc/1432219691815/doc-central-digital-hub-sheet-diamond-crystal-kosher-salt.pdf"
+    },
+    {
+      "name": "Morton Coarse Kosher Salt",
+      "mgPerTeaspoon": 1920,
+      "source": "https://www.mortonsalt.com/shop/kosher-salt/morton-coarse-kosher-salt/"
+    }
+  ],
+  "teaspoonsByExactLine": {
+    "¼ teaspoon kosher salt": 0.25,
+    "½ teaspoon kosher salt": 0.5,
+    "1 teaspoon kosher salt": 1,
+    "1½ teaspoons kosher salt": 1.5
+  }
+}

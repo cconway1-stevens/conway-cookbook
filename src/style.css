@@ -695,6 +695,17 @@ input[role=switch]:disabled { opacity: .4; cursor: not-allowed; }
 .nutrition-table td:last-child { padding-inline-start: .3rem; }
 .nutrition-table thead th { font-size: .78rem; }
 .nutrition-table .nested-nutrient th { padding-inline-start: .6rem; font-weight: normal; }
+/* Ranges and counted-only estimates need more room than a plain number. */
+@media screen and (max-width: 479px) {
+  .nutrition-label { padding-inline: .6rem; }
+  .nutrition-table { table-layout: fixed; font-size: .875rem; }
+  .nutrition-table col.nutrient-name { width: 49%; }
+  .nutrition-table col.nutrient-amount { width: 34%; }
+  .nutrition-table col.nutrient-dv { width: 17%; }
+  .nutrition-table th, .nutrition-table td { overflow-wrap: anywhere; }
+  .nutrition-table td:nth-child(2), .nutrition-table thead th:last-child { white-space: normal; }
+  .nutrition-table .nested-nutrient th { padding-inline-start: .3rem; }
+}
 .nutrition-calories { display: flex; justify-content: space-between; gap: .5rem; border-bottom: .35rem solid; font-size: 1.7rem; }
 .nutrition-table .nutrient-divider > * { border-top: .23rem solid; }
 .nutrition-label .nutrition-note { font-size: .85rem; margin-top: .6rem; }

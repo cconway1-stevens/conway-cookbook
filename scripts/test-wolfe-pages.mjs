@@ -8,7 +8,8 @@ const sourceIds = {
   'chicken-shawarma-bowls':'DhNsEmuq8QM',
   'italian-chicken-orzo-bake':'DhVe3QRqFnU',
   'creamy-chicken-pasta-alla-vodka':'DgShgrLKi4Q',
-  'sweet-potato-chorizo-breakfast-bake':'DgDId7WKFMY'
+  'sweet-potato-chorizo-breakfast-bake':'DgDId7WKFMY',
+  'marry-me-chicken-pasta':'DeZYh0ZqTUt'
 };
 const plain = html => html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi,'').replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi,'').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ');
 for(const [id,source] of Object.entries(sourceIds)){

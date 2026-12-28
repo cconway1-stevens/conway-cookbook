@@ -6,7 +6,7 @@ NUTRIENTS = {'1008':'Calories', '1003':'Protein', '1004':'Fat', '1258':'Saturate
 UNITS = {'1008':'kcal','1003':'g','1004':'g','1258':'g','1257':'g','1253':'mg','1093':'mg','1005':'g','1079':'g','2000':'g','1235':'g','1114':'mcg','1087':'mg','1089':'mg','1092':'mg','1018':'g'}
 def extract(reviews, archive):
     zipf = zipfile.ZipFile(io.BytesIO(archive))
-    components = [c for r in reviews.values() for item in r['items'] for c in item.get('components', [])]
+    components = [c for r in reviews.values() for item in r['items'] for c in item.get('components', []) if c.get('dataset','sr_legacy_food')=='sr_legacy_food']
     ids = {str(c['fdc']) for c in components}
     portion_ids = {str(c['portion']) for c in components if 'portion' in c}
     def rows(name):

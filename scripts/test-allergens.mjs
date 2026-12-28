@@ -54,6 +54,9 @@ test('new meal-prep recipes account for known ingredients and optional substitut
   assert.ok(vodka.present.milk && vodka.present.wheat && vodka.possible.includes('shellfish'));
   const breakfast = assessment('sweet-potato-chorizo-breakfast-bake');
   assert.ok(breakfast.present.egg && breakfast.possible.includes('milk') && breakfast.possible.includes('coconut'));
+  const marry = assessment('marry-me-chicken-pasta');
+  assert.ok(marry.present.milk && marry.present.wheat && marry.possible.includes('egg'));
+  assert.equal(matchesExclusions(excludedAllergens(marry), ['milk']), false);
   const corn = assessment('roasted-street-corn-chicken-pasta');
   assert.ok(corn.present.milk && corn.present.wheat && corn.possible.includes('egg'));
   assert.equal(matchesExclusions(excludedAllergens(corn), ['egg']), false);

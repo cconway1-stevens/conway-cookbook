@@ -246,5 +246,42 @@
         "carbs": 54
       }
     ]
+  },
+  "marry-me-chicken-pasta": {
+    "yield": "6",
+    "lines": [
+      "2 pounds boneless, skinless chicken thighs",
+      "8 ounces dry penne pasta",
+      "4 cups cherry tomatoes",
+      "1 (5.3-ounce) package Garlic & Fine Herbs Boursin",
+      "½ cup sun-dried tomatoes, drained well",
+      "1 shallot, thinly sliced",
+      "6 garlic cloves, peeled",
+      "2 cups baby spinach",
+      "½ cup freshly grated Parmesan",
+      "1 tablespoon olive oil",
+      "½ cup fresh basil, chopped",
+      "2 teaspoons Italian seasoning",
+      "½ teaspoon red pepper flakes",
+      "½ teaspoon salt",
+      "½ teaspoon black pepper",
+      "1½ teaspoons garlic powder",
+      "1 teaspoon smoked paprika",
+      "½ teaspoon salt",
+      "½ teaspoon black pepper"
+    ],
+    "source": {
+      "name": "Adam Wolfe (@adamwolfefitness) | Instagram reel",
+      "url": "https://www.instagram.com/reel/DeZYh0ZqTUt/"
+    },
+    "portions": [
+      {
+        "portions": 6,
+        "calories": 510,
+        "protein": 41,
+        "fat": 21,
+        "carbs": 37
+      }
+    ]
   }
 }

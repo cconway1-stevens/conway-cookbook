@@ -4,9 +4,14 @@ import { reportedNutrition, reportedNutrientName } from './nutrition-creator.mjs
 import creatorReviews from '../data/creator-nutrition.json';
 import { calculateUSDA } from './nutrition-usda.mjs';
 import usdaReviews from '../data/usda-recipe-review.json';
-import usdaData from '../data/usda-nutrient-data.json';
+import usdaLegacyData from '../data/usda-nutrient-data.json';
+import usdaFnddsData from '../data/usda-fndds-data.json';
+import addedSugarReview from '../data/usda-added-sugar-review.json';
+import saltReview from '../data/usda-salt-review.json';
 import { labelNutrients } from './nutrition-label.mjs';
 import { caloriesPerGram, estimateGrams, ingredientStatement } from './ingredient-weight';
+
+const usdaData = {...usdaLegacyData, foods:{...usdaLegacyData.foods,...usdaFnddsData.foods}, portions:{...usdaLegacyData.portions,...usdaFnddsData.portions}};
 
 interface Nutrient { name: string; amount: number; unit: string }
 interface Snapshot {
@@ -90,7 +95,7 @@ export function nutritionFor(recipe: Recipe) {
     };
   }
 
-  const usda = calculateUSDA(recipe.id, lines, yieldText, usdaReviews, usdaData);
+  const usda = calculateUSDA(recipe.id, lines, yieldText, usdaReviews, usdaData, addedSugarReview, saltReview);
   if (usda) {
     const panel = blankPanel(recipe, usda.assumptions);
     const partial = usda.unresolved.length > 0;
@@ -102,16 +107,24 @@ export function nutritionFor(recipe: Recipe) {
     return {
       ...panel, kind: partial ? 'unavailable' as const : 'usda' as const,
       serving: `1 of ${usda.portionCount} portions (recipe yield: ${yieldText})`,
-      assumptions: (partial ? 'Not enough information to calculate a full recipe estimate. ' : 'Estimated from quantified listed ingredients only; cooked serving weight and actual prepared yield not measured. ') + usda.assumptions,
+      assumptions: (partial ? 'Not enough information to calculate a full recipe estimate. ' : 'Estimated from quantified listed ingredients only; cooked serving weight and actual prepared yield not measured. ') + usda.assumptions + ' Added sugar counts reviewed plain ingredients and added sweeteners; "At least" means only quantified added sugars are counted, with others unknown.' + (usda.sodiumScenarios.length ? ' Sodium is a two-brand estimate (Diamond Crystal vs Morton kosher salt, all measured salt retained); other brands and cooking losses may differ.' : usda.knownSodium !== null ? ' Sodium marked counted excludes unquantified or unmatched sodium sources; it is not the full recipe total.' : ''),
       rows: labelNutrients.map(({ name, source, unit, daily, indent }) => {
         const amount = usda.nutrients[source ?? name] ?? null;
-        return {name,indent,value:amount===null?'—':labelValue(name,amount,unit),daily:daily && amount!==null?dailyValue(name,amount,daily):''};
+        // Lower bounds are intentionally rounded down and never presented as total or %DV.
+        const lower = source === 'Added Sugar' && amount === null && usda.knownAddedSugar !== null && usda.knownAddedSugar >= .1
+          ? `At least ${Math.floor(usda.knownAddedSugar * 10) / 10} g` : null;
+        const sodium = name === 'Sodium' && amount === null
+          ? usda.sodiumScenarios.length === 2
+            ? `~${Math.round(Math.min(...usda.sodiumScenarios.map(s=>s.mg)))}–${Math.round(Math.max(...usda.sodiumScenarios.map(s=>s.mg)))} mg`
+            : usda.knownSodium !== null ? `~${Math.round(usda.knownSodium)} mg counted` : null
+          : null;
+        return {name,indent,value:amount===null?(lower ?? sodium ?? '—'):labelValue(name,amount,unit),daily:daily && amount!==null?dailyValue(name,amount,daily):''};
       }),
       calorieSources,
       reviewParts: usda.parts as USDAReviewPart[],
       omitted: usda.omitted as USDAReviewIssue[],
       unresolved: usda.unresolved as USDAReviewIssue[],
-      sources: [{name:'USDA FoodData Central SR Legacy, April 2018 (CC0)',url:'https://fdc.nal.usda.gov/download-datasets/'}],
+      sources: [{name:'USDA FoodData Central SR Legacy, April 2018 (CC0)',url:'https://fdc.nal.usda.gov/download-datasets/'}, {name:'FDA added sugars definition',url:addedSugarReview.sources[0]}, {name:'USDA added sugars methodology',url:addedSugarReview.sources[1]}, ...(usda.sodiumScenarios.length ? saltReview.brands.map(b=>({name:b.name+' label',url:b.source})) : []), ...(recipe.id === 'black-bean-tacos' ? [{name:'USDA FNDDS 2021–2023',url:'https://fdc.nal.usda.gov/download-datasets/'},{name:'USDA Food Buying Guide bean yield',url:'https://foodbuyingguide.fns.usda.gov/files/Reports/USDA_FBG_Section2_Vegetables_YieldTable.pdf#page=4'}] : [])],
       checks: partial ? noChecks('Required ingredient information is missing; no full total estimated.') : [
         {name:'Calories match protein, carbs, and fat',status:'skip' as const,detail:'Database energy may differ from simple macro arithmetic; alcohol, fiber, and food-specific energy factors can contribute.'},
         {name:'Label equals its ingredients',status:'pass' as const,detail:'Available nutrient totals are computed directly from the listed source foods and quantities divided by the stated yield.'},

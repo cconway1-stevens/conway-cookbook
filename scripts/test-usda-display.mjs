@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const label=id=>readFileSync(`dist/recipes/${id}/index.html`,'utf8').match(/<table class="nutrition-table"[\s\S]*?<\/table>/)?.[0].replace(/<[^>]+>/g,' ').replace(/\s+/g,' ');
+assert.match(label('fresh-lemonade'),/Includes Added Sugars 27 g 53%/);
+assert.match(label('apple-crumble-pie'),/Sodium ~240–340 mg/);
+assert.match(label('apple-crumble-pie'),/Includes Added Sugars At least 26\.6 g/);
+assert.match(label('creamy-tomato-soup'),/Sodium ~379 mg counted/);
+assert.match(label('black-bean-tacos'),/Sodium ~732 mg counted/);
+assert.match(label('chicken-noodle-soup'),/Sodium — Not available/);
+console.log('Verified rendered numeric, two-brand, counted-only, and unavailable nutrition values.');

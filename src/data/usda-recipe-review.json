@@ -1966,7 +1966,7 @@
   "black-bean-tacos": {
     "yield": "4",
     "portionCount": 4,
-    "assumptions": "Weigh drained beans and crumbled cotija before reporting recipe totals.",
+    "assumptions": "Two 15 oz bean cans: estimated heated/drained yield using USDA Food Buying Guide 10.5 oz per 15.5 oz can, scaled to this recipe. FNDDS 1 cup cotija is 100 g, so half a cup is approximately 50 g. Actual brands, drained weight and crumbled cheese weight vary; salt and garnish unmeasured. Four portions. See USDA Food Buying Guide and FNDDS sources.",
     "items": [
       {
         "line": "1 small red onion, thinly sliced",
@@ -2032,7 +2032,17 @@
       },
       {
         "line": "2 (15-ounce) cans black beans, drained",
-        "unresolved": "Can weight includes packing liquid; drained beans grams not measured in recipe or USDA portion."
+        "components": [
+          {
+            "fdc": 2707363,
+            "dataset": "survey_fndds_food",
+            "mass": {
+              "amount": 20.322580645161292,
+              "unit": "oz"
+            },
+            "note": "USDA Food Buying Guide reports 10.5 oz heated/drained weight per 15.5 oz can; scaled proportionally to two 15 oz cans, assuming same yield. Actual drained weight and sodium depend on brand."
+          }
+        ]
       },
       {
         "line": "½ cup water",
@@ -2067,7 +2077,15 @@
       },
       {
         "line": "½ cup crumbled cotija",
-        "unresolved": "Cotija is specified by crumbled volume but USDA record has no crumbled cup conversion; measure in grams."
+        "components": [
+          {
+            "fdc": 2705746,
+            "dataset": "survey_fndds_food",
+            "portion": 291796,
+            "factor": 0.5,
+            "note": "USDA FNDDS queso cotija 1-cup portion is 100 g; crumbled volume is a proxy, actual weight varies."
+          }
+        ]
       },
       {
         "line": "Cilantro leaves",

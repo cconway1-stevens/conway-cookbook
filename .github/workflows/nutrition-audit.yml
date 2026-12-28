@@ -13,3 +13,5 @@ jobs:
         with:
           node-version: 24
       - run: node --test scripts/test-nutrition.mjs scripts/test-nutrition-usda.mjs
+      - name: Public benchmark report (discrepancies are flagged, not force-fitted)
+        run: node scripts/benchmark-usda-upgrade.mjs

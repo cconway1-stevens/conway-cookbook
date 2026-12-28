@@ -1,0 +1,265 @@
+{
+  "basis": "FDA defines added sugars as sugars added in processing/preparation, including sugars and syrups. For a reviewed plain unsweetened or unprocessed food, no added sugar is assumed; for sugar/syrup ingredients added to this recipe, the USDA total sugar amount is the added sugar contribution. Ambiguous processed foods remain unclassified. Applies only to the pinned USDA generic food descriptions, not a guarantee about packaged products.",
+  "sources": [
+    "https://www.fda.gov/food/nutrition-facts-label/added-sugars-nutrition-facts-label",
+    "https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/fped/FPED_2123_Documentation.pdf"
+  ],
+  "foods": {
+    "167747": {
+      "description": "Lemon juice, raw",
+      "rule": "zero-unsweetened"
+    },
+    "167749": {
+      "description": "Lemon peel, raw",
+      "rule": "zero-unsweetened"
+    },
+    "167902": {
+      "description": "Pork, fresh, ground, raw",
+      "rule": "zero-unsweetened"
+    },
+    "168156": {
+      "description": "Lime juice, raw",
+      "rule": "zero-unsweetened"
+    },
+    "168409": {
+      "description": "Cucumber, with peel, raw",
+      "rule": "zero-unsweetened"
+    },
+    "168833": {
+      "description": "Sugars, brown",
+      "rule": "total-sugar-as-added"
+    },
+    "168837": {
+      "description": "Syrups, corn, light",
+      "rule": "total-sugar-as-added"
+    },
+    "168894": {
+      "description": "Wheat flour, white, all-purpose, enriched, bleached",
+      "rule": "zero-unsweetened"
+    },
+    "169118": {
+      "description": "Pears, raw",
+      "rule": "zero-unsweetened"
+    },
+    "169124": {
+      "description": "Pineapple, raw, all varieties",
+      "rule": "zero-unsweetened"
+    },
+    "169230": {
+      "description": "Garlic, raw",
+      "rule": "zero-unsweetened"
+    },
+    "169593": {
+      "description": "Cocoa, dry powder, unsweetened",
+      "rule": "zero-unsweetened"
+    },
+    "169655": {
+      "description": "Sugars, granulated",
+      "rule": "total-sugar-as-added"
+    },
+    "169656": {
+      "description": "Sugars, powdered",
+      "rule": "total-sugar-as-added"
+    },
+    "169661": {
+      "description": "Syrups, maple",
+      "rule": "total-sugar-as-added"
+    },
+    "169697": {
+      "description": "Cornmeal, whole-grain, yellow",
+      "rule": "zero-unsweetened"
+    },
+    "169698": {
+      "description": "Cornstarch",
+      "rule": "zero-unsweetened"
+    },
+    "169736": {
+      "description": "Pasta, dry, enriched",
+      "rule": "zero-unsweetened"
+    },
+    "169947": {
+      "description": "Pineapple juice, canned or bottled, unsweetened, without added ascorbic acid",
+      "rule": "zero-unsweetened"
+    },
+    "169961": {
+      "description": "Beans, snap, green, raw",
+      "rule": "zero-unsweetened"
+    },
+    "169988": {
+      "description": "Celery, raw",
+      "rule": "zero-unsweetened"
+    },
+    "170000": {
+      "description": "Onions, raw",
+      "rule": "zero-unsweetened"
+    },
+    "170029": {
+      "description": "Potatoes, red, flesh and skin, raw",
+      "rule": "zero-unsweetened"
+    },
+    "170108": {
+      "description": "Peppers, sweet, red, raw",
+      "rule": "zero-unsweetened"
+    },
+    "170182": {
+      "description": "Nuts, pecans",
+      "rule": "zero-unsweetened"
+    },
+    "170187": {
+      "description": "Nuts, walnuts, english",
+      "rule": "zero-unsweetened"
+    },
+    "170393": {
+      "description": "Carrots, raw",
+      "rule": "zero-unsweetened"
+    },
+    "170416": {
+      "description": "Parsley, fresh",
+      "rule": "zero-unsweetened"
+    },
+    "170427": {
+      "description": "Peppers, sweet, green, raw",
+      "rule": "zero-unsweetened"
+    },
+    "170457": {
+      "description": "Tomatoes, red, ripe, raw, year round average",
+      "rule": "zero-unsweetened"
+    },
+    "170497": {
+      "description": "Peppers, hot chili, green, raw",
+      "rule": "zero-unsweetened"
+    },
+    "170859": {
+      "description": "Cream, fluid, heavy whipping",
+      "rule": "zero-unsweetened"
+    },
+    "170874": {
+      "description": "Milk, buttermilk, fluid, cultured, lowfat",
+      "rule": "zero-unsweetened"
+    },
+    "170923": {
+      "description": "Spices, cumin seed",
+      "rule": "zero-unsweetened"
+    },
+    "170931": {
+      "description": "Spices, pepper, black",
+      "rule": "zero-unsweetened"
+    },
+    "170933": {
+      "description": "Spices, pepper, white",
+      "rule": "zero-unsweetened"
+    },
+    "171055": {
+      "description": "Chicken, broilers or fryers, skin only, cooked, roasted",
+      "rule": "zero-unsweetened"
+    },
+    "171247": {
+      "description": "Cheese, parmesan, grated",
+      "rule": "zero-unsweetened"
+    },
+    "171255": {
+      "description": "Cream, fluid, half and half",
+      "rule": "zero-unsweetened"
+    },
+    "171265": {
+      "description": "Milk, whole, 3.25% milkfat, with added vitamin D",
+      "rule": "zero-unsweetened"
+    },
+    "171276": {
+      "description": "Milk, canned, evaporated, with added vitamin D and without added vitamin A",
+      "rule": "zero-unsweetened"
+    },
+    "171287": {
+      "description": "Egg, whole, raw, fresh",
+      "rule": "zero-unsweetened"
+    },
+    "171320": {
+      "description": "Spices, cinnamon, ground",
+      "rule": "zero-unsweetened"
+    },
+    "171326": {
+      "description": "Spices, nutmeg, ground",
+      "rule": "zero-unsweetened"
+    },
+    "171328": {
+      "description": "Spices, oregano, dried",
+      "rule": "zero-unsweetened"
+    },
+    "171329": {
+      "description": "Spices, paprika",
+      "rule": "zero-unsweetened"
+    },
+    "171411": {
+      "description": "Oil, soybean, salad or cooking",
+      "rule": "zero-unsweetened"
+    },
+    "171413": {
+      "description": "Oil, olive, salad or cooking",
+      "rule": "zero-unsweetened"
+    },
+    "171689": {
+      "description": "Apples, raw, without skin",
+      "rule": "zero-unsweetened"
+    },
+    "171705": {
+      "description": "Avocados, raw, all commercial varieties",
+      "rule": "zero-unsweetened"
+    },
+    "171796": {
+      "description": "Beef, ground, 85% lean meat / 15% fat, raw (Includes foods for USDA's Food Distribution Program)",
+      "rule": "zero-unsweetened"
+    },
+    "172232": {
+      "description": "Basil, fresh",
+      "rule": "zero-unsweetened"
+    },
+    "172237": {
+      "description": "Vinegar, distilled",
+      "rule": "zero-unsweetened"
+    },
+    "172240": {
+      "description": "Vinegar, red wine",
+      "rule": "zero-unsweetened"
+    },
+    "172388": {
+      "description": "Chicken, broilers or fryers, thigh, meat only, cooked, roasted",
+      "rule": "zero-unsweetened"
+    },
+    "172803": {
+      "description": "Leavening agents, baking powder, double-acting, sodium aluminum sulfate",
+      "rule": "zero-unsweetened"
+    },
+    "173430": {
+      "description": "Butter, without salt",
+      "rule": "zero-unsweetened"
+    },
+    "173468": {
+      "description": "Salt, table",
+      "rule": "zero-unsweetened"
+    },
+    "173904": {
+      "description": "Cereals, oats, regular and quick, not fortified, dry",
+      "rule": "zero-unsweetened"
+    },
+    "173944": {
+      "description": "Bananas, raw",
+      "rule": "zero-unsweetened"
+    },
+    "174158": {
+      "description": "Water, bottled, generic",
+      "rule": "zero-unsweetened"
+    },
+    "174815": {
+      "description": "Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",
+      "rule": "zero-unsweetened"
+    },
+    "174817": {
+      "description": "Alcoholic beverage, distilled, rum, 80 proof",
+      "rule": "zero-unsweetened"
+    },
+    "175040": {
+      "description": "Leavening agents, baking soda",
+      "rule": "zero-unsweetened"
+    }
+  }
+}

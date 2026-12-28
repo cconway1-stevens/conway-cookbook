@@ -1,0 +1,55 @@
+{
+  "archiveSHA256": "dfb06ae7ddc397ccd570b91c14b75438ab2ba39f64f22d321f61d4a52a77f3eb",
+  "dataset": "USDA FoodData Central FNDDS 2021–2023 (October 2024 release)",
+  "foods": {
+    "2705746": {
+      "dataType": "survey_fndds_food",
+      "description": "Queso cotija",
+      "nutrients": {
+        "Alcohol": 0.0,
+        "Calcium": 700,
+        "Calories": 351,
+        "Carbohydrates": 2.72,
+        "Cholesterol": 89.0,
+        "Fat": 27.2,
+        "Fiber": 0.0,
+        "Iron": 0.0,
+        "Potassium": 117,
+        "Protein": 23.8,
+        "Saturated Fat": 15.9,
+        "Sodium": 1620.0,
+        "Sugar": 0.0,
+        "Vitamin D": 0.0
+      }
+    },
+    "2707363": {
+      "dataType": "survey_fndds_food",
+      "description": "Black beans, from canned, no added fat",
+      "nutrients": {
+        "Alcohol": 0.0,
+        "Calcium": 51.0,
+        "Calories": 134,
+        "Carbohydrates": 24.3,
+        "Cholesterol": 0.0,
+        "Fat": 0.43,
+        "Fiber": 10.1,
+        "Iron": 2.79,
+        "Potassium": 453,
+        "Protein": 8.87,
+        "Saturated Fat": 0.11,
+        "Sodium": 348,
+        "Sugar": 0.34,
+        "Vitamin D": 0.0
+      }
+    }
+  },
+  "license": "CC0/public domain",
+  "portions": {
+    "291796": {
+      "description": "1 cup",
+      "fdc": 2705746,
+      "grams": 100
+    }
+  },
+  "source": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_json_2024-10-31.zip"
+}

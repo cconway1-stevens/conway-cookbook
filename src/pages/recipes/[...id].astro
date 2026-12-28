@@ -157,6 +157,7 @@ const q = (key: string, value: string) => `${base}recipes/?${key}=${encodeURICom
           <p class="nutrition-estimate">{nutrition.kind === 'reported' ? 'Creator-reported amount' : nutrition.kind === 'unavailable' ? 'Independent estimate not yet available' : nutrition.kind === 'usda' ? 'Estimated counted ingredients' : 'Estimated amount'} per {nutrition.serving === 'Whole recipe' ? 'recipe' : 'serving'}</p>
           <p class="nutrition-calories"><strong>Calories</strong> <strong>{nutrition.rows[0].value === '—' ? <><span aria-hidden="true">—</span><span class="vh">Not available</span></> : nutrition.rows[0].value}</strong></p>
           <table class="nutrition-table" aria-label="Estimated nutrients">
+            <colgroup><col class="nutrient-name" /><col class="nutrient-amount" /><col class="nutrient-dv" /></colgroup>
             <thead><tr><th scope="col" class="vh">Nutrient</th><th scope="col" class="vh">Amount</th><th scope="col">% Daily Value</th></tr></thead>
             <tbody>{nutrition.rows.slice(1).map(({ name, value, daily, indent }) => (
               <tr class:list={{ 'nested-nutrient': indent, 'nutrient-divider': name === 'Vitamin D' }}>

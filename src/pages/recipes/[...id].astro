@@ -224,7 +224,7 @@ const q = (key: string, value: string) => `${base}recipes/?${key}=${encodeURICom
           </>}
           {nutrition.reviewParts.length > 0 && <details class="nutrition-more">
             <summary>USDA food matches and ingredient weights</summary>
-            <ul class="counted">{nutrition.reviewParts.map(part => <li><strong>{part.line}</strong> → <a href={`https://fdc.nal.usda.gov/food-details/${part.fdc}/nutrients`}>{part.description}</a> ({Math.round(part.grams * 10) / 10} g per batch; {part.basis}){part.portionFood && <> · <a href={`https://fdc.nal.usda.gov/food-details/${part.portionFood}/nutrients`}>Weight proxy food</a></>}{part.note && <>. {part.note}</>}<NutritionContribution contributions={part.contributions}/></li>)}</ul>
+            <ul class="counted">{nutrition.reviewParts.map(part => <li><strong>{part.line}</strong> → <a href={`https://fdc.nal.usda.gov/food-details/${part.fdc}/nutrients`}>{part.description}</a> ({Math.round(part.grams * 10) / 10} g per batch; {part.basis}){part.portionFood && <> · <a href={`https://fdc.nal.usda.gov/food-details/${part.portionFood}/nutrients`}>Weight proxy food</a></>}{part.note && <>. {part.note}</>}<NutritionContribution contributions={part.contributions} addedSugarFPID={part.addedSugarFPID}/></li>)}</ul>
             {nutrition.omitted.length > 0 && <><p><strong>Not counted:</strong></p><ul class="counted">{nutrition.omitted.map(item => <li>{item.line}: {item.reason}</li>)}</ul></>}
             {nutrition.unresolved.length > 0 && <><p><strong>Needed before a recipe total can be calculated:</strong></p><ul class="counted">{nutrition.unresolved.map(item => <li>{item.line}: {item.reason}</li>)}</ul></>}
           </details>}
@@ -232,7 +232,7 @@ const q = (key: string, value: string) => `${base}recipes/?${key}=${encodeURICom
             <summary>Ingredient estimate sources and missing amounts</summary>
             <p>All quantities below are reviewed input estimates. Actual package labels, drained weights, cooked yields and retained oil may change them.</p>
             <ul class="counted">{nutrition.supplementParts.map(part=><li>{part.line} → <a href={part.source}>{part.food}</a> ({part.basis}) {part.note}
-              <NutritionContribution contributions={part.contributions}/></li>)}</ul>
+              <NutritionContribution contributions={part.contributions} addedSugarFPID={part.addedSugarFPID}/></li>)}</ul>
             {nutrition.supplementIssues.length > 0 && <><p><strong>Incomplete nutrients and exclusions</strong></p><ul class="counted">{nutrition.supplementIssues.map(item=><li>{item.name}: {item.reason}</li>)}</ul></>}
           </details>}
           {nutrition.sources?.length > 0 && <p>Data: {nutrition.sources.map(({ name, url }, i) => <>{i > 0 && ' · '}<a href={url}>{name}</a></>)}.</p>}

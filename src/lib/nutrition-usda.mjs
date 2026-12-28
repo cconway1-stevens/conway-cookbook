@@ -17,7 +17,7 @@ export function calculateUSDA(id, lines, yieldText, reviews, data, addedSugarRev
   const unresolved=result.omissions.filter(i=>i.kind==='unresolved').map(i=>({line:i.line,reason:i.reason}));
   const parts=result.parts.map(p=>({
     line:p.line,fdc:Number(p.foodId),description:p.food,grams:p.grams,basis:p.basis,
-    portionFood:p.portionFood,note:p.note,calories:p.calories,contributions:p.contributions
+    portionFood:p.portionFood,note:p.note,addedSugarFPID:p.addedSugarFPID,calories:p.calories,contributions:p.contributions
   }));
   if(!parts.length&&!unresolved.length)return null;
   // Preserve the legacy policy: an unquantified required ingredient blocks the

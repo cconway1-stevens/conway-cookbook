@@ -42,7 +42,7 @@ export function generateReviewedNutrition({lines, yieldText, review, data, porti
         // Same component amount added to total, expressed per reviewed portion.
         contributions[key]={low:low/count,high:high/count,unit:data.units[key]};
       }
-      parts.push({line:item.line,foodId:c.id,food:f.description,source:f.source,type:f.type,basis,grams,portionFood,calories:contributions.Calories?.low===contributions.Calories?.high?contributions.Calories?.low??null:null,note:c.note??f.notes??'',contributions});
+      parts.push({line:item.line,foodId:c.id,food:f.description,source:f.source,type:f.type,basis,grams,portionFood,calories:contributions.Calories?.low===contributions.Calories?.high?contributions.Calories?.low??null:null,note:c.note??f.notes??'',addedSugarFPID:contributions['Added Sugar']?.low!=null?f.addedSugarFPID??null:null,contributions});
     }
   }
   const nutrients=Object.fromEntries(Object.entries(totals).map(([k,v])=>[k,{
@@ -57,7 +57,7 @@ export function generateReviewedNutrition({lines, yieldText, review, data, porti
 // display engine; this adapter only reports what can be independently reproduced.
 export function adaptUSDAReview(review,data,addedSugarReview=null){
  if(!review)return null;
- const foods=Object.fromEntries(Object.entries(data.foods).map(([id,f])=>{const nutrients={...f.nutrients};const rule=addedSugarReview?.foods?.[id];if(rule?.description===f.description&&nutrients["Added Sugar"]===undefined){if(rule.rule==='zero-unsweetened')nutrients["Added Sugar"]=0;else if(rule.rule==='total-sugar-as-added'&&valid(nutrients.Sugar))nutrients["Added Sugar"]=nutrients.Sugar;}return[id,{...f,nutrients,basisGrams:100,source:`https://fdc.nal.usda.gov/food-details/${id}/nutrients`,type:'USDA reviewed food'}];}));
+ const foods=Object.fromEntries(Object.entries(data.foods).map(([id,f])=>{const nutrients={...f.nutrients};const rule=addedSugarReview?.foods?.[id];let addedSugarFPID=f.addedSugarFPID??null;if(rule?.description===f.description&&nutrients["Added Sugar"]===undefined){if(rule.rule==='zero-unsweetened'){nutrients["Added Sugar"]=0;addedSugarFPID=rule.fpid??null;}else if(rule.rule==='total-sugar-as-added'&&valid(nutrients.Sugar))nutrients["Added Sugar"]=nutrients.Sugar;}return[id,{...f,nutrients,addedSugarFPID,basisGrams:100,source:`https://fdc.nal.usda.gov/food-details/${id}/nutrients`,type:'USDA reviewed food'}];}));
  const portions=Object.fromEntries(Object.entries(data.portions).map(([k,p])=>[k,{...p,id:p.fdc,description:p.description||p.modifier||p.unit}]));
  return {review:{yield:review.yield,portions:[review.portionCount],assumptions:review.assumptions,sources:review.sources??[],preparationScenario:review.preparationScenario??null,items:review.items.map(i=>i.unresolved?{line:i.line,omitted:i.unresolved,kind:'unresolved'}:i.excluded?{line:i.line,omitted:i.excluded,kind:'scenario-excluded',mask:i.mask}: {line:i.line,components:i.components.map(c=>({...c,id:c.fdc,portionFoodProxy:!!c.note}))})},data:{foods,portions,units:data.units}};
 }

@@ -163,13 +163,25 @@
         "Fat": 2.97,
         "Calcium": 110,
         "Potassium": 3427,
-        "Vitamin D": 0
+        "Vitamin D": 0,
+        "Added Sugar": 0
       },
       "type": "USDA SR Legacy",
       "basisGrams": 100,
       "fdcId": 168567,
       "source": "https://fdc.nal.usda.gov/food-details/168567/nutrients",
-      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0"
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "USDA FPID 2021–2023 exact SR NDB 11955 matches modeled 0 tsp equivalents per 100g; generic model, not measured or guaranteed for actual brand. https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+      "addedSugarFPID": {
+        "fdcId": 168567,
+        "ndbCode": 11955,
+        "description": "Tomatoes, sun-dried",
+        "modeledAddedSugarTspPer100g": 0,
+        "source": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+        "sha256": "252f46e90a42359b993b87ab59b78b89a1c732de81df7cbb8e82cc20765254fe",
+        "documentation": "https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/fped/FPED_2123_Documentation.pdf",
+        "notMeasured": true
+      }
     },
     "169214": {
       "description": "Corn, sweet, yellow, canned, whole kernel, drained solids",
@@ -187,13 +199,25 @@
         "Protein": 2.29,
         "Cholesterol": 0,
         "Calcium": 3,
-        "Vitamin D": 0
+        "Vitamin D": 0,
+        "Added Sugar": 0
       },
       "type": "USDA SR Legacy",
       "basisGrams": 100,
       "fdcId": 169214,
       "source": "https://fdc.nal.usda.gov/food-details/169214/nutrients",
-      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0"
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "USDA FPID 2021–2023 exact SR NDB 11172 matches modeled 0 tsp equivalents per 100g; generic model, not measured or guaranteed for actual brand. https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+      "addedSugarFPID": {
+        "fdcId": 169214,
+        "ndbCode": 11172,
+        "description": "Corn, sweet, yellow, canned, whole kernel, drained solids",
+        "modeledAddedSugarTspPer100g": 0,
+        "source": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+        "sha256": "252f46e90a42359b993b87ab59b78b89a1c732de81df7cbb8e82cc20765254fe",
+        "documentation": "https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/fped/FPED_2123_Documentation.pdf",
+        "notMeasured": true
+      }
     },
     "169230": {
       "description": "Garlic, raw",
@@ -260,13 +284,25 @@
         "Fat": 1.51,
         "Fiber": 3.2,
         "Protein": 13.04,
-        "Vitamin D": 0
+        "Vitamin D": 0,
+        "Added Sugar": 0
       },
       "type": "USDA SR Legacy",
       "basisGrams": 100,
       "fdcId": 169736,
       "source": "https://fdc.nal.usda.gov/food-details/169736/nutrients",
-      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0"
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "USDA FPID 2021–2023 exact SR NDB 20120 matches modeled 0 tsp equivalents per 100g; generic model, not measured or guaranteed for actual brand. https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+      "addedSugarFPID": {
+        "fdcId": 169736,
+        "ndbCode": 20120,
+        "description": "Pasta, dry, enriched",
+        "modeledAddedSugarTspPer100g": 0,
+        "source": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+        "sha256": "252f46e90a42359b993b87ab59b78b89a1c732de81df7cbb8e82cc20765254fe",
+        "documentation": "https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/fped/FPED_2123_Documentation.pdf",
+        "notMeasured": true
+      }
     },
     "169756": {
       "description": "Rice, white, long-grain, regular, raw, unenriched",
@@ -491,13 +527,25 @@
         "Iron": 2.98,
         "Protein": 4.32,
         "Vitamin D": 0,
-        "Fiber": 4.1
+        "Fiber": 4.1,
+        "Added Sugar": 0
       },
       "type": "USDA SR Legacy",
       "basisGrams": 100,
       "fdcId": 170459,
       "source": "https://fdc.nal.usda.gov/food-details/170459/nutrients",
-      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0"
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "USDA FPID 2021–2023 exact SR NDB 11546 matches modeled 0 tsp equivalents per 100g; generic model, not measured or guaranteed for actual brand. https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+      "addedSugarFPID": {
+        "fdcId": 170459,
+        "ndbCode": 11546,
+        "description": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+        "modeledAddedSugarTspPer100g": 0,
+        "source": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+        "sha256": "252f46e90a42359b993b87ab59b78b89a1c732de81df7cbb8e82cc20765254fe",
+        "documentation": "https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/fped/FPED_2123_Documentation.pdf",
+        "notMeasured": true
+      }
     },
     "170903": {
       "description": "Yogurt, Greek, plain, lowfat",
@@ -515,13 +563,25 @@
         "Vitamin D": 0,
         "Cholesterol": 10,
         "Trans Fat": 0.06,
-        "Saturated Fat": 1.23
+        "Saturated Fat": 1.23,
+        "Added Sugar": 0
       },
       "type": "USDA SR Legacy",
       "basisGrams": 100,
       "fdcId": 170903,
       "source": "https://fdc.nal.usda.gov/food-details/170903/nutrients",
-      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0"
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "USDA FPID 2021–2023 exact SR NDB 1287 matches modeled 0 tsp equivalents per 100g; generic model, not measured or guaranteed for actual brand. https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+      "addedSugarFPID": {
+        "fdcId": 170903,
+        "ndbCode": 1287,
+        "description": "Yogurt, Greek, plain, lowfat",
+        "modeledAddedSugarTspPer100g": 0,
+        "source": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+        "sha256": "252f46e90a42359b993b87ab59b78b89a1c732de81df7cbb8e82cc20765254fe",
+        "documentation": "https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/fped/FPED_2123_Documentation.pdf",
+        "notMeasured": true
+      }
     },
     "170922": {
       "description": "Spices, coriander seed",
@@ -691,13 +751,25 @@
         "Cholesterol": 86,
         "Trans Fat": 0.876,
         "Saturated Fat": 15.371,
-        "Fiber": 0
+        "Fiber": 0,
+        "Added Sugar": 0
       },
       "type": "USDA SR Legacy",
       "basisGrams": 100,
       "fdcId": 171247,
       "source": "https://fdc.nal.usda.gov/food-details/171247/nutrients",
-      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0"
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "USDA FPID 2021–2023 exact SR NDB 1032 matches modeled 0 tsp equivalents per 100g; generic model, not measured or guaranteed for actual brand. https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+      "addedSugarFPID": {
+        "fdcId": 171247,
+        "ndbCode": 1032,
+        "description": "Cheese, parmesan, grated",
+        "modeledAddedSugarTspPer100g": 0,
+        "source": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+        "sha256": "252f46e90a42359b993b87ab59b78b89a1c732de81df7cbb8e82cc20765254fe",
+        "documentation": "https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/fped/FPED_2123_Documentation.pdf",
+        "notMeasured": true
+      }
     },
     "171287": {
       "description": "Egg, whole, raw, fresh",
@@ -964,13 +1036,25 @@
         "Iron": 0.15,
         "Sodium": 372,
         "Fiber": 0,
-        "Vitamin D": 0
+        "Vitamin D": 0,
+        "Added Sugar": 0
       },
       "type": "USDA SR Legacy",
       "basisGrams": 100,
       "fdcId": 172181,
       "source": "https://fdc.nal.usda.gov/food-details/172181/nutrients",
-      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0"
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "USDA FPID 2021–2023 exact SR NDB 1014 matches modeled 0 tsp equivalents per 100g; generic model, not measured or guaranteed for actual brand. https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+      "addedSugarFPID": {
+        "fdcId": 172181,
+        "ndbCode": 1014,
+        "description": "Cheese, cottage, nonfat, uncreamed, dry, large or small curd",
+        "modeledAddedSugarTspPer100g": 0,
+        "source": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+        "sha256": "252f46e90a42359b993b87ab59b78b89a1c732de81df7cbb8e82cc20765254fe",
+        "documentation": "https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/fped/FPED_2123_Documentation.pdf",
+        "notMeasured": true
+      }
     },
     "172183": {
       "description": "Egg, white, raw, fresh",
@@ -1219,13 +1303,25 @@
         "Sodium": 1,
         "Sugar": 0,
         "Trans Fat": 0,
-        "Vitamin D": 0
+        "Vitamin D": 0,
+        "Added Sugar": 0
       },
       "basisGrams": 100,
       "fdcId": 174815,
       "source": "https://fdc.nal.usda.gov/food-details/174815/nutrients",
       "type": "USDA SR Legacy",
-      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0"
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "USDA FPID 2021–2023 exact SR NDB 14037 matches modeled 0 tsp equivalents per 100g; generic model, not measured or guaranteed for actual brand. https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+      "addedSugarFPID": {
+        "fdcId": 174815,
+        "ndbCode": 14037,
+        "description": "Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",
+        "modeledAddedSugarTspPer100g": 0,
+        "source": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+        "sha256": "252f46e90a42359b993b87ab59b78b89a1c732de81df7cbb8e82cc20765254fe",
+        "documentation": "https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/fped/FPED_2123_Documentation.pdf",
+        "notMeasured": true
+      }
     },
     "175179": {
       "description": "Crustaceans, shrimp, raw",
@@ -1712,6 +1808,32 @@
         "Potassium": 0
       },
       "notes": "Current manufacturer label; rounded zeros are label values, not exact chemical zeros."
+    },
+    "170499": {
+      "description": "Shallots, raw",
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 170499,
+      "source": "https://fdc.nal.usda.gov/food-details/170499/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "nutrients": {
+        "Calories": 72.0,
+        "Protein": 2.5,
+        "Fat": 0.1,
+        "Carbohydrates": 16.8,
+        "Sodium": 12.0,
+        "Fiber": 3.2,
+        "Saturated Fat": 0.017,
+        "Trans Fat": 0.0,
+        "Cholesterol": 0.0,
+        "Sugar": 7.87,
+        "Vitamin D": 0.0,
+        "Calcium": 37.0,
+        "Iron": 1.2,
+        "Potassium": 334.0,
+        "Added Sugar": 0
+      },
+      "addedSugarProvenance": "Reviewed raw unsweetened bulb identity; no added sugar, not assay."
     }
   },
   "portions": {

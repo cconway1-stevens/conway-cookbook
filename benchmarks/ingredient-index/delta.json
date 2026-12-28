@@ -1,0 +1,840 @@
+{
+  "base": "c116bd8",
+  "patchReviews": {
+    "creamy-chicken-pasta-alla-vodka": {
+      "yield": "6",
+      "source": "https://www.instagram.com/reel/DgShgrLKi4Q/?cnvx=MWdjdnVuajF5azF5OQ==",
+      "portions": [
+        6
+      ],
+      "assumptions": "Boursin label and dry enriched pasta; vodka counted at initial raw-input amount (actual ethanol evaporates), dry-curd cottage cheese proxy may differ from blended wet product. Unquantified basil/seasoning and extra salt not counted. One medium whole shallot is an illustrative 28 g edible portion estimate; actual size and trim not measured.",
+      "items": [
+        {
+          "line": "32 ounces boneless, skinless chicken breast",
+          "components": [
+            {
+              "id": 171077,
+              "mass": {
+                "amount": 32,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "8 ounces dry rigatoni",
+          "components": [
+            {
+              "id": 169736,
+              "mass": {
+                "amount": 8,
+                "unit": "oz"
+              },
+              "note": "Dry enriched pasta proxy for rigatoni."
+            }
+          ]
+        },
+        {
+          "line": "20 ounces cherry tomatoes",
+          "components": [
+            {
+              "id": 170457,
+              "mass": {
+                "amount": 20,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "1 package garlic and fine herbs Boursin cheese",
+          "components": [
+            {
+              "id": "boursin",
+              "labelServings": 5.172413793103448
+            }
+          ]
+        },
+        {
+          "line": "1 shallot, diced",
+          "components": [
+            {
+              "id": 170499,
+              "mass": {
+                "amount": 28,
+                "unit": "g"
+              },
+              "note": "Conditional medium whole bulb: America\u2019s Test Kitchen measured guideline 28g (about 1 oz), K-State extension calls 1 shallot whole bulb. Actual edible mass unmeasured; no target fitting."
+            }
+          ]
+        },
+        {
+          "line": "4 cloves garlic, minced",
+          "components": [
+            {
+              "id": 169230,
+              "portion": 84480,
+              "factor": 4
+            }
+          ]
+        },
+        {
+          "line": "3 tablespoons tomato paste",
+          "components": [
+            {
+              "id": 170459,
+              "portion": 86698,
+              "factor": 3
+            }
+          ]
+        },
+        {
+          "line": "\u00bc cup vodka",
+          "components": [
+            {
+              "id": 174815,
+              "portion": 94945,
+              "factor": 2,
+              "note": "Whole raw vodka addition; actual alcohol retention unknown."
+            }
+          ]
+        },
+        {
+          "line": "1 cup fat-free cottage cheese, blended smooth",
+          "components": [
+            {
+              "id": 172181,
+              "portion": 90039,
+              "factor": 1,
+              "note": "USDA fat-free dry-curd cottage cheese proxy; actual brand water content may differ."
+            }
+          ]
+        },
+        {
+          "line": "\u00bd cup grated Parmesan cheese",
+          "components": [
+            {
+              "id": 171247,
+              "portion": 88261,
+              "factor": 0.5
+            }
+          ]
+        },
+        {
+          "line": "1 tablespoon olive oil",
+          "components": [
+            {
+              "id": 171413,
+              "portion": 88667,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "Fresh basil",
+          "omitted": "Fresh basil amount not specified.",
+          "kind": "unresolved"
+        },
+        {
+          "line": "2 teaspoons Italian seasoning",
+          "omitted": "Italian herb seasoning blend brand/composition unspecified; not counted.",
+          "kind": "unresolved"
+        },
+        {
+          "line": "1 teaspoon garlic powder",
+          "components": [
+            {
+              "id": 171325,
+              "portion": 88439,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "1 teaspoon paprika",
+          "components": [
+            {
+              "id": 171329,
+              "portion": 88447,
+              "factor": 1,
+              "note": "Generic paprika proxy for smoked paprika when specified."
+            }
+          ]
+        },
+        {
+          "line": "\u00bd teaspoon crushed red pepper",
+          "components": [
+            {
+              "id": 170932,
+              "portion": 87564,
+              "factor": 0.5,
+              "note": "Ground cayenne teaspoon proxy for crushed red pepper; density may differ."
+            }
+          ]
+        },
+        {
+          "line": "Salt and black pepper, to taste",
+          "omitted": "No extra salt/pepper in scenario.",
+          "kind": "scenario-excluded"
+        },
+        {
+          "line": "1 teaspoon onion powder, optional (sauce only; shown in video, not in caption)",
+          "omitted": "Optional sauce onion powder omitted as caption version.",
+          "kind": "scenario-excluded"
+        }
+      ],
+      "sources": [
+        "https://www.americastestkitchen.com/how-tos/9885-sizing-up-shallots",
+        "https://www.centralkansas.k-state.edu/docs/facs/newsletters/November%202019%20Kansas%20Currents%20Newsletter.pdf"
+      ]
+    },
+    "marry-me-chicken-pasta": {
+      "yield": "6",
+      "source": "https://www.instagram.com/reel/DeZYh0ZqTUt/",
+      "portions": [
+        6
+      ],
+      "assumptions": "Foundation raw boneless skinless thigh, Boursin and oil-packed drained sun-dried tomatoes scenario. Italian seasoning not quantified; all other measured ingredients counted. One medium whole shallot is an illustrative 28 g edible portion estimate; actual size and trim not measured.",
+      "items": [
+        {
+          "line": "2 pounds boneless, skinless chicken thighs",
+          "components": [
+            {
+              "id": "foundation-thigh",
+              "mass": {
+                "amount": 2,
+                "unit": "lb"
+              }
+            }
+          ]
+        },
+        {
+          "line": "8 ounces dry penne pasta",
+          "components": [
+            {
+              "id": 169736,
+              "mass": {
+                "amount": 8,
+                "unit": "oz"
+              },
+              "note": "Dry enriched pasta proxy for penne."
+            }
+          ]
+        },
+        {
+          "line": "4 cups cherry tomatoes",
+          "components": [
+            {
+              "id": 170457,
+              "portion": 86681,
+              "factor": 4
+            }
+          ]
+        },
+        {
+          "line": "1 (5.3-ounce) package Garlic & Fine Herbs Boursin",
+          "components": [
+            {
+              "id": "boursin",
+              "labelServings": 5.172413793103448
+            }
+          ]
+        },
+        {
+          "line": "\u00bd cup sun-dried tomatoes, drained well",
+          "components": [
+            {
+              "id": 169384,
+              "portion": 84764,
+              "factor": 0.5,
+              "note": "Oil-packed, drained sun-dried tomatoes assumed as instructed."
+            }
+          ]
+        },
+        {
+          "line": "1 shallot, thinly sliced",
+          "components": [
+            {
+              "id": 170499,
+              "mass": {
+                "amount": 28,
+                "unit": "g"
+              },
+              "note": "Conditional medium whole bulb: America\u2019s Test Kitchen measured guideline 28g (about 1 oz), K-State extension calls 1 shallot whole bulb. Actual edible mass unmeasured; no target fitting."
+            }
+          ]
+        },
+        {
+          "line": "6 garlic cloves, peeled",
+          "components": [
+            {
+              "id": 169230,
+              "portion": 84480,
+              "factor": 6
+            }
+          ]
+        },
+        {
+          "line": "2 cups baby spinach",
+          "components": [
+            {
+              "id": 168462,
+              "portion": 83132,
+              "factor": 2
+            }
+          ]
+        },
+        {
+          "line": "\u00bd cup freshly grated Parmesan",
+          "components": [
+            {
+              "id": 171247,
+              "portion": 88261,
+              "factor": 0.5
+            }
+          ]
+        },
+        {
+          "line": "1 tablespoon olive oil",
+          "components": [
+            {
+              "id": 171413,
+              "portion": 88667,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "\u00bd cup fresh basil, chopped",
+          "components": [
+            {
+              "id": 172232,
+              "portion": 90126,
+              "factor": 4,
+              "note": "\u00bc cup chopped = 4 tbsp; \u00bd cup = 8 tbsp; USDA portion 2 tbsp."
+            }
+          ]
+        },
+        {
+          "line": "2 teaspoons Italian seasoning",
+          "omitted": "Italian herb seasoning blend brand/composition unspecified; not counted.",
+          "kind": "unresolved"
+        },
+        {
+          "line": "\u00bd teaspoon red pepper flakes",
+          "components": [
+            {
+              "id": 170932,
+              "portion": 87564,
+              "factor": 0.5,
+              "note": "Ground cayenne teaspoon proxy for crushed red pepper; density may differ."
+            }
+          ]
+        },
+        {
+          "line": "\u00bd teaspoon salt",
+          "components": [
+            {
+              "id": 173468,
+              "portion": 92594,
+              "factor": 0.5,
+              "note": "Assume table salt, measured teaspoons; no unlisted salt."
+            }
+          ]
+        },
+        {
+          "line": "\u00bd teaspoon black pepper",
+          "components": [
+            {
+              "id": 170931,
+              "portion": 87560,
+              "factor": 0.5
+            }
+          ]
+        },
+        {
+          "line": "1\u00bd teaspoons garlic powder",
+          "components": [
+            {
+              "id": 171325,
+              "portion": 88439,
+              "factor": 1.5
+            }
+          ]
+        },
+        {
+          "line": "1 teaspoon smoked paprika",
+          "components": [
+            {
+              "id": 171329,
+              "portion": 88447,
+              "factor": 1,
+              "note": "Generic paprika proxy for smoked paprika when specified."
+            }
+          ]
+        },
+        {
+          "line": "\u00bd teaspoon salt",
+          "components": [
+            {
+              "id": 173468,
+              "portion": 92594,
+              "factor": 0.5,
+              "note": "Assume table salt, measured teaspoons; no unlisted salt."
+            }
+          ]
+        },
+        {
+          "line": "\u00bd teaspoon black pepper",
+          "components": [
+            {
+              "id": 170931,
+              "portion": 87560,
+              "factor": 0.5
+            }
+          ]
+        }
+      ],
+      "sources": [
+        "https://www.americastestkitchen.com/how-tos/9885-sizing-up-shallots",
+        "https://www.centralkansas.k-state.edu/docs/facs/newsletters/November%202019%20Kansas%20Currents%20Newsletter.pdf"
+      ]
+    }
+  },
+  "patchFood": {
+    "170499": {
+      "description": "Shallots, raw",
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 170499,
+      "source": "https://fdc.nal.usda.gov/food-details/170499/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "nutrients": {
+        "Calories": 72.0,
+        "Protein": 2.5,
+        "Fat": 0.1,
+        "Carbohydrates": 16.8,
+        "Sodium": 12.0,
+        "Fiber": 3.2,
+        "Saturated Fat": 0.017,
+        "Trans Fat": 0.0,
+        "Cholesterol": 0.0,
+        "Sugar": 7.87,
+        "Vitamin D": 0.0,
+        "Calcium": 37.0,
+        "Iron": 1.2,
+        "Potassium": 334.0,
+        "Added Sugar": 0
+      },
+      "addedSugarProvenance": "Reviewed raw unsweetened bulb identity; no added sugar, not assay."
+    },
+    "168567": {
+      "description": "Tomatoes, sun-dried",
+      "nutrients": {
+        "Sugar": 37.59,
+        "Carbohydrates": 55.76,
+        "Calories": 258,
+        "Sodium": 107,
+        "Trans Fat": 0,
+        "Protein": 14.11,
+        "Fiber": 12.3,
+        "Iron": 9.09,
+        "Saturated Fat": 0.426,
+        "Cholesterol": 0,
+        "Fat": 2.97,
+        "Calcium": 110,
+        "Potassium": 3427,
+        "Vitamin D": 0,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 168567,
+      "source": "https://fdc.nal.usda.gov/food-details/168567/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "USDA FPID 2021\u20132023 exact SR NDB 11955 matches modeled 0 tsp equivalents per 100g; generic model, not measured or guaranteed for actual brand. https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+      "addedSugarFPID": {
+        "fdcId": 168567,
+        "ndbCode": 11955,
+        "description": "Tomatoes, sun-dried",
+        "modeledAddedSugarTspPer100g": 0,
+        "source": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+        "sha256": "252f46e90a42359b993b87ab59b78b89a1c732de81df7cbb8e82cc20765254fe",
+        "documentation": "https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/fped/FPED_2123_Documentation.pdf",
+        "notMeasured": true
+      }
+    },
+    "169214": {
+      "description": "Corn, sweet, yellow, canned, whole kernel, drained solids",
+      "nutrients": {
+        "Trans Fat": 0,
+        "Fat": 1.22,
+        "Carbohydrates": 14.34,
+        "Calories": 67,
+        "Sugar": 4.44,
+        "Potassium": 132,
+        "Saturated Fat": 0.245,
+        "Fiber": 2,
+        "Iron": 0.27,
+        "Sodium": 205,
+        "Protein": 2.29,
+        "Cholesterol": 0,
+        "Calcium": 3,
+        "Vitamin D": 0,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 169214,
+      "source": "https://fdc.nal.usda.gov/food-details/169214/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "USDA FPID 2021\u20132023 exact SR NDB 11172 matches modeled 0 tsp equivalents per 100g; generic model, not measured or guaranteed for actual brand. https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+      "addedSugarFPID": {
+        "fdcId": 169214,
+        "ndbCode": 11172,
+        "description": "Corn, sweet, yellow, canned, whole kernel, drained solids",
+        "modeledAddedSugarTspPer100g": 0,
+        "source": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+        "sha256": "252f46e90a42359b993b87ab59b78b89a1c732de81df7cbb8e82cc20765254fe",
+        "documentation": "https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/fped/FPED_2123_Documentation.pdf",
+        "notMeasured": true
+      }
+    },
+    "169736": {
+      "description": "Pasta, dry, enriched",
+      "nutrients": {
+        "Sodium": 6,
+        "Sugar": 2.67,
+        "Calcium": 21,
+        "Potassium": 223,
+        "Iron": 3.3,
+        "Trans Fat": 0,
+        "Saturated Fat": 0.277,
+        "Carbohydrates": 74.67,
+        "Calories": 371,
+        "Cholesterol": 0,
+        "Fat": 1.51,
+        "Fiber": 3.2,
+        "Protein": 13.04,
+        "Vitamin D": 0,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 169736,
+      "source": "https://fdc.nal.usda.gov/food-details/169736/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "USDA FPID 2021\u20132023 exact SR NDB 20120 matches modeled 0 tsp equivalents per 100g; generic model, not measured or guaranteed for actual brand. https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+      "addedSugarFPID": {
+        "fdcId": 169736,
+        "ndbCode": 20120,
+        "description": "Pasta, dry, enriched",
+        "modeledAddedSugarTspPer100g": 0,
+        "source": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+        "sha256": "252f46e90a42359b993b87ab59b78b89a1c732de81df7cbb8e82cc20765254fe",
+        "documentation": "https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/fped/FPED_2123_Documentation.pdf",
+        "notMeasured": true
+      }
+    },
+    "170459": {
+      "description": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+      "nutrients": {
+        "Cholesterol": 0,
+        "Trans Fat": 0,
+        "Saturated Fat": 0.1,
+        "Carbohydrates": 18.91,
+        "Calories": 82,
+        "Sugar": 12.18,
+        "Sodium": 59,
+        "Calcium": 36,
+        "Potassium": 1014,
+        "Fat": 0.47,
+        "Iron": 2.98,
+        "Protein": 4.32,
+        "Vitamin D": 0,
+        "Fiber": 4.1,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 170459,
+      "source": "https://fdc.nal.usda.gov/food-details/170459/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "USDA FPID 2021\u20132023 exact SR NDB 11546 matches modeled 0 tsp equivalents per 100g; generic model, not measured or guaranteed for actual brand. https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+      "addedSugarFPID": {
+        "fdcId": 170459,
+        "ndbCode": 11546,
+        "description": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+        "modeledAddedSugarTspPer100g": 0,
+        "source": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+        "sha256": "252f46e90a42359b993b87ab59b78b89a1c732de81df7cbb8e82cc20765254fe",
+        "documentation": "https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/fped/FPED_2123_Documentation.pdf",
+        "notMeasured": true
+      }
+    },
+    "170903": {
+      "description": "Yogurt, Greek, plain, lowfat",
+      "nutrients": {
+        "Fat": 1.92,
+        "Carbohydrates": 3.94,
+        "Calories": 73,
+        "Sugar": 3.56,
+        "Calcium": 115,
+        "Potassium": 141,
+        "Protein": 9.95,
+        "Fiber": 0,
+        "Iron": 0.04,
+        "Sodium": 34,
+        "Vitamin D": 0,
+        "Cholesterol": 10,
+        "Trans Fat": 0.06,
+        "Saturated Fat": 1.23,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 170903,
+      "source": "https://fdc.nal.usda.gov/food-details/170903/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "USDA FPID 2021\u20132023 exact SR NDB 1287 matches modeled 0 tsp equivalents per 100g; generic model, not measured or guaranteed for actual brand. https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+      "addedSugarFPID": {
+        "fdcId": 170903,
+        "ndbCode": 1287,
+        "description": "Yogurt, Greek, plain, lowfat",
+        "modeledAddedSugarTspPer100g": 0,
+        "source": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+        "sha256": "252f46e90a42359b993b87ab59b78b89a1c732de81df7cbb8e82cc20765254fe",
+        "documentation": "https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/fped/FPED_2123_Documentation.pdf",
+        "notMeasured": true
+      }
+    },
+    "171247": {
+      "description": "Cheese, parmesan, grated",
+      "nutrients": {
+        "Vitamin D": 0.5,
+        "Fat": 27.84,
+        "Carbohydrates": 13.91,
+        "Calories": 420,
+        "Sugar": 0.07,
+        "Calcium": 853,
+        "Potassium": 180,
+        "Protein": 28.42,
+        "Iron": 0.49,
+        "Sodium": 1804,
+        "Cholesterol": 86,
+        "Trans Fat": 0.876,
+        "Saturated Fat": 15.371,
+        "Fiber": 0,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 171247,
+      "source": "https://fdc.nal.usda.gov/food-details/171247/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "USDA FPID 2021\u20132023 exact SR NDB 1032 matches modeled 0 tsp equivalents per 100g; generic model, not measured or guaranteed for actual brand. https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+      "addedSugarFPID": {
+        "fdcId": 171247,
+        "ndbCode": 1032,
+        "description": "Cheese, parmesan, grated",
+        "modeledAddedSugarTspPer100g": 0,
+        "source": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+        "sha256": "252f46e90a42359b993b87ab59b78b89a1c732de81df7cbb8e82cc20765254fe",
+        "documentation": "https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/fped/FPED_2123_Documentation.pdf",
+        "notMeasured": true
+      }
+    },
+    "172181": {
+      "description": "Cheese, cottage, nonfat, uncreamed, dry, large or small curd",
+      "nutrients": {
+        "Sugar": 1.85,
+        "Fat": 0.29,
+        "Carbohydrates": 6.66,
+        "Calories": 72,
+        "Calcium": 86,
+        "Potassium": 137,
+        "Cholesterol": 7,
+        "Saturated Fat": 0.169,
+        "Protein": 10.34,
+        "Iron": 0.15,
+        "Sodium": 372,
+        "Fiber": 0,
+        "Vitamin D": 0,
+        "Added Sugar": 0
+      },
+      "type": "USDA SR Legacy",
+      "basisGrams": 100,
+      "fdcId": 172181,
+      "source": "https://fdc.nal.usda.gov/food-details/172181/nutrients",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "USDA FPID 2021\u20132023 exact SR NDB 1014 matches modeled 0 tsp equivalents per 100g; generic model, not measured or guaranteed for actual brand. https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+      "addedSugarFPID": {
+        "fdcId": 172181,
+        "ndbCode": 1014,
+        "description": "Cheese, cottage, nonfat, uncreamed, dry, large or small curd",
+        "modeledAddedSugarTspPer100g": 0,
+        "source": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+        "sha256": "252f46e90a42359b993b87ab59b78b89a1c732de81df7cbb8e82cc20765254fe",
+        "documentation": "https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/fped/FPED_2123_Documentation.pdf",
+        "notMeasured": true
+      }
+    },
+    "174815": {
+      "description": "Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",
+      "nutrients": {
+        "Alcohol": 33.4,
+        "Calcium": 0,
+        "Calories": 231,
+        "Carbohydrates": 0,
+        "Cholesterol": 0,
+        "Fat": 0,
+        "Fiber": 0,
+        "Iron": 0.04,
+        "Potassium": 2,
+        "Protein": 0,
+        "Saturated Fat": 0,
+        "Sodium": 1,
+        "Sugar": 0,
+        "Trans Fat": 0,
+        "Vitamin D": 0,
+        "Added Sugar": 0
+      },
+      "basisGrams": 100,
+      "fdcId": 174815,
+      "source": "https://fdc.nal.usda.gov/food-details/174815/nutrients",
+      "type": "USDA SR Legacy",
+      "archiveSHA256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+      "addedSugarProvenance": "USDA FPID 2021\u20132023 exact SR NDB 14037 matches modeled 0 tsp equivalents per 100g; generic model, not measured or guaranteed for actual brand. https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+      "addedSugarFPID": {
+        "fdcId": 174815,
+        "ndbCode": 14037,
+        "description": "Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",
+        "modeledAddedSugarTspPer100g": 0,
+        "source": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+        "sha256": "252f46e90a42359b993b87ab59b78b89a1c732de81df7cbb8e82cc20765254fe",
+        "documentation": "https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/fped/FPED_2123_Documentation.pdf",
+        "notMeasured": true
+      }
+    }
+  },
+  "patchPortions": {},
+  "patchAddedSugarRules": {
+    "170459": {
+      "description": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+      "rule": "zero-unsweetened",
+      "source": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+      "fpid": {
+        "fdcId": 170459,
+        "ndbCode": 11546,
+        "description": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+        "modeledAddedSugarTspPer100g": 0,
+        "source": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+        "sha256": "252f46e90a42359b993b87ab59b78b89a1c732de81df7cbb8e82cc20765254fe",
+        "documentation": "https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/fped/FPED_2123_Documentation.pdf",
+        "notMeasured": true
+      }
+    }
+  },
+  "addAddedSugarSource": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+  "fpidEvidence": [
+    {
+      "table": "ingredient source",
+      "fdcId": 168567,
+      "ndbCode": 11955,
+      "description": "Tomatoes, sun-dried",
+      "modeledAddedSugarTspPer100g": 0,
+      "source": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+      "sha256": "252f46e90a42359b993b87ab59b78b89a1c732de81df7cbb8e82cc20765254fe",
+      "documentation": "https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/fped/FPED_2123_Documentation.pdf",
+      "notMeasured": true
+    },
+    {
+      "table": "ingredient source",
+      "fdcId": 169214,
+      "ndbCode": 11172,
+      "description": "Corn, sweet, yellow, canned, whole kernel, drained solids",
+      "modeledAddedSugarTspPer100g": 0,
+      "source": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+      "sha256": "252f46e90a42359b993b87ab59b78b89a1c732de81df7cbb8e82cc20765254fe",
+      "documentation": "https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/fped/FPED_2123_Documentation.pdf",
+      "notMeasured": true
+    },
+    {
+      "table": "ingredient source",
+      "fdcId": 169736,
+      "ndbCode": 20120,
+      "description": "Pasta, dry, enriched",
+      "modeledAddedSugarTspPer100g": 0,
+      "source": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+      "sha256": "252f46e90a42359b993b87ab59b78b89a1c732de81df7cbb8e82cc20765254fe",
+      "documentation": "https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/fped/FPED_2123_Documentation.pdf",
+      "notMeasured": true
+    },
+    {
+      "table": "ingredient source",
+      "fdcId": 170459,
+      "ndbCode": 11546,
+      "description": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+      "modeledAddedSugarTspPer100g": 0,
+      "source": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+      "sha256": "252f46e90a42359b993b87ab59b78b89a1c732de81df7cbb8e82cc20765254fe",
+      "documentation": "https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/fped/FPED_2123_Documentation.pdf",
+      "notMeasured": true
+    },
+    {
+      "table": "ingredient source",
+      "fdcId": 170903,
+      "ndbCode": 1287,
+      "description": "Yogurt, Greek, plain, lowfat",
+      "modeledAddedSugarTspPer100g": 0,
+      "source": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+      "sha256": "252f46e90a42359b993b87ab59b78b89a1c732de81df7cbb8e82cc20765254fe",
+      "documentation": "https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/fped/FPED_2123_Documentation.pdf",
+      "notMeasured": true
+    },
+    {
+      "table": "ingredient source",
+      "fdcId": 171247,
+      "ndbCode": 1032,
+      "description": "Cheese, parmesan, grated",
+      "modeledAddedSugarTspPer100g": 0,
+      "source": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+      "sha256": "252f46e90a42359b993b87ab59b78b89a1c732de81df7cbb8e82cc20765254fe",
+      "documentation": "https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/fped/FPED_2123_Documentation.pdf",
+      "notMeasured": true
+    },
+    {
+      "table": "ingredient source",
+      "fdcId": 172181,
+      "ndbCode": 1014,
+      "description": "Cheese, cottage, nonfat, uncreamed, dry, large or small curd",
+      "modeledAddedSugarTspPer100g": 0,
+      "source": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+      "sha256": "252f46e90a42359b993b87ab59b78b89a1c732de81df7cbb8e82cc20765254fe",
+      "documentation": "https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/fped/FPED_2123_Documentation.pdf",
+      "notMeasured": true
+    },
+    {
+      "table": "ingredient source",
+      "fdcId": 174815,
+      "ndbCode": 14037,
+      "description": "Alcoholic beverage, distilled, all (gin, rum, vodka, whiskey) 80 proof",
+      "modeledAddedSugarTspPer100g": 0,
+      "source": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+      "sha256": "252f46e90a42359b993b87ab59b78b89a1c732de81df7cbb8e82cc20765254fe",
+      "documentation": "https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/fped/FPED_2123_Documentation.pdf",
+      "notMeasured": true
+    },
+    {
+      "table": "legacy rule",
+      "fdcId": 170459,
+      "ndbCode": 11546,
+      "description": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+      "modeledAddedSugarTspPer100g": 0,
+      "source": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+      "sha256": "252f46e90a42359b993b87ab59b78b89a1c732de81df7cbb8e82cc20765254fe",
+      "documentation": "https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/fped/FPED_2123_Documentation.pdf",
+      "notMeasured": true
+    }
+  ]
+}

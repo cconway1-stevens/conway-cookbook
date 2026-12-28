@@ -1,8 +1,9 @@
 {
-  "basis": "FDA defines added sugars as sugars added in processing/preparation, including sugars and syrups. For a reviewed plain unsweetened or unprocessed food, no added sugar is assumed; for sugar/syrup ingredients added to this recipe, the USDA total sugar amount is the added sugar contribution. Ambiguous processed foods remain unclassified. Applies only to the pinned USDA generic food descriptions, not a guarantee about packaged products.",
+  "basis": "FDA defines added sugars as sugars added in processing/preparation, including sugars and syrups. For a reviewed plain unsweetened or unprocessed food, no added sugar is assumed; for sugar/syrup ingredients added to this recipe, the USDA total sugar amount is the added sugar contribution. Ambiguous processed foods remain unclassified. Applies only to the pinned USDA generic food descriptions, not a guarantee about packaged products. Exact-description SR NDB crosswalks with USDA FPID model zero are generic model estimates, not analytical measurements or guaranteed brand values.",
   "sources": [
     "https://www.fda.gov/food/nutrition-facts-label/added-sugars-nutrition-facts-label",
-    "https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/fped/FPED_2123_Documentation.pdf"
+    "https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/fped/FPED_2123_Documentation.pdf",
+    "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls"
   ],
   "foods": {
     "167747": {
@@ -264,6 +265,21 @@
     "175040": {
       "description": "Leavening agents, baking soda",
       "rule": "zero-unsweetened"
+    },
+    "170459": {
+      "description": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+      "rule": "zero-unsweetened",
+      "source": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+      "fpid": {
+        "fdcId": 170459,
+        "ndbCode": 11546,
+        "description": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+        "modeledAddedSugarTspPer100g": 0,
+        "source": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPID_2123.xls",
+        "sha256": "252f46e90a42359b993b87ab59b78b89a1c732de81df7cbb8e82cc20765254fe",
+        "documentation": "https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/fped/FPED_2123_Documentation.pdf",
+        "notMeasured": true
+      }
     }
   }
 }

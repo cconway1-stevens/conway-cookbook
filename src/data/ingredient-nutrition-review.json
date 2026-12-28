@@ -935,7 +935,7 @@
     "portions": [
       6
     ],
-    "assumptions": "Boursin label and dry enriched pasta; vodka counted at initial raw-input amount (actual ethanol evaporates), dry-curd cottage cheese proxy may differ from blended wet product. Unquantified shallot/basil/seasoning and extra salt not counted.",
+    "assumptions": "Boursin label and dry enriched pasta; vodka counted at initial raw-input amount (actual ethanol evaporates), dry-curd cottage cheese proxy may differ from blended wet product. Unquantified basil/seasoning and extra salt not counted. One medium whole shallot is an illustrative 28 g edible portion estimate; actual size and trim not measured.",
     "items": [
       {
         "line": "32 ounces boneless, skinless chicken breast",
@@ -985,8 +985,16 @@
       },
       {
         "line": "1 shallot, diced",
-        "omitted": "One shallot without size or edible weight.",
-        "kind": "unresolved"
+        "components": [
+          {
+            "id": 170499,
+            "mass": {
+              "amount": 28,
+              "unit": "g"
+            },
+            "note": "Conditional medium whole bulb: America’s Test Kitchen measured guideline 28g (about 1 oz), K-State extension calls 1 shallot whole bulb. Actual edible mass unmeasured; no target fitting."
+          }
+        ]
       },
       {
         "line": "4 cloves garlic, minced",
@@ -1102,6 +1110,10 @@
         "omitted": "Optional sauce onion powder omitted as caption version.",
         "kind": "scenario-excluded"
       }
+    ],
+    "sources": [
+      "https://www.americastestkitchen.com/how-tos/9885-sizing-up-shallots",
+      "https://www.centralkansas.k-state.edu/docs/facs/newsletters/November%202019%20Kansas%20Currents%20Newsletter.pdf"
     ]
   },
   "roasted-street-corn-chicken-pasta": {
@@ -1396,7 +1408,7 @@
     "portions": [
       6
     ],
-    "assumptions": "Foundation raw boneless skinless thigh, Boursin and oil-packed drained sun-dried tomatoes scenario. Shallot and Italian seasoning not quantified; all other measured ingredients counted.",
+    "assumptions": "Foundation raw boneless skinless thigh, Boursin and oil-packed drained sun-dried tomatoes scenario. Italian seasoning not quantified; all other measured ingredients counted. One medium whole shallot is an illustrative 28 g edible portion estimate; actual size and trim not measured.",
     "items": [
       {
         "line": "2 pounds boneless, skinless chicken thighs",
@@ -1455,8 +1467,16 @@
       },
       {
         "line": "1 shallot, thinly sliced",
-        "omitted": "One shallot, size/weight not known.",
-        "kind": "unresolved"
+        "components": [
+          {
+            "id": 170499,
+            "mass": {
+              "amount": 28,
+              "unit": "g"
+            },
+            "note": "Conditional medium whole bulb: America’s Test Kitchen measured guideline 28g (about 1 oz), K-State extension calls 1 shallot whole bulb. Actual edible mass unmeasured; no target fitting."
+          }
+        ]
       },
       {
         "line": "6 garlic cloves, peeled",
@@ -1588,6 +1608,10 @@
           }
         ]
       }
+    ],
+    "sources": [
+      "https://www.americastestkitchen.com/how-tos/9885-sizing-up-shallots",
+      "https://www.centralkansas.k-state.edu/docs/facs/newsletters/November%202019%20Kansas%20Currents%20Newsletter.pdf"
     ]
   },
   "conway-ginger-gin-buck": {

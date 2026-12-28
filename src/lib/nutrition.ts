@@ -42,14 +42,15 @@ export { labelValue, dailyValue };
 
 export type Check = { name: string; status: 'pass' | 'flag' | 'skip'; detail: string };
 
-type USDAReviewPart = { line: string; fdc: number; description: string; grams: number; basis: string; portionFood?: number; note?: string; calories: number|null; contributions: Record<string,{low:number|null;high:number|null;unit:string}> };
+type AddedSugarFPID = {source:string;ndbCode:number;modeledAddedSugarTspPer100g:number;notMeasured:boolean};
+type USDAReviewPart = { line: string; fdc: number; description: string; grams: number; basis: string; portionFood?: number; note?: string; addedSugarFPID?:AddedSugarFPID|null; calories: number|null; contributions: Record<string,{low:number|null;high:number|null;unit:string}> };
 type USDAReviewIssue = { line: string; reason: string };
 type PortionEstimate = { portions: number; calories: number; protein?: number; fat?: number; carbs?: number };
 const unavailableRows = () => labelNutrients.map(({ name, indent }) => ({ name, value: '—', indent, daily: '' }));
 const noChecks = (reason: string): Check[] => ['Calories match protein, carbs, and fat', 'Label equals its ingredients', 'Each ingredient looks right for its amount'].map(name => ({ name, status: 'skip', detail: reason }));
 
 // A visual panel can be truthful even when its figures are unavailable.
-type SupplementPart = { line: string; food: string; source: string; basis: string; type: string; note?: string; contributions: Record<string,{low:number|null;high:number|null;unit:string}> };
+type SupplementPart = { line: string; food: string; source: string; basis: string; type: string; note?: string; addedSugarFPID?:AddedSugarFPID|null; contributions: Record<string,{low:number|null;high:number|null;unit:string}> };
 type SupplementIssue = {name:string; reason:string};
 const blankPanel = (recipe: Recipe, reason: string) => ({
   kind: 'unavailable' as 'unavailable' | 'reported' | 'independent' | 'usda',
@@ -94,7 +95,7 @@ export function nutritionFor(recipe: Recipe) {
       return v.name+': '+['Calories','Fat','Protein','Carbohydrates','Sodium'].map(k=>{const x=result.nutrients[k];return k+' '+(x.low===null?'unknown':(x.status==='partial'?'known subtotal ':'≈ ')+x.low.toFixed(k==='Calories'||k==='Sodium'?0:1)+' '+x.unit)}).join(' · ')+'. '+v.assumptions;
     }) : [];
     return {
-      ...panel, kind: 'reported' as const, sources: [reported.source], alternatives: reported.alternatives as PortionEstimate[],
+      ...panel, kind: 'reported' as const, sources: [reported.source,...(computed?.sources??[]).map((url:string)=>({name:'Portion reference',url}))], alternatives: reported.alternatives as PortionEstimate[],
       supplementParts: (computed?.parts ?? []) as SupplementPart[],
       supplementIssues: scenarioIssues,
       checks:computed ? [{name:'Independent ingredient comparison',status:'skip' as const,detail: coreCompare.join('; ') + '. Creator figures retained; no tolerance or laboratory claim.'}] : panel.checks,

@@ -58,3 +58,65 @@ test('new meal-prep recipes account for known ingredients and optional substitut
   assert.ok(corn.present.milk && corn.present.wheat && corn.possible.includes('egg'));
   assert.equal(matchesExclusions(excludedAllergens(corn), ['egg']), false);
 });
+
+/* Stop exact duplicates; near matches and repeated source links are review hints only. */
+const normalize = value => String(value ?? '').normalize('NFKC').toLowerCase()
+  .replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/[–—]/g, '-').replace(/\s+/g, ' ').trim();
+const titleKey = value => normalize(value).replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+const overlap = (a, b) => {
+  const x = new Set(a), y = new Set(b), union = new Set([...x,...y]);
+  return union.size ? [...x].filter(v => y.has(v)).length / union.size : 0;
+};
+const recipeIdentity = (path, recipe) => {
+  const id = normalize(path.split('/').pop().replace(/\.(json|md)$/i, ''));
+  const title = titleKey(recipe.title);
+  const groups = (recipe.ingredients ?? []).flatMap(group => typeof group === 'string'
+    ? [normalize(group)] : [normalize(group.group), ...group.items.map(normalize)]);
+  const ingredientLines = (recipe.ingredients ?? []).flatMap(group => typeof group === 'string'
+    ? [normalize(group)] : group.items.map(normalize));
+  const steps = (recipe.steps ?? []).map(step => typeof step === 'string'
+    ? [normalize(step)] : [normalize(step.title), normalize(step.text)]);
+  const fingerprint = ingredientLines.length && steps.length ? JSON.stringify([groups, steps]) : '';
+  let source = '';
+  try { const url = new URL(recipe.source?.url); source = url.hostname + url.pathname.replace(/\/$/, ''); } catch { /* no source */ }
+  return { path, id, title, fingerprint, ingredientLines, steps: steps.flat(), source };
+};
+const duplicates = (rows) => {
+  const errors = [], warnings = [];
+  for (let i=0; i<rows.length; i++) for (let j=i+1; j<rows.length; j++) {
+    const a=rows[i], b=rows[j], pair=a.path+' ↔ '+b.path;
+    if (a.id === b.id) errors.push('Duplicate slug: '+pair);
+    if (a.title && a.title === b.title) errors.push('Duplicate normalized title: '+pair);
+    if (a.fingerprint && a.fingerprint === b.fingerprint) errors.push('Identical ingredient/step content: '+pair);
+    if (a.fingerprint !== b.fingerprint && overlap(a.ingredientLines,b.ingredientLines) >= .75 &&
+        (overlap(a.title.split(' '),b.title.split(' ')) >= .3 || overlap(a.steps,b.steps) >= .75))
+      warnings.push('Similar recipes (may be intentional variants): '+pair);
+    if (a.source && a.source === b.source) warnings.push('Shared source link: '+pair);
+  }
+  return { errors, warnings };
+};
+test('exact duplicate recipe slugs, titles and full content fail; similarities are warnings', t => {
+  const paths = readdirSync(root,{recursive:true}).filter(path => /\.(json|md)$/i.test(path));
+  const rows = paths.map(path => {
+    const content = readFileSync(new URL(path,root),'utf8');
+    if (path.endsWith('.json')) return recipeIdentity(path,JSON.parse(content));
+    // Markdown is supported by the content loader; check slug/title and conventional sections.
+    const header = content.match(/^---\s*\r?\n([\s\S]*?)\r?\n---/);
+    const title = header?.[1].match(/^title:\s*(.+)$/im)?.[1]?.replace(/^['"]|['"]$/g,'') ?? '';
+    const body = header ? content.slice(header[0].length) : content;
+    const ingredientText = body.match(/^##\s+Ingredients\s*\r?\n([\s\S]*?)(?=^##[ \t]|(?![\s\S]))/im)?.[1] ?? '';
+    const stepText = body.match(/^##\s+(?:Directions|Instructions|Steps)\s*\r?\n([\s\S]*?)(?=^##[ \t]|(?![\s\S]))/im)?.[1] ?? '';
+    if (!title || !ingredientText || !stepText) t.diagnostic('Markdown duplicate content check incomplete; review '+path);
+    return recipeIdentity(path,{title,ingredients:ingredientText?[ingredientText]:[],steps:stepText?[stepText]:[]});
+  });
+  const result = duplicates(rows);
+  for (const warning of result.warnings) t.diagnostic(warning);
+  assert.deepEqual(result.errors,[]);
+  const original = {title:'Rum Pudding',ingredients:['1 cup rum'],steps:['Mix and bake.'],source:{url:'https://example.com/video?a=1'}};
+  const variant = {...original,title:'Bourbon Pudding',ingredients:['1 cup bourbon']};
+  assert.equal(duplicates([recipeIdentity('a.json',original),recipeIdentity('b.json',variant)]).errors.length,0);
+  assert.ok(duplicates([recipeIdentity('a.json',original),recipeIdentity('b.json',variant)]).warnings.some(w=>w.includes('Shared source')));
+  assert.ok(duplicates([recipeIdentity('a.json',original),recipeIdentity('b.json',{...original,title:'Different title'})]).errors.some(e=>e.includes('Identical')));
+  assert.ok(duplicates([recipeIdentity('a.json',original),recipeIdentity('b.json',{...variant,title:'RUM  pudding!'})]).errors.some(e=>e.includes('title')));
+  assert.ok(duplicates([recipeIdentity('a.json',original),recipeIdentity('samples/a.json',variant)]).errors.some(e=>e.includes('slug')));
+});

@@ -15,6 +15,7 @@ import '@fontsource/homemade-apple/latin-400.css';
 import '../style.css';
 import '../themes';
 import '../motion.css';
+import '../craft.css';
 import { allRecipes, base, json } from '../lib/recipes';
 import SiteHeader from '../components/SiteHeader.astro';
 import { book } from '../lib/cookbook';
@@ -77,4 +78,5 @@ const bars = Object.fromEntries(book.themes.map((t) => [t.id, t.bar]));
 </html>
 <script>import '../scripts/site';
 import '../scripts/icon';
-import '../scripts/reading-help';</script>
+import '../scripts/reading-help';
+import '../scripts/craft';</script>

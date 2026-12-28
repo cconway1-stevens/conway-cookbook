@@ -36,11 +36,11 @@ const when = (d?: Date) => d && d.toLocaleDateString('en-US', { year: 'numeric',
     <details class="publish" id="publish">
       <summary>Publish photos for everyone</summary>
       <ol>
-        <li>Add your photos above. Each one is resized, and hidden data such as its location is removed.</li>
-        <li><button type="button" class="linkish" id="media-save" hidden>Save the cleaned photos to this device</button><span id="media-save-none">Once you have added one, a save button shows up here.</span></li>
+        <li>Add your photos above. Resized photo copies omit embedded metadata, but video/audio files may still contain original metadata.</li>
+        <li><button type="button" class="linkish" id="media-save" hidden>Save gallery files to this device</button><span id="media-save-none">Once you have added one, a save button shows up here.</span></li>
         <li><a href={links.upload} rel="noopener">Open this recipe’s folder on GitHub</a>, drop the saved files in, and commit. They appear here after the next deploy.</li>
       </ol>
-      <p>You need access to the cookbook’s GitHub. Files can be up to 25 MB each.</p>
+      <p>You need access to the cookbook’s GitHub. Files can be up to 25 MB each. Publish only files you have permission to share; remove private details, get permission from identifiable people, and remember that uploaded originals and commit history are public.</p>
     </details>)}
 </section>
 <section class="extras" id="notes" aria-labelledby="notes-title">
@@ -49,7 +49,7 @@ const when = (d?: Date) => d && d.toLocaleDateString('en-US', { year: 'numeric',
   <div class="my-notes" hidden>
     <label for="my-notes">My notes</label>
     <textarea id="my-notes" rows="5" maxlength="6000" placeholder="Less sugar next time. Doubled it for Thanksgiving."></textarea>
-    <div class="my-notes-foot"><span id="notes-say" role="status">Kept in this browser only.</span><button type="button" class="linkish" id="notes-copy">Copy</button>{links && <a href={links.edit} rel="noopener">Publish a note on GitHub</a>}</div>
+    <div class="my-notes-foot"><span id="notes-say" role="status">Kept in this browser profile; others using it may see your notes.</span><button type="button" class="linkish" id="notes-copy">Copy</button>{links && <a href={links.edit} rel="noopener">Publish a note publicly on GitHub</a>}</div>
   </div>
 </section>
 <dialog id="lightbox" aria-label="Photo">

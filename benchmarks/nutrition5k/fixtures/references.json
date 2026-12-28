@@ -1,0 +1,1802 @@
+{
+  "dish_1550876012": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 15,
+    "reference": {
+      "Calories": 253.520004,
+      "Fat": 4.455999,
+      "Carbohydrates": 12.46,
+      "Protein": 38.608002
+    },
+    "mass": 207.0,
+    "ingredientSum": {
+      "Calories": 253.52,
+      "mass": 215.0,
+      "Fat": 4.456,
+      "Carbohydrates": 12.459999999999999,
+      "Protein": 38.608000000000004
+    }
+  },
+  "dish_1561580370": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 102,
+    "reference": {
+      "Calories": 126.795876,
+      "Fat": 4.96353,
+      "Carbohydrates": 16.20141,
+      "Protein": 5.41
+    },
+    "mass": 124.0,
+    "ingredientSum": {
+      "Calories": 126.795881302,
+      "mass": 124.0,
+      "Fat": 4.963529387,
+      "Carbohydrates": 16.201411659999998,
+      "Protein": 5.409999914
+    }
+  },
+  "dish_1566591080": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 204,
+    "reference": {
+      "Calories": 909.629578,
+      "Fat": 43.513371,
+      "Carbohydrates": 19.378721,
+      "Protein": 103.567314
+    },
+    "mass": 549.0,
+    "ingredientSum": {
+      "Calories": 909.6295572,
+      "mass": 549.000007,
+      "Fat": 43.513371424,
+      "Carbohydrates": 19.378721363,
+      "Protein": 103.56731125
+    }
+  },
+  "dish_1564689108": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 212,
+    "reference": {
+      "Calories": 203.66246,
+      "Fat": 15.866496,
+      "Carbohydrates": 13.156699,
+      "Protein": 4.929469
+    },
+    "mass": 159.0,
+    "ingredientSum": {
+      "Calories": 203.662466273,
+      "mass": 158.999996,
+      "Fat": 15.866496906,
+      "Carbohydrates": 13.156698072,
+      "Protein": 4.929468994
+    }
+  },
+  "dish_1563216440": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 213,
+    "reference": {
+      "Calories": 403.786346,
+      "Fat": 6.472354,
+      "Carbohydrates": 39.857891,
+      "Protein": 44.691349
+    },
+    "mass": 352.0,
+    "ingredientSum": {
+      "Calories": 403.78634133,
+      "mass": 351.999998,
+      "Fat": 6.472355023,
+      "Carbohydrates": 39.85788471,
+      "Protein": 44.691350959
+    }
+  },
+  "dish_1551322804": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 384,
+    "reference": {
+      "Calories": 88.620003,
+      "Fat": 0.784,
+      "Carbohydrates": 22.469999,
+      "Protein": 2.582
+    },
+    "mass": 178.0,
+    "ingredientSum": {
+      "Calories": 88.62,
+      "mass": 178.0,
+      "Fat": 0.784,
+      "Carbohydrates": 22.47,
+      "Protein": 2.582
+    }
+  },
+  "dish_1551233210": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 486,
+    "reference": {
+      "Calories": 131.179993,
+      "Fat": 3.357,
+      "Carbohydrates": 14.752,
+      "Protein": 10.469
+    },
+    "mass": 103.0,
+    "ingredientSum": {
+      "Calories": 131.18,
+      "mass": 105.0,
+      "Fat": 3.357,
+      "Carbohydrates": 14.752,
+      "Protein": 10.469
+    }
+  },
+  "dish_1565023128": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 497,
+    "reference": {
+      "Calories": 41.594833,
+      "Fat": 2.229677,
+      "Carbohydrates": 4.924903,
+      "Protein": 1.024
+    },
+    "mass": 32.0,
+    "ingredientSum": {
+      "Calories": 41.59483639,
+      "mass": 31.999999000000003,
+      "Fat": 2.229677284,
+      "Carbohydrates": 4.924902971,
+      "Protein": 1.0239999579999999
+    }
+  },
+  "dish_1565021104": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 556,
+    "reference": {
+      "Calories": 291.309021,
+      "Fat": 13.953,
+      "Carbohydrates": 25.591002,
+      "Protein": 16.747002
+    },
+    "mass": 197.0,
+    "ingredientSum": {
+      "Calories": 291.309,
+      "mass": 197.0,
+      "Fat": 13.953,
+      "Carbohydrates": 25.590999999999998,
+      "Protein": 16.747
+    }
+  },
+  "dish_1565023157": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 563,
+    "reference": {
+      "Calories": 379.034851,
+      "Fat": 27.309677,
+      "Carbohydrates": 8.572904,
+      "Protein": 23.824001
+    },
+    "mass": 260.0,
+    "ingredientSum": {
+      "Calories": 379.03483639,
+      "mass": 259.999999,
+      "Fat": 27.309677284,
+      "Carbohydrates": 8.572902971,
+      "Protein": 23.823999958
+    }
+  },
+  "dish_1562603626": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 584,
+    "reference": {
+      "Calories": 201.759506,
+      "Fat": 7.385731,
+      "Carbohydrates": 28.675268,
+      "Protein": 6.571293
+    },
+    "mass": 209.0,
+    "ingredientSum": {
+      "Calories": 201.75951532,
+      "mass": 209.000001,
+      "Fat": 7.385732,
+      "Carbohydrates": 28.67526842,
+      "Protein": 6.57129269
+    }
+  },
+  "dish_1562702132": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 693,
+    "reference": {
+      "Calories": 245.385895,
+      "Fat": 21.956066,
+      "Carbohydrates": 15.755673,
+      "Protein": 23.43635
+    },
+    "mass": 359.0,
+    "ingredientSum": {
+      "Calories": 245.385914868,
+      "mass": 359.000003,
+      "Fat": 21.956064518999998,
+      "Carbohydrates": 15.755671765,
+      "Protein": 23.436351543
+    }
+  },
+  "dish_1560454539": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 709,
+    "reference": {
+      "Calories": 122.274002,
+      "Fat": 4.748726,
+      "Carbohydrates": 17.543842,
+      "Protein": 3.84549
+    },
+    "mass": 119.0,
+    "ingredientSum": {
+      "Calories": 122.2740019,
+      "mass": 119.000002,
+      "Fat": 4.748725633,
+      "Carbohydrates": 17.543843279,
+      "Protein": 3.8454902360000003
+    }
+  },
+  "dish_1563304261": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 731,
+    "reference": {
+      "Calories": 30.210915,
+      "Fat": 1.181061,
+      "Carbohydrates": 3.101745,
+      "Protein": 2.293849
+    },
+    "mass": 37.0,
+    "ingredientSum": {
+      "Calories": 30.210910702,
+      "mass": 36.999998999999995,
+      "Fat": 1.1810609109999999,
+      "Carbohydrates": 3.1017451819999997,
+      "Protein": 2.2938490149999997
+    }
+  },
+  "dish_1563827132": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 779,
+    "reference": {
+      "Calories": 240.020004,
+      "Fat": 8.043666,
+      "Carbohydrates": 32.756668,
+      "Protein": 11.456667
+    },
+    "mass": 302.0,
+    "ingredientSum": {
+      "Calories": 240.02000047,
+      "mass": 302.000002,
+      "Fat": 8.043666674,
+      "Carbohydrates": 32.756666754,
+      "Protein": 11.456666696
+    }
+  },
+  "dish_1560798785": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 821,
+    "reference": {
+      "Calories": 379.652008,
+      "Fat": 14.433999,
+      "Carbohydrates": 44.389,
+      "Protein": 20.939999
+    },
+    "mass": 310.0,
+    "ingredientSum": {
+      "Calories": 379.65200000000004,
+      "mass": 310.0,
+      "Fat": 14.434,
+      "Carbohydrates": 44.389,
+      "Protein": 20.94
+    }
+  },
+  "dish_1558030435": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 878,
+    "reference": {
+      "Calories": 246.940002,
+      "Fat": 11.115,
+      "Carbohydrates": 24.954,
+      "Protein": 11.915
+    },
+    "mass": 221.0,
+    "ingredientSum": {
+      "Calories": 246.94,
+      "mass": 221.0,
+      "Fat": 11.115,
+      "Carbohydrates": 24.954,
+      "Protein": 11.915
+    }
+  },
+  "dish_1562183125": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 883,
+    "reference": {
+      "Calories": 88.552399,
+      "Fat": 6.881025,
+      "Carbohydrates": 5.217036,
+      "Protein": 3.754251
+    },
+    "mass": 131.0,
+    "ingredientSum": {
+      "Calories": 88.552403532,
+      "mass": 131.000001,
+      "Fat": 6.8810245960000005,
+      "Carbohydrates": 5.217036825,
+      "Protein": 3.7542514750000002
+    }
+  },
+  "dish_1560974009": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 917,
+    "reference": {
+      "Calories": 482.983063,
+      "Fat": 20.768675,
+      "Carbohydrates": 30.18502,
+      "Protein": 45.270073
+    },
+    "mass": 409.0,
+    "ingredientSum": {
+      "Calories": 482.983103213,
+      "mass": 408.999994,
+      "Fat": 20.768677351,
+      "Carbohydrates": 30.185021778,
+      "Protein": 45.270071979
+    }
+  },
+  "dish_1559675268": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 974,
+    "reference": {
+      "Calories": 39.370003,
+      "Fat": 0.271,
+      "Carbohydrates": 8.615,
+      "Protein": 2.315
+    },
+    "mass": 144.0,
+    "ingredientSum": {
+      "Calories": 39.37,
+      "mass": 144.0,
+      "Fat": 0.271,
+      "Carbohydrates": 8.615,
+      "Protein": 2.315
+    }
+  },
+  "dish_1566587102": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 1030,
+    "reference": {
+      "Calories": 213.599411,
+      "Fat": 7.505935,
+      "Carbohydrates": 8.090585,
+      "Protein": 27.147421
+    },
+    "mass": 146.0,
+    "ingredientSum": {
+      "Calories": 213.59944013999998,
+      "mass": 146.00000699999998,
+      "Fat": 7.5059343499999995,
+      "Carbohydrates": 8.090584422000001,
+      "Protein": 27.147420993999997
+    }
+  },
+  "dish_1563480534": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 1087,
+    "reference": {
+      "Calories": 797.566895,
+      "Fat": 33.881702,
+      "Carbohydrates": 35.512001,
+      "Protein": 81.875473
+    },
+    "mass": 576.0,
+    "ingredientSum": {
+      "Calories": 797.566870185,
+      "mass": 575.999998,
+      "Fat": 33.881702875,
+      "Carbohydrates": 35.511999618,
+      "Protein": 81.87547305199999
+    }
+  },
+  "dish_1562946075": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 1105,
+    "reference": {
+      "Calories": 557.884033,
+      "Fat": 41.737999,
+      "Carbohydrates": 11.836,
+      "Protein": 32.509998
+    },
+    "mass": 297.0,
+    "ingredientSum": {
+      "Calories": 557.884,
+      "mass": 297.0,
+      "Fat": 41.738,
+      "Carbohydrates": 11.836,
+      "Protein": 32.51
+    }
+  },
+  "dish_1558641108": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 1107,
+    "reference": {
+      "Calories": 96.62999,
+      "Fat": 0.486,
+      "Carbohydrates": 24.771,
+      "Protein": 1.485
+    },
+    "mass": 243.0,
+    "ingredientSum": {
+      "Calories": 96.63000000000001,
+      "mass": 243.0,
+      "Fat": 0.48600000000000004,
+      "Carbohydrates": 24.771,
+      "Protein": 1.4849999999999999
+    }
+  },
+  "dish_1550772314": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 1120,
+    "reference": {
+      "Calories": 235.410004,
+      "Fat": 10.299001,
+      "Carbohydrates": 24.686001,
+      "Protein": 11.17
+    },
+    "mass": 239.0,
+    "ingredientSum": {
+      "Calories": 235.41,
+      "mass": 240.0,
+      "Fat": 10.299,
+      "Carbohydrates": 24.686,
+      "Protein": 11.17
+    }
+  },
+  "dish_1562703408": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 1122,
+    "reference": {
+      "Calories": 311.209167,
+      "Fat": 12.049189,
+      "Carbohydrates": 32.833611,
+      "Protein": 17.407734
+    },
+    "mass": 196.0,
+    "ingredientSum": {
+      "Calories": 311.20918316,
+      "mass": 196.000002,
+      "Fat": 12.049189381,
+      "Carbohydrates": 32.833611418000004,
+      "Protein": 17.407733638
+    }
+  },
+  "dish_1550712143": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 1231,
+    "reference": {
+      "Calories": 73.239998,
+      "Fat": 0.986,
+      "Carbohydrates": 15.141,
+      "Protein": 3.254
+    },
+    "mass": 211.0,
+    "ingredientSum": {
+      "Calories": 73.24000000000001,
+      "mass": 214.0,
+      "Fat": 0.986,
+      "Carbohydrates": 15.141,
+      "Protein": 3.254
+    }
+  },
+  "dish_1562702044": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 1235,
+    "reference": {
+      "Calories": 44.034069,
+      "Fat": 1.102068,
+      "Carbohydrates": 7.411408,
+      "Protein": 2.278431
+    },
+    "mass": 177.0,
+    "ingredientSum": {
+      "Calories": 44.034071945,
+      "mass": 176.999998,
+      "Fat": 1.102068183,
+      "Carbohydrates": 7.411408074,
+      "Protein": 2.278431549
+    }
+  },
+  "dish_1561060531": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 1237,
+    "reference": {
+      "Calories": 162.078995,
+      "Fat": 4.101,
+      "Carbohydrates": 26.291,
+      "Protein": 6.733
+    },
+    "mass": 177.0,
+    "ingredientSum": {
+      "Calories": 162.079,
+      "mass": 177.0,
+      "Fat": 4.101,
+      "Carbohydrates": 26.291,
+      "Protein": 6.733
+    }
+  },
+  "dish_1551491326": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 1257,
+    "reference": {
+      "Calories": 475.442017,
+      "Fat": 35.541,
+      "Carbohydrates": 5.58,
+      "Protein": 31.621
+    },
+    "mass": 192.0,
+    "ingredientSum": {
+      "Calories": 475.442,
+      "mass": 193.0,
+      "Fat": 35.541000000000004,
+      "Carbohydrates": 5.58,
+      "Protein": 31.621
+    }
+  },
+  "dish_1562790775": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 1396,
+    "reference": {
+      "Calories": 75.686295,
+      "Fat": 7.803151,
+      "Carbohydrates": 1.519515,
+      "Protein": 0.394182
+    },
+    "mass": 40.0,
+    "ingredientSum": {
+      "Calories": 75.68630434399999,
+      "mass": 40.0,
+      "Fat": 7.803151740000001,
+      "Carbohydrates": 1.519515004,
+      "Protein": 0.39418178000000004
+    }
+  },
+  "dish_1563304333": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 1431,
+    "reference": {
+      "Calories": 451.235687,
+      "Fat": 16.554087,
+      "Carbohydrates": 26.73476,
+      "Protein": 47.086288
+    },
+    "mass": 308.0,
+    "ingredientSum": {
+      "Calories": 451.235669088,
+      "mass": 307.999994,
+      "Fat": 16.554086834,
+      "Carbohydrates": 26.734759945,
+      "Protein": 47.086283205
+    }
+  },
+  "dish_1565036922": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 1634,
+    "reference": {
+      "Calories": 539.864685,
+      "Fat": 24.062843,
+      "Carbohydrates": 42.207928,
+      "Protein": 37.025078
+    },
+    "mass": 336.0,
+    "ingredientSum": {
+      "Calories": 539.864694766,
+      "mass": 336.000001,
+      "Fat": 24.062843509,
+      "Carbohydrates": 42.207925976,
+      "Protein": 37.025079888
+    }
+  },
+  "dish_1550705504": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 1653,
+    "reference": {
+      "Calories": 203.5,
+      "Fat": 7.45,
+      "Carbohydrates": 17.799999,
+      "Protein": 15.139999
+    },
+    "mass": 189.0,
+    "ingredientSum": {
+      "Calories": 203.5,
+      "mass": 189.0,
+      "Fat": 7.449999999999999,
+      "Carbohydrates": 17.8,
+      "Protein": 15.14
+    }
+  },
+  "dish_1561664042": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 1660,
+    "reference": {
+      "Calories": 285.042999,
+      "Fat": 9.741618,
+      "Carbohydrates": 9.51284,
+      "Protein": 37.830917
+    },
+    "mass": 209.0,
+    "ingredientSum": {
+      "Calories": 285.043006609,
+      "mass": 209.000007,
+      "Fat": 9.741617051999999,
+      "Carbohydrates": 9.512840389,
+      "Protein": 37.830918722
+    }
+  },
+  "dish_1564773847": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 1663,
+    "reference": {
+      "Calories": 238.027573,
+      "Fat": 15.737777,
+      "Carbohydrates": 5.8212,
+      "Protein": 17.603327
+    },
+    "mass": 161.0,
+    "ingredientSum": {
+      "Calories": 238.027573614,
+      "mass": 161.000003,
+      "Fat": 15.737777074,
+      "Carbohydrates": 5.821200105,
+      "Protein": 17.603331355
+    }
+  },
+  "dish_1563389114": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 1670,
+    "reference": {
+      "Calories": 86.534439,
+      "Fat": 4.405479,
+      "Carbohydrates": 11.310716,
+      "Protein": 2.577627
+    },
+    "mass": 148.0,
+    "ingredientSum": {
+      "Calories": 86.53444517,
+      "mass": 148.000001,
+      "Fat": 4.405479547,
+      "Carbohydrates": 11.310714842,
+      "Protein": 2.577626765
+    }
+  },
+  "dish_1562945779": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 1739,
+    "reference": {
+      "Calories": 37.69532,
+      "Fat": 2.020645,
+      "Carbohydrates": 4.463193,
+      "Protein": 0.928
+    },
+    "mass": 29.0,
+    "ingredientSum": {
+      "Calories": 37.695322247,
+      "mass": 29.0,
+      "Fat": 2.020645224,
+      "Carbohydrates": 4.463193358,
+      "Protein": 0.927999962
+    }
+  },
+  "dish_1564429235": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 1790,
+    "reference": {
+      "Calories": 479.757751,
+      "Fat": 27.632151,
+      "Carbohydrates": 26.621544,
+      "Protein": 40.751778
+    },
+    "mass": 253.0,
+    "ingredientSum": {
+      "Calories": 479.75778941,
+      "mass": 252.999997,
+      "Fat": 27.632152051000002,
+      "Carbohydrates": 26.621541200000003,
+      "Protein": 40.751779425
+    }
+  },
+  "dish_1561405887": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 1908,
+    "reference": {
+      "Calories": 213.343475,
+      "Fat": 5.735158,
+      "Carbohydrates": 15.94918,
+      "Protein": 23.363749
+    },
+    "mass": 139.0,
+    "ingredientSum": {
+      "Calories": 213.34344932,
+      "mass": 139.000003,
+      "Fat": 5.735158666,
+      "Carbohydrates": 15.949179232999999,
+      "Protein": 23.363749616
+    }
+  },
+  "dish_1562010891": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2015,
+    "reference": {
+      "Calories": 438.74292,
+      "Fat": 26.274799,
+      "Carbohydrates": 23.483953,
+      "Protein": 28.742785
+    },
+    "mass": 341.0,
+    "ingredientSum": {
+      "Calories": 438.742931863,
+      "mass": 341.0,
+      "Fat": 26.274801459,
+      "Carbohydrates": 23.483952343,
+      "Protein": 28.742785419
+    }
+  },
+  "dish_1564159588": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2058,
+    "reference": {
+      "Calories": 477.151001,
+      "Fat": 37.142998,
+      "Carbohydrates": 3.405,
+      "Protein": 30.713001
+    },
+    "mass": 113.0,
+    "ingredientSum": {
+      "Calories": 477.151,
+      "mass": 113.0,
+      "Fat": 37.143,
+      "Carbohydrates": 3.405,
+      "Protein": 30.713
+    }
+  },
+  "dish_1560270630": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2112,
+    "reference": {
+      "Calories": 120.560005,
+      "Fat": 0.18,
+      "Carbohydrates": 29.436001,
+      "Protein": 1.646
+    },
+    "mass": 215.0,
+    "ingredientSum": {
+      "Calories": 120.56,
+      "mass": 215.0,
+      "Fat": 0.18,
+      "Carbohydrates": 29.436,
+      "Protein": 1.646
+    }
+  },
+  "dish_1558725621": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2162,
+    "reference": {
+      "Calories": 349.220032,
+      "Fat": 25.268999,
+      "Carbohydrates": 23.760002,
+      "Protein": 15.818001
+    },
+    "mass": 223.0,
+    "ingredientSum": {
+      "Calories": 349.22,
+      "mass": 223.0,
+      "Fat": 25.269,
+      "Carbohydrates": 23.76,
+      "Protein": 15.818
+    }
+  },
+  "dish_1566413419": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2180,
+    "reference": {
+      "Calories": 285.830017,
+      "Fat": 11.570001,
+      "Carbohydrates": 11.296,
+      "Protein": 36.287003
+    },
+    "mass": 280.0,
+    "ingredientSum": {
+      "Calories": 285.83,
+      "mass": 280.0,
+      "Fat": 11.57,
+      "Carbohydrates": 11.296000000000001,
+      "Protein": 36.287
+    }
+  },
+  "dish_1561577219": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2195,
+    "reference": {
+      "Calories": 308.891754,
+      "Fat": 14.285876,
+      "Carbohydrates": 26.319092,
+      "Protein": 19.739084
+    },
+    "mass": 216.0,
+    "ingredientSum": {
+      "Calories": 308.891749644,
+      "mass": 215.999999,
+      "Fat": 14.285874388,
+      "Carbohydrates": 26.319093751,
+      "Protein": 19.739082426
+    }
+  },
+  "dish_1560368815": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2264,
+    "reference": {
+      "Calories": 400.337677,
+      "Fat": 33.12727,
+      "Carbohydrates": 21.281317,
+      "Protein": 11.468402
+    },
+    "mass": 442.0,
+    "ingredientSum": {
+      "Calories": 400.337649915,
+      "mass": 442.000005,
+      "Fat": 33.12727072,
+      "Carbohydrates": 21.281317971,
+      "Protein": 11.468402398
+    }
+  },
+  "dish_1564083534": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2284,
+    "reference": {
+      "Calories": 309.061981,
+      "Fat": 18.611,
+      "Carbohydrates": 13.395,
+      "Protein": 24.459997
+    },
+    "mass": 307.0,
+    "ingredientSum": {
+      "Calories": 309.06199999999995,
+      "mass": 307.0,
+      "Fat": 18.611,
+      "Carbohydrates": 13.395,
+      "Protein": 24.46
+    }
+  },
+  "dish_1550796763": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2315,
+    "reference": {
+      "Calories": 68.730003,
+      "Fat": 0.279,
+      "Carbohydrates": 17.559999,
+      "Protein": 0.991
+    },
+    "mass": 153.0,
+    "ingredientSum": {
+      "Calories": 68.72999999999999,
+      "mass": 157.0,
+      "Fat": 0.279,
+      "Carbohydrates": 17.560000000000002,
+      "Protein": 0.991
+    }
+  },
+  "dish_1551375252": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2322,
+    "reference": {
+      "Calories": 109.209991,
+      "Fat": 0.479,
+      "Carbohydrates": 26.48,
+      "Protein": 3.007
+    },
+    "mass": 218.0,
+    "ingredientSum": {
+      "Calories": 109.21000000000001,
+      "mass": 219.0,
+      "Fat": 0.479,
+      "Carbohydrates": 26.48,
+      "Protein": 3.0069999999999997
+    }
+  },
+  "dish_1561480460": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2355,
+    "reference": {
+      "Calories": 285.402008,
+      "Fat": 14.575,
+      "Carbohydrates": 25.524,
+      "Protein": 14.547001
+    },
+    "mass": 277.0,
+    "ingredientSum": {
+      "Calories": 285.402,
+      "mass": 277.0,
+      "Fat": 14.575,
+      "Carbohydrates": 25.524,
+      "Protein": 14.547
+    }
+  },
+  "dish_1565727921": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2515,
+    "reference": {
+      "Calories": 768.554016,
+      "Fat": 54.055,
+      "Carbohydrates": 27.247999,
+      "Protein": 46.560001
+    },
+    "mass": 397.0,
+    "ingredientSum": {
+      "Calories": 768.554,
+      "mass": 397.0,
+      "Fat": 54.055,
+      "Carbohydrates": 27.248,
+      "Protein": 46.56
+    }
+  },
+  "dish_1558632233": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2542,
+    "reference": {
+      "Calories": 122.604004,
+      "Fat": 2.714,
+      "Carbohydrates": 23.712,
+      "Protein": 4.486
+    },
+    "mass": 193.0,
+    "ingredientSum": {
+      "Calories": 122.60399999999998,
+      "mass": 193.0,
+      "Fat": 2.714,
+      "Carbohydrates": 23.712,
+      "Protein": 4.486000000000001
+    }
+  },
+  "dish_1565207694": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2567,
+    "reference": {
+      "Calories": 173.791214,
+      "Fat": 12.895247,
+      "Carbohydrates": 15.58964,
+      "Protein": 15.633135
+    },
+    "mass": 178.0,
+    "ingredientSum": {
+      "Calories": 173.7912196768,
+      "mass": 178.0,
+      "Fat": 12.895247422,
+      "Carbohydrates": 15.589639511,
+      "Protein": 15.633134504200001
+    }
+  },
+  "dish_1565208611": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2622,
+    "reference": {
+      "Calories": 73.669174,
+      "Fat": 2.763648,
+      "Carbohydrates": 9.719893,
+      "Protein": 5.120261
+    },
+    "mass": 157.0,
+    "ingredientSum": {
+      "Calories": 73.66917264,
+      "mass": 157.0,
+      "Fat": 2.763647822,
+      "Carbohydrates": 9.719893043,
+      "Protein": 5.12026078
+    }
+  },
+  "dish_1560798854": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2644,
+    "reference": {
+      "Calories": 455.506744,
+      "Fat": 19.443832,
+      "Carbohydrates": 50.673687,
+      "Protein": 23.491779
+    },
+    "mass": 372.0,
+    "ingredientSum": {
+      "Calories": 455.506714508,
+      "mass": 371.999998,
+      "Fat": 19.443831159,
+      "Carbohydrates": 50.673688538,
+      "Protein": 23.491777599000002
+    }
+  },
+  "dish_1562945393": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2834,
+    "reference": {
+      "Calories": 319.388367,
+      "Fat": 10.646932,
+      "Carbohydrates": 31.424669,
+      "Protein": 24.703182
+    },
+    "mass": 401.0,
+    "ingredientSum": {
+      "Calories": 319.38836495,
+      "mass": 401.000006,
+      "Fat": 10.646931647999999,
+      "Carbohydrates": 31.424670352,
+      "Protein": 24.703180738
+    }
+  },
+  "dish_1551376623": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2902,
+    "reference": {
+      "Calories": 315.340027,
+      "Fat": 20.365002,
+      "Carbohydrates": 27.02,
+      "Protein": 10.205
+    },
+    "mass": 147.0,
+    "ingredientSum": {
+      "Calories": 315.34000000000003,
+      "mass": 147.0,
+      "Fat": 20.365000000000002,
+      "Carbohydrates": 27.02,
+      "Protein": 10.205
+    }
+  },
+  "dish_1551225541": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2929,
+    "reference": {
+      "Calories": 242.804001,
+      "Fat": 11.254,
+      "Carbohydrates": 34.998001,
+      "Protein": 19.423
+    },
+    "mass": 225.0,
+    "ingredientSum": {
+      "Calories": 242.804,
+      "mass": 227.0,
+      "Fat": 11.254,
+      "Carbohydrates": 34.998,
+      "Protein": 19.423000000000002
+    }
+  },
+  "dish_1551321757": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2974,
+    "reference": {
+      "Calories": 161.850006,
+      "Fat": 0.663,
+      "Carbohydrates": 34.739998,
+      "Protein": 6.483
+    },
+    "mass": 223.0,
+    "ingredientSum": {
+      "Calories": 161.85,
+      "mass": 225.0,
+      "Fat": 0.663,
+      "Carbohydrates": 34.74,
+      "Protein": 6.4830000000000005
+    }
+  },
+  "dish_1560799590": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2979,
+    "reference": {
+      "Calories": 298.019379,
+      "Fat": 16.460997,
+      "Carbohydrates": 28.491785,
+      "Protein": 9.947558
+    },
+    "mass": 163.0,
+    "ingredientSum": {
+      "Calories": 298.019368599,
+      "mass": 162.999999,
+      "Fat": 16.460996046,
+      "Carbohydrates": 28.491785134,
+      "Protein": 9.947557618000001
+    }
+  },
+  "dish_1568305225": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3032,
+    "reference": {
+      "Calories": 428.667786,
+      "Fat": 35.136887,
+      "Carbohydrates": 4.897249,
+      "Protein": 24.472982
+    },
+    "mass": 144.0,
+    "ingredientSum": {
+      "Calories": 428.667766045,
+      "mass": 144.000001,
+      "Fat": 35.13688442,
+      "Carbohydrates": 4.897248518,
+      "Protein": 24.472981829
+    }
+  },
+  "dish_1560801797": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3097,
+    "reference": {
+      "Calories": 25.655659,
+      "Fat": 0.700594,
+      "Carbohydrates": 4.108631,
+      "Protein": 1.344873
+    },
+    "mass": 96.0,
+    "ingredientSum": {
+      "Calories": 25.65565658,
+      "mass": 95.999999,
+      "Fat": 0.7005939959999999,
+      "Carbohydrates": 4.108631288,
+      "Protein": 1.344872988
+    }
+  },
+  "dish_1560543525": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3250,
+    "reference": {
+      "Calories": 83.43,
+      "Fat": 3.887,
+      "Carbohydrates": 10.716001,
+      "Protein": 3.249
+    },
+    "mass": 187.0,
+    "ingredientSum": {
+      "Calories": 83.43,
+      "mass": 187.0,
+      "Fat": 3.887,
+      "Carbohydrates": 10.716,
+      "Protein": 3.249
+    }
+  },
+  "dish_1566419603": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3260,
+    "reference": {
+      "Calories": 382.924225,
+      "Fat": 14.949174,
+      "Carbohydrates": 47.499252,
+      "Protein": 15.36515
+    },
+    "mass": 252.0,
+    "ingredientSum": {
+      "Calories": 382.92424969,
+      "mass": 251.999999,
+      "Fat": 14.949174999,
+      "Carbohydrates": 47.499249930000005,
+      "Protein": 15.365149982
+    }
+  },
+  "dish_1551374746": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3290,
+    "reference": {
+      "Calories": 133.559998,
+      "Fat": 0.804,
+      "Carbohydrates": 35.34,
+      "Protein": 3.361
+    },
+    "mass": 267.0,
+    "ingredientSum": {
+      "Calories": 133.56,
+      "mass": 268.0,
+      "Fat": 0.804,
+      "Carbohydrates": 35.339999999999996,
+      "Protein": 3.3609999999999998
+    }
+  },
+  "dish_1565711183": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3363,
+    "reference": {
+      "Calories": 460.42337,
+      "Fat": 20.747547,
+      "Carbohydrates": 20.976871,
+      "Protein": 44.718552
+    },
+    "mass": 461.0,
+    "ingredientSum": {
+      "Calories": 460.423379932,
+      "mass": 461.000002,
+      "Fat": 20.747549365999998,
+      "Carbohydrates": 20.976869201,
+      "Protein": 44.718551076000004
+    }
+  },
+  "dish_1561740321": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3373,
+    "reference": {
+      "Calories": 52.980408,
+      "Fat": 5.462205,
+      "Carbohydrates": 1.063661,
+      "Protein": 0.275927
+    },
+    "mass": 28.0,
+    "ingredientSum": {
+      "Calories": 52.980412082,
+      "mass": 28.0,
+      "Fat": 5.462206033,
+      "Carbohydrates": 1.063660652,
+      "Protein": 0.27592728499999997
+    }
+  },
+  "dish_1558633221": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3428,
+    "reference": {
+      "Calories": 176.878998,
+      "Fat": 1.417,
+      "Carbohydrates": 42.901001,
+      "Protein": 4.438
+    },
+    "mass": 449.0,
+    "ingredientSum": {
+      "Calories": 176.879,
+      "mass": 449.0,
+      "Fat": 1.417,
+      "Carbohydrates": 42.900999999999996,
+      "Protein": 4.438
+    }
+  },
+  "dish_1561753400": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3489,
+    "reference": {
+      "Calories": 354.682678,
+      "Fat": 17.941113,
+      "Carbohydrates": 13.896811,
+      "Protein": 32.95927
+    },
+    "mass": 178.0,
+    "ingredientSum": {
+      "Calories": 354.682682834,
+      "mass": 178.0,
+      "Fat": 17.941112965000002,
+      "Carbohydrates": 13.896811756,
+      "Protein": 32.959271062
+    }
+  },
+  "dish_1561147967": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3514,
+    "reference": {
+      "Calories": 177.980042,
+      "Fat": 8.437008,
+      "Carbohydrates": 19.343935,
+      "Protein": 6.532393
+    },
+    "mass": 85.0,
+    "ingredientSum": {
+      "Calories": 177.980034732,
+      "mass": 85.000002,
+      "Fat": 8.437008382,
+      "Carbohydrates": 19.343935543,
+      "Protein": 6.532392851
+    }
+  },
+  "dish_1562963676": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3515,
+    "reference": {
+      "Calories": 397.818726,
+      "Fat": 16.247375,
+      "Carbohydrates": 51.813423,
+      "Protein": 12.388956
+    },
+    "mass": 350.0,
+    "ingredientSum": {
+      "Calories": 397.8187445,
+      "mass": 349.999996,
+      "Fat": 16.247376021,
+      "Carbohydrates": 51.813420898000004,
+      "Protein": 12.388956527
+    }
+  },
+  "dish_1559845399": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3522,
+    "reference": {
+      "Calories": 107.18,
+      "Fat": 0.362,
+      "Carbohydrates": 24.630001,
+      "Protein": 2.417
+    },
+    "mass": 178.0,
+    "ingredientSum": {
+      "Calories": 107.17999999999999,
+      "mass": 178.0,
+      "Fat": 0.362,
+      "Carbohydrates": 24.63,
+      "Protein": 2.417
+    }
+  },
+  "dish_1551391337": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3542,
+    "reference": {
+      "Calories": 196.809982,
+      "Fat": 3.122,
+      "Carbohydrates": 6.4,
+      "Protein": 34.722
+    },
+    "mass": 197.0,
+    "ingredientSum": {
+      "Calories": 196.81,
+      "mass": 198.0,
+      "Fat": 3.122,
+      "Carbohydrates": 6.4,
+      "Protein": 34.722
+    }
+  },
+  "dish_1551124362": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3545,
+    "reference": {
+      "Calories": 141.350006,
+      "Fat": 7.693,
+      "Carbohydrates": 9.824,
+      "Protein": 10.034
+    },
+    "mass": 166.0,
+    "ingredientSum": {
+      "Calories": 141.35,
+      "mass": 170.0,
+      "Fat": 7.6930000000000005,
+      "Carbohydrates": 9.824,
+      "Protein": 10.034
+    }
+  },
+  "dish_1551135363": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3570,
+    "reference": {
+      "Calories": 288.27002,
+      "Fat": 13.785,
+      "Carbohydrates": 34.935001,
+      "Protein": 9.41
+    },
+    "mass": 200.0,
+    "ingredientSum": {
+      "Calories": 288.27,
+      "mass": 203.0,
+      "Fat": 13.785,
+      "Carbohydrates": 34.935,
+      "Protein": 9.41
+    }
+  },
+  "dish_1566849987": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3575,
+    "reference": {
+      "Calories": 562.969971,
+      "Fat": 16.635,
+      "Carbohydrates": 20.534,
+      "Protein": 80.740997
+    },
+    "mass": 540.0,
+    "ingredientSum": {
+      "Calories": 562.97,
+      "mass": 540.0,
+      "Fat": 16.634999999999998,
+      "Carbohydrates": 20.534,
+      "Protein": 80.741
+    }
+  },
+  "dish_1562958603": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3660,
+    "reference": {
+      "Calories": 171.839996,
+      "Fat": 10.417,
+      "Carbohydrates": 9.436001,
+      "Protein": 10.408
+    },
+    "mass": 93.0,
+    "ingredientSum": {
+      "Calories": 171.84,
+      "mass": 93.0,
+      "Fat": 10.417,
+      "Carbohydrates": 9.436,
+      "Protein": 10.408
+    }
+  },
+  "dish_1566849269": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3790,
+    "reference": {
+      "Calories": 249.85202,
+      "Fat": 17.626001,
+      "Carbohydrates": 9.452,
+      "Protein": 16.304001
+    },
+    "mass": 153.0,
+    "ingredientSum": {
+      "Calories": 249.852,
+      "mass": 153.0,
+      "Fat": 17.625999999999998,
+      "Carbohydrates": 9.452,
+      "Protein": 16.304
+    }
+  },
+  "dish_1563302391": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3871,
+    "reference": {
+      "Calories": 401.215424,
+      "Fat": 14.095317,
+      "Carbohydrates": 22.372875,
+      "Protein": 45.017166
+    },
+    "mass": 311.0,
+    "ingredientSum": {
+      "Calories": 401.21543204700004,
+      "mass": 310.999996,
+      "Fat": 14.095317706,
+      "Carbohydrates": 22.372874564,
+      "Protein": 45.017165424
+    }
+  },
+  "dish_1565728591": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3892,
+    "reference": {
+      "Calories": 388.406616,
+      "Fat": 15.848898,
+      "Carbohydrates": 29.471991,
+      "Protein": 30.975548
+    },
+    "mass": 322.0,
+    "ingredientSum": {
+      "Calories": 388.406654797,
+      "mass": 321.999997,
+      "Fat": 15.848896703,
+      "Carbohydrates": 29.471989098999998,
+      "Protein": 30.975549657
+    }
+  },
+  "dish_1563555126": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3899,
+    "reference": {
+      "Calories": 247.387329,
+      "Fat": 13.907023,
+      "Carbohydrates": 18.072975,
+      "Protein": 12.36761
+    },
+    "mass": 245.0,
+    "ingredientSum": {
+      "Calories": 247.38731543999998,
+      "mass": 245.000002,
+      "Fat": 13.907024,
+      "Carbohydrates": 18.07297604,
+      "Protein": 12.367609779999999
+    }
+  },
+  "dish_1567023161": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3944,
+    "reference": {
+      "Calories": 141.699997,
+      "Fat": 6.124,
+      "Carbohydrates": 5.028,
+      "Protein": 16.524
+    },
+    "mass": 134.0,
+    "ingredientSum": {
+      "Calories": 141.7,
+      "mass": 134.0,
+      "Fat": 6.1240000000000006,
+      "Carbohydrates": 5.0280000000000005,
+      "Protein": 16.524
+    }
+  },
+  "dish_1565021220": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3962,
+    "reference": {
+      "Calories": 543.713135,
+      "Fat": 29.981041,
+      "Carbohydrates": 41.561977,
+      "Protein": 27.555956
+    },
+    "mass": 361.0,
+    "ingredientSum": {
+      "Calories": 543.713174515,
+      "mass": 361.000004,
+      "Fat": 29.981041557,
+      "Carbohydrates": 41.561981337999995,
+      "Protein": 27.555954494999998
+    }
+  },
+  "dish_1563391922": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 4239,
+    "reference": {
+      "Calories": 24.440001,
+      "Fat": 0.381333,
+      "Carbohydrates": 4.541334,
+      "Protein": 1.525333
+    },
+    "mass": 104.0,
+    "ingredientSum": {
+      "Calories": 24.44000094,
+      "mass": 104.000004,
+      "Fat": 0.38133334799999996,
+      "Carbohydrates": 4.541333508,
+      "Protein": 1.5253333919999998
+    }
+  },
+  "dish_1562699699": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 4283,
+    "reference": {
+      "Calories": 372.112732,
+      "Fat": 19.35306,
+      "Carbohydrates": 20.778339,
+      "Protein": 26.857891
+    },
+    "mass": 217.0,
+    "ingredientSum": {
+      "Calories": 372.112727292,
+      "mass": 216.999999,
+      "Fat": 19.353058331,
+      "Carbohydrates": 20.778340231,
+      "Protein": 26.857891417
+    }
+  },
+  "dish_1558724799": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 4309,
+    "reference": {
+      "Calories": 142.669998,
+      "Fat": 1.007,
+      "Carbohydrates": 34.330002,
+      "Protein": 4.593
+    },
+    "mass": 352.0,
+    "ingredientSum": {
+      "Calories": 142.67000000000002,
+      "mass": 352.0,
+      "Fat": 1.0070000000000001,
+      "Carbohydrates": 34.33,
+      "Protein": 4.593
+    }
+  },
+  "dish_1551390382": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 4322,
+    "reference": {
+      "Calories": 147.100006,
+      "Fat": 2.513,
+      "Carbohydrates": 12.76,
+      "Protein": 19.107
+    },
+    "mass": 165.0,
+    "ingredientSum": {
+      "Calories": 147.1,
+      "mass": 164.0,
+      "Fat": 2.513,
+      "Carbohydrates": 12.76,
+      "Protein": 19.107
+    }
+  },
+  "dish_1551564282": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 4359,
+    "reference": {
+      "Calories": 104.510002,
+      "Fat": 3.572,
+      "Carbohydrates": 14.605,
+      "Protein": 6.124
+    },
+    "mass": 153.0,
+    "ingredientSum": {
+      "Calories": 104.50999999999999,
+      "mass": 155.0,
+      "Fat": 3.572,
+      "Carbohydrates": 14.605,
+      "Protein": 6.1240000000000006
+    }
+  },
+  "dish_1551321793": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 4456,
+    "reference": {
+      "Calories": 161.849991,
+      "Fat": 0.663,
+      "Carbohydrates": 34.739998,
+      "Protein": 6.483
+    },
+    "mass": 223.0,
+    "ingredientSum": {
+      "Calories": 161.85,
+      "mass": 225.0,
+      "Fat": 0.663,
+      "Carbohydrates": 34.74,
+      "Protein": 6.4830000000000005
+    }
+  },
+  "dish_1562170331": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 4490,
+    "reference": {
+      "Calories": 263.830017,
+      "Fat": 5.293,
+      "Carbohydrates": 54.537998,
+      "Protein": 3.476
+    },
+    "mass": 400.0,
+    "ingredientSum": {
+      "Calories": 263.83,
+      "mass": 400.0,
+      "Fat": 5.293,
+      "Carbohydrates": 54.538000000000004,
+      "Protein": 3.476
+    }
+  },
+  "dish_1562871488": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 4539,
+    "reference": {
+      "Calories": 321.590912,
+      "Fat": 6.790623,
+      "Carbohydrates": 52.853836,
+      "Protein": 13.790343
+    },
+    "mass": 393.0,
+    "ingredientSum": {
+      "Calories": 321.59093387,
+      "mass": 393.000003,
+      "Fat": 6.790623743,
+      "Carbohydrates": 52.853831571,
+      "Protein": 13.790342678
+    }
+  },
+  "dish_1564675240": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 4549,
+    "reference": {
+      "Calories": 502.878784,
+      "Fat": 5.376829,
+      "Carbohydrates": 51.516174,
+      "Protein": 55.499733
+    },
+    "mass": 886.0,
+    "ingredientSum": {
+      "Calories": 502.87878592,
+      "mass": 886.00001,
+      "Fat": 5.376829,
+      "Carbohydrates": 51.51617258,
+      "Protein": 55.49973181
+    }
+  },
+  "dish_1561062171": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 4588,
+    "reference": {
+      "Calories": 101.142975,
+      "Fat": 4.821342,
+      "Carbohydrates": 5.760973,
+      "Protein": 7.957409
+    },
+    "mass": 58.0,
+    "ingredientSum": {
+      "Calories": 101.14297592999999,
+      "mass": 58.000002,
+      "Fat": 4.821341359,
+      "Carbohydrates": 5.760973444999999,
+      "Protein": 7.957409503
+    }
+  },
+  "dish_1563294547": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 4753,
+    "reference": {
+      "Calories": 430.265656,
+      "Fat": 16.907398,
+      "Carbohydrates": 71.27211,
+      "Protein": 4.364019
+    },
+    "mass": 455.0,
+    "ingredientSum": {
+      "Calories": 430.265664745,
+      "mass": 455.000002,
+      "Fat": 16.90739653,
+      "Carbohydrates": 71.27211361,
+      "Protein": 4.36401889
+    }
+  },
+  "dish_1561576680": {
+    "source": "dish_metadata_cafe1.csv",
+    "row": 4757,
+    "reference": {
+      "Calories": 307.862427,
+      "Fat": 9.968476,
+      "Carbohydrates": 18.281359,
+      "Protein": 37.214157
+    },
+    "mass": 455.0,
+    "ingredientSum": {
+      "Calories": 307.862464199,
+      "mass": 455.000011,
+      "Fat": 9.968475987,
+      "Carbohydrates": 18.281357731,
+      "Protein": 37.214151833
+    }
+  },
+  "dish_1573491352": {
+    "source": "dish_metadata_cafe2.csv",
+    "row": 73,
+    "reference": {
+      "Calories": 0.0,
+      "Fat": 0.0,
+      "Carbohydrates": 0.0,
+      "Protein": 0.0
+    },
+    "mass": 164.0,
+    "ingredientSum": {
+      "Calories": 187.54999999999998,
+      "mass": 164.0,
+      "Fat": 9.318999999999999,
+      "Carbohydrates": 17.849999999999998,
+      "Protein": 8.437
+    }
+  },
+  "dish_1574711451": {
+    "source": "dish_metadata_cafe2.csv",
+    "row": 91,
+    "reference": {
+      "Calories": 0.0,
+      "Fat": 0.0,
+      "Carbohydrates": 0.0,
+      "Protein": 0.0
+    },
+    "mass": 91.0,
+    "ingredientSum": {
+      "Calories": 114.620878917,
+      "mass": 91.000001,
+      "Fat": 6.12045754,
+      "Carbohydrates": 10.703303671,
+      "Protein": 5.104707409
+    }
+  },
+  "dish_1573073699": {
+    "source": "dish_metadata_cafe2.csv",
+    "row": 221,
+    "reference": {
+      "Calories": 0.0,
+      "Fat": 0.0,
+      "Carbohydrates": 0.0,
+      "Protein": 0.0
+    },
+    "mass": 85.0,
+    "ingredientSum": {
+      "Calories": 172.394652065,
+      "mass": 85.000001,
+      "Fat": 9.833275837,
+      "Carbohydrates": 13.718080416000001,
+      "Protein": 7.644553886
+    }
+  },
+  "dish_1573073666": {
+    "source": "dish_metadata_cafe2.csv",
+    "row": 235,
+    "reference": {
+      "Calories": 0.0,
+      "Fat": 0.0,
+      "Carbohydrates": 0.0,
+      "Protein": 0.0
+    },
+    "mass": 15.0,
+    "ingredientSum": {
+      "Calories": 8.2352922,
+      "mass": 15.000001,
+      "Fat": 0.337314843,
+      "Carbohydrates": 1.157312861,
+      "Protein": 0.37217031
+    }
+  }
+}

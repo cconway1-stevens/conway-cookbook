@@ -1,0 +1,17 @@
+{
+  "recipes": 100,
+  "highConfidence": {
+    "checks": 400,
+    "available": 4,
+    "strict": 3,
+    "practical": 4
+  },
+  "genericScenario": {
+    "checks": 400,
+    "available": 108,
+    "strict": 64,
+    "practical": 78
+  },
+  "highConfidenceDishes": 1,
+  "scenarioDishes": 27
+}

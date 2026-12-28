@@ -1,0 +1,2 @@
+ingredient metadata numeric rows 555
+all rows 5006 exact to 0.0001 [4751, 4563, 4770, 4768, 4768] max absolute errors [814.762771055, 7935.0, 60.629999999999995, 96.33884107300001, 55.607078191] ingredient metadata max absolute errors [1.8189894035458565e-12, 7.105427357601002e-15, 1.1368683772161603e-13, 1.4210854715202004e-14] ingredient occurrences 28455 unknown ingredient IDs 0

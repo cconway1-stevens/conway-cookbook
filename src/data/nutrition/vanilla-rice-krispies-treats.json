@@ -1,177 +1,53 @@
 {
   "fingerprint": "ad429eee7750b072541089a5a2f7774ee88f7112a1345dd51b762a1b83188b6e",
-  "version": 3,
   "rows": [
     {
       "name": "Calories",
-      "amount": 122.88,
+      "amount": 124.56145833333335,
       "unit": "kcal"
     },
     {
       "name": "Fat",
-      "amount": 3.1,
+      "amount": 2.75,
       "unit": "g"
     },
     {
       "name": "Saturated Fat",
-      "amount": 1.86,
+      "amount": 1.75,
       "unit": "g"
     },
     {
       "name": "Cholesterol",
-      "amount": 7.53,
+      "amount": 7.5,
       "unit": "mg"
     },
     {
       "name": "Sodium",
-      "amount": 106.27,
+      "amount": 98.70286458333334,
       "unit": "mg"
     },
     {
       "name": "Carbohydrates",
-      "amount": 23.4,
+      "amount": 23.527864583333333,
       "unit": "g"
-    },
-    {
-      "name": "Sugar",
-      "amount": 11.31,
-      "unit": "g"
-    },
-    {
-      "name": "Protein",
-      "amount": 1.06,
-      "unit": "g"
-    },
-    {
-      "name": "Vitamin D",
-      "amount": 0.7,
-      "unit": "µg"
-    },
-    {
-      "name": "Iron",
-      "amount": 3.23,
-      "unit": "mg"
     },
     {
       "name": "Fiber",
       "amount": 0,
       "unit": "g"
-    }
-  ],
-  "more": [
+    },
     {
-      "name": "Net Carbohydrates",
-      "amount": 23.33,
+      "name": "Sugar",
+      "amount": 11.302947916666668,
       "unit": "g"
     },
     {
-      "name": "Alcohol",
-      "amount": 0.17,
+      "name": "Protein",
+      "amount": 0.6,
       "unit": "g"
-    },
-    {
-      "name": "Alcohol %",
-      "amount": 0.67,
-      "unit": "%"
-    },
-    {
-      "name": "Vitamin E",
-      "amount": 2.87,
-      "unit": "mg"
-    },
-    {
-      "name": "Folate",
-      "amount": 64.33,
-      "unit": "µg"
-    },
-    {
-      "name": "Vitamin A",
-      "amount": 785.92,
-      "unit": "IU"
-    },
-    {
-      "name": "Vitamin B12",
-      "amount": 0.77,
-      "unit": "µg"
-    },
-    {
-      "name": "Vitamin B1",
-      "amount": 0.19,
-      "unit": "mg"
-    },
-    {
-      "name": "Vitamin B6",
-      "amount": 0.25,
-      "unit": "mg"
-    },
-    {
-      "name": "Vitamin B3",
-      "amount": 1.9,
-      "unit": "mg"
-    },
-    {
-      "name": "Vitamin B2",
-      "amount": 0.14,
-      "unit": "mg"
-    },
-    {
-      "name": "Vitamin C",
-      "amount": 6.65,
-      "unit": "mg"
-    },
-    {
-      "name": "Manganese",
-      "amount": 0.14,
-      "unit": "mg"
-    },
-    {
-      "name": "Selenium",
-      "amount": 2.4,
-      "unit": "µg"
-    },
-    {
-      "name": "Copper",
-      "amount": 0.04,
-      "unit": "mg"
-    },
-    {
-      "name": "Phosphorus",
-      "amount": 15.42,
-      "unit": "mg"
-    },
-    {
-      "name": "Zinc",
-      "amount": 0.16,
-      "unit": "mg"
     }
   ],
-  "caloricBreakdown": {
-    "percentProtein": 3.4,
-    "percentFat": 22.2,
-    "percentCarbs": 74.4
-  },
-  "ingredients": [
-    {
-      "name": "butter",
-      "calories": 25.09
-    },
-    {
-      "name": "marshmallows",
-      "calories": 56.34
-    },
-    {
-      "name": "vanilla extract",
-      "calories": 1.44
-    },
-    {
-      "name": "salt",
-      "calories": 0
-    },
-    {
-      "name": "rice krispies cereal",
-      "calories": 40.01
-    }
-  ],
+  "assumptions": "One of 16 bars, using label values for the cereal, marshmallows, and unsalted butter. The estimate excludes the small amount of extra butter used to grease the pan.",
   "sources": [
     {
       "name": "Kellogg’s original cereal label",
@@ -186,5 +62,5 @@
       "url": "https://www.landolakes.com/products/butter-spreads/unsalted-butter/"
     }
   ],
-  "assumptions": "One of 16 bars, using label values for the cereal, marshmallows, and unsalted butter. The estimate excludes the small amount of extra butter used to grease the pan."
+  "provenance": "independent"
 }

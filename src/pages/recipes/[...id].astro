@@ -154,7 +154,7 @@ const q = (key: string, value: string) => `${base}recipes/?${key}=${encodeURICom
           <p class="nutrition-basis"><strong>Recipe yield:</strong> {data.servings}</p>
           <p class="nutrition-basis"><strong>Serving size</strong> {nutrition.serving}</p>
           <p class="nutrition-note">Prepared serving weight (g) not measured.</p>
-          <p class="nutrition-estimate">{nutrition.kind === 'reported' ? 'Creator-reported amount' : nutrition.kind === 'unavailable' ? 'Independent estimate not yet available' : 'Estimated amount'} per {nutrition.serving === 'Whole recipe' ? 'recipe' : 'serving'}</p>
+          <p class="nutrition-estimate">{nutrition.kind === 'reported' ? 'Creator-reported amount' : nutrition.kind === 'unavailable' ? 'Independent estimate not yet available' : nutrition.kind === 'usda' ? 'Estimated counted ingredients' : 'Estimated amount'} per {nutrition.serving === 'Whole recipe' ? 'recipe' : 'serving'}</p>
           <p class="nutrition-calories"><strong>Calories</strong> <strong>{nutrition.rows[0].value === '—' ? <><span aria-hidden="true">—</span><span class="vh">Not available</span></> : nutrition.rows[0].value}</strong></p>
           <table class="nutrition-table" aria-label="Estimated nutrients">
             <thead><tr><th scope="col" class="vh">Nutrient</th><th scope="col" class="vh">Amount</th><th scope="col">% Daily Value</th></tr></thead>
@@ -219,6 +219,12 @@ const q = (key: string, value: string) => `${base}recipes/?${key}=${encodeURICom
             <p>To count what you eat rather than everything that goes in the pan, these lines are calculated differently:</p>
             <ul class="counted">{nutrition.counted.map(({ line, as }) => <li>{line} → {as ? <strong>{as}</strong> : <em>left out</em>}</li>)}</ul>
           </>}
+          {nutrition.reviewParts.length > 0 && <details class="nutrition-more">
+            <summary>USDA food matches and ingredient weights</summary>
+            <ul class="counted">{nutrition.reviewParts.map(part => <li><strong>{part.line}</strong> → <a href={`https://fdc.nal.usda.gov/food-details/${part.fdc}/nutrients`}>{part.description}</a> ({Math.round(part.grams * 10) / 10} g per batch; {part.basis}){part.portionFood && <> · <a href={`https://fdc.nal.usda.gov/food-details/${part.portionFood}/nutrients`}>Weight proxy food</a></>}{part.note && <>. {part.note}</>}</li>)}</ul>
+            {nutrition.omitted.length > 0 && <><p><strong>Not counted:</strong></p><ul class="counted">{nutrition.omitted.map(item => <li>{item.line}: {item.reason}</li>)}</ul></>}
+            {nutrition.unresolved.length > 0 && <><p><strong>Needed before a recipe total can be calculated:</strong></p><ul class="counted">{nutrition.unresolved.map(item => <li>{item.line}: {item.reason}</li>)}</ul></>}
+          </details>}
           {nutrition.sources?.length > 0 && <p>Data: {nutrition.sources.map(({ name, url }, i) => <>{i > 0 && ' · '}<a href={url}>{name}</a></>)}.</p>}
         </section>
     </div>

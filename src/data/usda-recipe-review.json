@@ -1,0 +1,2815 @@
+{
+  "apple-crumble-pie": {
+    "yield": "6–8",
+    "portionCount": 8,
+    "assumptions": "Yield range 6–8, uses eight portions. Peeled apples use USDA count-based portion weights; cooked water loss and crust trim not measured. Generic standard pie dough.",
+    "items": [
+      {
+        "line": "1 cup all-purpose flour",
+        "components": [
+          {
+            "fdc": 168894,
+            "portion": 83944,
+            "factor": 1,
+            "note": "Generic enriched all-purpose flour."
+          }
+        ]
+      },
+      {
+        "line": "½ cup old-fashioned rolled oats (not quick cooking)",
+        "components": [
+          {
+            "fdc": 173904,
+            "portion": 93454,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "½ cup packed light brown sugar",
+        "components": [
+          {
+            "fdc": 168833,
+            "portion": 83855,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon ground cinnamon",
+        "components": [
+          {
+            "fdc": 171320,
+            "portion": 88429,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "¼ teaspoon ground nutmeg",
+        "components": [
+          {
+            "fdc": 171326,
+            "portion": 88441,
+            "factor": 0.25
+          }
+        ]
+      },
+      {
+        "line": "½ teaspoon kosher salt",
+        "excluded": "Kosher salt brand/crystal density not specified; gram weight unavailable.",
+        "mask": [
+          "Sodium"
+        ]
+      },
+      {
+        "line": "10 tablespoons unsalted butter, chilled and cut into ½-inch pieces",
+        "components": [
+          {
+            "fdc": 173430,
+            "portion": 92512,
+            "factor": 10
+          }
+        ]
+      },
+      {
+        "line": "1 cup walnuts, shelled and chopped",
+        "components": [
+          {
+            "fdc": 170187,
+            "portion": 86201,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "1 frozen pie dough, thawed to room temperature (enough for one crust)",
+        "components": [
+          {
+            "fdc": 175024,
+            "portion": 95447,
+            "factor": 1,
+            "note": "Generic one frozen enriched ready-to-bake crust."
+          }
+        ]
+      },
+      {
+        "line": "Cooking spray, for the pie pan",
+        "excluded": "Unmeasured cooking spray omitted.",
+        "mask": []
+      },
+      {
+        "line": "6 small Granny Smith apples (about 2 pounds)",
+        "components": [
+          {
+            "fdc": 171689,
+            "portion": 89200,
+            "factor": 6,
+            "note": "Six USDA small peeled apples, generic variety."
+          }
+        ]
+      },
+      {
+        "line": "3 large red apples, such as Honeycrisp or Fuji (about 1½ pounds)",
+        "components": [
+          {
+            "fdc": 171689,
+            "portion": 89198,
+            "factor": 3,
+            "note": "Three USDA large peeled apples, generic variety."
+          }
+        ]
+      },
+      {
+        "line": "2 firm pears (about ¾ pound)",
+        "components": [
+          {
+            "fdc": 169118,
+            "mass": {
+              "amount": 0.75,
+              "unit": "lb"
+            },
+            "note": "Recipe's approximate pear weight treated as edible generic raw pears."
+          }
+        ]
+      },
+      {
+        "line": "1 tablespoon fresh lemon juice (juice of about half a lemon)",
+        "components": [
+          {
+            "fdc": 167747,
+            "portion": 81887,
+            "factor": 0.0625
+          }
+        ]
+      },
+      {
+        "line": "½ teaspoon finely grated lemon zest",
+        "components": [
+          {
+            "fdc": 167749,
+            "portion": 81896,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "½ cup packed light brown sugar",
+        "components": [
+          {
+            "fdc": 168833,
+            "portion": 83855,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "3 tablespoons cornstarch",
+        "components": [
+          {
+            "fdc": 169698,
+            "portion": 85370,
+            "factor": 0.1875
+          }
+        ]
+      },
+      {
+        "line": "2 teaspoons ground cinnamon",
+        "components": [
+          {
+            "fdc": 171320,
+            "portion": 88429,
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "line": "¼ teaspoon ground nutmeg",
+        "components": [
+          {
+            "fdc": 171326,
+            "portion": 88441,
+            "factor": 0.25
+          }
+        ]
+      },
+      {
+        "line": "½ teaspoon kosher salt",
+        "excluded": "Kosher salt brand/crystal density not specified; gram weight unavailable.",
+        "mask": [
+          "Sodium"
+        ]
+      },
+      {
+        "line": "2 tablespoons unsalted butter, chilled and cut into ½-inch pieces",
+        "components": [
+          {
+            "fdc": 173430,
+            "portion": 92512,
+            "factor": 2
+          }
+        ]
+      }
+    ]
+  },
+  "bourbon-bread-pudding": {
+    "yield": "8",
+    "portionCount": 8,
+    "assumptions": "Counts the stated bourbon at 80 proof, including alcohol in the off-heat sauce; retention not measured.",
+    "items": [
+      {
+        "line": "1 tablespoon unsalted butter, for the pan",
+        "components": [
+          {
+            "fdc": 173430,
+            "portion": 92512,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "10 ounces day-old French bread, cut in 1-inch cubes (about 8 cups)",
+        "components": [
+          {
+            "fdc": 172675,
+            "mass": {
+              "amount": 10,
+              "unit": "oz"
+            }
+          }
+        ]
+      },
+      {
+        "line": "4 large eggs",
+        "components": [
+          {
+            "fdc": 171287,
+            "portion": 88374,
+            "factor": 4
+          }
+        ]
+      },
+      {
+        "line": "2 cups whole milk",
+        "components": [
+          {
+            "fdc": 171265,
+            "portion": 88314,
+            "factor": 2,
+            "note": "Whole milk with vitamin D assumed where milk type unspecified."
+          }
+        ]
+      },
+      {
+        "line": "1 cup heavy cream",
+        "components": [
+          {
+            "fdc": 170859,
+            "portion": 87433,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "¾ cup packed light brown sugar",
+        "components": [
+          {
+            "fdc": 168833,
+            "portion": 83855,
+            "factor": 0.75
+          }
+        ]
+      },
+      {
+        "line": "2 teaspoons vanilla extract",
+        "components": [
+          {
+            "fdc": 173471,
+            "portion": 92603,
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon ground cinnamon",
+        "components": [
+          {
+            "fdc": 171320,
+            "portion": 88429,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "¼ teaspoon ground nutmeg",
+        "components": [
+          {
+            "fdc": 171326,
+            "portion": 88441,
+            "factor": 0.25
+          }
+        ]
+      },
+      {
+        "line": "½ teaspoon fine salt",
+        "components": [
+          {
+            "fdc": 173468,
+            "portion": 92594,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "4 tablespoons unsalted butter",
+        "components": [
+          {
+            "fdc": 173430,
+            "portion": 92512,
+            "factor": 4
+          }
+        ]
+      },
+      {
+        "line": "½ cup packed light brown sugar",
+        "components": [
+          {
+            "fdc": 168833,
+            "portion": 83855,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "½ cup heavy cream",
+        "components": [
+          {
+            "fdc": 170859,
+            "portion": 87433,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "Pinch of fine salt",
+        "excluded": "Pinch of salt not measured.",
+        "mask": [
+          "Sodium"
+        ]
+      },
+      {
+        "line": "2 tablespoons bourbon",
+        "components": [
+          {
+            "fdc": 174815,
+            "portion": 94945,
+            "factor": 1,
+            "note": "Two tablespoons = one fluid ounce; generic 80-proof spirit."
+          }
+        ]
+      }
+    ]
+  },
+  "dark-rum-bread-pudding": {
+    "yield": "8",
+    "portionCount": 8,
+    "assumptions": "Counts stated dark rum at 80 proof, including alcohol in the off-heat sauce; retention not measured.",
+    "items": [
+      {
+        "line": "1 tablespoon unsalted butter, for the pan",
+        "components": [
+          {
+            "fdc": 173430,
+            "portion": 92512,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "10 ounces day-old French bread, cut in 1-inch cubes (about 8 cups)",
+        "components": [
+          {
+            "fdc": 172675,
+            "mass": {
+              "amount": 10,
+              "unit": "oz"
+            }
+          }
+        ]
+      },
+      {
+        "line": "4 large eggs",
+        "components": [
+          {
+            "fdc": 171287,
+            "portion": 88374,
+            "factor": 4
+          }
+        ]
+      },
+      {
+        "line": "2 cups whole milk",
+        "components": [
+          {
+            "fdc": 171265,
+            "portion": 88314,
+            "factor": 2,
+            "note": "Whole milk with vitamin D assumed where milk type unspecified."
+          }
+        ]
+      },
+      {
+        "line": "1 cup heavy cream",
+        "components": [
+          {
+            "fdc": 170859,
+            "portion": 87433,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "¾ cup packed light brown sugar",
+        "components": [
+          {
+            "fdc": 168833,
+            "portion": 83855,
+            "factor": 0.75
+          }
+        ]
+      },
+      {
+        "line": "2 teaspoons vanilla extract",
+        "components": [
+          {
+            "fdc": 173471,
+            "portion": 92603,
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon ground cinnamon",
+        "components": [
+          {
+            "fdc": 171320,
+            "portion": 88429,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "¼ teaspoon ground nutmeg",
+        "components": [
+          {
+            "fdc": 171326,
+            "portion": 88441,
+            "factor": 0.25
+          }
+        ]
+      },
+      {
+        "line": "½ teaspoon fine salt",
+        "components": [
+          {
+            "fdc": 173468,
+            "portion": 92594,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "4 tablespoons unsalted butter",
+        "components": [
+          {
+            "fdc": 173430,
+            "portion": 92512,
+            "factor": 4
+          }
+        ]
+      },
+      {
+        "line": "½ cup packed light brown sugar",
+        "components": [
+          {
+            "fdc": 168833,
+            "portion": 83855,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "½ cup heavy cream",
+        "components": [
+          {
+            "fdc": 170859,
+            "portion": 87433,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "Pinch of fine salt",
+        "excluded": "Pinch of salt not measured.",
+        "mask": [
+          "Sodium"
+        ]
+      },
+      {
+        "line": "2 tablespoons dark rum",
+        "components": [
+          {
+            "fdc": 174817,
+            "portion": 94948,
+            "factor": 1,
+            "note": "Two tablespoons = one fluid ounce; generic 80-proof rum."
+          }
+        ]
+      }
+    ]
+  },
+  "buttermilk-pancakes": {
+    "yield": "4",
+    "portionCount": 4,
+    "assumptions": "Three tablespoons butter in batter counted; additional skillet butter and serving syrup not included. Baking powder generic double-acting.",
+    "items": [
+      {
+        "line": "1½ cups all-purpose flour",
+        "components": [
+          {
+            "fdc": 168894,
+            "portion": 83944,
+            "factor": 1.5,
+            "note": "Generic enriched all-purpose flour."
+          }
+        ]
+      },
+      {
+        "line": "2 tablespoons sugar",
+        "components": [
+          {
+            "fdc": 169655,
+            "portion": 85287,
+            "factor": 6
+          }
+        ]
+      },
+      {
+        "line": "1½ teaspoons baking powder",
+        "components": [
+          {
+            "fdc": 172803,
+            "portion": 91437,
+            "factor": 1.5
+          }
+        ]
+      },
+      {
+        "line": "½ teaspoon baking soda",
+        "components": [
+          {
+            "fdc": 175040,
+            "portion": 95484,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "½ teaspoon fine salt",
+        "components": [
+          {
+            "fdc": 173468,
+            "portion": 92594,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "1¼ cups buttermilk",
+        "components": [
+          {
+            "fdc": 170874,
+            "portion": 87464,
+            "factor": 1.25,
+            "note": "Cultured low-fat buttermilk assumed."
+          }
+        ]
+      },
+      {
+        "line": "1 large egg",
+        "components": [
+          {
+            "fdc": 171287,
+            "portion": 88374,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "3 tablespoons unsalted butter, melted and cooled, plus more for the skillet",
+        "components": [
+          {
+            "fdc": 173430,
+            "portion": 92512,
+            "factor": 3
+          }
+        ]
+      },
+      {
+        "line": "Maple syrup, for serving",
+        "excluded": "Maple syrup served separately, amount not stated.",
+        "mask": []
+      }
+    ]
+  },
+  "christmas-coquito": {
+    "yield": "12",
+    "portionCount": 12,
+    "assumptions": "Can weights treated as net food weights, standard canned coconut milk/cream and sweetened condensed/evaporated dairy. Extra serving cinnamon omitted; full alcohol input retained in this unheated recipe.",
+    "items": [
+      {
+        "line": "1 (13.5-ounce) can unsweetened coconut milk",
+        "components": [
+          {
+            "fdc": 170173,
+            "mass": {
+              "amount": 13.5,
+              "unit": "oz"
+            }
+          }
+        ]
+      },
+      {
+        "line": "1 (15-ounce) can sweetened cream of coconut",
+        "components": [
+          {
+            "fdc": 170171,
+            "mass": {
+              "amount": 15,
+              "unit": "oz"
+            }
+          }
+        ]
+      },
+      {
+        "line": "1 (12-ounce) can evaporated milk",
+        "components": [
+          {
+            "fdc": 171276,
+            "mass": {
+              "amount": 12,
+              "unit": "oz"
+            }
+          }
+        ]
+      },
+      {
+        "line": "1 (14-ounce) can sweetened condensed milk",
+        "components": [
+          {
+            "fdc": 171275,
+            "mass": {
+              "amount": 14,
+              "unit": "oz"
+            }
+          }
+        ]
+      },
+      {
+        "line": "1 cup Puerto Rican white rum",
+        "components": [
+          {
+            "fdc": 174817,
+            "portion": 94948,
+            "factor": 8,
+            "note": "One US cup = eight fluid ounces, 80-proof rum proxy."
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon vanilla extract",
+        "components": [
+          {
+            "fdc": 173471,
+            "portion": 92603,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon ground cinnamon, plus more for serving",
+        "components": [
+          {
+            "fdc": 171320,
+            "portion": 88429,
+            "factor": 1
+          }
+        ]
+      }
+    ]
+  },
+  "conway-ginger-gin-buck": {
+    "yield": "1",
+    "portionCount": 1,
+    "assumptions": "Need actual ginger beer label or suitable USDA product data before reporting recipe totals.",
+    "items": [
+      {
+        "line": "2 fluid ounces London dry gin",
+        "components": [
+          {
+            "fdc": 174815,
+            "portion": 94945,
+            "factor": 2,
+            "note": "Generic 80-proof gin proxy."
+          }
+        ]
+      },
+      {
+        "line": "½ fluid ounce fresh lime juice",
+        "components": [
+          {
+            "fdc": 168156,
+            "portion": 82573,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "4 fluid ounces ginger beer, chilled",
+        "unresolved": "Ginger beer brand/composition unavailable in selected USDA SR Legacy data; not the same as ginger ale."
+      },
+      {
+        "line": "1 lime wedge",
+        "excluded": "Serving lime wedge omitted.",
+        "mask": []
+      },
+      {
+        "line": "Ice",
+        "excluded": "Ice not quantified.",
+        "mask": []
+      }
+    ]
+  },
+  "creamy-tomato-soup": {
+    "yield": "4",
+    "portionCount": 4,
+    "assumptions": "Low-sodium vegetable broth proxy not brand-specific; sodium withheld. All measured ingredients counted before cooking.",
+    "items": [
+      {
+        "line": "2 tablespoons unsalted butter",
+        "components": [
+          {
+            "fdc": 173430,
+            "portion": 92512,
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "line": "1 small yellow onion, diced",
+        "components": [
+          {
+            "fdc": 170000,
+            "portion": 85862,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "2 garlic cloves, minced",
+        "components": [
+          {
+            "fdc": 169230,
+            "portion": 84480,
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "line": "1 tablespoon tomato paste",
+        "components": [
+          {
+            "fdc": 170459,
+            "portion": 86698,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "1 (28-ounce) can crushed tomatoes",
+        "components": [
+          {
+            "fdc": 170501,
+            "mass": {
+              "amount": 28,
+              "unit": "oz"
+            }
+          }
+        ]
+      },
+      {
+        "line": "1½ cups low-sodium vegetable broth",
+        "components": [
+          {
+            "fdc": 171583,
+            "portion": 89026,
+            "factor": 1.5,
+            "note": "Generic ready-to-serve vegetable broth as proxy; low-sodium formulation not verified.",
+            "mask": [
+              "Sodium"
+            ]
+          }
+        ]
+      },
+      {
+        "line": "⅓ cup heavy cream",
+        "components": [
+          {
+            "fdc": 170859,
+            "portion": 87433,
+            "factor": 0.3333333333333333
+          }
+        ]
+      },
+      {
+        "line": "Kosher salt and black pepper, to taste",
+        "excluded": "Kosher salt and black pepper to taste; amount not stated.",
+        "mask": [
+          "Sodium"
+        ]
+      }
+    ]
+  },
+  "franks-potato-salad": {
+    "yield": "About 8",
+    "portionCount": 8,
+    "assumptions": "Uses the recipe’s documented retained-oil, sugar and salt assumptions (about one-quarter of brine additions); actual absorption and vinegar/water loss may differ. Generic red potatoes, soybean oil and regular mayonnaise.",
+    "items": [
+      {
+        "line": "3½ pounds red or Yukon Gold potatoes",
+        "components": [
+          {
+            "fdc": 170029,
+            "mass": {
+              "amount": 3.5,
+              "unit": "lb"
+            },
+            "note": "Red potato used for red/Yukon Gold alternative."
+          }
+        ]
+      },
+      {
+        "line": "¼ cup vegetable oil",
+        "components": [
+          {
+            "fdc": 171411,
+            "portion": 88661,
+            "factor": 1,
+            "note": "Recipe estimates 1 tablespoon retained after brine is discarded."
+          }
+        ]
+      },
+      {
+        "line": "¼ cup sugar",
+        "components": [
+          {
+            "fdc": 169655,
+            "portion": 85287,
+            "factor": 3
+          }
+        ]
+      },
+      {
+        "line": "¼ cup water",
+        "components": [
+          {
+            "fdc": 174158,
+            "portion": 93846,
+            "factor": 0.25,
+            "note": "Generic drinking water; prepared yield not measured."
+          }
+        ]
+      },
+      {
+        "line": "¼ cup vinegar",
+        "components": [
+          {
+            "fdc": 172237,
+            "portion": 90137,
+            "factor": 0.25,
+            "note": "Generic distilled vinegar; amount retained unknown, counts specified input."
+          }
+        ]
+      },
+      {
+        "line": "3¼ teaspoons salt",
+        "components": [
+          {
+            "fdc": 173468,
+            "portion": 92594,
+            "factor": 0.75,
+            "note": "Recipe estimates ¾ teaspoon retained after straining."
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon white pepper",
+        "components": [
+          {
+            "fdc": 170933,
+            "portion": 87566,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "½ cup grated onion",
+        "components": [
+          {
+            "fdc": 170000,
+            "portion": 85855,
+            "factor": 0.5,
+            "note": "Chopped onion volume proxy for grated onion."
+          }
+        ]
+      },
+      {
+        "line": "¾ cup mayonnaise",
+        "components": [
+          {
+            "fdc": 171009,
+            "portion": 87759,
+            "factor": 0.75
+          }
+        ]
+      }
+    ]
+  },
+  "fresh-lemonade": {
+    "yield": "6",
+    "portionCount": 6,
+    "assumptions": "Uses ¾ cup stated sugar; extra sugar to taste omitted. Water/ice dilution affects volume, not ingredient totals.",
+    "items": [
+      {
+        "line": "¾ cup packed light brown sugar, plus more to taste",
+        "components": [
+          {
+            "fdc": 168833,
+            "portion": 83855,
+            "factor": 0.75
+          }
+        ]
+      },
+      {
+        "line": "5 cups water, divided",
+        "components": [
+          {
+            "fdc": 174158,
+            "portion": 93846,
+            "factor": 5,
+            "note": "Generic drinking water; prepared yield not measured."
+          }
+        ]
+      },
+      {
+        "line": "1 cup freshly squeezed lime juice (about 6–8 limes)",
+        "components": [
+          {
+            "fdc": 168156,
+            "portion": 82572,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "Ice",
+        "excluded": "Unmeasured serving ice excluded.",
+        "mask": []
+      },
+      {
+        "line": "Lime wheels, optional",
+        "excluded": "Optional lime wheel garnish excluded.",
+        "mask": []
+      }
+    ]
+  },
+  "frozen-banana-pina-colada": {
+    "yield": "1",
+    "portionCount": 1,
+    "assumptions": "Serving ice is not counted in nutrient amounts; unsweetened frozen pineapple assumed. All 80-proof rum included.",
+    "items": [
+      {
+        "line": "½ ripe banana, peeled, sliced, and frozen",
+        "components": [
+          {
+            "fdc": 173944,
+            "portion": 93515,
+            "factor": 0.5,
+            "note": "Half a USDA medium banana."
+          }
+        ]
+      },
+      {
+        "line": "½ cup frozen pineapple chunks",
+        "components": [
+          {
+            "fdc": 169124,
+            "portion": 84287,
+            "factor": 0.5,
+            "note": "Generic raw pineapple chunks in place of unsweetened frozen chunks."
+          }
+        ]
+      },
+      {
+        "line": "2 fluid ounces white rum",
+        "components": [
+          {
+            "fdc": 174817,
+            "portion": 94948,
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "line": "2 fluid ounces pineapple juice",
+        "components": [
+          {
+            "fdc": 169947,
+            "portion": 85732,
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "line": "1½ fluid ounces sweetened cream of coconut",
+        "components": [
+          {
+            "fdc": 170171,
+            "portion": 86168,
+            "factor": 0.1875,
+            "note": "1½ US fluid ounces = 1.5/8 cup of sweetened coconut cream."
+          }
+        ]
+      },
+      {
+        "line": "½ cup ice",
+        "excluded": "Ice is water, but its solid volume is not converted to liquid grams; optional dilution only.",
+        "mask": []
+      },
+      {
+        "line": "1 pineapple wedge, optional",
+        "excluded": "Optional pineapple wedge garnish excluded.",
+        "mask": []
+      }
+    ]
+  },
+  "grandpa-and-grandmas-pique": {
+    "yield": "48 servings (1 teaspoon each)",
+    "portionCount": 48,
+    "assumptions": "The hot sauce is an infusion; cannot infer extraction/retention of garlic or peppers from raw ingredients. No batch label totals.",
+    "items": [
+      {
+        "line": "8 to 10 small hot chiles, such as ají caballero or Thai chiles",
+        "unresolved": "Tiny chiles vary by size; edible solids are steeped, not consumed in each teaspoon."
+      },
+      {
+        "line": "3 garlic cloves, peeled",
+        "components": [
+          {
+            "fdc": 169230,
+            "portion": 84480,
+            "factor": 3
+          }
+        ]
+      },
+      {
+        "line": "1 cup distilled white vinegar (5% acidity), plus more if needed to cover",
+        "components": [
+          {
+            "fdc": 172237,
+            "portion": 90137,
+            "factor": 1
+          }
+        ]
+      }
+    ]
+  },
+  "hersheys-chocolate-cake": {
+    "yield": "12",
+    "portionCount": 12,
+    "assumptions": "Whole milk and generic natural cocoa used; frosting extra milk as needed, if any, is not counted.",
+    "items": [
+      {
+        "line": "2 cups granulated sugar",
+        "components": [
+          {
+            "fdc": 169655,
+            "portion": 85288,
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "line": "1¾ cups all-purpose flour",
+        "components": [
+          {
+            "fdc": 168894,
+            "portion": 83944,
+            "factor": 1.75,
+            "note": "Generic enriched all-purpose flour."
+          }
+        ]
+      },
+      {
+        "line": "¾ cup Hershey’s unsweetened cocoa powder",
+        "components": [
+          {
+            "fdc": 169593,
+            "portion": 85186,
+            "factor": 0.75,
+            "note": "Generic natural unsweetened cocoa."
+          }
+        ]
+      },
+      {
+        "line": "1½ teaspoons baking powder",
+        "components": [
+          {
+            "fdc": 172803,
+            "portion": 91437,
+            "factor": 1.5
+          }
+        ]
+      },
+      {
+        "line": "1½ teaspoons baking soda",
+        "components": [
+          {
+            "fdc": 175040,
+            "portion": 95484,
+            "factor": 1.5
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon fine salt",
+        "components": [
+          {
+            "fdc": 173468,
+            "portion": 92594,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "2 large eggs",
+        "components": [
+          {
+            "fdc": 171287,
+            "portion": 88374,
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "line": "1 cup milk",
+        "components": [
+          {
+            "fdc": 171265,
+            "portion": 88314,
+            "factor": 1,
+            "note": "Whole milk with vitamin D assumed where milk type unspecified."
+          }
+        ]
+      },
+      {
+        "line": "½ cup vegetable oil",
+        "components": [
+          {
+            "fdc": 171411,
+            "portion": 88662,
+            "factor": 0.5,
+            "note": "Generic soybean vegetable oil."
+          }
+        ]
+      },
+      {
+        "line": "2 teaspoons vanilla extract",
+        "components": [
+          {
+            "fdc": 173471,
+            "portion": 92603,
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "line": "1 cup boiling water",
+        "components": [
+          {
+            "fdc": 174158,
+            "portion": 93846,
+            "factor": 1,
+            "note": "Generic drinking water; prepared yield not measured."
+          }
+        ]
+      },
+      {
+        "line": "½ cup unsalted butter",
+        "components": [
+          {
+            "fdc": 173430,
+            "portion": 92513,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "⅔ cup Hershey’s unsweetened cocoa powder",
+        "components": [
+          {
+            "fdc": 169593,
+            "portion": 85186,
+            "factor": 0.6666666666666666,
+            "note": "Generic natural unsweetened cocoa."
+          }
+        ]
+      },
+      {
+        "line": "3 cups powdered sugar",
+        "components": [
+          {
+            "fdc": 169656,
+            "portion": 85290,
+            "factor": 3
+          }
+        ]
+      },
+      {
+        "line": "⅓ cup milk, plus more if needed",
+        "components": [
+          {
+            "fdc": 171265,
+            "portion": 88314,
+            "factor": 0.3333333333333333,
+            "note": "Whole milk with vitamin D assumed where milk type unspecified."
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon vanilla extract",
+        "components": [
+          {
+            "fdc": 173471,
+            "portion": 92603,
+            "factor": 1
+          }
+        ]
+      }
+    ]
+  },
+  "lemon-herb-chicken": {
+    "yield": "4",
+    "portionCount": 4,
+    "assumptions": "Recipe estimates 11 oz roasted thigh meat and 2 oz roasted skin for four thighs based on stated 69% roasting yield; actual cooked weight and discarded pan oil vary.",
+    "items": [
+      {
+        "line": "4 bone-in, skin-on chicken thighs",
+        "components": [
+          {
+            "fdc": 172388,
+            "mass": {
+              "amount": 11,
+              "unit": "oz"
+            },
+            "note": "Recipe's documented cooked meat estimate, using USDA cooking yield."
+          },
+          {
+            "fdc": 171055,
+            "mass": {
+              "amount": 2,
+              "unit": "oz"
+            },
+            "note": "Recipe's documented cooked skin estimate."
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon kosher salt",
+        "excluded": "Kosher salt brand/crystal density not specified; gram weight unavailable.",
+        "mask": [
+          "Sodium"
+        ]
+      },
+      {
+        "line": "½ teaspoon black pepper",
+        "components": [
+          {
+            "fdc": 170931,
+            "portion": 87560,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "1 tablespoon olive oil",
+        "components": [
+          {
+            "fdc": 171413,
+            "portion": 88669,
+            "factor": 1,
+            "note": "Recipe assumes one teaspoon consumed; rest stays in skillet."
+          }
+        ]
+      },
+      {
+        "line": "3 garlic cloves, lightly crushed",
+        "components": [
+          {
+            "fdc": 169230,
+            "portion": 84480,
+            "factor": 3
+          }
+        ]
+      },
+      {
+        "line": "½ cup low-sodium chicken broth",
+        "components": [
+          {
+            "fdc": 171609,
+            "portion": 89069,
+            "factor": 0.5,
+            "note": "Generic low-sodium broth."
+          }
+        ]
+      },
+      {
+        "line": "1 lemon, half juiced and half thinly sliced",
+        "components": [
+          {
+            "fdc": 167747,
+            "portion": 81889,
+            "factor": 0.5,
+            "note": "Juice of half a USDA lemon; sliced half treated as garnish."
+          }
+        ]
+      },
+      {
+        "line": "4 sprigs fresh thyme",
+        "excluded": "Thyme sprigs treated as cooking aromatics, not consumed.",
+        "mask": []
+      }
+    ]
+  },
+  "marbled-chocolate-chip-cookies": {
+    "yield": "About 36 cookies",
+    "portionCount": 36,
+    "assumptions": "Makes about 36 cookies. Chocolate chip packing weight varies, especially mini/large chips.",
+    "items": [
+      {
+        "line": "2¼ cups all-purpose flour",
+        "components": [
+          {
+            "fdc": 168894,
+            "portion": 83944,
+            "factor": 2.25,
+            "note": "Generic enriched all-purpose flour."
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon baking soda",
+        "components": [
+          {
+            "fdc": 175040,
+            "portion": 95484,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "½ teaspoon fine salt",
+        "components": [
+          {
+            "fdc": 173468,
+            "portion": 92594,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "1 cup unsalted butter, divided; soften half",
+        "components": [
+          {
+            "fdc": 173430,
+            "portion": 92513,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "1 tablespoon water",
+        "components": [
+          {
+            "fdc": 174158,
+            "portion": 93846,
+            "factor": 0.0625,
+            "note": "Generic drinking water; prepared yield not measured."
+          }
+        ]
+      },
+      {
+        "line": "¾ cup packed light brown sugar",
+        "components": [
+          {
+            "fdc": 168833,
+            "portion": 83855,
+            "factor": 0.75
+          }
+        ]
+      },
+      {
+        "line": "¾ cup granulated sugar",
+        "components": [
+          {
+            "fdc": 169655,
+            "portion": 85288,
+            "factor": 0.75
+          }
+        ]
+      },
+      {
+        "line": "2 large eggs",
+        "components": [
+          {
+            "fdc": 171287,
+            "portion": 88374,
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "line": "2 teaspoons vanilla extract",
+        "components": [
+          {
+            "fdc": 173471,
+            "portion": 92603,
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "line": "¾ cup semisweet chocolate chips, assorted sizes if available",
+        "components": [
+          {
+            "fdc": 167976,
+            "portion": 82319,
+            "factor": 0.75,
+            "note": "Generic semisweet chips."
+          }
+        ]
+      },
+      {
+        "line": "½ cup dark chocolate chips (about 60% cacao)",
+        "components": [
+          {
+            "fdc": 170272,
+            "portion": 82319,
+            "factor": 0.5,
+            "note": "Cross-food USDA semisweet chocolate chip cup weight used as proxy for dark chocolate chips; nutrient composition from 60–69% dark chocolate."
+          }
+        ]
+      },
+      {
+        "line": "¾ cup chopped dark or semisweet chocolate bar, including its fine shavings (about 4 ounces)",
+        "components": [
+          {
+            "fdc": 170272,
+            "mass": {
+              "amount": 4,
+              "unit": "oz"
+            },
+            "note": "Recipe's approximate dark chocolate bar weight."
+          }
+        ]
+      }
+    ]
+  },
+  "moms-french-toast": {
+    "yield": "6 to 8",
+    "portionCount": 8,
+    "assumptions": "Uses eight portions, midpoint loaf mass, pecans rather than walnuts, and the full syrup/topping. Pan butter not measured.",
+    "items": [
+      {
+        "line": "Butter, for the pan",
+        "excluded": "Unmeasured butter for pan omitted.",
+        "mask": []
+      },
+      {
+        "line": "1 loaf French bread (13 to 16 ounces)",
+        "components": [
+          {
+            "fdc": 172675,
+            "mass": {
+              "amount": 14.5,
+              "unit": "oz"
+            },
+            "note": "Midpoint of stated 13–16-ounce loaf; assumes entire midpoint amount consumed."
+          }
+        ]
+      },
+      {
+        "line": "8 large eggs",
+        "components": [
+          {
+            "fdc": 171287,
+            "portion": 88374,
+            "factor": 8
+          }
+        ]
+      },
+      {
+        "line": "2 cups half-and-half",
+        "components": [
+          {
+            "fdc": 171255,
+            "portion": 88292,
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "line": "1 cup milk",
+        "components": [
+          {
+            "fdc": 171265,
+            "portion": 88314,
+            "factor": 1,
+            "note": "Whole milk with vitamin D assumed where milk type unspecified."
+          }
+        ]
+      },
+      {
+        "line": "2 tablespoons sugar",
+        "components": [
+          {
+            "fdc": 169655,
+            "portion": 85287,
+            "factor": 6
+          }
+        ]
+      },
+      {
+        "line": "1 tablespoon vanilla extract",
+        "components": [
+          {
+            "fdc": 173471,
+            "portion": 92604,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "½ teaspoon ground cinnamon",
+        "components": [
+          {
+            "fdc": 171320,
+            "portion": 88429,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "½ teaspoon ground nutmeg",
+        "components": [
+          {
+            "fdc": 171326,
+            "portion": 88441,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "Dash of salt",
+        "components": [
+          {
+            "fdc": 173468,
+            "portion": 92597,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "½ pound (2 sticks) butter, softened",
+        "components": [
+          {
+            "fdc": 173430,
+            "mass": {
+              "amount": 0.5,
+              "unit": "lb"
+            }
+          }
+        ]
+      },
+      {
+        "line": "1 cup packed light brown sugar",
+        "components": [
+          {
+            "fdc": 168833,
+            "portion": 83855,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "1 cup chopped pecans or walnuts",
+        "components": [
+          {
+            "fdc": 170182,
+            "portion": 86188,
+            "factor": 1,
+            "note": "Pecans chosen for either/or nut alternative."
+          }
+        ]
+      },
+      {
+        "line": "2 tablespoons light corn syrup",
+        "components": [
+          {
+            "fdc": 168837,
+            "portion": 83865,
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "line": "½ teaspoon ground cinnamon",
+        "components": [
+          {
+            "fdc": 171320,
+            "portion": 88429,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "½ teaspoon ground nutmeg",
+        "components": [
+          {
+            "fdc": 171326,
+            "portion": 88441,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "1 cup pure maple syrup",
+        "components": [
+          {
+            "fdc": 169661,
+            "portion": 85305,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "3 tablespoons butter",
+        "components": [
+          {
+            "fdc": 173430,
+            "portion": 92512,
+            "factor": 3
+          }
+        ]
+      }
+    ]
+  },
+  "our-best-cheesecake": {
+    "yield": "16",
+    "portionCount": 16,
+    "assumptions": "Butter chosen for margarine/butter alternative. Generic products, not specific manufacturer labels.",
+    "items": [
+      {
+        "line": "1¾ cups HONEY MAID Graham Cracker Crumbs",
+        "components": [
+          {
+            "fdc": 174957,
+            "portion": 95263,
+            "factor": 1.75,
+            "note": "Generic graham cracker crumbs as proxy for named brand."
+          }
+        ]
+      },
+      {
+        "line": "⅓ cup margarine or butter, melted",
+        "components": [
+          {
+            "fdc": 173430,
+            "portion": 92513,
+            "factor": 0.3333333333333333
+          }
+        ]
+      },
+      {
+        "line": "¼ cup sugar (from the 1¼ cups total)",
+        "components": [
+          {
+            "fdc": 169655,
+            "portion": 85288,
+            "factor": 0.25
+          }
+        ]
+      },
+      {
+        "line": "3 packages (8 ounces each) PHILADELPHIA Cream Cheese, softened",
+        "components": [
+          {
+            "fdc": 173418,
+            "mass": {
+              "amount": 24,
+              "unit": "oz"
+            },
+            "note": "Generic full-fat cream cheese as proxy."
+          }
+        ]
+      },
+      {
+        "line": "1 cup sugar (remaining from the 1¼ cups total)",
+        "components": [
+          {
+            "fdc": 169655,
+            "portion": 85288,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "2 teaspoons vanilla",
+        "components": [
+          {
+            "fdc": 173471,
+            "portion": 92603,
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "line": "3 eggs",
+        "components": [
+          {
+            "fdc": 171287,
+            "portion": 88374,
+            "factor": 3
+          }
+        ]
+      },
+      {
+        "line": "1 cup BREAKSTONE'S or KNUDSEN Sour Cream",
+        "components": [
+          {
+            "fdc": 171257,
+            "portion": 88297,
+            "factor": 1,
+            "note": "Generic cultured sour cream."
+          }
+        ]
+      },
+      {
+        "line": "1 can (21 ounces) cherry pie filling",
+        "components": [
+          {
+            "fdc": 168824,
+            "mass": {
+              "amount": 21,
+              "unit": "oz"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "pineapple-lime-agua-fresca": {
+    "yield": "4",
+    "portionCount": 4,
+    "assumptions": "Uses raw pineapple and lime juice; final volume depends on ice.",
+    "items": [
+      {
+        "line": "3 cups ripe pineapple chunks",
+        "components": [
+          {
+            "fdc": 169124,
+            "portion": 84287,
+            "factor": 3
+          }
+        ]
+      },
+      {
+        "line": "2 cups cold water",
+        "components": [
+          {
+            "fdc": 174158,
+            "portion": 93846,
+            "factor": 2,
+            "note": "Generic drinking water; prepared yield not measured."
+          }
+        ]
+      },
+      {
+        "line": "2 tablespoons fresh lime juice",
+        "components": [
+          {
+            "fdc": 168156,
+            "portion": 82572,
+            "factor": 0.125
+          }
+        ]
+      },
+      {
+        "line": "Ice",
+        "excluded": "Unmeasured serving ice excluded.",
+        "mask": []
+      }
+    ]
+  },
+  "roasted-garlic-spaghetti-al-pomodoro": {
+    "yield": "4",
+    "portionCount": 4,
+    "assumptions": "A weighed peeled garlic head is needed to report recipe total; salted pasta-water uptake is unknown.",
+    "items": [
+      {
+        "line": "1½ pounds cherry or grape tomatoes",
+        "components": [
+          {
+            "fdc": 170457,
+            "mass": {
+              "amount": 1.5,
+              "unit": "lb"
+            }
+          }
+        ]
+      },
+      {
+        "line": "1 whole head garlic",
+        "unresolved": "Whole garlic head size / edible clove count not stated; no USDA head weight in the selected record."
+      },
+      {
+        "line": "¼ cup extra-virgin olive oil, divided",
+        "components": [
+          {
+            "fdc": 171413,
+            "portion": 88668,
+            "factor": 0.25
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon dried oregano",
+        "components": [
+          {
+            "fdc": 171328,
+            "portion": 88445,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon kosher salt, plus more for the pasta water and to taste",
+        "excluded": "Kosher salt, salted pasta water and to-taste salt amount absorbed unspecified.",
+        "mask": [
+          "Sodium"
+        ]
+      },
+      {
+        "line": "12 ounces dried spaghetti",
+        "components": [
+          {
+            "fdc": 169736,
+            "mass": {
+              "amount": 12,
+              "unit": "oz"
+            }
+          }
+        ]
+      },
+      {
+        "line": "½ cup finely grated Parmigiano-Reggiano",
+        "components": [
+          {
+            "fdc": 171247,
+            "portion": 88261,
+            "factor": 0.5,
+            "note": "Generic grated Parmesan, volume varies."
+          }
+        ]
+      }
+    ]
+  },
+  "roasted-long-hots-and-red-peppers": {
+    "yield": "6",
+    "portionCount": 6,
+    "assumptions": "Recipe’s retained-oil estimate used (three tablespoons), actual retained oil may differ.",
+    "items": [
+      {
+        "line": "1 pound long hot peppers (10 to 12)",
+        "components": [
+          {
+            "fdc": 170497,
+            "mass": {
+              "amount": 1,
+              "unit": "lb"
+            },
+            "note": "Generic raw green hot chili peppers proxy for long hot variety."
+          }
+        ]
+      },
+      {
+        "line": "3 red bell peppers",
+        "components": [
+          {
+            "fdc": 170108,
+            "portion": 86066,
+            "factor": 3,
+            "note": "Medium peppers assumed."
+          }
+        ]
+      },
+      {
+        "line": "⅓ cup extra-virgin olive oil, plus more for brushing",
+        "components": [
+          {
+            "fdc": 171413,
+            "portion": 88667,
+            "factor": 3,
+            "note": "Recipe estimates three tablespoons consumed; extra brushing oil unmeasured."
+          }
+        ]
+      },
+      {
+        "line": "4 garlic cloves, thinly sliced",
+        "components": [
+          {
+            "fdc": 169230,
+            "portion": 84480,
+            "factor": 4
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon kosher salt",
+        "excluded": "Kosher salt brand/crystal density not specified; gram weight unavailable.",
+        "mask": [
+          "Sodium"
+        ]
+      }
+    ]
+  },
+  "black-bean-tacos": {
+    "yield": "4",
+    "portionCount": 4,
+    "assumptions": "Weigh drained beans and crumbled cotija before reporting recipe totals.",
+    "items": [
+      {
+        "line": "1 small red onion, thinly sliced",
+        "components": [
+          {
+            "fdc": 170000,
+            "portion": 85862,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "3 tablespoons lime juice",
+        "components": [
+          {
+            "fdc": 168156,
+            "portion": 82572,
+            "factor": 0.1875
+          }
+        ]
+      },
+      {
+        "line": "1 tablespoon olive oil",
+        "components": [
+          {
+            "fdc": 171413,
+            "portion": 88667,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "2 garlic cloves, minced",
+        "components": [
+          {
+            "fdc": 169230,
+            "portion": 84480,
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon ground cumin",
+        "components": [
+          {
+            "fdc": 170923,
+            "portion": 87544,
+            "factor": 1,
+            "note": "Whole cumin seed teaspoon as proxy for ground cumin; weight differs."
+          }
+        ]
+      },
+      {
+        "line": "½ teaspoon smoked paprika",
+        "components": [
+          {
+            "fdc": 171329,
+            "portion": 88447,
+            "factor": 0.5,
+            "note": "Generic paprika proxy for smoked paprika."
+          }
+        ]
+      },
+      {
+        "line": "2 (15-ounce) cans black beans, drained",
+        "unresolved": "Can weight includes packing liquid; drained beans grams not measured in recipe or USDA portion."
+      },
+      {
+        "line": "½ cup water",
+        "components": [
+          {
+            "fdc": 174158,
+            "portion": 93846,
+            "factor": 0.5,
+            "note": "Generic drinking water; prepared yield not measured."
+          }
+        ]
+      },
+      {
+        "line": "8 corn tortillas",
+        "components": [
+          {
+            "fdc": 175036,
+            "portion": 95472,
+            "factor": 8
+          }
+        ]
+      },
+      {
+        "line": "1 avocado, sliced",
+        "components": [
+          {
+            "fdc": 171705,
+            "portion": 89226,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "½ cup crumbled cotija",
+        "unresolved": "Cotija is specified by crumbled volume but USDA record has no crumbled cup conversion; measure in grams."
+      },
+      {
+        "line": "Cilantro leaves",
+        "excluded": "Cilantro garnish amount not specified.",
+        "mask": []
+      },
+      {
+        "line": "Kosher salt",
+        "excluded": "Kosher salt brand/crystal density not specified; gram weight unavailable.",
+        "mask": [
+          "Sodium"
+        ]
+      }
+    ]
+  },
+  "chicken-noodle-soup": {
+    "yield": "6",
+    "portionCount": 6,
+    "assumptions": "Edible cooked chicken weight and exact broth are required for a credible total.",
+    "items": [
+      {
+        "line": "1 tablespoon olive oil",
+        "components": [
+          {
+            "fdc": 171413,
+            "portion": 88667,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "1 yellow onion, diced",
+        "components": [
+          {
+            "fdc": 170000,
+            "portion": 85860,
+            "factor": 1,
+            "note": "Medium onion assumed."
+          }
+        ]
+      },
+      {
+        "line": "3 carrots, sliced",
+        "components": [
+          {
+            "fdc": 170393,
+            "portion": 86559,
+            "factor": 3,
+            "note": "Medium carrots assumed."
+          }
+        ]
+      },
+      {
+        "line": "3 celery stalks, sliced",
+        "components": [
+          {
+            "fdc": 169988,
+            "portion": 85828,
+            "factor": 3,
+            "note": "Medium celery stalks assumed."
+          }
+        ]
+      },
+      {
+        "line": "2 garlic cloves, minced",
+        "components": [
+          {
+            "fdc": 169230,
+            "portion": 84480,
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "line": "8 cups chicken stock",
+        "components": [
+          {
+            "fdc": 172884,
+            "portion": 91631,
+            "factor": 8,
+            "note": "Generic homemade chicken stock proxy."
+          }
+        ]
+      },
+      {
+        "line": "1½ pounds bone-in chicken thighs, skin removed",
+        "unresolved": "Bone-in thigh weight is not edible meat weight; weigh cooked edible meat and account for broth."
+      },
+      {
+        "line": "2 thyme sprigs",
+        "excluded": "Thyme sprigs used as aromatics.",
+        "mask": []
+      },
+      {
+        "line": "1 bay leaf",
+        "excluded": "Bay leaf removed before serving.",
+        "mask": []
+      },
+      {
+        "line": "6 ounces egg noodles",
+        "components": [
+          {
+            "fdc": 169731,
+            "mass": {
+              "amount": 6,
+              "unit": "oz"
+            }
+          }
+        ]
+      },
+      {
+        "line": "2 tablespoons chopped parsley",
+        "components": [
+          {
+            "fdc": 170416,
+            "portion": 86608,
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "line": "Salt and black pepper",
+        "excluded": "Salt and pepper not quantified.",
+        "mask": [
+          "Sodium"
+        ]
+      }
+    ]
+  },
+  "chocolate-pudding": {
+    "yield": "4",
+    "portionCount": 4,
+    "assumptions": "Generic dark chocolate assumed at 60–69% cocoa; kosher salt sodium unavailable.",
+    "items": [
+      {
+        "line": "½ cup sugar",
+        "components": [
+          {
+            "fdc": 169655,
+            "portion": 85288,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "¼ cup unsweetened cocoa powder",
+        "components": [
+          {
+            "fdc": 169593,
+            "portion": 85186,
+            "factor": 0.25
+          }
+        ]
+      },
+      {
+        "line": "3 tablespoons cornstarch",
+        "components": [
+          {
+            "fdc": 169698,
+            "portion": 85370,
+            "factor": 0.1875
+          }
+        ]
+      },
+      {
+        "line": "¼ teaspoon kosher salt",
+        "excluded": "Kosher salt brand/crystal density not specified; gram weight unavailable.",
+        "mask": [
+          "Sodium"
+        ]
+      },
+      {
+        "line": "2¾ cups whole milk",
+        "components": [
+          {
+            "fdc": 171265,
+            "portion": 88314,
+            "factor": 2.75,
+            "note": "Whole milk with vitamin D assumed where milk type unspecified."
+          }
+        ]
+      },
+      {
+        "line": "4 ounces dark chocolate, chopped",
+        "components": [
+          {
+            "fdc": 170272,
+            "mass": {
+              "amount": 4,
+              "unit": "oz"
+            },
+            "note": "Generic 60–69% dark chocolate."
+          }
+        ]
+      },
+      {
+        "line": "1 tablespoon unsalted butter",
+        "components": [
+          {
+            "fdc": 173430,
+            "portion": 92512,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon vanilla extract",
+        "components": [
+          {
+            "fdc": 173471,
+            "portion": 92603,
+            "factor": 1
+          }
+        ]
+      }
+    ]
+  },
+  "garlicky-green-beans": {
+    "yield": "4",
+    "portionCount": 4,
+    "assumptions": "Input ingredient amounts counted; unmeasured salt and pepper omitted.",
+    "items": [
+      {
+        "line": "1 pound green beans, trimmed",
+        "components": [
+          {
+            "fdc": 169961,
+            "mass": {
+              "amount": 1,
+              "unit": "lb"
+            }
+          }
+        ]
+      },
+      {
+        "line": "2 tablespoons unsalted butter",
+        "components": [
+          {
+            "fdc": 173430,
+            "portion": 92512,
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "line": "2 garlic cloves, thinly sliced",
+        "components": [
+          {
+            "fdc": 169230,
+            "portion": 84480,
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon lemon juice",
+        "components": [
+          {
+            "fdc": 167747,
+            "portion": 81887,
+            "factor": 0.020833333333333332
+          }
+        ]
+      },
+      {
+        "line": "Salt and black pepper",
+        "excluded": "Salt and black pepper amount unspecified.",
+        "mask": [
+          "Sodium"
+        ]
+      }
+    ]
+  },
+  "greek-salad": {
+    "yield": "4",
+    "portionCount": 4,
+    "assumptions": "Generic standard produce, feta and ripe olives; Kalamata brand/sodium may differ.",
+    "items": [
+      {
+        "line": "4 ripe tomatoes, cut into wedges",
+        "components": [
+          {
+            "fdc": 170457,
+            "portion": 86686,
+            "factor": 4,
+            "note": "Medium tomatoes chosen."
+          }
+        ]
+      },
+      {
+        "line": "1 English cucumber, thickly sliced",
+        "components": [
+          {
+            "fdc": 168409,
+            "portion": 83050,
+            "factor": 1,
+            "note": "Generic standard cucumber proxy for English cucumber."
+          }
+        ]
+      },
+      {
+        "line": "1 green bell pepper, sliced into rings",
+        "components": [
+          {
+            "fdc": 170427,
+            "portion": 86627,
+            "factor": 1,
+            "note": "Medium bell pepper."
+          }
+        ]
+      },
+      {
+        "line": "½ small red onion, thinly sliced",
+        "components": [
+          {
+            "fdc": 170000,
+            "portion": 85862,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "½ cup Kalamata olives",
+        "components": [
+          {
+            "fdc": 169094,
+            "portion": 84221,
+            "factor": 8,
+            "note": "Generic ripe olives (8 tablespoons) as proxy for Kalamata; brand sodium differs."
+          }
+        ]
+      },
+      {
+        "line": "7 ounces feta, in one block",
+        "components": [
+          {
+            "fdc": 173420,
+            "mass": {
+              "amount": 7,
+              "unit": "oz"
+            }
+          }
+        ]
+      },
+      {
+        "line": "¼ cup olive oil",
+        "components": [
+          {
+            "fdc": 171413,
+            "portion": 88668,
+            "factor": 0.25
+          }
+        ]
+      },
+      {
+        "line": "1 tablespoon red wine vinegar",
+        "components": [
+          {
+            "fdc": 172240,
+            "portion": 90142,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon dried oregano",
+        "components": [
+          {
+            "fdc": 171328,
+            "portion": 88445,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "Kosher salt",
+        "excluded": "Kosher salt brand/crystal density not specified; gram weight unavailable.",
+        "mask": [
+          "Sodium"
+        ]
+      }
+    ]
+  },
+  "skillet-cornbread": {
+    "yield": "8",
+    "portionCount": 8,
+    "assumptions": "Generic yellow whole-grain cornmeal, low-fat cultured buttermilk, double-acting baking powder.",
+    "items": [
+      {
+        "line": "1½ cups yellow cornmeal",
+        "components": [
+          {
+            "fdc": 169697,
+            "portion": 85369,
+            "factor": 1.5
+          }
+        ]
+      },
+      {
+        "line": "½ cup all-purpose flour",
+        "components": [
+          {
+            "fdc": 168894,
+            "portion": 83944,
+            "factor": 0.5,
+            "note": "Generic enriched all-purpose flour."
+          }
+        ]
+      },
+      {
+        "line": "2 teaspoons baking powder",
+        "components": [
+          {
+            "fdc": 172803,
+            "portion": 91437,
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "line": "½ teaspoon baking soda",
+        "components": [
+          {
+            "fdc": 175040,
+            "portion": 95484,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon kosher salt",
+        "excluded": "Kosher salt brand/crystal density not specified; gram weight unavailable.",
+        "mask": [
+          "Sodium"
+        ]
+      },
+      {
+        "line": "1½ cups buttermilk",
+        "components": [
+          {
+            "fdc": 170874,
+            "portion": 87464,
+            "factor": 1.5,
+            "note": "Cultured low-fat buttermilk assumed."
+          }
+        ]
+      },
+      {
+        "line": "2 large eggs",
+        "components": [
+          {
+            "fdc": 171287,
+            "portion": 88374,
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "line": "6 tablespoons unsalted butter, divided",
+        "components": [
+          {
+            "fdc": 173430,
+            "portion": 92512,
+            "factor": 6
+          }
+        ]
+      }
+    ]
+  },
+  "spaghetti-and-meatballs": {
+    "yield": "6",
+    "portionCount": 6,
+    "assumptions": "Generic 85%-lean beef, pork, Parmesan, bread and pasta; counts raw measured inputs, not measured fat runoff. Extra serving Parmesan omitted.",
+    "items": [
+      {
+        "line": "¾ cup fresh breadcrumbs",
+        "components": [
+          {
+            "fdc": 174924,
+            "portion": 95171,
+            "factor": 0.75
+          }
+        ]
+      },
+      {
+        "line": "⅓ cup whole milk",
+        "components": [
+          {
+            "fdc": 171265,
+            "portion": 88314,
+            "factor": 0.3333333333333333,
+            "note": "Whole milk with vitamin D assumed where milk type unspecified."
+          }
+        ]
+      },
+      {
+        "line": "1 pound ground beef",
+        "components": [
+          {
+            "fdc": 171796,
+            "mass": {
+              "amount": 1,
+              "unit": "lb"
+            },
+            "note": "Generic 85% lean beef assumed; actual fat varies."
+          }
+        ]
+      },
+      {
+        "line": "½ pound ground pork",
+        "components": [
+          {
+            "fdc": 167902,
+            "mass": {
+              "amount": 0.5,
+              "unit": "lb"
+            }
+          }
+        ]
+      },
+      {
+        "line": "½ cup grated Parmesan, plus more to serve",
+        "components": [
+          {
+            "fdc": 171247,
+            "portion": 88261,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "line": "1 large egg",
+        "components": [
+          {
+            "fdc": 171287,
+            "portion": 88374,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "2 garlic cloves, minced",
+        "components": [
+          {
+            "fdc": 169230,
+            "portion": 84480,
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "line": "2 tablespoons chopped parsley",
+        "components": [
+          {
+            "fdc": 170416,
+            "portion": 86608,
+            "factor": 2
+          }
+        ]
+      },
+      {
+        "line": "1½ teaspoons kosher salt",
+        "excluded": "Kosher salt brand/crystal density not specified; gram weight unavailable.",
+        "mask": [
+          "Sodium"
+        ]
+      },
+      {
+        "line": "3 tablespoons olive oil",
+        "components": [
+          {
+            "fdc": 171413,
+            "portion": 88667,
+            "factor": 3
+          }
+        ]
+      },
+      {
+        "line": "3 garlic cloves, sliced",
+        "components": [
+          {
+            "fdc": 169230,
+            "portion": 84480,
+            "factor": 3
+          }
+        ]
+      },
+      {
+        "line": "2 (28-ounce) cans crushed tomatoes",
+        "components": [
+          {
+            "fdc": 170501,
+            "mass": {
+              "amount": 56,
+              "unit": "oz"
+            }
+          }
+        ]
+      },
+      {
+        "line": "1 basil sprig",
+        "excluded": "Basil sprig amount eaten unmeasured.",
+        "mask": []
+      },
+      {
+        "line": "1 teaspoon kosher salt",
+        "excluded": "Kosher salt brand/crystal density not specified; gram weight unavailable.",
+        "mask": [
+          "Sodium"
+        ]
+      },
+      {
+        "line": "1 pound spaghetti",
+        "components": [
+          {
+            "fdc": 169736,
+            "mass": {
+              "amount": 1,
+              "unit": "lb"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "tomato-bruschetta": {
+    "yield": "4",
+    "portionCount": 4,
+    "assumptions": "Standard bread slice and stated oil counted; unmeasured extra brushing oil omitted.",
+    "items": [
+      {
+        "line": "1 pound ripe tomatoes, diced",
+        "components": [
+          {
+            "fdc": 170457,
+            "mass": {
+              "amount": 1,
+              "unit": "lb"
+            }
+          }
+        ]
+      },
+      {
+        "line": "¼ cup fresh basil, torn",
+        "components": [
+          {
+            "fdc": 172232,
+            "portion": 90127,
+            "factor": 1,
+            "note": "¼ cup whole basil leaves USDA portion."
+          }
+        ]
+      },
+      {
+        "line": "3 tablespoons olive oil, plus more for brushing",
+        "components": [
+          {
+            "fdc": 171413,
+            "portion": 88667,
+            "factor": 3
+          }
+        ]
+      },
+      {
+        "line": "1 teaspoon red wine vinegar",
+        "components": [
+          {
+            "fdc": 172240,
+            "portion": 90144,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "line": "½ teaspoon kosher salt",
+        "excluded": "Kosher salt brand/crystal density not specified; gram weight unavailable.",
+        "mask": [
+          "Sodium"
+        ]
+      },
+      {
+        "line": "8 slices country bread",
+        "components": [
+          {
+            "fdc": 174913,
+            "portion": 95142,
+            "factor": 8,
+            "note": "Generic Italian bread slice matches recipe’s documented proxy."
+          }
+        ]
+      },
+      {
+        "line": "1 garlic clove, halved",
+        "components": [
+          {
+            "fdc": 169230,
+            "portion": 84480,
+            "factor": 1
+          }
+        ]
+      }
+    ]
+  },
+  "sausage-balls": {
+    "yield": "About 12",
+    "portionCount": 12,
+    "assumptions": "Generic pork breakfast sausage, cheddar and purchased baking mix, raw-input estimate. Cooking fat runoff and brand composition not measured.",
+    "items": [
+      {
+        "line": "2 pounds raw breakfast sausage, such as Jimmy Dean",
+        "components": [
+          {
+            "fdc": 172934,
+            "mass": {
+              "amount": 2,
+              "unit": "lb"
+            },
+            "note": "Generic raw pork sausage; actual brand composition may differ."
+          }
+        ]
+      },
+      {
+        "line": "4 cups medium cheddar, freshly shredded from the block",
+        "components": [
+          {
+            "fdc": 173414,
+            "portion": 92469,
+            "factor": 4
+          }
+        ]
+      },
+      {
+        "line": "1½ cups Bisquick baking mix",
+        "components": [
+          {
+            "fdc": 174902,
+            "portion": 95113,
+            "factor": 1.5,
+            "note": "USDA generic purchased biscuit/baking mix proxy for Bisquick."
+          }
+        ]
+      }
+    ]
+  }
+}

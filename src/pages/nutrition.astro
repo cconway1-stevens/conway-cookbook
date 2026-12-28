@@ -47,7 +47,7 @@ const daily = labelNutrients.filter((n) => n.daily);
     <h2 id="steps-title">The six steps</h2>
     <ol class="flow">
       <li><b>1</b><h3>Read the recipe</h3><p>Each ingredient line, like <q>4 cups medium cheddar</q>, and the yield, like <q>About 12</q>.</p></li>
-      <li><b>2</b><h3>Match each food</h3><p>Use independently verified ingredient composition data (for example, USDA FoodData Central or the actual manufacturer label) to identify the food and measured amount. Automatic third-party estimates are paused pending a rights review.</p></li>
+      <li><b>2</b><h3>Match each food</h3><p>Use independently verified ingredient composition data (for example, USDA FoodData Central or the actual manufacturer label) to identify the food and measured amount. The cookbook uses an independently reviewed public-domain USDA SR Legacy dataset, with food matches, portion IDs, and ingredient weights shown on each supported recipe. Unknown nutrients and unresolved recipe totals stay blank.</p></li>
       <li><b>3</b><h3>Count what you eat</h3><p>Where cooking changes a food or some of it stays in the pan, the recipe says what to count instead. <a href="#adjust">See how.</a></p></li>
       <li><b>4</b><h3>Add up the batch</h3><p>When every ingredient quantity and nutrient match is verified, its values are added together for the whole recipe. Unknowns are not silently counted as zero.</p></li>
       <li><b>5</b><h3>Divide by servings</h3><p>The batch total is split by the yield. For a range like <q>6 to 8</q>, it uses 8, the smaller portion.</p></li>

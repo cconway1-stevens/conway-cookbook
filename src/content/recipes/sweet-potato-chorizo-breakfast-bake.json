@@ -1,0 +1,92 @@
+{
+  "title": "Sweet Potato Chorizo Breakfast Bake",
+  "description": "A roasted sweet potato crust topped with eggs, turkey chorizo, peppers, green chiles and dairy-free cheddar-style shreds.",
+  "imageAlt": "Illustration of an egg and chorizo breakfast casserole with a golden sweet potato crust, peppers and green onions.",
+  "category": "Breakfast",
+  "meal": [
+    "Breakfast"
+  ],
+  "cuisine": [
+    "American",
+    "Mexican inspired"
+  ],
+  "tags": [
+    "Meal prep",
+    "High protein",
+    "Breakfast bake"
+  ],
+  "author": "Adapted from @adamwolfefitness",
+  "date": "2026-12-28",
+  "time": "About 1 hour 45 minutes",
+  "minutes": 105,
+  "servings": "6",
+  "difficulty": "Easy",
+  "story": "A make-ahead breakfast casserole adapted from Adam Wolfe's recipe. A crisp-edged sweet potato base supports an egg and turkey chorizo layer.",
+  "ingredients": [
+    {
+      "group": "Breakfast bake",
+      "items": [
+        "28 ounces sweet potatoes",
+        "6 whole eggs",
+        "2 cups liquid egg whites",
+        "8 ounces ground turkey chorizo (or use DIY variation)",
+        "1 red bell pepper, diced",
+        "1 can (4 ounces) diced green chiles, drained",
+        "1 cup dairy-free cheddar-style shreds (Violife suggested)",
+        "Green onions, optional garnish",
+        "Cooking spray, salt and black pepper, as needed for crust"
+      ]
+    },
+    {
+      "group": "Egg seasoning blend",
+      "items": [
+        "2 teaspoons smoked paprika",
+        "1 teaspoon paprika",
+        "1½ teaspoons ground cumin",
+        "1 teaspoon dried oregano",
+        "½ teaspoon ground coriander",
+        "½ teaspoon black pepper",
+        "¾ teaspoon salt, adjust to taste",
+        "¼ teaspoon cayenne pepper, optional"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Boil the sweet potatoes",
+      "text": "Preheat the oven to 425°F. Peel the sweet potatoes, cut them into about 1½-inch pieces, and boil until fork-tender, 12–15 minutes. Drain well."
+    },
+    {
+      "title": "Bake the crust",
+      "text": "Lightly grease a 9 × 13-inch dish. Spread the sweet potatoes over the bottom and mash them into an even layer. Lightly spray and season with salt and pepper. Bake for 25–35 minutes until deep golden with crisp edges."
+    },
+    {
+      "title": "Cook the chorizo",
+      "text": "While the base bakes, crumble the turkey chorizo in a skillet over medium heat. If making the DIY version, use the separate seasoning in the notes. Cook the ground poultry to 165°F (74°C); drain extra liquid."
+    },
+    {
+      "title": "Add the filling",
+      "text": "Remove the crust and reduce the oven to 375°F. Beat the whole eggs and liquid whites with the egg seasoning blend. Stir in the cooked chorizo, diced pepper and drained chiles, then pour over the crust."
+    },
+    {
+      "title": "Top and bake",
+      "text": "Scatter the dairy-free cheddar-style shreds evenly over the top. Bake uncovered 35–45 minutes, until the center is set and the poultry-containing casserole reaches 165°F (74°C)."
+    },
+    {
+      "title": "Finish and portion",
+      "text": "Garnish with sliced green onions if desired and divide into six servings."
+    }
+  ],
+  "nutritionNote": "Creator-reported estimate per one-sixth of the bake: 419 calories, 27 g protein, 19 g fat, and 32 g carbohydrate. Actual values and allergens depend on brands, portion sizes and substitutions; other nutrients and serving weight are unavailable. Not an independently verified Nutrition Facts label.",
+  "notes": {
+    "DIY chorizo": "Instead of the 8 ounces of purchased chorizo, use 8 ounces ground turkey or chicken, 1 tablespoon apple cider or white vinegar, 1 teaspoon smoked paprika, ½ teaspoon each paprika, cumin, garlic powder and oregano, ¼ teaspoon each ground coriander and cayenne, and ½ teaspoon salt. Mix into the raw meat, optionally rest 15–30 minutes in the refrigerator, then cook as directed. This is separate from the egg-seasoning blend.",
+    "Ingredient swaps": "Chicken chorizo works in place of turkey. Daiya is another dairy-free-style cheese option; real cheddar adds milk. Medium Hatch green chile adds extra flavor and heat. The cayenne is optional.",
+    "Allergens": "Contains eggs. Dairy- and gluten-free suitability depends on checking actual chorizo, egg-white product, dairy-free shreds, seasonings and spray labels and cross-contact. Cheese substitutes can contain coconut-derived or other ingredients; verify each package. Do not label the dish allergen-free.",
+    "Meal prep": "Refrigerate portions in shallow containers within two hours; reheat leftovers to 165°F (74°C)."
+  },
+  "source": {
+    "name": "Adam Wolfe | Fitness on Instagram",
+    "url": "https://www.instagram.com/reel/DgDId7WKFMY/"
+  },
+  "image": "images/sweet-potato-chorizo-breakfast-bake.webp"
+}

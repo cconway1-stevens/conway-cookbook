@@ -1,0 +1,103 @@
+{
+  "title": "Roasted Street Corn Chicken Pasta",
+  "description": "Tri-color rotini, seasoned chicken and golden roasted corn tossed in a creamy lime, cotija and cilantro dressing.",
+  "imageAlt": "Illustration of tri-color rotini with chicken, roasted corn, cotija, cilantro and lime wedges in a red floral bowl.",
+  "category": "Mains",
+  "meal": [
+    "Dinner",
+    "Lunch"
+  ],
+  "cuisine": [
+    "Mexican inspired"
+  ],
+  "tags": [
+    "Meal prep",
+    "High protein",
+    "Pasta"
+  ],
+  "author": "Adapted from @adamwolfefitness",
+  "date": "2026-12-28",
+  "time": "About 45 minutes",
+  "minutes": 45,
+  "servings": "6",
+  "difficulty": "Easy",
+  "story": "A street-corn-inspired chicken pasta adapted from Adam Wolfe's recipe, with roasted kernels and a creamy, tangy yogurt-mayo dressing.",
+  "ingredients": [
+    {
+      "group": "Chicken, pasta and corn",
+      "items": [
+        "2 pounds boneless, skinless chicken breast",
+        "10 ounces tri-color rotini",
+        "2 cans whole-kernel corn, drained (about 15 ounces each, assumed)",
+        "½ tablespoon butter",
+        "¼ cup chopped cilantro",
+        "½ medium red onion, diced",
+        "100 grams cotija cheese",
+        "Juice of 2 limes",
+        "300 grams Greek yogurt",
+        "100 grams light mayonnaise",
+        "Tajín seasoning, to taste"
+      ]
+    },
+    {
+      "group": "Chicken seasoning",
+      "items": [
+        "2 teaspoons chili powder",
+        "1 teaspoon smoked paprika",
+        "1 teaspoon garlic powder",
+        "1 teaspoon onion powder",
+        "1 teaspoon salt",
+        "½ teaspoon black pepper",
+        "½ teaspoon ground cumin",
+        "¼ teaspoon dried oregano"
+      ]
+    },
+    {
+      "group": "Bowl and sauce seasoning",
+      "items": [
+        "1 teaspoon chili powder",
+        "1 teaspoon smoked paprika",
+        "1 teaspoon garlic powder",
+        "1 teaspoon onion powder",
+        "½ teaspoon ground cumin",
+        "1 teaspoon salt",
+        "½ teaspoon black pepper"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Season and sear the chicken",
+      "text": "Coat the chicken breast with the chicken seasoning blend. Pan-cook over medium heat until the thickest parts reach 165°F (74°C) on a food thermometer. Cut into bite-size pieces."
+    },
+    {
+      "title": "Roast the corn",
+      "text": "Drain the corn thoroughly. Heat the butter in a skillet over medium-high heat and cook the corn until it develops browned, roasted spots."
+    },
+    {
+      "title": "Boil the pasta",
+      "text": "Cook the rotini according to package instructions, drain and set aside."
+    },
+    {
+      "title": "Make the pasta bowl",
+      "text": "Combine pasta, chicken, roasted corn, onion, cilantro, cotija, yogurt, mayonnaise, lime juice and the bowl seasoning blend. Toss until the dressing coats the ingredients evenly."
+    },
+    {
+      "title": "Portion and finish",
+      "text": "Divide into six containers and sprinkle Tajín over each to taste."
+    }
+  ],
+  "nutritionNote": "Creator-reported estimate per one-sixth of the recipe: 528 calories, 51 g protein, 13 g fat and 54 g carbohydrate. Actual values vary with brands, corn can size and portions; other nutrients and serving weight are unavailable. Not an independently verified Nutrition Facts label.",
+  "notes": {
+    "Flavor": "The chicken and dressing get separate seasoning blends. Use Tajín to taste.",
+    "Corn": "The creator did not specify the can size; standard 15-ounce cans are the assumption here.",
+    "Meal prep": "Serve chilled like a pasta salad, or reheat leftovers to 165°F (74°C) if serving hot. Refrigerate promptly in shallow containers within two hours; keep chilled at 40°F (4°C) or below. Gently stirred sauce may change texture after warming.",
+    "Vegetarian swap": "Chickpeas may replace the chicken; this changes nutrition and protein amounts.",
+    "Allergens": "Contains milk (butter, cotija and Greek yogurt) and wheat (ordinary rotini); light mayonnaise commonly contains egg, so check the exact ingredients, including soy and other packaged ingredients. Cross-contact is unknown."
+  },
+  "source": {
+    "name": "Adam Wolfe | Fitness on Instagram",
+    "url": "https://www.instagram.com/reel/Dej3ym-Kyv6/"
+  },
+  "image": "images/roasted-street-corn-chicken-pasta.webp"
+}

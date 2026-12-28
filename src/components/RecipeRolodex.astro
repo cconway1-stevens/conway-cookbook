@@ -20,6 +20,13 @@ const others = recipes.filter(({ id }) => id !== featured?.id);
       <h2 id="rolodex-title">From the recipe box</h2>
       <button type="button" class="rolodex-flip" data-flip hidden>Flip a card</button>
     </header>
+    <div class="rolodex-mobile-filter" data-rolodex-select hidden>
+      <label for="rolodex-filter">Show cards from</label>
+      <select id="rolodex-filter"><option value="">All recipes</option>
+        <optgroup label="By meal">{meals.map(name => <option value={`meal:${name}`}>{name}</option>)}</optgroup>
+        <optgroup label="By category">{categories.map(({ name }) => <option value={`course:${name}`}>{name}</option>)}</optgroup>
+      </select>
+    </div>
     <div class="rolodex-tabs" role="group" aria-label="Filter the recipe cards" data-rolodex-tabs hidden>
       <button type="button" data-card-filter="" aria-pressed="true">All recipes</button>
       {meals.length > 0 && <div class="rolodex-tab-group" role="group" aria-label="By meal">

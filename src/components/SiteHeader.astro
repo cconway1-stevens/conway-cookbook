@@ -217,17 +217,18 @@ const groups = [
     transform-origin: left;
     transform: rotate(45deg);
   }
-  @media (max-width: 760px) {
-    .site-header-inner { gap: .2rem .45rem; }
-    .site-header-inner > .wordmark { flex-basis: 100%; }
-    .header-search { flex: 1 1 7rem; max-width: 15rem; }
-    /* Dropdowns hang from the whole nav, so they can't run off a narrow screen. */
-    .site-nav { position: relative; }
+  @media (max-width: 900px) {
+    .site-header-inner { display: grid; grid-template-columns: minmax(0, 1fr); gap: .55rem; padding-block: .75rem; }
+    .site-header-inner > .wordmark { justify-self: start; font-size: clamp(1.15rem, 5.65vw, 1.55rem); line-height: 1.12; }
+    .family-monogram { inline-size: 2.1rem; block-size: 2.1rem; font-size: 1.3rem; }
+    .site-nav { position: relative; width: 100%; }
+    .site-nav-items { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .2rem; }
+    .site-nav-items > li { min-width: 0; }
+    .nav-top { justify-content: center; min-height: 44px; padding: .3rem .15rem; gap: .18rem; font-size: clamp(.85rem, 3.6vw, 1rem); background: var(--tint); border-radius: .4rem; white-space: normal; text-align: center; overflow-wrap: anywhere; }
+    .nav-top.section-current, .nav-top[aria-current] { background: var(--highlight); }
     .nav-group { position: static; }
-    .nav-dropdown { min-width: 0; max-width: 100%; }
+    .nav-dropdown { inset-inline: 0; width: 100%; min-width: 0; max-width: 100%; z-index: 10; }
     .nav-dropdown a { white-space: normal; }
-  }
-  @media (max-width: 355px) {
-    .header-search { flex-basis: 100%; max-width: none; }
+    .header-search { width: 100%; max-width: none; min-height: 44px; }
   }
 </style>

@@ -37,10 +37,15 @@ if (rolodex && current && button && status && tabs) {
   if (options.length > 1) {
     tabs.hidden = false;
     button.hidden = false;
+    const mobile = rolodex.querySelector<HTMLElement>('[data-rolodex-select]');
+    const select = mobile?.querySelector<HTMLSelectElement>('select');
+    if (mobile) mobile.hidden = false;
     const filters = Array.from(tabs.querySelectorAll<HTMLButtonElement>('[data-card-filter]'));
+    select?.addEventListener('change', () => filters.find(filter => filter.dataset.cardFilter === select.value)?.click());
     for (const filter of filters) {
       filter.addEventListener('click', () => {
         const key = filter.dataset.cardFilter ?? '';
+        if (select) select.value = key;
         pool = key ? options.filter((option) => option.filters.includes(key)) : options;
         filters.forEach((tab) => tab.setAttribute('aria-pressed', String(tab === filter)));
         button.disabled = pool.length < 2;

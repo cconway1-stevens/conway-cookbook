@@ -231,3 +231,15 @@
   .box[data-layout=compact] .card-meta { overflow-wrap: anywhere; }
   .box[data-layout=compact] .card-go button { min-width: 0; max-width: 100%; min-height: 44px; overflow-wrap: anywhere; }
 }
+
+/* Expanding filters must not reserve width beside the search field. */
+@media screen and (max-width: 900px) {
+  .box .catalog-toolbar:has(.more-filters[open]) { display: grid; grid-template-columns: minmax(0,1fr); }
+  .box .catalog-toolbar:has(.more-filters[open]) .search { margin: 0; min-width: 0; }
+  .box .catalog-toolbar .more-filters[open] > summary { position: static; width: 100%; justify-content: space-between; min-height: 44px; }
+  .box .catalog-toolbar .more-filters[open] { width: 100%; min-width: 0; }
+}
+@media screen and (max-width: 360px) {
+  .box .catalog-toolbar:has(.more-filters:not([open])) { display: grid; grid-template-columns: minmax(0,1fr); }
+  .box .catalog-toolbar .more-filters:not([open]) > summary { width: 100%; justify-content: space-between; }
+}

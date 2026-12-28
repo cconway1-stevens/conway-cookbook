@@ -1,0 +1,1317 @@
+{
+  "summary": {
+    "recipes": 7,
+    "raw": {
+      "all": {
+        "checks": 47,
+        "available": 30,
+        "strict": 9,
+        "practical": 14
+      },
+      "core": {
+        "checks": 35,
+        "available": 23,
+        "strict": 9,
+        "practical": 10
+      }
+    },
+    "primary": {
+      "all": {
+        "checks": 47,
+        "available": 30,
+        "strict": 10,
+        "practical": 14
+      },
+      "core": {
+        "checks": 35,
+        "available": 23,
+        "strict": 9,
+        "practical": 10
+      }
+    }
+  },
+  "recipes": [
+    {
+      "id": "burrito",
+      "title": "Beef or Pork Burrito",
+      "assumptions": "Beef first-listed, 85/15 maximum-fat endpoint; black pepper first-listed; cumin seed tsp mass as ground proxy; low-fat cheddar/colby generic for reduced-fat cheese; generic whole wheat tortillas. PDF explicit drain in colander. Unmeasured spray, optional salsa excluded.",
+      "method": {
+        "rawFdc": 171796,
+        "cookedFdc": 174034,
+        "yieldFraction": 0.67,
+        "fatLossGPer100g": 5.32,
+        "ndbYield": "23575",
+        "kind": "drained crumbles"
+      },
+      "reference": {
+        "Calories": 277,
+        "Fat": 10,
+        "Saturated Fat": 4,
+        "Sodium": 411,
+        "Carbohydrates": 30,
+        "Fiber": 5,
+        "Protein": 17
+      },
+      "rawOfficial": {
+        "all": {
+          "checks": 7,
+          "available": 4,
+          "strict": 2,
+          "practical": 2
+        },
+        "core": {
+          "checks": 5,
+          "available": 3,
+          "strict": 2,
+          "practical": 2
+        },
+        "checks": [
+          {
+            "nutrient": "Calories",
+            "actual": null,
+            "target": 277,
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Fat",
+            "actual": null,
+            "target": 10,
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Saturated Fat",
+            "actual": null,
+            "target": 4,
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Sodium",
+            "actual": 398.378,
+            "target": 411,
+            "strict": true,
+            "practical": true
+          },
+          {
+            "nutrient": "Carbohydrates",
+            "actual": 27.35,
+            "target": 30,
+            "strict": false,
+            "practical": false
+          },
+          {
+            "nutrient": "Fiber",
+            "actual": 6.032,
+            "target": 5,
+            "strict": false,
+            "practical": false
+          },
+          {
+            "nutrient": "Protein",
+            "actual": 16.265,
+            "target": 17,
+            "strict": true,
+            "practical": true
+          }
+        ]
+      },
+      "primaryOfficial": {
+        "all": {
+          "checks": 7,
+          "available": 4,
+          "strict": 2,
+          "practical": 2
+        },
+        "core": {
+          "checks": 5,
+          "available": 3,
+          "strict": 2,
+          "practical": 2
+        },
+        "checks": [
+          {
+            "nutrient": "Calories",
+            "actual": null,
+            "target": 277,
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Fat",
+            "actual": null,
+            "target": 10,
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Saturated Fat",
+            "actual": null,
+            "target": 4,
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Sodium",
+            "actual": 395.489,
+            "target": 411,
+            "strict": true,
+            "practical": true
+          },
+          {
+            "nutrient": "Carbohydrates",
+            "actual": 27.35,
+            "target": 30,
+            "strict": false,
+            "practical": false
+          },
+          {
+            "nutrient": "Fiber",
+            "actual": 6.032,
+            "target": 5,
+            "strict": false,
+            "practical": false
+          },
+          {
+            "nutrient": "Protein",
+            "actual": 16.26,
+            "target": 17,
+            "strict": true,
+            "practical": true
+          }
+        ]
+      },
+      "rawKnownSubtotal": {
+        "Calories": 279.51826693075003,
+        "Protein": 16.264735374405,
+        "Fat": 11.950704151147502,
+        "Carbohydrates": 27.349868684001247,
+        "Sodium": 398.37842522512494,
+        "Fiber": 6.031643521525,
+        "Saturated Fat": 5.12722792830875
+      },
+      "primaryKnownSubtotal": {
+        "Calories": 259.79607068315005,
+        "Protein": 16.259791217572,
+        "Fat": 9.796593986017502,
+        "Carbohydrates": 27.349868684001247,
+        "Sodium": 395.489041828225,
+        "Fiber": 6.031643521525,
+        "Saturated Fat": 4.29943092490615
+      },
+      "sprayScenario": {
+        "note": "Illustrative unmeasured spray contribution 0 to 1g oil per serving, not validated range. Not scored as full label.",
+        "calories": [
+          259.79607068315005,
+          268.79607068315005
+        ],
+        "fat": [
+          9.796593986017502,
+          10.796593986017502
+        ]
+      },
+      "lossOnlySensitivity": {
+        "kind": "separate illustrative fat-loss-only calculation from known raw input subtotal; no cooked record mixed; 9kcal/g nominal fat loss and raw saturated-fat proportion (not measured)",
+        "lossPerServingG": 2.4131114084000003,
+        "knownSubtotal": {
+          "Calories": 257.80026425515,
+          "Protein": 16.264735374405,
+          "Fat": 9.537592742747501,
+          "Carbohydrates": 27.349868684001247,
+          "Sodium": 398.37842522512494,
+          "Fiber": 6.031643521525,
+          "Saturated Fat": 4.20783248170835
+        }
+      },
+      "alternateKnownSubtotal": null
+    },
+    {
+      "id": "picadillo",
+      "title": "Beef Picadillo",
+      "assumptions": "90/10 raw; pan brown then drain explicitly. Generic standard salted canned tomato products because sodium/brand unspecified; dark seedless raisins unpacked; cumin seed spoon mass proxy. Optional garnish omitted.",
+      "method": {
+        "rawFdc": 174030,
+        "cookedFdc": 171794,
+        "yieldFraction": 0.69,
+        "fatLossGPer100g": 1.39,
+        "ndbYield": "23565",
+        "kind": "drained crumbles"
+      },
+      "reference": {
+        "Calories": 202,
+        "Fat": 6,
+        "Saturated Fat": 2,
+        "Sodium": 147,
+        "Carbohydrates": 23,
+        "Fiber": 2,
+        "Protein": 15
+      },
+      "rawOfficial": {
+        "all": {
+          "checks": 7,
+          "available": 7,
+          "strict": 0,
+          "practical": 2
+        },
+        "core": {
+          "checks": 5,
+          "available": 5,
+          "strict": 0,
+          "practical": 1
+        },
+        "checks": [
+          {
+            "nutrient": "Calories",
+            "actual": 224.244,
+            "target": 202,
+            "strict": false,
+            "practical": false
+          },
+          {
+            "nutrient": "Fat",
+            "actual": 6.468,
+            "target": 6,
+            "strict": false,
+            "practical": true
+          },
+          {
+            "nutrient": "Saturated Fat",
+            "actual": 2.382,
+            "target": 2,
+            "strict": false,
+            "practical": true
+          },
+          {
+            "nutrient": "Sodium",
+            "actual": 252.685,
+            "target": 147,
+            "strict": false,
+            "practical": false
+          },
+          {
+            "nutrient": "Carbohydrates",
+            "actual": 28.508,
+            "target": 23,
+            "strict": false,
+            "practical": false
+          },
+          {
+            "nutrient": "Fiber",
+            "actual": 3,
+            "target": 2,
+            "strict": false,
+            "practical": false
+          },
+          {
+            "nutrient": "Protein",
+            "actual": 14.143,
+            "target": 15,
+            "strict": false,
+            "practical": false
+          }
+        ]
+      },
+      "primaryOfficial": {
+        "all": {
+          "checks": 7,
+          "available": 7,
+          "strict": 1,
+          "practical": 2
+        },
+        "core": {
+          "checks": 5,
+          "available": 5,
+          "strict": 0,
+          "practical": 1
+        },
+        "checks": [
+          {
+            "nutrient": "Calories",
+            "actual": 214.435,
+            "target": 202,
+            "strict": false,
+            "practical": false
+          },
+          {
+            "nutrient": "Fat",
+            "actual": 5.509,
+            "target": 6,
+            "strict": false,
+            "practical": true
+          },
+          {
+            "nutrient": "Saturated Fat",
+            "actual": 1.999,
+            "target": 2,
+            "strict": true,
+            "practical": true
+          },
+          {
+            "nutrient": "Sodium",
+            "actual": 249.3,
+            "target": 147,
+            "strict": false,
+            "practical": false
+          },
+          {
+            "nutrient": "Carbohydrates",
+            "actual": 28.508,
+            "target": 23,
+            "strict": false,
+            "practical": false
+          },
+          {
+            "nutrient": "Fiber",
+            "actual": 3,
+            "target": 2,
+            "strict": false,
+            "practical": false
+          },
+          {
+            "nutrient": "Protein",
+            "actual": 13.934,
+            "target": 15,
+            "strict": false,
+            "practical": false
+          }
+        ]
+      },
+      "rawKnownSubtotal": {
+        "Calories": 224.24365473333333,
+        "Protein": 14.143260083333336,
+        "Fat": 6.468085458333335,
+        "Carbohydrates": 28.507661666666667,
+        "Sodium": 252.68495385833333,
+        "Fiber": 3,
+        "Saturated Fat": 2.3824982129041667
+      },
+      "primaryKnownSubtotal": {
+        "Calories": 214.43471973208332,
+        "Protein": 13.933757107439583,
+        "Fat": 5.508510799598333,
+        "Carbohydrates": 28.507661666666667,
+        "Sodium": 249.30002079720836,
+        "Fiber": 3,
+        "Saturated Fat": 1.9993714175836665
+      },
+      "sprayScenario": null,
+      "lossOnlySensitivity": {
+        "kind": "separate illustrative fat-loss-only calculation from known raw input subtotal; no cooked record mixed; 9kcal/g nominal fat loss and raw saturated-fat proportion (not measured)",
+        "lossPerServingG": 0.7881167428749999,
+        "knownSubtotal": {
+          "Calories": 217.15060404745833,
+          "Protein": 14.143260083333336,
+          "Fat": 5.679968715458335,
+          "Carbohydrates": 28.507661666666667,
+          "Sodium": 252.68495385833333,
+          "Fiber": 3,
+          "Saturated Fat": 2.0730047679771544
+        }
+      },
+      "alternateKnownSubtotal": null
+    },
+    {
+      "id": "spaghetti",
+      "title": "Spaghetti and Meat Sauce",
+      "assumptions": "Use 25-serving column, not inconsistent 50-serving column. Ground beef browned and drained. Generic dry whole-wheat pasta and reduced-sodium broth proxy; unquantified pan spray. Cooking pasta water discarded.",
+      "method": {
+        "rawFdc": 171796,
+        "cookedFdc": 174034,
+        "yieldFraction": 0.67,
+        "fatLossGPer100g": 5.32,
+        "ndbYield": "23575",
+        "kind": "drained crumbles"
+      },
+      "reference": {
+        "Calories": 270,
+        "Fat": 9,
+        "Saturated Fat": 3,
+        "Sodium": 296,
+        "Carbohydrates": 26,
+        "Fiber": 5,
+        "Protein": 21
+      },
+      "rawOfficial": {
+        "all": {
+          "checks": 7,
+          "available": 4,
+          "strict": 2,
+          "practical": 2
+        },
+        "core": {
+          "checks": 5,
+          "available": 3,
+          "strict": 2,
+          "practical": 2
+        },
+        "checks": [
+          {
+            "nutrient": "Calories",
+            "actual": null,
+            "target": 270,
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Fat",
+            "actual": null,
+            "target": 9,
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Saturated Fat",
+            "actual": null,
+            "target": 3,
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Sodium",
+            "actual": 299.674,
+            "target": 296,
+            "strict": true,
+            "practical": true
+          },
+          {
+            "nutrient": "Carbohydrates",
+            "actual": 26.867,
+            "target": 26,
+            "strict": true,
+            "practical": true
+          },
+          {
+            "nutrient": "Fiber",
+            "actual": 4.069,
+            "target": 5,
+            "strict": false,
+            "practical": false
+          },
+          {
+            "nutrient": "Protein",
+            "actual": 19.501,
+            "target": 21,
+            "strict": false,
+            "practical": false
+          }
+        ]
+      },
+      "primaryOfficial": {
+        "all": {
+          "checks": 7,
+          "available": 4,
+          "strict": 2,
+          "practical": 2
+        },
+        "core": {
+          "checks": 5,
+          "available": 3,
+          "strict": 2,
+          "practical": 2
+        },
+        "checks": [
+          {
+            "nutrient": "Calories",
+            "actual": null,
+            "target": 270,
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Fat",
+            "actual": null,
+            "target": 9,
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Saturated Fat",
+            "actual": null,
+            "target": 3,
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Sodium",
+            "actual": 294.762,
+            "target": 296,
+            "strict": true,
+            "practical": true
+          },
+          {
+            "nutrient": "Carbohydrates",
+            "actual": 26.867,
+            "target": 26,
+            "strict": true,
+            "practical": true
+          },
+          {
+            "nutrient": "Fiber",
+            "actual": 4.069,
+            "target": 5,
+            "strict": false,
+            "practical": false
+          },
+          {
+            "nutrient": "Protein",
+            "actual": 19.493,
+            "target": 21,
+            "strict": false,
+            "practical": false
+          }
+        ]
+      },
+      "rawKnownSubtotal": {
+        "Calories": 292.38085587499995,
+        "Protein": 19.500963028397504,
+        "Fat": 12.564253473706254,
+        "Carbohydrates": 26.866683658850008,
+        "Sodium": 299.673756705875,
+        "Fiber": 4.068903668125,
+        "Saturated Fat": 4.563290449712501
+      },
+      "primaryKnownSubtotal": {
+        "Calories": 258.85312225408,
+        "Protein": 19.492557961781404,
+        "Fat": 8.902266192985252,
+        "Carbohydrates": 26.866683658850008,
+        "Sodium": 294.76180493114504,
+        "Fiber": 4.068903668125,
+        "Saturated Fat": 3.1560355439280814
+      },
+      "sprayScenario": {
+        "note": "Illustrative unmeasured spray contribution 0 to 1g oil per serving, not validated range. Not scored as full label.",
+        "calories": [
+          258.85312225408,
+          267.85312225408
+        ],
+        "fat": [
+          8.902266192985252,
+          9.902266192985252
+        ]
+      },
+      "lossOnlySensitivity": {
+        "kind": "separate illustrative fat-loss-only calculation from known raw input subtotal; no cooked record mixed; 9kcal/g nominal fat loss and raw saturated-fat proportion (not measured)",
+        "lossPerServingG": 4.1022893942800005,
+        "knownSubtotal": {
+          "Calories": 255.46025132647995,
+          "Protein": 19.500963028397504,
+          "Fat": 8.461964079426252,
+          "Carbohydrates": 26.866683658850008,
+          "Sodium": 299.673756705875,
+          "Fiber": 4.068903668125,
+          "Saturated Fat": 3.0003181904918215
+        }
+      },
+      "alternateKnownSubtotal": null
+    },
+    {
+      "id": "turkey-sausage",
+      "title": "Turkey Breakfast Sausage",
+      "assumptions": "Ground turkey breast is not exact SR descriptor; fat-free ground turkey proxy, 93/7 alternate disclosed. Pepper-flake ground red pepper proxy, first-listed crushed coriander seeds, no measured drippings. No method-loss adjustment: baked turkey sausage mixture not comparable to fresh broiled sausage.",
+      "method": {
+        "rawFdc": 172847,
+        "alternativeFdc": 172850,
+        "kind": "baked composite, no draining stated"
+      },
+      "reference": {
+        "Calories": 62,
+        "Fat": 2,
+        "Sodium": 254,
+        "Carbohydrates": 2,
+        "Protein": 10
+      },
+      "rawOfficial": {
+        "all": {
+          "checks": 5,
+          "available": 3,
+          "strict": 1,
+          "practical": 1
+        },
+        "core": {
+          "checks": 5,
+          "available": 3,
+          "strict": 1,
+          "practical": 1
+        },
+        "checks": [
+          {
+            "nutrient": "Calories",
+            "actual": null,
+            "target": 62,
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Fat",
+            "actual": null,
+            "target": 2,
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Sodium",
+            "actual": 265.317,
+            "target": 254,
+            "strict": true,
+            "practical": true
+          },
+          {
+            "nutrient": "Carbohydrates",
+            "actual": 1.127,
+            "target": 2,
+            "strict": false,
+            "practical": false
+          },
+          {
+            "nutrient": "Protein",
+            "actual": 15.054,
+            "target": 10,
+            "strict": false,
+            "practical": false
+          }
+        ]
+      },
+      "primaryOfficial": {
+        "all": {
+          "checks": 5,
+          "available": 3,
+          "strict": 1,
+          "practical": 1
+        },
+        "core": {
+          "checks": 5,
+          "available": 3,
+          "strict": 1,
+          "practical": 1
+        },
+        "checks": [
+          {
+            "nutrient": "Calories",
+            "actual": null,
+            "target": 62,
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Fat",
+            "actual": null,
+            "target": 2,
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Sodium",
+            "actual": 265.317,
+            "target": 254,
+            "strict": true,
+            "practical": true
+          },
+          {
+            "nutrient": "Carbohydrates",
+            "actual": 1.127,
+            "target": 2,
+            "strict": false,
+            "practical": false
+          },
+          {
+            "nutrient": "Protein",
+            "actual": 15.054,
+            "target": 10,
+            "strict": false,
+            "practical": false
+          }
+        ]
+      },
+      "rawKnownSubtotal": {
+        "Calories": 85.717745547,
+        "Protein": 15.053796730695005,
+        "Fat": 2.44011795565,
+        "Carbohydrates": 1.1273488014850002,
+        "Sodium": 265.3170129290001,
+        "Fiber": 0.26078074105000004,
+        "Saturated Fat": 0.40020403871000015
+      },
+      "primaryKnownSubtotal": {
+        "Calories": 85.717745547,
+        "Protein": 15.053796730695005,
+        "Fat": 2.44011795565,
+        "Carbohydrates": 1.1273488014850002,
+        "Sodium": 265.3170129290001,
+        "Fiber": 0.26078074105000004,
+        "Saturated Fat": 0.40020403871000015
+      },
+      "sprayScenario": {
+        "note": "Illustrative unmeasured spray contribution 0 to 1g oil per serving, not validated range. Not scored as full label.",
+        "calories": [
+          85.717745547,
+          94.717745547
+        ],
+        "fat": [
+          2.44011795565,
+          3.44011795565
+        ]
+      },
+      "lossOnlySensitivity": null,
+      "alternateKnownSubtotal": {
+        "Calories": 109.848859631,
+        "Protein": 11.980254831575005,
+        "Fat": 6.497955297670001,
+        "Carbohydrates": 1.1273488014850002,
+        "Sodium": 276.74754065300004,
+        "Fiber": 0.26078074105000004,
+        "Saturated Fat": 1.4689583809039999
+      }
+    },
+    {
+      "id": "baked-meatballs",
+      "title": "Baked Meatballs (MyPlate)",
+      "assumptions": "Source MyPlate search-indexed full primary contents; 90/10 beef first-listed; egg large, plain dry breadcrumbs, 1% milk. Sheet-baked with spray, no drain/weighed loss, raw retention primary. USDA plain lean beef loaf fat-change is illustrative only, not a bound; no cooked whole-loaf substitution for composite meatballs.",
+      "method": {
+        "rawFdc": 174030,
+        "fatLossGPer100g": 1.72,
+        "ndbYield": "23566",
+        "kind": "illustrative baked plain meat loaf sensitivity only"
+      },
+      "reference": {
+        "Calories": 123,
+        "Fat": 5,
+        "Saturated Fat": 2,
+        "Sodium": 93,
+        "Carbohydrates": 6,
+        "Fiber": 0,
+        "Protein": 12
+      },
+      "rawOfficial": {
+        "all": {
+          "checks": 7,
+          "available": 4,
+          "strict": 1,
+          "practical": 2
+        },
+        "core": {
+          "checks": 5,
+          "available": 3,
+          "strict": 1,
+          "practical": 1
+        },
+        "checks": [
+          {
+            "nutrient": "Calories",
+            "actual": null,
+            "target": 123,
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Fat",
+            "actual": null,
+            "target": 5,
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Saturated Fat",
+            "actual": null,
+            "target": 2,
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Sodium",
+            "actual": 102.791,
+            "target": 93,
+            "strict": false,
+            "practical": false
+          },
+          {
+            "nutrient": "Carbohydrates",
+            "actual": 5.964,
+            "target": 6,
+            "strict": true,
+            "practical": true
+          },
+          {
+            "nutrient": "Fiber",
+            "actual": 0.376,
+            "target": 0,
+            "strict": false,
+            "practical": true
+          },
+          {
+            "nutrient": "Protein",
+            "actual": 13.587,
+            "target": 12,
+            "strict": false,
+            "practical": false
+          }
+        ]
+      },
+      "primaryOfficial": {
+        "all": {
+          "checks": 7,
+          "available": 4,
+          "strict": 1,
+          "practical": 2
+        },
+        "core": {
+          "checks": 5,
+          "available": 3,
+          "strict": 1,
+          "practical": 1
+        },
+        "checks": [
+          {
+            "nutrient": "Calories",
+            "actual": null,
+            "target": 123,
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Fat",
+            "actual": null,
+            "target": 5,
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Saturated Fat",
+            "actual": null,
+            "target": 2,
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Sodium",
+            "actual": 102.791,
+            "target": 93,
+            "strict": false,
+            "practical": false
+          },
+          {
+            "nutrient": "Carbohydrates",
+            "actual": 5.964,
+            "target": 6,
+            "strict": true,
+            "practical": true
+          },
+          {
+            "nutrient": "Fiber",
+            "actual": 0.376,
+            "target": 0,
+            "strict": false,
+            "practical": true
+          },
+          {
+            "nutrient": "Protein",
+            "actual": 13.587,
+            "target": 12,
+            "strict": false,
+            "practical": false
+          }
+        ]
+      },
+      "rawKnownSubtotal": {
+        "Calories": 143.08997765,
+        "Protein": 13.586878937500003,
+        "Fat": 6.777130250000002,
+        "Carbohydrates": 5.9637740625000015,
+        "Sodium": 102.790995525,
+        "Fiber": 0.37587812499999995,
+        "Saturated Fat": 2.6017696712375
+      },
+      "primaryKnownSubtotal": {
+        "Calories": 143.08997765,
+        "Protein": 13.586878937500003,
+        "Fat": 6.777130250000002,
+        "Carbohydrates": 5.9637740625000015,
+        "Sodium": 102.790995525,
+        "Fiber": 0.37587812499999995,
+        "Saturated Fat": 2.6017696712375
+      },
+      "sprayScenario": {
+        "note": "Illustrative unmeasured spray contribution 0 to 1g oil per serving, not validated range. Not scored as full label.",
+        "calories": [
+          143.08997765,
+          152.08997765
+        ],
+        "fat": [
+          6.777130250000002,
+          7.777130250000002
+        ]
+      },
+      "lossOnlySensitivity": {
+        "kind": "separate illustrative fat-loss-only calculation from known raw input subtotal; no cooked record mixed; 9kcal/g nominal fat loss and raw saturated-fat proportion (not measured)",
+        "lossPerServingG": 0.9752235955000002,
+        "knownSubtotal": {
+          "Calories": 134.31296529050002,
+          "Protein": 13.586878937500003,
+          "Fat": 5.8019066545000015,
+          "Carbohydrates": 5.9637740625000015,
+          "Sodium": 102.790995525,
+          "Fiber": 0.37587812499999995,
+          "Saturated Fat": 2.21879936528465
+        }
+      },
+      "alternateKnownSubtotal": null
+    },
+    {
+      "id": "cornbread",
+      "title": "Cornbread",
+      "assumptions": "All ingredient weights preferred; straight-phosphate generic baking powder; brand/sodium variation unknown, spray unmeasured.",
+      "method": {
+        "kind": "non-meat control"
+      },
+      "reference": {
+        "Calories": 107,
+        "Fat": 3,
+        "Saturated Fat": 0,
+        "Sodium": 173,
+        "Carbohydrates": 18,
+        "Fiber": 2,
+        "Protein": 3
+      },
+      "rawOfficial": {
+        "all": {
+          "checks": 7,
+          "available": 4,
+          "strict": 2,
+          "practical": 3
+        },
+        "core": {
+          "checks": 5,
+          "available": 3,
+          "strict": 2,
+          "practical": 2
+        },
+        "checks": [
+          {
+            "nutrient": "Calories",
+            "actual": null,
+            "target": 107,
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Fat",
+            "actual": null,
+            "target": 3,
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Saturated Fat",
+            "actual": null,
+            "target": 0,
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Sodium",
+            "actual": 142.805,
+            "target": 173,
+            "strict": false,
+            "practical": false
+          },
+          {
+            "nutrient": "Carbohydrates",
+            "actual": 17.968,
+            "target": 18,
+            "strict": true,
+            "practical": true
+          },
+          {
+            "nutrient": "Fiber",
+            "actual": 1.634,
+            "target": 2,
+            "strict": false,
+            "practical": true
+          },
+          {
+            "nutrient": "Protein",
+            "actual": 2.933,
+            "target": 3,
+            "strict": true,
+            "practical": true
+          }
+        ]
+      },
+      "primaryOfficial": {
+        "all": {
+          "checks": 7,
+          "available": 4,
+          "strict": 2,
+          "practical": 3
+        },
+        "core": {
+          "checks": 5,
+          "available": 3,
+          "strict": 2,
+          "practical": 2
+        },
+        "checks": [
+          {
+            "nutrient": "Calories",
+            "actual": null,
+            "target": 107,
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Fat",
+            "actual": null,
+            "target": 3,
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Saturated Fat",
+            "actual": null,
+            "target": 0,
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Sodium",
+            "actual": 142.805,
+            "target": 173,
+            "strict": false,
+            "practical": false
+          },
+          {
+            "nutrient": "Carbohydrates",
+            "actual": 17.968,
+            "target": 18,
+            "strict": true,
+            "practical": true
+          },
+          {
+            "nutrient": "Fiber",
+            "actual": 1.634,
+            "target": 2,
+            "strict": false,
+            "practical": true
+          },
+          {
+            "nutrient": "Protein",
+            "actual": 2.933,
+            "target": 3,
+            "strict": true,
+            "practical": true
+          }
+        ]
+      },
+      "rawKnownSubtotal": {
+        "Calories": 107.32830316650002,
+        "Protein": 2.9331755945775,
+        "Fat": 3.0846888127725003,
+        "Carbohydrates": 17.967990048112505,
+        "Sodium": 142.80496971774997,
+        "Fiber": 1.634404532,
+        "Saturated Fat": 0.37003647784050003
+      },
+      "primaryKnownSubtotal": {
+        "Calories": 107.32830316650002,
+        "Protein": 2.9331755945775,
+        "Fat": 3.0846888127725003,
+        "Carbohydrates": 17.967990048112505,
+        "Sodium": 142.80496971774997,
+        "Fiber": 1.634404532,
+        "Saturated Fat": 0.37003647784050003
+      },
+      "sprayScenario": {
+        "note": "Illustrative unmeasured spray contribution 0 to 1g oil per serving, not validated range. Not scored as full label.",
+        "calories": [
+          107.32830316650002,
+          116.32830316650002
+        ],
+        "fat": [
+          3.0846888127725003,
+          4.0846888127725
+        ]
+      },
+      "lossOnlySensitivity": null,
+      "alternateKnownSubtotal": null
+    },
+    {
+      "id": "pancakes",
+      "title": "Whole Wheat Pancakes",
+      "assumptions": "Listed 4 oz flour and 2 oz vegetable oil by weight; soybean oil generic proxy. Spray unmeasured; baking powder and milk brand unspecified.",
+      "method": {
+        "kind": "non-meat control"
+      },
+      "reference": {
+        "Calories": 191,
+        "Fat": 11,
+        "Saturated Fat": 1,
+        "Sodium": 321,
+        "Carbohydrates": 20,
+        "Fiber": 2,
+        "Protein": 5
+      },
+      "rawOfficial": {
+        "all": {
+          "checks": 7,
+          "available": 4,
+          "strict": 1,
+          "practical": 2
+        },
+        "core": {
+          "checks": 5,
+          "available": 3,
+          "strict": 1,
+          "practical": 1
+        },
+        "checks": [
+          {
+            "nutrient": "Calories",
+            "actual": null,
+            "target": 191,
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Fat",
+            "actual": null,
+            "target": 11,
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Saturated Fat",
+            "actual": null,
+            "target": 1,
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Sodium",
+            "actual": 290.155,
+            "target": 321,
+            "strict": false,
+            "practical": false
+          },
+          {
+            "nutrient": "Carbohydrates",
+            "actual": 19.537,
+            "target": 20,
+            "strict": true,
+            "practical": true
+          },
+          {
+            "nutrient": "Fiber",
+            "actual": 2.101,
+            "target": 2,
+            "strict": false,
+            "practical": true
+          },
+          {
+            "nutrient": "Protein",
+            "actual": 4.398,
+            "target": 5,
+            "strict": false,
+            "practical": false
+          }
+        ]
+      },
+      "primaryOfficial": {
+        "all": {
+          "checks": 7,
+          "available": 4,
+          "strict": 1,
+          "practical": 2
+        },
+        "core": {
+          "checks": 5,
+          "available": 3,
+          "strict": 1,
+          "practical": 1
+        },
+        "checks": [
+          {
+            "nutrient": "Calories",
+            "actual": null,
+            "target": 191,
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Fat",
+            "actual": null,
+            "target": 11,
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Saturated Fat",
+            "actual": null,
+            "target": 1,
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Sodium",
+            "actual": 290.155,
+            "target": 321,
+            "strict": false,
+            "practical": false
+          },
+          {
+            "nutrient": "Carbohydrates",
+            "actual": 19.537,
+            "target": 20,
+            "strict": true,
+            "practical": true
+          },
+          {
+            "nutrient": "Fiber",
+            "actual": 2.101,
+            "target": 2,
+            "strict": false,
+            "practical": true
+          },
+          {
+            "nutrient": "Protein",
+            "actual": 4.398,
+            "target": 5,
+            "strict": false,
+            "practical": false
+          }
+        ]
+      },
+      "rawKnownSubtotal": {
+        "Calories": 188.50951389166673,
+        "Protein": 4.398400503208334,
+        "Fat": 11.022520593750002,
+        "Carbohydrates": 19.536624528708334,
+        "Sodium": 290.15482697500005,
+        "Fiber": 2.1011576495833335,
+        "Saturated Fat": 1.9754509735562502
+      },
+      "primaryKnownSubtotal": {
+        "Calories": 188.50951389166673,
+        "Protein": 4.398400503208334,
+        "Fat": 11.022520593750002,
+        "Carbohydrates": 19.536624528708334,
+        "Sodium": 290.15482697500005,
+        "Fiber": 2.1011576495833335,
+        "Saturated Fat": 1.9754509735562502
+      },
+      "sprayScenario": {
+        "note": "Illustrative unmeasured spray contribution 0 to 1g oil per serving, not validated range. Not scored as full label.",
+        "calories": [
+          188.50951389166673,
+          197.50951389166673
+        ],
+        "fat": [
+          11.022520593750002,
+          12.022520593750002
+        ]
+      },
+      "lossOnlySensitivity": null,
+      "alternateKnownSubtotal": null
+    }
+  ]
+}

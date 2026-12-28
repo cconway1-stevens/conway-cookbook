@@ -737,6 +737,426 @@
         "Protein": 0.0,
         "Sodium": 27360.0
       }
+    },
+    "168156": {
+      "description": "Lime juice, raw",
+      "nutrients": {
+        "Protein": 0.42,
+        "Fiber": 0.4,
+        "Sodium": 2.0,
+        "Fat": 0.07,
+        "Saturated Fat": 0.008,
+        "Carbohydrates": 8.42,
+        "Calories": 25.0
+      }
+    },
+    "168398": {
+      "description": "Corn, sweet, yellow, frozen, kernels cut off cob, unprepared (Includes foods for USDA's Food Distribution Program)",
+      "nutrients": {
+        "Fat": 0.78,
+        "Carbohydrates": 20.71,
+        "Calories": 88.0,
+        "Protein": 3.02,
+        "Fiber": 2.1,
+        "Sodium": 3.0,
+        "Saturated Fat": 0.119
+      }
+    },
+    "168556": {
+      "description": "Catsup",
+      "nutrients": {
+        "Sodium": 907.0,
+        "Protein": 1.04,
+        "Fiber": 0.3,
+        "Saturated Fat": 0.014,
+        "Fat": 0.1,
+        "Carbohydrates": 27.4,
+        "Calories": 101.0
+      }
+    },
+    "168833": {
+      "description": "Sugars, brown",
+      "nutrients": {
+        "Fat": 0.0,
+        "Carbohydrates": 98.09,
+        "Calories": 380.0,
+        "Saturated Fat": 0.0,
+        "Protein": 0.12,
+        "Fiber": 0.0,
+        "Sodium": 28.0
+      }
+    },
+    "168876": {
+      "description": "Rice, brown, parboiled, dry, UNCLE BEN'S",
+      "nutrients": {
+        "Protein": 7.6,
+        "Fiber": 3.5,
+        "Sodium": 6.0,
+        "Saturated Fat": 0.481,
+        "Fat": 2.75,
+        "Carbohydrates": 78.68,
+        "Calories": 370.0
+      }
+    },
+    "168896": {
+      "description": "Wheat flour, white, bread, enriched",
+      "nutrients": {
+        "Protein": 11.98,
+        "Saturated Fat": 0.244,
+        "Fiber": 2.4,
+        "Sodium": 2.0,
+        "Fat": 1.66,
+        "Carbohydrates": 72.53,
+        "Calories": 361.0
+      }
+    },
+    "169074": {
+      "description": "Tomato sauce, canned, no salt added",
+      "nutrients": {
+        "Protein": 1.2,
+        "Calories": 24.0,
+        "Sodium": 11.0,
+        "Fiber": 1.5,
+        "Fat": 0.3,
+        "Carbohydrates": 5.31,
+        "Saturated Fat": 0.041
+      }
+    },
+    "169396": {
+      "description": "Peppers, ancho, dried",
+      "nutrients": {
+        "Sodium": 43.0,
+        "Calories": 281.0,
+        "Carbohydrates": 51.42,
+        "Protein": 11.86,
+        "Fiber": 21.6,
+        "Saturated Fat": 0.82,
+        "Fat": 8.2
+      }
+    },
+    "169988": {
+      "description": "Celery, raw",
+      "nutrients": {
+        "Calories": 14.0,
+        "Saturated Fat": 0.042,
+        "Carbohydrates": 2.97,
+        "Fat": 0.17,
+        "Sodium": 80.0,
+        "Fiber": 1.6,
+        "Protein": 0.69
+      }
+    },
+    "170005": {
+      "description": "Onions, spring or scallions (includes tops and bulb), raw",
+      "nutrients": {
+        "Calories": 32.0,
+        "Fat": 0.19,
+        "Protein": 1.83,
+        "Fiber": 2.6,
+        "Sodium": 16.0,
+        "Saturated Fat": 0.032,
+        "Carbohydrates": 7.34
+      }
+    },
+    "170108": {
+      "description": "Peppers, sweet, red, raw",
+      "nutrients": {
+        "Fiber": 2.1,
+        "Calories": 26.0,
+        "Saturated Fat": 0.059,
+        "Sodium": 4.0,
+        "Carbohydrates": 6.03,
+        "Protein": 0.99,
+        "Fat": 0.3
+      }
+    },
+    "170138": {
+      "description": "Tomatoes, red, ripe, canned, packed in tomato juice, no salt added",
+      "nutrients": {
+        "Sodium": 10.0,
+        "Fat": 0.25,
+        "Carbohydrates": 3.47,
+        "Calories": 16.0,
+        "Saturated Fat": 0.034,
+        "Protein": 0.79,
+        "Fiber": 1.9
+      }
+    },
+    "170426": {
+      "description": "Peppers, hot chili, green, canned, pods, excluding seeds, solids and liquids",
+      "nutrients": {
+        "Carbohydrates": 5.1,
+        "Calories": 21.0,
+        "Fat": 0.1,
+        "Protein": 0.9,
+        "Fiber": 1.3,
+        "Sodium": 1173.0,
+        "Saturated Fat": 0.01
+      }
+    },
+    "170445": {
+      "description": "Potatoes, mashed, dehydrated, flakes without milk, dry form",
+      "nutrients": {
+        "Protein": 8.34,
+        "Fiber": 6.6,
+        "Fat": 0.41,
+        "Carbohydrates": 81.17,
+        "Calories": 354.0,
+        "Saturated Fat": 0.169,
+        "Sodium": 77.0
+      }
+    },
+    "170900": {
+      "description": "Cheese, mozzarella, low moisture, part-skim, shredded",
+      "nutrients": {
+        "Fat": 19.72,
+        "Carbohydrates": 8.06,
+        "Calories": 304.0,
+        "Saturated Fat": 11.472,
+        "Protein": 23.63,
+        "Fiber": 0.0,
+        "Sodium": 682.0
+      }
+    },
+    "170920": {
+      "description": "Spices, celery seed",
+      "nutrients": {
+        "Fat": 25.27,
+        "Carbohydrates": 41.35,
+        "Calories": 392.0,
+        "Fiber": 11.8,
+        "Sodium": 160.0,
+        "Protein": 18.07,
+        "Saturated Fat": 2.19
+      }
+    },
+    "170929": {
+      "description": "Spices, mustard seed, ground",
+      "nutrients": {
+        "Protein": 26.08,
+        "Fiber": 12.2,
+        "Sodium": 13.0,
+        "Saturated Fat": 1.989,
+        "Fat": 36.24,
+        "Carbohydrates": 28.09,
+        "Calories": 508.0
+      }
+    },
+    "171077": {
+      "description": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+      "nutrients": {
+        "Fat": 2.62,
+        "Calories": 120.0,
+        "Saturated Fat": 0.563,
+        "Sodium": 45.0,
+        "Protein": 22.5,
+        "Carbohydrates": 0.0,
+        "Fiber": 0.0
+      }
+    },
+    "171272": {
+      "description": "Milk, dry, nonfat, instant, with added vitamin A and vitamin D",
+      "nutrients": {
+        "Saturated Fat": 0.467,
+        "Protein": 35.1,
+        "Fiber": 0.0,
+        "Sodium": 549.0,
+        "Fat": 0.72,
+        "Carbohydrates": 52.19,
+        "Calories": 358.0
+      }
+    },
+    "171413": {
+      "description": "Oil, olive, salad or cooking",
+      "nutrients": {
+        "Fat": 100.0,
+        "Carbohydrates": 0.0,
+        "Calories": 884.0,
+        "Sodium": 2.0,
+        "Protein": 0.0,
+        "Saturated Fat": 13.808,
+        "Fiber": 0.0
+      }
+    },
+    "171447": {
+      "description": "Chicken, broilers or fryers, meat and skin, raw",
+      "nutrients": {
+        "Fiber": 0.0,
+        "Sodium": 70.0,
+        "Saturated Fat": 4.31,
+        "Protein": 18.6,
+        "Fat": 15.06,
+        "Carbohydrates": 0.0,
+        "Calories": 215.0
+      }
+    },
+    "171450": {
+      "description": "Chicken, broilers or fryers, meat and skin, cooked, roasted",
+      "nutrients": {
+        "Fat": 13.6,
+        "Carbohydrates": 0.0,
+        "Calories": 239.0,
+        "Protein": 27.3,
+        "Fiber": 0.0,
+        "Sodium": 82.0,
+        "Saturated Fat": 3.79
+      }
+    },
+    "171609": {
+      "description": "Soup, chicken broth, low sodium, canned",
+      "nutrients": {
+        "Carbohydrates": 1.2,
+        "Fat": 0.6,
+        "Calories": 16.0,
+        "Protein": 2.0,
+        "Fiber": 0.0,
+        "Sodium": 30.0,
+        "Saturated Fat": 0.179
+      }
+    },
+    "171610": {
+      "description": "Sauce, worcestershire",
+      "nutrients": {
+        "Protein": 0.0,
+        "Fiber": 0.0,
+        "Saturated Fat": 0.0,
+        "Fat": 0.0,
+        "Sodium": 1300.0,
+        "Carbohydrates": 19.17,
+        "Calories": 77.0
+      }
+    },
+    "172183": {
+      "description": "Egg, white, raw, fresh",
+      "nutrients": {
+        "Fiber": 0.0,
+        "Sodium": 166.0,
+        "Protein": 10.9,
+        "Fat": 0.17,
+        "Saturated Fat": 0.0,
+        "Calories": 52.0,
+        "Carbohydrates": 0.73
+      }
+    },
+    "172237": {
+      "description": "Vinegar, distilled",
+      "nutrients": {
+        "Fat": 0.0,
+        "Protein": 0.0,
+        "Saturated Fat": 0.0,
+        "Sodium": 2.0,
+        "Fiber": 0.0,
+        "Carbohydrates": 0.04,
+        "Calories": 18.0
+      }
+    },
+    "172371": {
+      "description": "Margarine-like spread, SMART BALANCE Regular Buttery Spread with flax oil",
+      "nutrients": {
+        "Saturated Fat": 16.69,
+        "Protein": 0.14,
+        "Fat": 64.63,
+        "Carbohydrates": 0.14,
+        "Calories": 583.0,
+        "Fiber": 0.0,
+        "Sodium": 646.0
+      }
+    },
+    "173594": {
+      "description": "Salad dressing, mayonnaise, light",
+      "nutrients": {
+        "Fiber": 0.0,
+        "Fat": 22.22,
+        "Carbohydrates": 9.23,
+        "Protein": 0.37,
+        "Saturated Fat": 3.446,
+        "Calories": 238.0,
+        "Sodium": 827.0
+      }
+    },
+    "173904": {
+      "description": "Cereals, oats, regular and quick, not fortified, dry",
+      "nutrients": {
+        "Saturated Fat": 1.11,
+        "Fiber": 10.1,
+        "Fat": 6.52,
+        "Carbohydrates": 67.7,
+        "Calories": 379.0,
+        "Sodium": 6.0,
+        "Protein": 13.15
+      }
+    },
+    "174090": {
+      "description": "Rolls, hamburger or hot dog, whole wheat",
+      "nutrients": {
+        "Protein": 12.38,
+        "Fiber": 6.1,
+        "Saturated Fat": 0.921,
+        "Fat": 4.38,
+        "Carbohydrates": 44.93,
+        "Calories": 269.0,
+        "Sodium": 477.0
+      }
+    },
+    "174493": {
+      "description": "Turkey, ground, 85% lean, 15% fat, raw",
+      "nutrients": {
+        "Fat": 12.54,
+        "Saturated Fat": 3.414,
+        "Protein": 16.9,
+        "Fiber": 0.0,
+        "Sodium": 54.0,
+        "Carbohydrates": 0.0,
+        "Calories": 180.0
+      }
+    },
+    "174524": {
+      "description": "Sauce, salsa, ready-to-serve",
+      "nutrients": {
+        "Sodium": 711.0,
+        "Fiber": 1.9,
+        "Protein": 1.52,
+        "Saturated Fat": 0.021,
+        "Carbohydrates": 6.64,
+        "Calories": 29.0,
+        "Fat": 0.17
+      }
+    },
+    "175043": {
+      "description": "Leavening agents, yeast, baker's, active dry",
+      "nutrients": {
+        "Fat": 7.61,
+        "Carbohydrates": 41.22,
+        "Calories": 325.0,
+        "Protein": 40.44,
+        "Fiber": 26.9,
+        "Sodium": 51.0,
+        "Saturated Fat": 1.001
+      }
+    },
+    "175176": {
+      "description": "Fish, tilapia, raw",
+      "nutrients": {
+        "Fat": 1.7,
+        "Protein": 20.08,
+        "Sodium": 52.0,
+        "Fiber": 0.0,
+        "Carbohydrates": 0.0,
+        "Calories": 96.0,
+        "Saturated Fat": 0.585
+      }
+    },
+    "175192": {
+      "description": "Beans, great northern, mature seeds, canned",
+      "nutrients": {
+        "Carbohydrates": 21.02,
+        "Calories": 114.0,
+        "Sodium": 370.0,
+        "Protein": 7.37,
+        "Fiber": 4.9,
+        "Saturated Fat": 0.12,
+        "Fat": 0.39
+      }
     }
   },
   "portions": {
@@ -972,6 +1392,84 @@
       "fdc": 175040,
       "grams": 4.6,
       "modifier": "tsp",
+      "amount": 1.0
+    },
+    "82572": {
+      "fdc": 168156,
+      "grams": 242.0,
+      "modifier": "cup",
+      "amount": 1.0
+    },
+    "83855": {
+      "fdc": 168833,
+      "grams": 220.0,
+      "modifier": "cup packed",
+      "amount": 1.0
+    },
+    "87538": {
+      "fdc": 170920,
+      "grams": 2.0,
+      "modifier": "tsp",
+      "amount": 1.0
+    },
+    "87557": {
+      "fdc": 170929,
+      "grams": 6.3,
+      "modifier": "tbsp",
+      "amount": 1.0
+    },
+    "88333": {
+      "fdc": 171272,
+      "grams": 68.0,
+      "modifier": "cup",
+      "amount": 1.0
+    },
+    "88421": {
+      "fdc": 171317,
+      "grams": 0.7,
+      "modifier": "tsp, leaves",
+      "amount": 1.0
+    },
+    "88427": {
+      "fdc": 171319,
+      "grams": 2.7,
+      "modifier": "tsp",
+      "amount": 1.0
+    },
+    "88447": {
+      "fdc": 171329,
+      "grams": 2.3,
+      "modifier": "tsp",
+      "amount": 1.0
+    },
+    "88745": {
+      "fdc": 171447,
+      "grams": 276.0,
+      "modifier": "unit (yield from 1 lb ready-to-cook chicken)",
+      "amount": 1.0
+    },
+    "88755": {
+      "fdc": 171450,
+      "grams": 178.0,
+      "modifier": "unit (yield from 1 lb ready-to-cook chicken)",
+      "amount": 0.5
+    },
+    "89071": {
+      "fdc": 171610,
+      "grams": 275.0,
+      "modifier": "cup",
+      "amount": 1.0
+    },
+    "90136": {
+      "fdc": 172237,
+      "grams": 14.9,
+      "modifier": "tbsp",
+      "amount": 1.0
+    },
+    "92896": {
+      "fdc": 173594,
+      "grams": 15.0,
+      "modifier": "tablespoon",
       "amount": 1.0
     }
   },
@@ -2009,6 +2507,1424 @@
         "Carbohydrates": 20.0,
         "Fiber": 2.0,
         "Protein": 5.0
+      }
+    },
+    "taco-pie": {
+      "title": "Beef Taco Pie",
+      "items": [
+        {
+          "line": "2 qt 2 cups water",
+          "excluded": "Cooking water; macronutrient free; mineral content not measured."
+        },
+        {
+          "line": "3 lb 2 oz dry parboiled long-grain brown rice",
+          "components": [
+            {
+              "fdc": 168876,
+              "mass": {
+                "amount": 50,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "5 lb 14 oz raw ground beef no more than 10% fat",
+          "components": [
+            {
+              "fdc": 174030,
+              "mass": {
+                "amount": 94,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "2 Tbsp chili powder",
+          "components": [
+            {
+              "fdc": 171319,
+              "portion": 88428,
+              "factor": 2
+            }
+          ]
+        },
+        {
+          "line": "1 Tbsp 1\u00bd tsp ground cumin",
+          "components": [
+            {
+              "fdc": 170923,
+              "portion": 87544,
+              "factor": 4.5
+            }
+          ]
+        },
+        {
+          "line": "1\u00bd tsp ground paprika",
+          "components": [
+            {
+              "fdc": 171329,
+              "portion": 88447,
+              "factor": 1.5
+            }
+          ]
+        },
+        {
+          "line": "1\u00bd tsp onion powder",
+          "components": [
+            {
+              "fdc": 171327,
+              "portion": 88443,
+              "factor": 1.5
+            }
+          ]
+        },
+        {
+          "line": "2 oz ancho chili powder OR Mexican seasoning mix",
+          "components": [
+            {
+              "fdc": 169396,
+              "mass": {
+                "amount": 2,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "2\u00bd cups water",
+          "excluded": "Cooking water; macronutrient free; mineral content not measured."
+        },
+        {
+          "line": "5\u2153 oz brown sugar",
+          "components": [
+            {
+              "fdc": 168833,
+              "mass": {
+                "amount": 5.333333333333333,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "2 lb 6 oz canned no-salt-added puree",
+          "components": [
+            {
+              "fdc": 170460,
+              "mass": {
+                "amount": 38,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "2 lb 3 oz canned low-sodium salsa",
+          "components": [
+            {
+              "fdc": 174524,
+              "mass": {
+                "amount": 35,
+                "unit": "oz"
+              },
+              "mask": [
+                "Sodium"
+              ]
+            }
+          ]
+        },
+        {
+          "line": "1 qt water",
+          "excluded": "Cooking water; macronutrient free; mineral content not measured."
+        },
+        {
+          "line": "1 lb 11 oz whole-grain flour tortillas 18 each",
+          "components": [
+            {
+              "fdc": 174081,
+              "mass": {
+                "amount": 27,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "1 lb low-fat shredded cheddar",
+          "components": [
+            {
+              "fdc": 173439,
+              "mass": {
+                "amount": 16,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "Unmeasured pan-release spray",
+          "excluded": "Fat/energy contribution unknown",
+          "mask": [
+            "Calories",
+            "Fat",
+            "Saturated Fat"
+          ]
+        }
+      ],
+      "method": {
+        "rawFdc": 174030,
+        "cookedFdc": 171794,
+        "yieldFraction": 0.69,
+        "fatLossGPer100g": 1.39,
+        "ndbYield": "23565",
+        "kind": "drained crumbles"
+      },
+      "assumptions": "50-serving column. Brown parboiled rice branded SR record as proxy, 90/10 beef pan-browned/drained. Dried ancho pepper by weight first listed, cumin seed ground-volume proxy. Generic salsa used for non-sodium inputs; low-sodium product not verified so sodium masked. Tortilla and cheese generic. Spray unspecified.",
+      "source": "https://theicn.org/cnrb/pdfs/schools/Beef-Taco-Pie.pdf",
+      "yield": "50",
+      "portionCount": 50,
+      "servingDescription": "1 of 50 published portions",
+      "sourceSha256": "1c36b8e543acd140d7da260088e7d776b5f15f99c66795a63e32afa54ea5f1b7",
+      "reference": {
+        "Calories": 271.0,
+        "Fat": 8.0,
+        "Saturated Fat": 3.0,
+        "Sodium": 392.0,
+        "Carbohydrates": 39.0,
+        "Fiber": 4.0,
+        "Protein": 16.0
+      }
+    },
+    "fajitas": {
+      "title": "Chicken Fajitas",
+      "items": [
+        {
+          "line": "3 lb 4 oz frozen cooked chicken strips thawed",
+          "excluded": "Processed strips unspecified brand, cooking/formulation unknown; cannot map as plain breast.",
+          "mask": [
+            "Calories",
+            "Protein",
+            "Fat",
+            "Carbohydrates",
+            "Sodium",
+            "Fiber",
+            "Saturated Fat"
+          ]
+        },
+        {
+          "line": "2 tsp ground black or white pepper",
+          "components": [
+            {
+              "fdc": 170931,
+              "portion": 87560,
+              "factor": 2
+            }
+          ]
+        },
+        {
+          "line": "2 tsp garlic powder",
+          "components": [
+            {
+              "fdc": 171325,
+              "portion": 88439,
+              "factor": 2
+            }
+          ]
+        },
+        {
+          "line": "1 Tbsp chili powder",
+          "components": [
+            {
+              "fdc": 171319,
+              "portion": 88428,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "1 Tbsp ground cumin",
+          "components": [
+            {
+              "fdc": 170923,
+              "portion": 87544,
+              "factor": 3
+            }
+          ]
+        },
+        {
+          "line": "1 tsp dried oregano",
+          "components": [
+            {
+              "fdc": 171328,
+              "portion": 88445,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "3 Tbsp ancho chili powder OR Mexican seasoning mix",
+          "excluded": "Volume-to-mass for dried whole ancho is not equivalent to ground powder; no exact portion.",
+          "mask": [
+            "Calories",
+            "Protein",
+            "Fat",
+            "Carbohydrates",
+            "Sodium",
+            "Fiber",
+            "Saturated Fat"
+          ]
+        },
+        {
+          "line": "4 oz diced fresh green bell peppers",
+          "components": [
+            {
+              "fdc": 170427,
+              "mass": {
+                "amount": 4,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "6 oz diced fresh onions",
+          "components": [
+            {
+              "fdc": 170000,
+              "mass": {
+                "amount": 6,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "1 lb 2 oz frozen corn thawed drained",
+          "components": [
+            {
+              "fdc": 168398,
+              "mass": {
+                "amount": 18,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "8 oz canned no-salt-added diced tomatoes drained",
+          "components": [
+            {
+              "fdc": 170138,
+              "mass": {
+                "amount": 8,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "8 oz canned low-sodium salsa",
+          "components": [
+            {
+              "fdc": 174524,
+              "mass": {
+                "amount": 8,
+                "unit": "oz"
+              },
+              "mask": [
+                "Sodium"
+              ]
+            }
+          ]
+        },
+        {
+          "line": "1 Tbsp sugar",
+          "components": [
+            {
+              "fdc": 169655,
+              "portion": 85287,
+              "factor": 3
+            }
+          ]
+        },
+        {
+          "line": "\u00bc cup canola oil",
+          "components": [
+            {
+              "fdc": 172336,
+              "portion": 90375,
+              "factor": 0.25
+            }
+          ]
+        },
+        {
+          "line": "1 tsp paprika",
+          "components": [
+            {
+              "fdc": 171329,
+              "portion": 88447,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "6 oz fresh limes, 2 each OR \u00bc cup fresh lime juice",
+          "components": [
+            {
+              "fdc": 168156,
+              "portion": 82572,
+              "factor": 0.25
+            }
+          ]
+        },
+        {
+          "line": "2 lb 5\u00bd oz whole-grain tortillas, 25 each; source says 1 oz each",
+          "components": [
+            {
+              "fdc": 174081,
+              "mass": {
+                "amount": 37.5,
+                "unit": "oz"
+              }
+            }
+          ]
+        }
+      ],
+      "method": {
+        "kind": "processed cooked poultry, unresolved primary identity"
+      },
+      "assumptions": "Specified alternative \u00bc cup lime juice used explicitly. Main chicken strips and ground ancho powder unknown, no full recipe label; subtotal excludes these. Weight precedence for conflicting tortilla 25 x 1oz vs 37.5oz. Salsa generic and sodium unknown. Drained tomato proxy not exact.",
+      "source": "https://theicn.org/cnrb/pdfs/cacfp/Chicken_Fajitas_25-50_Final.pdf",
+      "yield": "25",
+      "portionCount": 25,
+      "servingDescription": "1 of 25 published portions",
+      "sourceSha256": "fdc842e00dc25c4f038af9fbfbc482bae7ebf5e9f042d0589f4c671c4d453cf1",
+      "reference": {
+        "Calories": 267.0,
+        "Fat": 6.0,
+        "Saturated Fat": 2.0,
+        "Sodium": 415.0,
+        "Carbohydrates": 28.0,
+        "Fiber": 4.0,
+        "Protein": 17.0
+      }
+    },
+    "sloppy-joe": {
+      "title": "Sloppy Joe on a Roll",
+      "items": [
+        {
+          "line": "1 lb 12 oz raw ground beef no more than 10% fat",
+          "components": [
+            {
+              "fdc": 174030,
+              "mass": {
+                "amount": 28,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "3 lb raw ground turkey no more than 15% fat",
+          "components": [
+            {
+              "fdc": 174493,
+              "mass": {
+                "amount": 48,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "5 oz chopped fresh onions",
+          "components": [
+            {
+              "fdc": 170000,
+              "mass": {
+                "amount": 5,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "1\u00bd tsp garlic powder",
+          "components": [
+            {
+              "fdc": 171325,
+              "portion": 88439,
+              "factor": 1.5
+            }
+          ]
+        },
+        {
+          "line": "1 Tbsp dry mustard",
+          "components": [
+            {
+              "fdc": 170929,
+              "portion": 87557,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "\u00bd tsp black or white ground pepper",
+          "components": [
+            {
+              "fdc": 170931,
+              "portion": 87560,
+              "factor": 0.5
+            }
+          ]
+        },
+        {
+          "line": "\u215b cup +1 Tbsp brown sugar",
+          "components": [
+            {
+              "fdc": 168833,
+              "portion": 83855,
+              "factor": 0.1875
+            }
+          ]
+        },
+        {
+          "line": "1 cup water",
+          "excluded": "Cooking water; macronutrient free; mineral content not measured."
+        },
+        {
+          "line": "\u00bd cup +1 Tbsp white vinegar",
+          "components": [
+            {
+              "fdc": 172237,
+              "portion": 90136,
+              "factor": 9
+            }
+          ]
+        },
+        {
+          "line": "14\u00bd oz catsup",
+          "components": [
+            {
+              "fdc": 168556,
+              "mass": {
+                "amount": 14.5,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "14 oz canned no-salt-added tomato paste",
+          "components": [
+            {
+              "fdc": 170459,
+              "mass": {
+                "amount": 14,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "2 oz chopped fresh green onions tops and bottoms",
+          "components": [
+            {
+              "fdc": 170005,
+              "mass": {
+                "amount": 2,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "2 lb 13 oz whole grain hamburger buns, 25 at least 1.8 oz",
+          "components": [
+            {
+              "fdc": 174090,
+              "mass": {
+                "amount": 45,
+                "unit": "oz"
+              }
+            }
+          ]
+        }
+      ],
+      "method": {
+        "rawFdc": 174030,
+        "cookedFdc": 171794,
+        "yieldFraction": 0.69,
+        "fatLossGPer100g": 1.39,
+        "ndbYield": "23565",
+        "kind": "mixed meats drained; beef method-only subtotal; turkey raw retention scenario only"
+      },
+      "officialHold": "Turkey and beef are drained together; SR cooked turkey crumble lacks matching raw-to-cooked yield in USDA table. Raw turkey retention used only as scenario; complete method-aware label not scorable.",
+      "assumptions": "25 servings. Beef 90/10 and turkey 85/15 maximum endpoints; generic ketchup and whole wheat rolls. Ground beef cooked crumbles using USDA low-fat method yield; turkey remains raw input in scenario, not a validated retained amount. No arbitrary turkey yield interpolation.",
+      "source": "https://theicn.org/cnrb/pdfs/cacfp/Sloppy-Joe-on-a-Roll_25-50_centers.pdf",
+      "yield": "25",
+      "portionCount": 25,
+      "servingDescription": "1 of 25 published portions",
+      "sourceSha256": "d92a8a02fbd1149fd3c5e1ec4d4eb223a0dd8d9b6427e165000db6de7efd0c85",
+      "reference": {
+        "Calories": 260.0,
+        "Fat": 7.0,
+        "Saturated Fat": 2.0,
+        "Sodium": 420.0,
+        "Carbohydrates": 32.0,
+        "Fiber": 2.0,
+        "Protein": 17.0
+      }
+    },
+    "meatball-madness": {
+      "title": "Meatball Madness",
+      "items": [
+        {
+          "line": "2 qt water",
+          "excluded": "Cooking water; macronutrient free; mineral content not measured."
+        },
+        {
+          "line": "1\u00be cups nonfat milk",
+          "components": [
+            {
+              "fdc": 171269,
+              "portion": 88325,
+              "factor": 1.75
+            }
+          ]
+        },
+        {
+          "line": "1 lb 5 oz instant potato flakes",
+          "components": [
+            {
+              "fdc": 170445,
+              "mass": {
+                "amount": 21,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "3 oz trans-fat-free margarine",
+          "components": [
+            {
+              "fdc": 172371,
+              "mass": {
+                "amount": 3,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "1\u00bc tsp salt",
+          "components": [
+            {
+              "fdc": 173468,
+              "portion": 92594,
+              "factor": 1.25
+            }
+          ]
+        },
+        {
+          "line": "1 lb 13 oz raw ground beef no more than15% fat",
+          "components": [
+            {
+              "fdc": 171796,
+              "mass": {
+                "amount": 29,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "14 oz raw ground turkey no more than15% fat",
+          "components": [
+            {
+              "fdc": 174493,
+              "mass": {
+                "amount": 14,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "\u215b cup instant nonfat dry milk",
+          "components": [
+            {
+              "fdc": 171272,
+              "portion": 88333,
+              "factor": 0.125
+            }
+          ]
+        },
+        {
+          "line": "1 lb 1 oz egg whites",
+          "components": [
+            {
+              "fdc": 172183,
+              "mass": {
+                "amount": 17,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "1 lb rolled quick oats dry",
+          "components": [
+            {
+              "fdc": 173904,
+              "mass": {
+                "amount": 16,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "4 oz canned no-salt-added tomato paste",
+          "components": [
+            {
+              "fdc": 170459,
+              "mass": {
+                "amount": 4,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "6 oz finely chopped fresh onion",
+          "components": [
+            {
+              "fdc": 170000,
+              "mass": {
+                "amount": 6,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "5 oz fresh diced celery",
+          "components": [
+            {
+              "fdc": 169988,
+              "mass": {
+                "amount": 5,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "8 oz fresh green bell peppers",
+          "components": [
+            {
+              "fdc": 170427,
+              "mass": {
+                "amount": 8,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "5 oz shredded fresh carrots",
+          "components": [
+            {
+              "fdc": 170393,
+              "mass": {
+                "amount": 5,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "\u00bc tsp ground black or white pepper",
+          "components": [
+            {
+              "fdc": 170931,
+              "portion": 87560,
+              "factor": 0.25
+            }
+          ]
+        },
+        {
+          "line": "2 tsp salt",
+          "components": [
+            {
+              "fdc": 173468,
+              "portion": 92594,
+              "factor": 2
+            }
+          ]
+        },
+        {
+          "line": "1 Tbsp 1 tsp garlic powder",
+          "components": [
+            {
+              "fdc": 171325,
+              "portion": 88439,
+              "factor": 4
+            }
+          ]
+        },
+        {
+          "line": "1 Tbsp 1\u00bd tsp celery seed",
+          "components": [
+            {
+              "fdc": 170920,
+              "portion": 87538,
+              "factor": 4.5
+            }
+          ]
+        },
+        {
+          "line": "Unmeasured pan-release spray",
+          "excluded": "Fat/energy contribution unknown",
+          "mask": [
+            "Calories",
+            "Fat",
+            "Saturated Fat"
+          ]
+        }
+      ],
+      "method": {
+        "kind": "baked mixed meat cups; fat retention not established"
+      },
+      "assumptions": "Full 25-serving quantities readable in PDF. Select 85/15 beef and turkey max-fat endpoints, regular nonfat instant milk, generic fresh egg whites, trans-fat-free branded margarine proxy Smart Balance. Raw retained-fat scenario only (no draining stated). Two cups per serving, unspecified baked fat drippings and spray; source meatball scoop/mashed potato scoop volumes vs ounces are questionable.",
+      "source": "https://theicn.org/cnrb/pdfs/cacfp/Meatball_Madness_25-50_F.pdf",
+      "yield": "25",
+      "portionCount": 25,
+      "servingDescription": "1 of 25 published portions",
+      "sourceSha256": "b2d0329c251155572de8eb53b592e9e54e38116a8d05a5287047b3c2cf076871",
+      "reference": {
+        "Calories": 272.0,
+        "Fat": 7.0,
+        "Saturated Fat": 2.0,
+        "Sodium": 437.0,
+        "Carbohydrates": 36.0,
+        "Fiber": 5.0,
+        "Protein": 17.0
+      }
+    },
+    "white-chicken-chili": {
+      "title": "White Chicken Chili",
+      "items": [
+        {
+          "line": "7 lb 8 oz boneless skinless chicken breast",
+          "components": [
+            {
+              "fdc": 171077,
+              "mass": {
+                "amount": 120,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "2 oz olive oil",
+          "components": [
+            {
+              "fdc": 171413,
+              "mass": {
+                "amount": 2,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "2 lb 2\u00bd oz chopped onion",
+          "components": [
+            {
+              "fdc": 170000,
+              "mass": {
+                "amount": 34.5,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "\u00bd oz minced garlic",
+          "components": [
+            {
+              "fdc": 169230,
+              "mass": {
+                "amount": 0.5,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "14 lb low-sodium chicken broth",
+          "components": [
+            {
+              "fdc": 171609,
+              "mass": {
+                "amount": 224,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "1 lb 8 oz white skim milk",
+          "components": [
+            {
+              "fdc": 171269,
+              "mass": {
+                "amount": 24,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "1 lb 8 oz canned green chilies",
+          "components": [
+            {
+              "fdc": 170426,
+              "mass": {
+                "amount": 24,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "16\u00bd lb canned and drained great northern beans",
+          "components": [
+            {
+              "fdc": 175192,
+              "mass": {
+                "amount": 264,
+                "unit": "oz"
+              },
+              "mask": [
+                "Sodium"
+              ]
+            }
+          ]
+        },
+        {
+          "line": "0.8 oz cumin",
+          "components": [
+            {
+              "fdc": 170923,
+              "mass": {
+                "amount": 0.8,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "\u00bd oz dried ground oregano",
+          "components": [
+            {
+              "fdc": 171328,
+              "mass": {
+                "amount": 0.5,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "1 tsp cayenne pepper",
+          "components": [
+            {
+              "fdc": 170932,
+              "portion": 87564,
+              "factor": 1
+            }
+          ]
+        }
+      ],
+      "method": {
+        "kind": "skinless breast baked then diced; no liquid disposition documented"
+      },
+      "officialHold": "Source says 50 one-cup servings but printed cooked yield is 1 gal 2 qt (24 cups) and 14 lb 2.2 oz, materially incompatible with listed batch ingredients; no reliable serving denominator.",
+      "holdBoth": true,
+      "assumptions": "Iowa state-developed USDA recipe, 50 portions. Exact batch weights. Generic canned beans FDC not specified drained or label sodium; sodium withheld for beans, macros approximate. Raw boneless skinless breast retained-input assumption; baked separately no statement whether pan juices used; no matched exact skinless-breast yield in retrieved table. No spray stated.",
+      "source": "https://theicn.org/cnrb/pdfs/state_developed_recipes/iowa/White-Chicken-Chili-Recipe.pdf",
+      "yield": "50",
+      "portionCount": 50,
+      "servingDescription": "1 of 50 published portions",
+      "sourceSha256": "1cd49d03a33a37ba44a922f497962153f147ebd649dcfbb31142330fc9744513",
+      "reference": {
+        "Calories": 259.0,
+        "Fat": 3.0,
+        "Saturated Fat": 1.0,
+        "Sodium": 403.0,
+        "Carbohydrates": 36.0,
+        "Fiber": 6.0,
+        "Protein": 18.0
+      }
+    },
+    "barbecued-chicken": {
+      "title": "Barbecued Chicken",
+      "items": [
+        {
+          "line": "3 oz fresh chopped onion",
+          "components": [
+            {
+              "fdc": 170000,
+              "mass": {
+                "amount": 3,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "1 Tbsp paprika",
+          "components": [
+            {
+              "fdc": 171329,
+              "portion": 88448,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "1\u00bd tsp chili powder",
+          "components": [
+            {
+              "fdc": 171319,
+              "portion": 88427,
+              "factor": 1.5
+            }
+          ]
+        },
+        {
+          "line": "1 lb 12 oz catsup",
+          "components": [
+            {
+              "fdc": 168556,
+              "mass": {
+                "amount": 28,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "\u00bd tsp garlic powder",
+          "components": [
+            {
+              "fdc": 171325,
+              "portion": 88439,
+              "factor": 0.5
+            }
+          ]
+        },
+        {
+          "line": "6 oz packed brown sugar",
+          "components": [
+            {
+              "fdc": 168833,
+              "mass": {
+                "amount": 6,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "\u00bc cup Worcestershire sauce",
+          "components": [
+            {
+              "fdc": 171610,
+              "portion": 89071,
+              "factor": 0.25
+            }
+          ]
+        },
+        {
+          "line": "1 tsp ground black pepper",
+          "components": [
+            {
+              "fdc": 170931,
+              "portion": 87560,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "2 Tbsp salt-free seasoning",
+          "excluded": "Blend unspecified.",
+          "mask": [
+            "Calories",
+            "Protein",
+            "Fat",
+            "Carbohydrates",
+            "Sodium",
+            "Fiber",
+            "Saturated Fat"
+          ]
+        },
+        {
+          "line": "12 lb whole raw chicken cut up into 8 pieces, as-purchased bone-in",
+          "components": [
+            {
+              "fdc": 171447,
+              "portion": 88745,
+              "factor": 12
+            }
+          ]
+        },
+        {
+          "line": "Unmeasured pan-release spray",
+          "excluded": "Fat/energy contribution unknown",
+          "mask": [
+            "Calories",
+            "Fat",
+            "Saturated Fat"
+          ]
+        }
+      ],
+      "method": {
+        "rawFdc": 171447,
+        "cookedFdc": 171450,
+        "rawPortion": 88745,
+        "cookedPortion": 88755,
+        "kind": "whole RTC chicken edible portion mapping via linked USDA 1 lb AP portions"
+      },
+      "officialHold": "Part distribution, sauce retention, unknown salt-free blend and spray prevent a complete verified label. Generic whole-bird edible yield and all sauce known subtotal is illustrative.",
+      "assumptions": "Source 25 portions vary by bird part (breast, drumstick+wing, thigh+back). Raw FDC 276g edible per 1lb RTC; roasted 178g edible per 1lb RTC; generic meat+skin average portion, not actual part distribution. Brush sauce before bake; amount remaining on pan unknown. Unmeasured blend and spray omitted from subtotal.",
+      "source": "https://theicn.org/cnrb/pdfs/cacfp/Barbecued-Chicken_25-50.pdf",
+      "yield": "25",
+      "portionCount": 25,
+      "servingDescription": "1 of 25 published portions",
+      "sourceSha256": "c28fa59f038427b117343600a5eebc7e9b7595854f121a9431ad83d3e30559bd",
+      "reference": {
+        "Calories": 151.0,
+        "Fat": 6.0,
+        "Saturated Fat": 2.0,
+        "Sodium": 352.0,
+        "Carbohydrates": 16.0,
+        "Fiber": 0.0,
+        "Protein": 8.0
+      }
+    },
+    "pork-pizza": {
+      "title": "Pizza Cup With Ground Pork Topping",
+      "items": [
+        {
+          "line": "2 lb 2 oz raw ground pork, no more than15% fat",
+          "excluded": "SR 84/16 ground pork exceeds stipulated fat; 96/4 not equivalent. No exact 85/15 pork formulation; omit rather than invent.",
+          "mask": [
+            "Calories",
+            "Protein",
+            "Fat",
+            "Carbohydrates",
+            "Sodium",
+            "Fiber",
+            "Saturated Fat"
+          ]
+        },
+        {
+          "line": "2 lb whole wheat flour",
+          "components": [
+            {
+              "fdc": 168893,
+              "mass": {
+                "amount": 32,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "1 lb 10 oz enriched bread flour",
+          "components": [
+            {
+              "fdc": 168896,
+              "mass": {
+                "amount": 26,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "4 oz active dry yeast",
+          "components": [
+            {
+              "fdc": 175043,
+              "mass": {
+                "amount": 4,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "4 oz sugar",
+          "components": [
+            {
+              "fdc": 169655,
+              "mass": {
+                "amount": 4,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "2 tsp salt",
+          "components": [
+            {
+              "fdc": 173468,
+              "portion": 92594,
+              "factor": 2
+            }
+          ]
+        },
+        {
+          "line": "2 Tbsp +2 tsp dried oregano",
+          "components": [
+            {
+              "fdc": 171328,
+              "portion": 88445,
+              "factor": 8
+            }
+          ]
+        },
+        {
+          "line": "1 qt 1 cup water",
+          "excluded": "Cooking water; macronutrient free; mineral content not measured."
+        },
+        {
+          "line": "\u00bc cup canola oil",
+          "components": [
+            {
+              "fdc": 172336,
+              "portion": 90375,
+              "factor": 0.25
+            }
+          ]
+        },
+        {
+          "line": "1 lb 8 oz diced fresh red bell peppers",
+          "components": [
+            {
+              "fdc": 170108,
+              "mass": {
+                "amount": 24,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "1 lb chopped fresh onion",
+          "components": [
+            {
+              "fdc": 170000,
+              "mass": {
+                "amount": 16,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "1 lb 14 oz shredded low-fat low-moisture part-skim mozzarella",
+          "components": [
+            {
+              "fdc": 170900,
+              "mass": {
+                "amount": 30,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "Unmeasured pan-release spray",
+          "excluded": "Fat/energy contribution unknown",
+          "mask": [
+            "Calories",
+            "Fat",
+            "Saturated Fat"
+          ]
+        },
+        {
+          "line": "1 lb canned no-salt-added tomato paste",
+          "components": [
+            {
+              "fdc": 170459,
+              "mass": {
+                "amount": 16,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "3 lb 8 oz canned no-salt-added tomato sauce",
+          "components": [
+            {
+              "fdc": 169074,
+              "mass": {
+                "amount": 56,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "2 Tbsp garlic powder",
+          "components": [
+            {
+              "fdc": 171325,
+              "portion": 88440,
+              "factor": 2
+            }
+          ]
+        },
+        {
+          "line": "2 tsp dried basil",
+          "components": [
+            {
+              "fdc": 171317,
+              "portion": 88421,
+              "factor": 2
+            }
+          ]
+        },
+        {
+          "line": "1 tsp ground black or white pepper",
+          "components": [
+            {
+              "fdc": 170931,
+              "portion": 87560,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "2 tsp marjoram",
+          "components": [
+            {
+              "fdc": 170928,
+              "portion": 87554,
+              "factor": 2
+            }
+          ]
+        }
+      ],
+      "method": {
+        "kind": "ground pork drained; exact raw/cooked fat class formulation unavailable"
+      },
+      "assumptions": "50 servings. Dry active yeast 4 oz from source, not altered. Pork absent from subtotal due no exact eligible fat formulation; no full label. Generic low-moisture part-skim mozzarella proxy, spray unmeasured.",
+      "source": "https://theicn.org/cnrb/pdfs/schools/Pizza-Cup-with-Ground-Pork-Topping.pdf",
+      "yield": "50",
+      "portionCount": 50,
+      "servingDescription": "1 of 50 published portions",
+      "sourceSha256": "e8b0bf8c9df3991f3db350e11547fda0403016dc8dd6ff32bda79615381a5c46",
+      "reference": {
+        "Calories": 244.0,
+        "Fat": 7.0,
+        "Saturated Fat": 3.0,
+        "Sodium": 320.0,
+        "Carbohydrates": 33.0,
+        "Fiber": 4.0,
+        "Protein": 13.0
+      }
+    },
+    "tilapia": {
+      "title": "Baked Tilapia",
+      "items": [
+        {
+          "line": "Unmeasured pan-release spray",
+          "excluded": "Fat/energy contribution unknown",
+          "mask": [
+            "Calories",
+            "Fat",
+            "Saturated Fat"
+          ]
+        },
+        {
+          "line": "1 lb 2 oz thawed tilapia fish fillets (six at about 3oz)",
+          "components": [
+            {
+              "fdc": 175176,
+              "mass": {
+                "amount": 18,
+                "unit": "oz"
+              }
+            }
+          ]
+        },
+        {
+          "line": "\u2153 cup seasoned whole-wheat breadcrumbs",
+          "excluded": "SR seasoned breadcrumbs not whole wheat; mass and formulation unknown. Retained coating weight unknown.",
+          "mask": [
+            "Calories",
+            "Protein",
+            "Fat",
+            "Carbohydrates",
+            "Sodium",
+            "Fiber",
+            "Saturated Fat"
+          ]
+        },
+        {
+          "line": "1\u00bc tsp dried Herbs de Provence seasoning blend (or Italian seasoning)",
+          "excluded": "No exact source blend or volume conversion in SR archive.",
+          "mask": [
+            "Calories",
+            "Protein",
+            "Fat",
+            "Carbohydrates",
+            "Sodium",
+            "Fiber",
+            "Saturated Fat"
+          ]
+        },
+        {
+          "line": "1 Tbsp +1 tsp reduced-fat mayonnaise",
+          "components": [
+            {
+              "fdc": 173594,
+              "portion": 92896,
+              "factor": 1.3333333333333333
+            }
+          ]
+        }
+      ],
+      "method": {
+        "kind": "baked fish, no measured cooked weight or breading uptake"
+      },
+      "assumptions": "Raw fish and generic light mayonnaise known subtotal; seasoning and breadcrumbs not equivalent to available records, unknown retained coating and spray. Source published carbs 4g, not earlier audit 2g. Complete recipe not scorable.",
+      "source": "https://theicn.org/cnrb/pdfs/CACFP_Lunch-Supper-Recipes(English)21-30/CACFP-Lunch-Supper-Baked-Tilapia-Fish-Fillets-ages6-18.pdf",
+      "yield": "6",
+      "portionCount": 6,
+      "servingDescription": "1 of 6 published portions",
+      "sourceSha256": "a34dc21ba6d2aeb2734f1c3cdebf5926e3f881e6923ad2941032e5a747e78286",
+      "reference": {
+        "Calories": 102.0,
+        "Fat": 2.0,
+        "Saturated Fat": 1.0,
+        "Sodium": 139.0,
+        "Carbohydrates": 4.0,
+        "Fiber": 0.0,
+        "Protein": 16.0
       }
     }
   }

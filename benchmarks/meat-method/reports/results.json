@@ -1,32 +1,32 @@
 {
   "summary": {
-    "recipes": 7,
+    "recipes": 15,
     "raw": {
       "all": {
-        "checks": 47,
-        "available": 30,
-        "strict": 9,
-        "practical": 14
+        "checks": 103,
+        "available": 44,
+        "strict": 13,
+        "practical": 19
       },
       "core": {
-        "checks": 35,
-        "available": 23,
-        "strict": 9,
-        "practical": 10
+        "checks": 75,
+        "available": 33,
+        "strict": 13,
+        "practical": 14
       }
     },
     "primary": {
       "all": {
-        "checks": 47,
-        "available": 30,
-        "strict": 10,
-        "practical": 14
+        "checks": 103,
+        "available": 37,
+        "strict": 13,
+        "practical": 18
       },
       "core": {
-        "checks": 35,
-        "available": 23,
-        "strict": 9,
-        "practical": 10
+        "checks": 75,
+        "available": 28,
+        "strict": 12,
+        "practical": 13
       }
     }
   },
@@ -43,6 +43,7 @@
         "ndbYield": "23575",
         "kind": "drained crumbles"
       },
+      "officialHold": null,
       "reference": {
         "Calories": 277,
         "Fat": 10,
@@ -52,6 +53,8 @@
         "Fiber": 5,
         "Protein": 17
       },
+      "rawMode": "Diagnostic raw-input retention scenario, not validated recipe prediction",
+      "primaryMode": "approximate method-specific cooked input",
       "rawOfficial": {
         "all": {
           "checks": 7,
@@ -70,6 +73,7 @@
             "nutrient": "Calories",
             "actual": null,
             "target": 277,
+            "unavailableReason": "Pan-release cooking spray, amount not specified: Unmeasured spray: fat/energy contribution unknown",
             "strict": null,
             "practical": null
           },
@@ -77,6 +81,7 @@
             "nutrient": "Fat",
             "actual": null,
             "target": 10,
+            "unavailableReason": "Pan-release cooking spray, amount not specified: Unmeasured spray: fat/energy contribution unknown",
             "strict": null,
             "practical": null
           },
@@ -84,6 +89,7 @@
             "nutrient": "Saturated Fat",
             "actual": null,
             "target": 4,
+            "unavailableReason": "Pan-release cooking spray, amount not specified: Unmeasured spray: fat/energy contribution unknown",
             "strict": null,
             "practical": null
           },
@@ -135,6 +141,7 @@
             "nutrient": "Calories",
             "actual": null,
             "target": 277,
+            "unavailableReason": "Pan-release cooking spray, amount not specified: Unmeasured spray: fat/energy contribution unknown",
             "strict": null,
             "practical": null
           },
@@ -142,6 +149,7 @@
             "nutrient": "Fat",
             "actual": null,
             "target": 10,
+            "unavailableReason": "Pan-release cooking spray, amount not specified: Unmeasured spray: fat/energy contribution unknown",
             "strict": null,
             "practical": null
           },
@@ -149,6 +157,7 @@
             "nutrient": "Saturated Fat",
             "actual": null,
             "target": 4,
+            "unavailableReason": "Pan-release cooking spray, amount not specified: Unmeasured spray: fat/energy contribution unknown",
             "strict": null,
             "practical": null
           },
@@ -201,7 +210,7 @@
         "Saturated Fat": 4.29943092490615
       },
       "sprayScenario": {
-        "note": "Illustrative unmeasured spray contribution 0 to 1g oil per serving, not validated range. Not scored as full label.",
+        "note": "Illustrative unmeasured spray contribution 0 to 1g oil per serving; excludes other unknown ingredients and not a validated range. Not scored as full label.",
         "calories": [
           259.79607068315005,
           268.79607068315005
@@ -238,6 +247,7 @@
         "ndbYield": "23565",
         "kind": "drained crumbles"
       },
+      "officialHold": null,
       "reference": {
         "Calories": 202,
         "Fat": 6,
@@ -247,6 +257,8 @@
         "Fiber": 2,
         "Protein": 15
       },
+      "rawMode": "Diagnostic raw-input retention scenario, not validated recipe prediction",
+      "primaryMode": "approximate method-specific cooked input",
       "rawOfficial": {
         "all": {
           "checks": 7,
@@ -423,6 +435,7 @@
         "ndbYield": "23575",
         "kind": "drained crumbles"
       },
+      "officialHold": null,
       "reference": {
         "Calories": 270,
         "Fat": 9,
@@ -432,6 +445,8 @@
         "Fiber": 5,
         "Protein": 21
       },
+      "rawMode": "Diagnostic raw-input retention scenario, not validated recipe prediction",
+      "primaryMode": "approximate method-specific cooked input",
       "rawOfficial": {
         "all": {
           "checks": 7,
@@ -450,6 +465,7 @@
             "nutrient": "Calories",
             "actual": null,
             "target": 270,
+            "unavailableReason": "Pan-release cooking spray, amount not specified: Unmeasured spray: fat/energy contribution unknown",
             "strict": null,
             "practical": null
           },
@@ -457,6 +473,7 @@
             "nutrient": "Fat",
             "actual": null,
             "target": 9,
+            "unavailableReason": "Pan-release cooking spray, amount not specified: Unmeasured spray: fat/energy contribution unknown",
             "strict": null,
             "practical": null
           },
@@ -464,6 +481,7 @@
             "nutrient": "Saturated Fat",
             "actual": null,
             "target": 3,
+            "unavailableReason": "Pan-release cooking spray, amount not specified: Unmeasured spray: fat/energy contribution unknown",
             "strict": null,
             "practical": null
           },
@@ -515,6 +533,7 @@
             "nutrient": "Calories",
             "actual": null,
             "target": 270,
+            "unavailableReason": "Pan-release cooking spray, amount not specified: Unmeasured spray: fat/energy contribution unknown",
             "strict": null,
             "practical": null
           },
@@ -522,6 +541,7 @@
             "nutrient": "Fat",
             "actual": null,
             "target": 9,
+            "unavailableReason": "Pan-release cooking spray, amount not specified: Unmeasured spray: fat/energy contribution unknown",
             "strict": null,
             "practical": null
           },
@@ -529,6 +549,7 @@
             "nutrient": "Saturated Fat",
             "actual": null,
             "target": 3,
+            "unavailableReason": "Pan-release cooking spray, amount not specified: Unmeasured spray: fat/energy contribution unknown",
             "strict": null,
             "practical": null
           },
@@ -581,7 +602,7 @@
         "Saturated Fat": 3.1560355439280814
       },
       "sprayScenario": {
-        "note": "Illustrative unmeasured spray contribution 0 to 1g oil per serving, not validated range. Not scored as full label.",
+        "note": "Illustrative unmeasured spray contribution 0 to 1g oil per serving; excludes other unknown ingredients and not a validated range. Not scored as full label.",
         "calories": [
           258.85312225408,
           267.85312225408
@@ -615,6 +636,7 @@
         "alternativeFdc": 172850,
         "kind": "baked composite, no draining stated"
       },
+      "officialHold": null,
       "reference": {
         "Calories": 62,
         "Fat": 2,
@@ -622,6 +644,8 @@
         "Carbohydrates": 2,
         "Protein": 10
       },
+      "rawMode": "Diagnostic raw-input retention scenario, not validated recipe prediction",
+      "primaryMode": "reviewed raw-retained ingredient assumption",
       "rawOfficial": {
         "all": {
           "checks": 5,
@@ -640,6 +664,7 @@
             "nutrient": "Calories",
             "actual": null,
             "target": 62,
+            "unavailableReason": "Pan-release cooking spray, amount not specified: Unmeasured spray: fat/energy contribution unknown",
             "strict": null,
             "practical": null
           },
@@ -647,6 +672,7 @@
             "nutrient": "Fat",
             "actual": null,
             "target": 2,
+            "unavailableReason": "Pan-release cooking spray, amount not specified: Unmeasured spray: fat/energy contribution unknown",
             "strict": null,
             "practical": null
           },
@@ -691,6 +717,7 @@
             "nutrient": "Calories",
             "actual": null,
             "target": 62,
+            "unavailableReason": "Pan-release cooking spray, amount not specified: Unmeasured spray: fat/energy contribution unknown",
             "strict": null,
             "practical": null
           },
@@ -698,6 +725,7 @@
             "nutrient": "Fat",
             "actual": null,
             "target": 2,
+            "unavailableReason": "Pan-release cooking spray, amount not specified: Unmeasured spray: fat/energy contribution unknown",
             "strict": null,
             "practical": null
           },
@@ -743,7 +771,7 @@
         "Saturated Fat": 0.40020403871000015
       },
       "sprayScenario": {
-        "note": "Illustrative unmeasured spray contribution 0 to 1g oil per serving, not validated range. Not scored as full label.",
+        "note": "Illustrative unmeasured spray contribution 0 to 1g oil per serving; excludes other unknown ingredients and not a validated range. Not scored as full label.",
         "calories": [
           85.717745547,
           94.717745547
@@ -774,6 +802,7 @@
         "ndbYield": "23566",
         "kind": "illustrative baked plain meat loaf sensitivity only"
       },
+      "officialHold": null,
       "reference": {
         "Calories": 123,
         "Fat": 5,
@@ -783,6 +812,8 @@
         "Fiber": 0,
         "Protein": 12
       },
+      "rawMode": "Diagnostic raw-input retention scenario, not validated recipe prediction",
+      "primaryMode": "reviewed raw-retained ingredient assumption",
       "rawOfficial": {
         "all": {
           "checks": 7,
@@ -801,6 +832,7 @@
             "nutrient": "Calories",
             "actual": null,
             "target": 123,
+            "unavailableReason": "Pan-release cooking spray, amount not specified: Unmeasured spray: fat/energy contribution unknown",
             "strict": null,
             "practical": null
           },
@@ -808,6 +840,7 @@
             "nutrient": "Fat",
             "actual": null,
             "target": 5,
+            "unavailableReason": "Pan-release cooking spray, amount not specified: Unmeasured spray: fat/energy contribution unknown",
             "strict": null,
             "practical": null
           },
@@ -815,6 +848,7 @@
             "nutrient": "Saturated Fat",
             "actual": null,
             "target": 2,
+            "unavailableReason": "Pan-release cooking spray, amount not specified: Unmeasured spray: fat/energy contribution unknown",
             "strict": null,
             "practical": null
           },
@@ -866,6 +900,7 @@
             "nutrient": "Calories",
             "actual": null,
             "target": 123,
+            "unavailableReason": "Pan-release cooking spray, amount not specified: Unmeasured spray: fat/energy contribution unknown",
             "strict": null,
             "practical": null
           },
@@ -873,6 +908,7 @@
             "nutrient": "Fat",
             "actual": null,
             "target": 5,
+            "unavailableReason": "Pan-release cooking spray, amount not specified: Unmeasured spray: fat/energy contribution unknown",
             "strict": null,
             "practical": null
           },
@@ -880,6 +916,7 @@
             "nutrient": "Saturated Fat",
             "actual": null,
             "target": 2,
+            "unavailableReason": "Pan-release cooking spray, amount not specified: Unmeasured spray: fat/energy contribution unknown",
             "strict": null,
             "practical": null
           },
@@ -932,7 +969,7 @@
         "Saturated Fat": 2.6017696712375
       },
       "sprayScenario": {
-        "note": "Illustrative unmeasured spray contribution 0 to 1g oil per serving, not validated range. Not scored as full label.",
+        "note": "Illustrative unmeasured spray contribution 0 to 1g oil per serving; excludes other unknown ingredients and not a validated range. Not scored as full label.",
         "calories": [
           143.08997765,
           152.08997765
@@ -964,6 +1001,7 @@
       "method": {
         "kind": "non-meat control"
       },
+      "officialHold": null,
       "reference": {
         "Calories": 107,
         "Fat": 3,
@@ -973,6 +1011,8 @@
         "Fiber": 2,
         "Protein": 3
       },
+      "rawMode": "Diagnostic raw-input retention scenario, not validated recipe prediction",
+      "primaryMode": "reviewed raw-retained ingredient assumption",
       "rawOfficial": {
         "all": {
           "checks": 7,
@@ -991,6 +1031,7 @@
             "nutrient": "Calories",
             "actual": null,
             "target": 107,
+            "unavailableReason": "Pan-release cooking spray, amount not specified: Unmeasured spray: fat/energy contribution unknown",
             "strict": null,
             "practical": null
           },
@@ -998,6 +1039,7 @@
             "nutrient": "Fat",
             "actual": null,
             "target": 3,
+            "unavailableReason": "Pan-release cooking spray, amount not specified: Unmeasured spray: fat/energy contribution unknown",
             "strict": null,
             "practical": null
           },
@@ -1005,6 +1047,7 @@
             "nutrient": "Saturated Fat",
             "actual": null,
             "target": 0,
+            "unavailableReason": "Pan-release cooking spray, amount not specified: Unmeasured spray: fat/energy contribution unknown",
             "strict": null,
             "practical": null
           },
@@ -1056,6 +1099,7 @@
             "nutrient": "Calories",
             "actual": null,
             "target": 107,
+            "unavailableReason": "Pan-release cooking spray, amount not specified: Unmeasured spray: fat/energy contribution unknown",
             "strict": null,
             "practical": null
           },
@@ -1063,6 +1107,7 @@
             "nutrient": "Fat",
             "actual": null,
             "target": 3,
+            "unavailableReason": "Pan-release cooking spray, amount not specified: Unmeasured spray: fat/energy contribution unknown",
             "strict": null,
             "practical": null
           },
@@ -1070,6 +1115,7 @@
             "nutrient": "Saturated Fat",
             "actual": null,
             "target": 0,
+            "unavailableReason": "Pan-release cooking spray, amount not specified: Unmeasured spray: fat/energy contribution unknown",
             "strict": null,
             "practical": null
           },
@@ -1122,7 +1168,7 @@
         "Saturated Fat": 0.37003647784050003
       },
       "sprayScenario": {
-        "note": "Illustrative unmeasured spray contribution 0 to 1g oil per serving, not validated range. Not scored as full label.",
+        "note": "Illustrative unmeasured spray contribution 0 to 1g oil per serving; excludes other unknown ingredients and not a validated range. Not scored as full label.",
         "calories": [
           107.32830316650002,
           116.32830316650002
@@ -1142,6 +1188,7 @@
       "method": {
         "kind": "non-meat control"
       },
+      "officialHold": null,
       "reference": {
         "Calories": 191,
         "Fat": 11,
@@ -1151,6 +1198,8 @@
         "Fiber": 2,
         "Protein": 5
       },
+      "rawMode": "Diagnostic raw-input retention scenario, not validated recipe prediction",
+      "primaryMode": "reviewed raw-retained ingredient assumption",
       "rawOfficial": {
         "all": {
           "checks": 7,
@@ -1169,6 +1218,7 @@
             "nutrient": "Calories",
             "actual": null,
             "target": 191,
+            "unavailableReason": "Pan-release cooking spray, amount not specified: Unmeasured spray: fat/energy contribution unknown",
             "strict": null,
             "practical": null
           },
@@ -1176,6 +1226,7 @@
             "nutrient": "Fat",
             "actual": null,
             "target": 11,
+            "unavailableReason": "Pan-release cooking spray, amount not specified: Unmeasured spray: fat/energy contribution unknown",
             "strict": null,
             "practical": null
           },
@@ -1183,6 +1234,7 @@
             "nutrient": "Saturated Fat",
             "actual": null,
             "target": 1,
+            "unavailableReason": "Pan-release cooking spray, amount not specified: Unmeasured spray: fat/energy contribution unknown",
             "strict": null,
             "practical": null
           },
@@ -1234,6 +1286,7 @@
             "nutrient": "Calories",
             "actual": null,
             "target": 191,
+            "unavailableReason": "Pan-release cooking spray, amount not specified: Unmeasured spray: fat/energy contribution unknown",
             "strict": null,
             "practical": null
           },
@@ -1241,6 +1294,7 @@
             "nutrient": "Fat",
             "actual": null,
             "target": 11,
+            "unavailableReason": "Pan-release cooking spray, amount not specified: Unmeasured spray: fat/energy contribution unknown",
             "strict": null,
             "practical": null
           },
@@ -1248,6 +1302,7 @@
             "nutrient": "Saturated Fat",
             "actual": null,
             "target": 1,
+            "unavailableReason": "Pan-release cooking spray, amount not specified: Unmeasured spray: fat/energy contribution unknown",
             "strict": null,
             "practical": null
           },
@@ -1300,7 +1355,7 @@
         "Saturated Fat": 1.9754509735562502
       },
       "sprayScenario": {
-        "note": "Illustrative unmeasured spray contribution 0 to 1g oil per serving, not validated range. Not scored as full label.",
+        "note": "Illustrative unmeasured spray contribution 0 to 1g oil per serving; excludes other unknown ingredients and not a validated range. Not scored as full label.",
         "calories": [
           188.50951389166673,
           197.50951389166673
@@ -1308,6 +1363,1553 @@
         "fat": [
           11.022520593750002,
           12.022520593750002
+        ]
+      },
+      "lossOnlySensitivity": null,
+      "alternateKnownSubtotal": null
+    },
+    {
+      "id": "taco-pie",
+      "title": "Beef Taco Pie",
+      "assumptions": "50-serving column. Brown parboiled rice branded SR record as proxy, 90/10 beef pan-browned/drained. Dried ancho pepper by weight first listed, cumin seed ground-volume proxy. Generic salsa used for non-sodium inputs; low-sodium product not verified so sodium masked. Tortilla and cheese generic. Spray unspecified.",
+      "method": {
+        "rawFdc": 174030,
+        "cookedFdc": 171794,
+        "yieldFraction": 0.69,
+        "fatLossGPer100g": 1.39,
+        "ndbYield": "23565",
+        "kind": "drained crumbles"
+      },
+      "officialHold": null,
+      "reference": {
+        "Calories": 271,
+        "Fat": 8,
+        "Saturated Fat": 3,
+        "Sodium": 392,
+        "Carbohydrates": 39,
+        "Fiber": 4,
+        "Protein": 16
+      },
+      "rawMode": "Diagnostic raw-input retention scenario, not validated recipe prediction",
+      "primaryMode": "approximate method-specific cooked input",
+      "rawOfficial": {
+        "all": {
+          "checks": 7,
+          "available": 3,
+          "strict": 0,
+          "practical": 1
+        },
+        "core": {
+          "checks": 5,
+          "available": 2,
+          "strict": 0,
+          "practical": 0
+        },
+        "checks": [
+          {
+            "nutrient": "Calories",
+            "actual": null,
+            "target": 271,
+            "unavailableReason": "Unmeasured pan-release spray: Fat/energy contribution unknown",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Fat",
+            "actual": null,
+            "target": 8,
+            "unavailableReason": "Unmeasured pan-release spray: Fat/energy contribution unknown",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Saturated Fat",
+            "actual": null,
+            "target": 3,
+            "unavailableReason": "Unmeasured pan-release spray: Fat/energy contribution unknown",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Sodium",
+            "actual": null,
+            "target": 392,
+            "unavailableReason": "2 lb 3 oz canned low-sodium salsa: nutrient-specific proxy is not equivalent to specified formulation",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Carbohydrates",
+            "actual": 36.643,
+            "target": 39,
+            "strict": false,
+            "practical": false
+          },
+          {
+            "nutrient": "Fiber",
+            "actual": 3.69,
+            "target": 4,
+            "strict": false,
+            "practical": true
+          },
+          {
+            "nutrient": "Protein",
+            "actual": 17.406,
+            "target": 16,
+            "strict": false,
+            "practical": false
+          }
+        ]
+      },
+      "primaryOfficial": {
+        "all": {
+          "checks": 7,
+          "available": 3,
+          "strict": 0,
+          "practical": 1
+        },
+        "core": {
+          "checks": 5,
+          "available": 2,
+          "strict": 0,
+          "practical": 0
+        },
+        "checks": [
+          {
+            "nutrient": "Calories",
+            "actual": null,
+            "target": 271,
+            "unavailableReason": "Unmeasured pan-release spray: Fat/energy contribution unknown",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Fat",
+            "actual": null,
+            "target": 8,
+            "unavailableReason": "Unmeasured pan-release spray: Fat/energy contribution unknown",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Saturated Fat",
+            "actual": null,
+            "target": 3,
+            "unavailableReason": "Unmeasured pan-release spray: Fat/energy contribution unknown",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Sodium",
+            "actual": null,
+            "target": 392,
+            "unavailableReason": "2 lb 3 oz canned low-sodium salsa: nutrient-specific proxy is not equivalent to specified formulation",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Carbohydrates",
+            "actual": 36.643,
+            "target": 39,
+            "strict": false,
+            "practical": false
+          },
+          {
+            "nutrient": "Fiber",
+            "actual": 3.69,
+            "target": 4,
+            "strict": false,
+            "practical": true
+          },
+          {
+            "nutrient": "Protein",
+            "actual": 17.209,
+            "target": 16,
+            "strict": false,
+            "practical": false
+          }
+        ]
+      },
+      "rawKnownSubtotal": {
+        "Calories": 292.5185739705417,
+        "Protein": 17.406358083882502,
+        "Fat": 8.50788222549375,
+        "Carbohydrates": 36.64250089321042,
+        "Sodium": 368.58330130008335,
+        "Fiber": 3.6900757244375004,
+        "Saturated Fat": 3.402126620723875
+      },
+      "primaryKnownSubtotal": {
+        "Calories": 283.2981750693667,
+        "Protein": 17.209425286542377,
+        "Fat": 7.6058820462828525,
+        "Carbohydrates": 36.64250089321042,
+        "Sodium": 365.40146422262586,
+        "Fiber": 3.6900757244375004,
+        "Saturated Fat": 3.041987433122605
+      },
+      "sprayScenario": {
+        "note": "Illustrative unmeasured spray contribution 0 to 1g oil per serving; excludes other unknown ingredients and not a validated range. Not scored as full label.",
+        "calories": [
+          283.2981750693667,
+          292.2981750693667
+        ],
+        "fat": [
+          7.6058820462828525,
+          8.605882046282852
+        ]
+      },
+      "lossOnlySensitivity": {
+        "kind": "separate illustrative fat-loss-only calculation from known raw input subtotal; no cooked record mixed; 9kcal/g nominal fat loss and raw saturated-fat proportion (not measured)",
+        "lossPerServingG": 0.7408297383025,
+        "knownSubtotal": {
+          "Calories": 285.8511063258192,
+          "Protein": 17.406358083882502,
+          "Fat": 7.7670524871912505,
+          "Carbohydrates": 36.64250089321042,
+          "Sodium": 368.58330130008335,
+          "Fiber": 3.6900757244375004,
+          "Saturated Fat": 3.1112027824924833
+        }
+      },
+      "alternateKnownSubtotal": null
+    },
+    {
+      "id": "fajitas",
+      "title": "Chicken Fajitas",
+      "assumptions": "Specified alternative ¼ cup lime juice used explicitly. Main chicken strips and ground ancho powder unknown, no full recipe label; subtotal excludes these. Weight precedence for conflicting tortilla 25 x 1oz vs 37.5oz. Salsa generic and sodium unknown. Drained tomato proxy not exact.",
+      "method": {
+        "kind": "processed cooked poultry, unresolved primary identity"
+      },
+      "officialHold": null,
+      "reference": {
+        "Calories": 267,
+        "Fat": 6,
+        "Saturated Fat": 2,
+        "Sodium": 415,
+        "Carbohydrates": 28,
+        "Fiber": 4,
+        "Protein": 17
+      },
+      "rawMode": "Diagnostic raw-input retention scenario, not validated recipe prediction",
+      "primaryMode": "reviewed raw-retained ingredient assumption",
+      "rawOfficial": {
+        "all": {
+          "checks": 7,
+          "available": 0,
+          "strict": 0,
+          "practical": 0
+        },
+        "core": {
+          "checks": 5,
+          "available": 0,
+          "strict": 0,
+          "practical": 0
+        },
+        "checks": [
+          {
+            "nutrient": "Calories",
+            "actual": null,
+            "target": 267,
+            "unavailableReason": "3 lb 4 oz frozen cooked chicken strips thawed: Processed strips unspecified brand, cooking/formulation unknown; cannot map as plain breast. | 3 Tbsp ancho chili powder OR Mexican seasoning mix: Volume-to-mass for dried whole ancho is not equivalent to ground powder; no exact portion.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Fat",
+            "actual": null,
+            "target": 6,
+            "unavailableReason": "3 lb 4 oz frozen cooked chicken strips thawed: Processed strips unspecified brand, cooking/formulation unknown; cannot map as plain breast. | 3 Tbsp ancho chili powder OR Mexican seasoning mix: Volume-to-mass for dried whole ancho is not equivalent to ground powder; no exact portion.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Saturated Fat",
+            "actual": null,
+            "target": 2,
+            "unavailableReason": "3 lb 4 oz frozen cooked chicken strips thawed: Processed strips unspecified brand, cooking/formulation unknown; cannot map as plain breast. | 3 Tbsp ancho chili powder OR Mexican seasoning mix: Volume-to-mass for dried whole ancho is not equivalent to ground powder; no exact portion.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Sodium",
+            "actual": null,
+            "target": 415,
+            "unavailableReason": "3 lb 4 oz frozen cooked chicken strips thawed: Processed strips unspecified brand, cooking/formulation unknown; cannot map as plain breast. | 3 Tbsp ancho chili powder OR Mexican seasoning mix: Volume-to-mass for dried whole ancho is not equivalent to ground powder; no exact portion. | 8 oz canned low-sodium salsa: nutrient-specific proxy is not equivalent to specified formulation",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Carbohydrates",
+            "actual": null,
+            "target": 28,
+            "unavailableReason": "3 lb 4 oz frozen cooked chicken strips thawed: Processed strips unspecified brand, cooking/formulation unknown; cannot map as plain breast. | 3 Tbsp ancho chili powder OR Mexican seasoning mix: Volume-to-mass for dried whole ancho is not equivalent to ground powder; no exact portion.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Fiber",
+            "actual": null,
+            "target": 4,
+            "unavailableReason": "3 lb 4 oz frozen cooked chicken strips thawed: Processed strips unspecified brand, cooking/formulation unknown; cannot map as plain breast. | 3 Tbsp ancho chili powder OR Mexican seasoning mix: Volume-to-mass for dried whole ancho is not equivalent to ground powder; no exact portion.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Protein",
+            "actual": null,
+            "target": 17,
+            "unavailableReason": "3 lb 4 oz frozen cooked chicken strips thawed: Processed strips unspecified brand, cooking/formulation unknown; cannot map as plain breast. | 3 Tbsp ancho chili powder OR Mexican seasoning mix: Volume-to-mass for dried whole ancho is not equivalent to ground powder; no exact portion.",
+            "strict": null,
+            "practical": null
+          }
+        ]
+      },
+      "primaryOfficial": {
+        "all": {
+          "checks": 7,
+          "available": 0,
+          "strict": 0,
+          "practical": 0
+        },
+        "core": {
+          "checks": 5,
+          "available": 0,
+          "strict": 0,
+          "practical": 0
+        },
+        "checks": [
+          {
+            "nutrient": "Calories",
+            "actual": null,
+            "target": 267,
+            "unavailableReason": "3 lb 4 oz frozen cooked chicken strips thawed: Processed strips unspecified brand, cooking/formulation unknown; cannot map as plain breast. | 3 Tbsp ancho chili powder OR Mexican seasoning mix: Volume-to-mass for dried whole ancho is not equivalent to ground powder; no exact portion.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Fat",
+            "actual": null,
+            "target": 6,
+            "unavailableReason": "3 lb 4 oz frozen cooked chicken strips thawed: Processed strips unspecified brand, cooking/formulation unknown; cannot map as plain breast. | 3 Tbsp ancho chili powder OR Mexican seasoning mix: Volume-to-mass for dried whole ancho is not equivalent to ground powder; no exact portion.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Saturated Fat",
+            "actual": null,
+            "target": 2,
+            "unavailableReason": "3 lb 4 oz frozen cooked chicken strips thawed: Processed strips unspecified brand, cooking/formulation unknown; cannot map as plain breast. | 3 Tbsp ancho chili powder OR Mexican seasoning mix: Volume-to-mass for dried whole ancho is not equivalent to ground powder; no exact portion.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Sodium",
+            "actual": null,
+            "target": 415,
+            "unavailableReason": "3 lb 4 oz frozen cooked chicken strips thawed: Processed strips unspecified brand, cooking/formulation unknown; cannot map as plain breast. | 3 Tbsp ancho chili powder OR Mexican seasoning mix: Volume-to-mass for dried whole ancho is not equivalent to ground powder; no exact portion. | 8 oz canned low-sodium salsa: nutrient-specific proxy is not equivalent to specified formulation",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Carbohydrates",
+            "actual": null,
+            "target": 28,
+            "unavailableReason": "3 lb 4 oz frozen cooked chicken strips thawed: Processed strips unspecified brand, cooking/formulation unknown; cannot map as plain breast. | 3 Tbsp ancho chili powder OR Mexican seasoning mix: Volume-to-mass for dried whole ancho is not equivalent to ground powder; no exact portion.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Fiber",
+            "actual": null,
+            "target": 4,
+            "unavailableReason": "3 lb 4 oz frozen cooked chicken strips thawed: Processed strips unspecified brand, cooking/formulation unknown; cannot map as plain breast. | 3 Tbsp ancho chili powder OR Mexican seasoning mix: Volume-to-mass for dried whole ancho is not equivalent to ground powder; no exact portion.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Protein",
+            "actual": null,
+            "target": 17,
+            "unavailableReason": "3 lb 4 oz frozen cooked chicken strips thawed: Processed strips unspecified brand, cooking/formulation unknown; cannot map as plain breast. | 3 Tbsp ancho chili powder OR Mexican seasoning mix: Volume-to-mass for dried whole ancho is not equivalent to ground powder; no exact portion.",
+            "strict": null,
+            "practical": null
+          }
+        ]
+      },
+      "rawKnownSubtotal": {
+        "Calories": 182.82085067325,
+        "Protein": 5.26510117614,
+        "Fat": 6.66708782229,
+        "Carbohydrates": 26.85822707749875,
+        "Sodium": 338.71279910837507,
+        "Fiber": 5.3990116474750005,
+        "Saturated Fat": 2.28736766221675
+      },
+      "primaryKnownSubtotal": {
+        "Calories": 182.82085067325,
+        "Protein": 5.26510117614,
+        "Fat": 6.66708782229,
+        "Carbohydrates": 26.85822707749875,
+        "Sodium": 338.71279910837507,
+        "Fiber": 5.3990116474750005,
+        "Saturated Fat": 2.28736766221675
+      },
+      "sprayScenario": null,
+      "lossOnlySensitivity": null,
+      "alternateKnownSubtotal": null
+    },
+    {
+      "id": "sloppy-joe",
+      "title": "Sloppy Joe on a Roll",
+      "assumptions": "25 servings. Beef 90/10 and turkey 85/15 maximum endpoints; generic ketchup and whole wheat rolls. Ground beef cooked crumbles using USDA low-fat method yield; turkey remains raw input in scenario, not a validated retained amount. No arbitrary turkey yield interpolation.",
+      "method": {
+        "rawFdc": 174030,
+        "cookedFdc": 171794,
+        "yieldFraction": 0.69,
+        "fatLossGPer100g": 1.39,
+        "ndbYield": "23565",
+        "kind": "mixed meats drained; beef method-only subtotal; turkey raw retention scenario only"
+      },
+      "officialHold": "Turkey and beef are drained together; SR cooked turkey crumble lacks matching raw-to-cooked yield in USDA table. Raw turkey retention used only as scenario; complete method-aware label not scorable.",
+      "reference": {
+        "Calories": 260,
+        "Fat": 7,
+        "Saturated Fat": 2,
+        "Sodium": 420,
+        "Carbohydrates": 32,
+        "Fiber": 2,
+        "Protein": 17
+      },
+      "rawMode": "Diagnostic raw-input retention scenario, not validated recipe prediction",
+      "primaryMode": "withheld",
+      "rawOfficial": {
+        "all": {
+          "checks": 7,
+          "available": 7,
+          "strict": 1,
+          "practical": 1
+        },
+        "core": {
+          "checks": 5,
+          "available": 5,
+          "strict": 1,
+          "practical": 1
+        },
+        "checks": [
+          {
+            "nutrient": "Calories",
+            "actual": 332.993,
+            "target": 260,
+            "strict": false,
+            "practical": false
+          },
+          {
+            "nutrient": "Fat",
+            "actual": 12.431,
+            "target": 7,
+            "strict": false,
+            "practical": false
+          },
+          {
+            "nutrient": "Saturated Fat",
+            "actual": 3.603,
+            "target": 2,
+            "strict": false,
+            "practical": false
+          },
+          {
+            "nutrient": "Sodium",
+            "actual": 453.572,
+            "target": 420,
+            "strict": false,
+            "practical": false
+          },
+          {
+            "nutrient": "Carbohydrates",
+            "actual": 32.987,
+            "target": 32,
+            "strict": true,
+            "practical": true
+          },
+          {
+            "nutrient": "Fiber",
+            "actual": 4.027,
+            "target": 2,
+            "strict": false,
+            "practical": false
+          },
+          {
+            "nutrient": "Protein",
+            "actual": 22.931,
+            "target": 17,
+            "strict": false,
+            "practical": false
+          }
+        ]
+      },
+      "primaryOfficial": {
+        "all": {
+          "checks": 7,
+          "available": 0,
+          "strict": 0,
+          "practical": 0
+        },
+        "core": {
+          "checks": 5,
+          "available": 0,
+          "strict": 0,
+          "practical": 0
+        },
+        "checks": [
+          {
+            "nutrient": "Calories",
+            "actual": null,
+            "target": 260,
+            "unavailableReason": "Turkey and beef are drained together; SR cooked turkey crumble lacks matching raw-to-cooked yield in USDA table. Raw turkey retention used only as scenario; complete method-aware label not scorable.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Fat",
+            "actual": null,
+            "target": 7,
+            "unavailableReason": "Turkey and beef are drained together; SR cooked turkey crumble lacks matching raw-to-cooked yield in USDA table. Raw turkey retention used only as scenario; complete method-aware label not scorable.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Saturated Fat",
+            "actual": null,
+            "target": 2,
+            "unavailableReason": "Turkey and beef are drained together; SR cooked turkey crumble lacks matching raw-to-cooked yield in USDA table. Raw turkey retention used only as scenario; complete method-aware label not scorable.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Sodium",
+            "actual": null,
+            "target": 420,
+            "unavailableReason": "Turkey and beef are drained together; SR cooked turkey crumble lacks matching raw-to-cooked yield in USDA table. Raw turkey retention used only as scenario; complete method-aware label not scorable.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Carbohydrates",
+            "actual": null,
+            "target": 32,
+            "unavailableReason": "Turkey and beef are drained together; SR cooked turkey crumble lacks matching raw-to-cooked yield in USDA table. Raw turkey retention used only as scenario; complete method-aware label not scorable.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Fiber",
+            "actual": null,
+            "target": 2,
+            "unavailableReason": "Turkey and beef are drained together; SR cooked turkey crumble lacks matching raw-to-cooked yield in USDA table. Raw turkey retention used only as scenario; complete method-aware label not scorable.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Protein",
+            "actual": null,
+            "target": 17,
+            "unavailableReason": "Turkey and beef are drained together; SR cooked turkey crumble lacks matching raw-to-cooked yield in USDA table. Raw turkey retention used only as scenario; complete method-aware label not scorable.",
+            "strict": null,
+            "practical": null
+          }
+        ]
+      },
+      "rawKnownSubtotal": {
+        "Calories": 332.992684182875,
+        "Protein": 22.930526816435,
+        "Fat": 12.4311008773525,
+        "Carbohydrates": 32.9869503397475,
+        "Sodium": 453.572452494125,
+        "Fiber": 4.0274882470375,
+        "Saturated Fat": 3.6025362436375006
+      },
+      "primaryKnownSubtotal": {
+        "Calories": 327.499680582175,
+        "Protein": 22.813205149934497,
+        "Fat": 11.8937390684609,
+        "Carbohydrates": 32.9869503397475,
+        "Sodium": 451.67688997989507,
+        "Fiber": 4.0274882470375,
+        "Saturated Fat": 3.387985238258021
+      },
+      "sprayScenario": null,
+      "lossOnlySensitivity": {
+        "kind": "separate illustrative fat-loss-only calculation from known raw input subtotal; no cooked record mixed; 9kcal/g nominal fat loss and raw saturated-fat proportion (not measured)",
+        "lossPerServingG": 0.44134537600999996,
+        "knownSubtotal": {
+          "Calories": 329.020575798785,
+          "Protein": 22.930526816435,
+          "Fat": 11.9897555013425,
+          "Carbohydrates": 32.9869503397475,
+          "Sodium": 453.572452494125,
+          "Fiber": 4.0274882470375,
+          "Saturated Fat": 3.4292199144783737
+        }
+      },
+      "alternateKnownSubtotal": null
+    },
+    {
+      "id": "meatball-madness",
+      "title": "Meatball Madness",
+      "assumptions": "Full 25-serving quantities readable in PDF. Select 85/15 beef and turkey max-fat endpoints, regular nonfat instant milk, generic fresh egg whites, trans-fat-free branded margarine proxy Smart Balance. Raw retained-fat scenario only (no draining stated). Two cups per serving, unspecified baked fat drippings and spray; source meatball scoop/mashed potato scoop volumes vs ounces are questionable.",
+      "method": {
+        "kind": "baked mixed meat cups; fat retention not established"
+      },
+      "officialHold": null,
+      "reference": {
+        "Calories": 272,
+        "Fat": 7,
+        "Saturated Fat": 2,
+        "Sodium": 437,
+        "Carbohydrates": 36,
+        "Fiber": 5,
+        "Protein": 17
+      },
+      "rawMode": "Diagnostic raw-input retention scenario, not validated recipe prediction",
+      "primaryMode": "reviewed raw-retained ingredient assumption",
+      "rawOfficial": {
+        "all": {
+          "checks": 7,
+          "available": 4,
+          "strict": 3,
+          "practical": 3
+        },
+        "core": {
+          "checks": 5,
+          "available": 3,
+          "strict": 3,
+          "practical": 3
+        },
+        "checks": [
+          {
+            "nutrient": "Calories",
+            "actual": null,
+            "target": 272,
+            "unavailableReason": "Unmeasured pan-release spray: Fat/energy contribution unknown",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Fat",
+            "actual": null,
+            "target": 7,
+            "unavailableReason": "Unmeasured pan-release spray: Fat/energy contribution unknown",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Saturated Fat",
+            "actual": null,
+            "target": 2,
+            "unavailableReason": "Unmeasured pan-release spray: Fat/energy contribution unknown",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Sodium",
+            "actual": 427.609,
+            "target": 437,
+            "strict": true,
+            "practical": true
+          },
+          {
+            "nutrient": "Carbohydrates",
+            "actual": 35.936,
+            "target": 36,
+            "strict": true,
+            "practical": true
+          },
+          {
+            "nutrient": "Fiber",
+            "actual": 4.202,
+            "target": 5,
+            "strict": false,
+            "practical": false
+          },
+          {
+            "nutrient": "Protein",
+            "actual": 16.562,
+            "target": 17,
+            "strict": true,
+            "practical": true
+          }
+        ]
+      },
+      "primaryOfficial": {
+        "all": {
+          "checks": 7,
+          "available": 4,
+          "strict": 3,
+          "practical": 3
+        },
+        "core": {
+          "checks": 5,
+          "available": 3,
+          "strict": 3,
+          "practical": 3
+        },
+        "checks": [
+          {
+            "nutrient": "Calories",
+            "actual": null,
+            "target": 272,
+            "unavailableReason": "Unmeasured pan-release spray: Fat/energy contribution unknown",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Fat",
+            "actual": null,
+            "target": 7,
+            "unavailableReason": "Unmeasured pan-release spray: Fat/energy contribution unknown",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Saturated Fat",
+            "actual": null,
+            "target": 2,
+            "unavailableReason": "Unmeasured pan-release spray: Fat/energy contribution unknown",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Sodium",
+            "actual": 427.609,
+            "target": 437,
+            "strict": true,
+            "practical": true
+          },
+          {
+            "nutrient": "Carbohydrates",
+            "actual": 35.936,
+            "target": 36,
+            "strict": true,
+            "practical": true
+          },
+          {
+            "nutrient": "Fiber",
+            "actual": 4.202,
+            "target": 5,
+            "strict": false,
+            "practical": false
+          },
+          {
+            "nutrient": "Protein",
+            "actual": 16.562,
+            "target": 17,
+            "strict": true,
+            "practical": true
+          }
+        ]
+      },
+      "rawKnownSubtotal": {
+        "Calories": 303.73521167325003,
+        "Protein": 16.561872552927507,
+        "Fat": 10.613988334980004,
+        "Carbohydrates": 35.93639791738751,
+        "Sodium": 427.6087396909999,
+        "Fiber": 4.2024858722000005,
+        "Saturated Fat": 3.268307009963001
+      },
+      "primaryKnownSubtotal": {
+        "Calories": 303.73521167325003,
+        "Protein": 16.561872552927507,
+        "Fat": 10.613988334980004,
+        "Carbohydrates": 35.93639791738751,
+        "Sodium": 427.6087396909999,
+        "Fiber": 4.2024858722000005,
+        "Saturated Fat": 3.268307009963001
+      },
+      "sprayScenario": {
+        "note": "Illustrative unmeasured spray contribution 0 to 1g oil per serving; excludes other unknown ingredients and not a validated range. Not scored as full label.",
+        "calories": [
+          303.73521167325003,
+          312.73521167325003
+        ],
+        "fat": [
+          10.613988334980004,
+          11.613988334980004
+        ]
+      },
+      "lossOnlySensitivity": null,
+      "alternateKnownSubtotal": null
+    },
+    {
+      "id": "white-chicken-chili",
+      "title": "White Chicken Chili",
+      "assumptions": "Iowa state-developed USDA recipe, 50 portions. Exact batch weights. Generic canned beans FDC not specified drained or label sodium; sodium withheld for beans, macros approximate. Raw boneless skinless breast retained-input assumption; baked separately no statement whether pan juices used; no matched exact skinless-breast yield in retrieved table. No spray stated.",
+      "method": {
+        "kind": "skinless breast baked then diced; no liquid disposition documented"
+      },
+      "officialHold": "Source says 50 one-cup servings but printed cooked yield is 1 gal 2 qt (24 cups) and 14 lb 2.2 oz, materially incompatible with listed batch ingredients; no reliable serving denominator.",
+      "reference": {
+        "Calories": 259,
+        "Fat": 3,
+        "Saturated Fat": 1,
+        "Sodium": 403,
+        "Carbohydrates": 36,
+        "Fiber": 6,
+        "Protein": 18
+      },
+      "rawMode": "Diagnostic raw-input retention scenario, not validated recipe prediction",
+      "primaryMode": "withheld",
+      "rawOfficial": {
+        "all": {
+          "checks": 7,
+          "available": 0,
+          "strict": 0,
+          "practical": 0
+        },
+        "core": {
+          "checks": 5,
+          "available": 0,
+          "strict": 0,
+          "practical": 0
+        },
+        "checks": [
+          {
+            "nutrient": "Calories",
+            "actual": null,
+            "target": 259,
+            "unavailableReason": "Source says 50 one-cup servings but printed cooked yield is 1 gal 2 qt (24 cups) and 14 lb 2.2 oz, materially incompatible with listed batch ingredients; no reliable serving denominator.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Fat",
+            "actual": null,
+            "target": 3,
+            "unavailableReason": "Source says 50 one-cup servings but printed cooked yield is 1 gal 2 qt (24 cups) and 14 lb 2.2 oz, materially incompatible with listed batch ingredients; no reliable serving denominator.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Saturated Fat",
+            "actual": null,
+            "target": 1,
+            "unavailableReason": "Source says 50 one-cup servings but printed cooked yield is 1 gal 2 qt (24 cups) and 14 lb 2.2 oz, materially incompatible with listed batch ingredients; no reliable serving denominator.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Sodium",
+            "actual": null,
+            "target": 403,
+            "unavailableReason": "Source says 50 one-cup servings but printed cooked yield is 1 gal 2 qt (24 cups) and 14 lb 2.2 oz, materially incompatible with listed batch ingredients; no reliable serving denominator. | 16½ lb canned and drained great northern beans: nutrient-specific proxy is not equivalent to specified formulation",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Carbohydrates",
+            "actual": null,
+            "target": 36,
+            "unavailableReason": "Source says 50 one-cup servings but printed cooked yield is 1 gal 2 qt (24 cups) and 14 lb 2.2 oz, materially incompatible with listed batch ingredients; no reliable serving denominator.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Fiber",
+            "actual": null,
+            "target": 6,
+            "unavailableReason": "Source says 50 one-cup servings but printed cooked yield is 1 gal 2 qt (24 cups) and 14 lb 2.2 oz, materially incompatible with listed batch ingredients; no reliable serving denominator.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Protein",
+            "actual": null,
+            "target": 18,
+            "unavailableReason": "Source says 50 one-cup servings but printed cooked yield is 1 gal 2 qt (24 cups) and 14 lb 2.2 oz, materially incompatible with listed batch ingredients; no reliable serving denominator.",
+            "strict": null,
+            "practical": null
+          }
+        ]
+      },
+      "primaryOfficial": {
+        "all": {
+          "checks": 7,
+          "available": 0,
+          "strict": 0,
+          "practical": 0
+        },
+        "core": {
+          "checks": 5,
+          "available": 0,
+          "strict": 0,
+          "practical": 0
+        },
+        "checks": [
+          {
+            "nutrient": "Calories",
+            "actual": null,
+            "target": 259,
+            "unavailableReason": "Source says 50 one-cup servings but printed cooked yield is 1 gal 2 qt (24 cups) and 14 lb 2.2 oz, materially incompatible with listed batch ingredients; no reliable serving denominator.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Fat",
+            "actual": null,
+            "target": 3,
+            "unavailableReason": "Source says 50 one-cup servings but printed cooked yield is 1 gal 2 qt (24 cups) and 14 lb 2.2 oz, materially incompatible with listed batch ingredients; no reliable serving denominator.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Saturated Fat",
+            "actual": null,
+            "target": 1,
+            "unavailableReason": "Source says 50 one-cup servings but printed cooked yield is 1 gal 2 qt (24 cups) and 14 lb 2.2 oz, materially incompatible with listed batch ingredients; no reliable serving denominator.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Sodium",
+            "actual": null,
+            "target": 403,
+            "unavailableReason": "Source says 50 one-cup servings but printed cooked yield is 1 gal 2 qt (24 cups) and 14 lb 2.2 oz, materially incompatible with listed batch ingredients; no reliable serving denominator. | 16½ lb canned and drained great northern beans: nutrient-specific proxy is not equivalent to specified formulation",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Carbohydrates",
+            "actual": null,
+            "target": 36,
+            "unavailableReason": "Source says 50 one-cup servings but printed cooked yield is 1 gal 2 qt (24 cups) and 14 lb 2.2 oz, materially incompatible with listed batch ingredients; no reliable serving denominator.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Fiber",
+            "actual": null,
+            "target": 6,
+            "unavailableReason": "Source says 50 one-cup servings but printed cooked yield is 1 gal 2 qt (24 cups) and 14 lb 2.2 oz, materially incompatible with listed batch ingredients; no reliable serving denominator.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Protein",
+            "actual": null,
+            "target": 18,
+            "unavailableReason": "Source says 50 one-cup servings but printed cooked yield is 1 gal 2 qt (24 cups) and 14 lb 2.2 oz, materially incompatible with listed batch ingredients; no reliable serving denominator.",
+            "strict": null,
+            "practical": null
+          }
+        ]
+      },
+      "rawKnownSubtotal": {
+        "Calories": 300.931269879375,
+        "Protein": 29.805557765375752,
+        "Fat": 4.427245952679,
+        "Carbohydrates": 36.694078341910505,
+        "Sodium": 789.586976325475,
+        "Fiber": 8.027887625443752,
+        "Saturated Fat": 0.9765843023526252
+      },
+      "primaryKnownSubtotal": {
+        "Calories": 300.931269879375,
+        "Protein": 29.805557765375752,
+        "Fat": 4.427245952679,
+        "Carbohydrates": 36.694078341910505,
+        "Sodium": 789.586976325475,
+        "Fiber": 8.027887625443752,
+        "Saturated Fat": 0.9765843023526252
+      },
+      "sprayScenario": null,
+      "lossOnlySensitivity": null,
+      "alternateKnownSubtotal": null
+    },
+    {
+      "id": "barbecued-chicken",
+      "title": "Barbecued Chicken",
+      "assumptions": "Source 25 portions vary by bird part (breast, drumstick+wing, thigh+back). Raw FDC 276g edible per 1lb RTC; roasted 178g edible per 1lb RTC; generic meat+skin average portion, not actual part distribution. Brush sauce before bake; amount remaining on pan unknown. Unmeasured blend and spray omitted from subtotal.",
+      "method": {
+        "rawFdc": 171447,
+        "cookedFdc": 171450,
+        "rawPortion": 88745,
+        "cookedPortion": 88755,
+        "kind": "whole RTC chicken edible portion mapping via linked USDA 1 lb AP portions"
+      },
+      "officialHold": "Part distribution, sauce retention, unknown salt-free blend and spray prevent a complete verified label. Generic whole-bird edible yield and all sauce known subtotal is illustrative.",
+      "reference": {
+        "Calories": 151,
+        "Fat": 6,
+        "Saturated Fat": 2,
+        "Sodium": 352,
+        "Carbohydrates": 16,
+        "Fiber": 0,
+        "Protein": 8
+      },
+      "rawMode": "Diagnostic raw-input retention scenario, not validated recipe prediction",
+      "primaryMode": "withheld",
+      "rawOfficial": {
+        "all": {
+          "checks": 7,
+          "available": 0,
+          "strict": 0,
+          "practical": 0
+        },
+        "core": {
+          "checks": 5,
+          "available": 0,
+          "strict": 0,
+          "practical": 0
+        },
+        "checks": [
+          {
+            "nutrient": "Calories",
+            "actual": null,
+            "target": 151,
+            "unavailableReason": "2 Tbsp salt-free seasoning: Blend unspecified. | Unmeasured pan-release spray: Fat/energy contribution unknown",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Fat",
+            "actual": null,
+            "target": 6,
+            "unavailableReason": "2 Tbsp salt-free seasoning: Blend unspecified. | Unmeasured pan-release spray: Fat/energy contribution unknown",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Saturated Fat",
+            "actual": null,
+            "target": 2,
+            "unavailableReason": "2 Tbsp salt-free seasoning: Blend unspecified. | Unmeasured pan-release spray: Fat/energy contribution unknown",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Sodium",
+            "actual": null,
+            "target": 352,
+            "unavailableReason": "2 Tbsp salt-free seasoning: Blend unspecified.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Carbohydrates",
+            "actual": null,
+            "target": 16,
+            "unavailableReason": "2 Tbsp salt-free seasoning: Blend unspecified.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Fiber",
+            "actual": null,
+            "target": 0,
+            "unavailableReason": "2 Tbsp salt-free seasoning: Blend unspecified.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Protein",
+            "actual": null,
+            "target": 8,
+            "unavailableReason": "2 Tbsp salt-free seasoning: Blend unspecified.",
+            "strict": null,
+            "practical": null
+          }
+        ]
+      },
+      "primaryOfficial": {
+        "all": {
+          "checks": 7,
+          "available": 0,
+          "strict": 0,
+          "practical": 0
+        },
+        "core": {
+          "checks": 5,
+          "available": 0,
+          "strict": 0,
+          "practical": 0
+        },
+        "checks": [
+          {
+            "nutrient": "Calories",
+            "actual": null,
+            "target": 151,
+            "unavailableReason": "Part distribution, sauce retention, unknown salt-free blend and spray prevent a complete verified label. Generic whole-bird edible yield and all sauce known subtotal is illustrative. | 2 Tbsp salt-free seasoning: Blend unspecified. | Unmeasured pan-release spray: Fat/energy contribution unknown",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Fat",
+            "actual": null,
+            "target": 6,
+            "unavailableReason": "Part distribution, sauce retention, unknown salt-free blend and spray prevent a complete verified label. Generic whole-bird edible yield and all sauce known subtotal is illustrative. | 2 Tbsp salt-free seasoning: Blend unspecified. | Unmeasured pan-release spray: Fat/energy contribution unknown",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Saturated Fat",
+            "actual": null,
+            "target": 2,
+            "unavailableReason": "Part distribution, sauce retention, unknown salt-free blend and spray prevent a complete verified label. Generic whole-bird edible yield and all sauce known subtotal is illustrative. | 2 Tbsp salt-free seasoning: Blend unspecified. | Unmeasured pan-release spray: Fat/energy contribution unknown",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Sodium",
+            "actual": null,
+            "target": 352,
+            "unavailableReason": "Part distribution, sauce retention, unknown salt-free blend and spray prevent a complete verified label. Generic whole-bird edible yield and all sauce known subtotal is illustrative. | 2 Tbsp salt-free seasoning: Blend unspecified.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Carbohydrates",
+            "actual": null,
+            "target": 16,
+            "unavailableReason": "Part distribution, sauce retention, unknown salt-free blend and spray prevent a complete verified label. Generic whole-bird edible yield and all sauce known subtotal is illustrative. | 2 Tbsp salt-free seasoning: Blend unspecified.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Fiber",
+            "actual": null,
+            "target": 0,
+            "unavailableReason": "Part distribution, sauce retention, unknown salt-free blend and spray prevent a complete verified label. Generic whole-bird edible yield and all sauce known subtotal is illustrative. | 2 Tbsp salt-free seasoning: Blend unspecified.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Protein",
+            "actual": null,
+            "target": 8,
+            "unavailableReason": "Part distribution, sauce retention, unknown salt-free blend and spray prevent a complete verified label. Generic whole-bird edible yield and all sauce known subtotal is illustrative. | 2 Tbsp salt-free seasoning: Blend unspecified.",
+            "strict": null,
+            "practical": null
+          }
+        ]
+      },
+      "rawKnownSubtotal": {
+        "Calories": 347.894042759,
+        "Protein": 25.097167078545002,
+        "Fat": 20.048287608675,
+        "Carbohydrates": 16.550042847780002,
+        "Sodium": 423.3980613780001,
+        "Fiber": 0.333247424875,
+        "Saturated Fat": 5.727006281191499
+      },
+      "primaryKnownSubtotal": {
+        "Calories": 267.263642759,
+        "Protein": 23.781007078545002,
+        "Fat": 11.716639608675,
+        "Carbohydrates": 16.550042847780002,
+        "Sodium": 400.72286137800006,
+        "Fiber": 0.333247424875,
+        "Saturated Fat": 3.2552942811915
+      },
+      "sprayScenario": {
+        "note": "Illustrative unmeasured spray contribution 0 to 1g oil per serving; excludes other unknown ingredients and not a validated range. Not scored as full label.",
+        "calories": [
+          267.263642759,
+          276.263642759
+        ],
+        "fat": [
+          11.716639608675,
+          12.716639608675
+        ]
+      },
+      "lossOnlySensitivity": null,
+      "alternateKnownSubtotal": null
+    },
+    {
+      "id": "pork-pizza",
+      "title": "Pizza Cup With Ground Pork Topping",
+      "assumptions": "50 servings. Dry active yeast 4 oz from source, not altered. Pork absent from subtotal due no exact eligible fat formulation; no full label. Generic low-moisture part-skim mozzarella proxy, spray unmeasured.",
+      "method": {
+        "kind": "ground pork drained; exact raw/cooked fat class formulation unavailable"
+      },
+      "officialHold": null,
+      "reference": {
+        "Calories": 244,
+        "Fat": 7,
+        "Saturated Fat": 3,
+        "Sodium": 320,
+        "Carbohydrates": 33,
+        "Fiber": 4,
+        "Protein": 13
+      },
+      "rawMode": "Diagnostic raw-input retention scenario, not validated recipe prediction",
+      "primaryMode": "reviewed raw-retained ingredient assumption",
+      "rawOfficial": {
+        "all": {
+          "checks": 7,
+          "available": 0,
+          "strict": 0,
+          "practical": 0
+        },
+        "core": {
+          "checks": 5,
+          "available": 0,
+          "strict": 0,
+          "practical": 0
+        },
+        "checks": [
+          {
+            "nutrient": "Calories",
+            "actual": null,
+            "target": 244,
+            "unavailableReason": "2 lb 2 oz raw ground pork, no more than15% fat: SR 84/16 ground pork exceeds stipulated fat; 96/4 not equivalent. No exact 85/15 pork formulation; omit rather than invent. | Unmeasured pan-release spray: Fat/energy contribution unknown",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Fat",
+            "actual": null,
+            "target": 7,
+            "unavailableReason": "2 lb 2 oz raw ground pork, no more than15% fat: SR 84/16 ground pork exceeds stipulated fat; 96/4 not equivalent. No exact 85/15 pork formulation; omit rather than invent. | Unmeasured pan-release spray: Fat/energy contribution unknown",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Saturated Fat",
+            "actual": null,
+            "target": 3,
+            "unavailableReason": "2 lb 2 oz raw ground pork, no more than15% fat: SR 84/16 ground pork exceeds stipulated fat; 96/4 not equivalent. No exact 85/15 pork formulation; omit rather than invent. | Unmeasured pan-release spray: Fat/energy contribution unknown",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Sodium",
+            "actual": null,
+            "target": 320,
+            "unavailableReason": "2 lb 2 oz raw ground pork, no more than15% fat: SR 84/16 ground pork exceeds stipulated fat; 96/4 not equivalent. No exact 85/15 pork formulation; omit rather than invent.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Carbohydrates",
+            "actual": null,
+            "target": 33,
+            "unavailableReason": "2 lb 2 oz raw ground pork, no more than15% fat: SR 84/16 ground pork exceeds stipulated fat; 96/4 not equivalent. No exact 85/15 pork formulation; omit rather than invent.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Fiber",
+            "actual": null,
+            "target": 4,
+            "unavailableReason": "2 lb 2 oz raw ground pork, no more than15% fat: SR 84/16 ground pork exceeds stipulated fat; 96/4 not equivalent. No exact 85/15 pork formulation; omit rather than invent.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Protein",
+            "actual": null,
+            "target": 13,
+            "unavailableReason": "2 lb 2 oz raw ground pork, no more than15% fat: SR 84/16 ground pork exceeds stipulated fat; 96/4 not equivalent. No exact 85/15 pork formulation; omit rather than invent.",
+            "strict": null,
+            "practical": null
+          }
+        ]
+      },
+      "primaryOfficial": {
+        "all": {
+          "checks": 7,
+          "available": 0,
+          "strict": 0,
+          "practical": 0
+        },
+        "core": {
+          "checks": 5,
+          "available": 0,
+          "strict": 0,
+          "practical": 0
+        },
+        "checks": [
+          {
+            "nutrient": "Calories",
+            "actual": null,
+            "target": 244,
+            "unavailableReason": "2 lb 2 oz raw ground pork, no more than15% fat: SR 84/16 ground pork exceeds stipulated fat; 96/4 not equivalent. No exact 85/15 pork formulation; omit rather than invent. | Unmeasured pan-release spray: Fat/energy contribution unknown",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Fat",
+            "actual": null,
+            "target": 7,
+            "unavailableReason": "2 lb 2 oz raw ground pork, no more than15% fat: SR 84/16 ground pork exceeds stipulated fat; 96/4 not equivalent. No exact 85/15 pork formulation; omit rather than invent. | Unmeasured pan-release spray: Fat/energy contribution unknown",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Saturated Fat",
+            "actual": null,
+            "target": 3,
+            "unavailableReason": "2 lb 2 oz raw ground pork, no more than15% fat: SR 84/16 ground pork exceeds stipulated fat; 96/4 not equivalent. No exact 85/15 pork formulation; omit rather than invent. | Unmeasured pan-release spray: Fat/energy contribution unknown",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Sodium",
+            "actual": null,
+            "target": 320,
+            "unavailableReason": "2 lb 2 oz raw ground pork, no more than15% fat: SR 84/16 ground pork exceeds stipulated fat; 96/4 not equivalent. No exact 85/15 pork formulation; omit rather than invent.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Carbohydrates",
+            "actual": null,
+            "target": 33,
+            "unavailableReason": "2 lb 2 oz raw ground pork, no more than15% fat: SR 84/16 ground pork exceeds stipulated fat; 96/4 not equivalent. No exact 85/15 pork formulation; omit rather than invent.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Fiber",
+            "actual": null,
+            "target": 4,
+            "unavailableReason": "2 lb 2 oz raw ground pork, no more than15% fat: SR 84/16 ground pork exceeds stipulated fat; 96/4 not equivalent. No exact 85/15 pork formulation; omit rather than invent.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Protein",
+            "actual": null,
+            "target": 13,
+            "unavailableReason": "2 lb 2 oz raw ground pork, no more than15% fat: SR 84/16 ground pork exceeds stipulated fat; 96/4 not equivalent. No exact 85/15 pork formulation; omit rather than invent.",
+            "strict": null,
+            "practical": null
+          }
+        ]
+      },
+      "rawKnownSubtotal": {
+        "Calories": 216.57935181225002,
+        "Protein": 10.199697990247499,
+        "Fat": 5.517009367730001,
+        "Carbohydrates": 33.8426890889375,
+        "Sodium": 220.936493681,
+        "Fiber": 4.328247460650001,
+        "Saturated Fat": 2.2070706057154994
+      },
+      "primaryKnownSubtotal": {
+        "Calories": 216.57935181225002,
+        "Protein": 10.199697990247499,
+        "Fat": 5.517009367730001,
+        "Carbohydrates": 33.8426890889375,
+        "Sodium": 220.936493681,
+        "Fiber": 4.328247460650001,
+        "Saturated Fat": 2.2070706057154994
+      },
+      "sprayScenario": {
+        "note": "Illustrative unmeasured spray contribution 0 to 1g oil per serving; excludes other unknown ingredients and not a validated range. Not scored as full label.",
+        "calories": [
+          216.57935181225002,
+          225.57935181225002
+        ],
+        "fat": [
+          5.517009367730001,
+          6.517009367730001
+        ]
+      },
+      "lossOnlySensitivity": null,
+      "alternateKnownSubtotal": null
+    },
+    {
+      "id": "tilapia",
+      "title": "Baked Tilapia",
+      "assumptions": "Raw fish and generic light mayonnaise known subtotal; seasoning and breadcrumbs not equivalent to available records, unknown retained coating and spray. Source published carbs 4g, not earlier audit 2g. Complete recipe not scorable.",
+      "method": {
+        "kind": "baked fish, no measured cooked weight or breading uptake"
+      },
+      "officialHold": null,
+      "reference": {
+        "Calories": 102,
+        "Fat": 2,
+        "Saturated Fat": 1,
+        "Sodium": 139,
+        "Carbohydrates": 4,
+        "Fiber": 0,
+        "Protein": 16
+      },
+      "rawMode": "Diagnostic raw-input retention scenario, not validated recipe prediction",
+      "primaryMode": "reviewed raw-retained ingredient assumption",
+      "rawOfficial": {
+        "all": {
+          "checks": 7,
+          "available": 0,
+          "strict": 0,
+          "practical": 0
+        },
+        "core": {
+          "checks": 5,
+          "available": 0,
+          "strict": 0,
+          "practical": 0
+        },
+        "checks": [
+          {
+            "nutrient": "Calories",
+            "actual": null,
+            "target": 102,
+            "unavailableReason": "Unmeasured pan-release spray: Fat/energy contribution unknown | ⅓ cup seasoned whole-wheat breadcrumbs: SR seasoned breadcrumbs not whole wheat; mass and formulation unknown. Retained coating weight unknown. | 1¼ tsp dried Herbs de Provence seasoning blend (or Italian seasoning): No exact source blend or volume conversion in SR archive.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Fat",
+            "actual": null,
+            "target": 2,
+            "unavailableReason": "Unmeasured pan-release spray: Fat/energy contribution unknown | ⅓ cup seasoned whole-wheat breadcrumbs: SR seasoned breadcrumbs not whole wheat; mass and formulation unknown. Retained coating weight unknown. | 1¼ tsp dried Herbs de Provence seasoning blend (or Italian seasoning): No exact source blend or volume conversion in SR archive.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Saturated Fat",
+            "actual": null,
+            "target": 1,
+            "unavailableReason": "Unmeasured pan-release spray: Fat/energy contribution unknown | ⅓ cup seasoned whole-wheat breadcrumbs: SR seasoned breadcrumbs not whole wheat; mass and formulation unknown. Retained coating weight unknown. | 1¼ tsp dried Herbs de Provence seasoning blend (or Italian seasoning): No exact source blend or volume conversion in SR archive.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Sodium",
+            "actual": null,
+            "target": 139,
+            "unavailableReason": "⅓ cup seasoned whole-wheat breadcrumbs: SR seasoned breadcrumbs not whole wheat; mass and formulation unknown. Retained coating weight unknown. | 1¼ tsp dried Herbs de Provence seasoning blend (or Italian seasoning): No exact source blend or volume conversion in SR archive.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Carbohydrates",
+            "actual": null,
+            "target": 4,
+            "unavailableReason": "⅓ cup seasoned whole-wheat breadcrumbs: SR seasoned breadcrumbs not whole wheat; mass and formulation unknown. Retained coating weight unknown. | 1¼ tsp dried Herbs de Provence seasoning blend (or Italian seasoning): No exact source blend or volume conversion in SR archive.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Fiber",
+            "actual": null,
+            "target": 0,
+            "unavailableReason": "⅓ cup seasoned whole-wheat breadcrumbs: SR seasoned breadcrumbs not whole wheat; mass and formulation unknown. Retained coating weight unknown. | 1¼ tsp dried Herbs de Provence seasoning blend (or Italian seasoning): No exact source blend or volume conversion in SR archive.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Protein",
+            "actual": null,
+            "target": 16,
+            "unavailableReason": "⅓ cup seasoned whole-wheat breadcrumbs: SR seasoned breadcrumbs not whole wheat; mass and formulation unknown. Retained coating weight unknown. | 1¼ tsp dried Herbs de Provence seasoning blend (or Italian seasoning): No exact source blend or volume conversion in SR archive.",
+            "strict": null,
+            "practical": null
+          }
+        ]
+      },
+      "primaryOfficial": {
+        "all": {
+          "checks": 7,
+          "available": 0,
+          "strict": 0,
+          "practical": 0
+        },
+        "core": {
+          "checks": 5,
+          "available": 0,
+          "strict": 0,
+          "practical": 0
+        },
+        "checks": [
+          {
+            "nutrient": "Calories",
+            "actual": null,
+            "target": 102,
+            "unavailableReason": "Unmeasured pan-release spray: Fat/energy contribution unknown | ⅓ cup seasoned whole-wheat breadcrumbs: SR seasoned breadcrumbs not whole wheat; mass and formulation unknown. Retained coating weight unknown. | 1¼ tsp dried Herbs de Provence seasoning blend (or Italian seasoning): No exact source blend or volume conversion in SR archive.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Fat",
+            "actual": null,
+            "target": 2,
+            "unavailableReason": "Unmeasured pan-release spray: Fat/energy contribution unknown | ⅓ cup seasoned whole-wheat breadcrumbs: SR seasoned breadcrumbs not whole wheat; mass and formulation unknown. Retained coating weight unknown. | 1¼ tsp dried Herbs de Provence seasoning blend (or Italian seasoning): No exact source blend or volume conversion in SR archive.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Saturated Fat",
+            "actual": null,
+            "target": 1,
+            "unavailableReason": "Unmeasured pan-release spray: Fat/energy contribution unknown | ⅓ cup seasoned whole-wheat breadcrumbs: SR seasoned breadcrumbs not whole wheat; mass and formulation unknown. Retained coating weight unknown. | 1¼ tsp dried Herbs de Provence seasoning blend (or Italian seasoning): No exact source blend or volume conversion in SR archive.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Sodium",
+            "actual": null,
+            "target": 139,
+            "unavailableReason": "⅓ cup seasoned whole-wheat breadcrumbs: SR seasoned breadcrumbs not whole wheat; mass and formulation unknown. Retained coating weight unknown. | 1¼ tsp dried Herbs de Provence seasoning blend (or Italian seasoning): No exact source blend or volume conversion in SR archive.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Carbohydrates",
+            "actual": null,
+            "target": 4,
+            "unavailableReason": "⅓ cup seasoned whole-wheat breadcrumbs: SR seasoned breadcrumbs not whole wheat; mass and formulation unknown. Retained coating weight unknown. | 1¼ tsp dried Herbs de Provence seasoning blend (or Italian seasoning): No exact source blend or volume conversion in SR archive.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Fiber",
+            "actual": null,
+            "target": 0,
+            "unavailableReason": "⅓ cup seasoned whole-wheat breadcrumbs: SR seasoned breadcrumbs not whole wheat; mass and formulation unknown. Retained coating weight unknown. | 1¼ tsp dried Herbs de Provence seasoning blend (or Italian seasoning): No exact source blend or volume conversion in SR archive.",
+            "strict": null,
+            "practical": null
+          },
+          {
+            "nutrient": "Protein",
+            "actual": null,
+            "target": 16,
+            "unavailableReason": "⅓ cup seasoned whole-wheat breadcrumbs: SR seasoned breadcrumbs not whole wheat; mass and formulation unknown. Retained coating weight unknown. | 1¼ tsp dried Herbs de Provence seasoning blend (or Italian seasoning): No exact source blend or volume conversion in SR archive.",
+            "strict": null,
+            "practical": null
+          }
+        ]
+      },
+      "rawKnownSubtotal": {
+        "Calories": 89.57995993333334,
+        "Protein": 17.090086063833333,
+        "Fat": 2.1864923460416663,
+        "Carbohydrates": 0.3076666666666667,
+        "Sodium": 71.79192274166667,
+        "Fiber": 0,
+        "Saturated Fat": 0.6124007975104167
+      },
+      "primaryKnownSubtotal": {
+        "Calories": 89.57995993333334,
+        "Protein": 17.090086063833333,
+        "Fat": 2.1864923460416663,
+        "Carbohydrates": 0.3076666666666667,
+        "Sodium": 71.79192274166667,
+        "Fiber": 0,
+        "Saturated Fat": 0.6124007975104167
+      },
+      "sprayScenario": {
+        "note": "Illustrative unmeasured spray contribution 0 to 1g oil per serving; excludes other unknown ingredients and not a validated range. Not scored as full label.",
+        "calories": [
+          89.57995993333334,
+          98.57995993333334
+        ],
+        "fat": [
+          2.1864923460416663,
+          3.1864923460416663
         ]
       },
       "lossOnlySensitivity": null,

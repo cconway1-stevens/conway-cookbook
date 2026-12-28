@@ -4,119 +4,164 @@
     "url": "https://theicn.org/cnrb/pdfs/cacfp/Spaghetti_and_Meat_Sauce_25-50_(2)_F.pdf",
     "pdfDownloaded": true,
     "sha256": "8f057afad2428a17860deafed8354813aad9909fa79c16e25d66460cada1da5c",
-    "status": "executed",
-    "note": "Source PDF visually checked, exact ingredient and yield tables reviewed."
+    "status": "mapped and calculator executed, primary checks available",
+    "note": "Visually audited PDF ingredient, preparation and nutrition tables (all pages).",
+    "primaryChecksAvailable": 4,
+    "primaryChecksReported": 7,
+    "primaryHold": null
   },
   {
     "id": "picadillo",
     "url": "https://theicn.org/cnrb/pdfs/2021_508c/Beef-Picadillo_508c_2021.pdf",
     "pdfDownloaded": true,
     "sha256": "078ca359d7097ff3d7fa83ae4a03ffad31384a628c6b58c5247d899e99252a45",
-    "status": "executed",
-    "note": "Source PDF visually checked, exact ingredient and yield tables reviewed."
+    "status": "mapped and calculator executed, primary checks available",
+    "note": "Visually audited PDF ingredient, preparation and nutrition tables (all pages).",
+    "primaryChecksAvailable": 7,
+    "primaryChecksReported": 7,
+    "primaryHold": null
   },
   {
     "id": "burrito",
     "url": "https://theicn.org/cnrb/pdfs/cacfp/Beef-or-Pork-Burrito.pdf",
     "pdfDownloaded": true,
     "sha256": "30393d23c0893693fbc135dca3dc66db5e5f0cfe44404f37e12633e08d93c5bd",
-    "status": "executed",
-    "note": "Source PDF visually checked, exact ingredient and yield tables reviewed."
+    "status": "mapped and calculator executed, primary checks available",
+    "note": "Visually audited PDF ingredient, preparation and nutrition tables (all pages).",
+    "primaryChecksAvailable": 4,
+    "primaryChecksReported": 7,
+    "primaryHold": null
   },
   {
     "id": "taco-pie",
     "url": "https://theicn.org/cnrb/pdfs/schools/Beef-Taco-Pie.pdf",
     "pdfDownloaded": true,
     "sha256": "1c36b8e543acd140d7da260088e7d776b5f15f99c66795a63e32afa54ea5f1b7",
-    "status": "reference retrieved only",
-    "note": "Complex rice/tortilla/salsa recipe and seasoning mix; manual mappings not yet reviewed."
+    "status": "mapped and calculator executed, primary checks available",
+    "note": "Visually audited PDF ingredient, preparation and nutrition tables (all pages).",
+    "primaryChecksAvailable": 3,
+    "primaryChecksReported": 7,
+    "primaryHold": null
   },
   {
     "id": "fajitas",
     "url": "https://theicn.org/cnrb/pdfs/cacfp/Chicken_Fajitas_25-50_Final.pdf",
     "pdfDownloaded": true,
     "sha256": "fdc842e00dc25c4f038af9fbfbc482bae7ebf5e9f042d0589f4c671c4d453cf1",
-    "status": "reference retrieved only",
-    "note": "Frozen cooked chicken strips, brand/formulation absent."
+    "status": "mapped, diagnostic subtotal executed, primary comparison withheld",
+    "note": "Visually audited PDF ingredient, preparation and nutrition tables (all pages).",
+    "primaryChecksAvailable": 0,
+    "primaryChecksReported": 7,
+    "primaryHold": "3 lb 4 oz frozen cooked chicken strips thawed: Processed strips unspecified brand, cooking/formulation unknown; cannot map as plain breast. | 3 Tbsp ancho chili powder OR Mexican seasoning mix: Volume-to-mass for dried whole ancho is not equivalent to ground powder; no exact portion."
   },
   {
     "id": "sloppy-joe",
     "url": "https://theicn.org/cnrb/pdfs/cacfp/Sloppy-Joe-on-a-Roll_25-50_centers.pdf",
     "pdfDownloaded": true,
     "sha256": "d92a8a02fbd1149fd3c5e1ec4d4eb223a0dd8d9b6427e165000db6de7efd0c85",
-    "status": "reference retrieved only",
-    "note": "Two meats drained together; turkey-specific yield needed, meat/condiment/bun identities not yet reviewed."
+    "status": "mapped, diagnostic subtotal executed, primary comparison withheld",
+    "note": "Visually audited PDF ingredient, preparation and nutrition tables (all pages).",
+    "primaryChecksAvailable": 0,
+    "primaryChecksReported": 7,
+    "primaryHold": "Turkey and beef are drained together; SR cooked turkey crumble lacks matching raw-to-cooked yield in USDA table. Raw turkey retention used only as scenario; complete method-aware label not scorable."
   },
   {
     "id": "meatball-madness",
     "url": "https://theicn.org/cnrb/pdfs/cacfp/Meatball_Madness_25-50_F.pdf",
     "pdfDownloaded": true,
     "sha256": "b2d0329c251155572de8eb53b592e9e54e38116a8d05a5287047b3c2cf076871",
-    "status": "reference retrieved only",
-    "note": "Complex baked mixed meat and school quantity prep; not reviewed, and prior audit reports unreadable quantities."
+    "status": "mapped and calculator executed, primary checks available",
+    "note": "Visually audited PDF ingredient, preparation and nutrition tables (all pages).",
+    "primaryChecksAvailable": 4,
+    "primaryChecksReported": 7,
+    "primaryHold": null
   },
   {
     "id": "white-chicken-chili",
     "url": "https://theicn.org/cnrb/pdfs/state_developed_recipes/iowa/White-Chicken-Chili-Recipe.pdf",
     "pdfDownloaded": true,
     "sha256": "1cd49d03a33a37ba44a922f497962153f147ebd649dcfbb31142330fc9744513",
-    "status": "reference retrieved only",
-    "note": "Need complete manual ingredient mapping and chicken yielded weight."
+    "status": "mapped, diagnostic subtotal executed, primary comparison withheld",
+    "note": "Visually audited PDF ingredient, preparation and nutrition tables (all pages).",
+    "primaryChecksAvailable": 0,
+    "primaryChecksReported": 7,
+    "primaryHold": "Source says 50 one-cup servings but printed cooked yield is 1 gal 2 qt (24 cups) and 14 lb 2.2 oz, materially incompatible with listed batch ingredients; no reliable serving denominator."
   },
   {
     "id": "cornbread",
     "url": "https://theicn.org/cnrb/pdfs/cacfp/Cornbread_25-50_centers.pdf",
     "pdfDownloaded": true,
     "sha256": "3d077f05e36583d8f7dcb4b2ab5d1a9afbf2610fe6b62a1c89fe7542488e0d4c",
-    "status": "executed",
-    "note": "Source PDF visually checked, exact ingredient and yield tables reviewed."
+    "status": "mapped and calculator executed, primary checks available",
+    "note": "Visually audited PDF ingredient, preparation and nutrition tables (all pages).",
+    "primaryChecksAvailable": 4,
+    "primaryChecksReported": 7,
+    "primaryHold": null
   },
   {
     "id": "pancakes",
     "url": "https://theicn.org/cnrb/pdfs/cacfp/family-child-care-homes/11-06-2024/whole-wheat-pancakes-6-servings-v1.pdf",
     "pdfDownloaded": true,
     "sha256": "1667225d6f88aec8f755492e566d901d5a101344eb8dc1c66737c1fcc44f99d4",
-    "status": "executed",
-    "note": "Source PDF visually checked, exact ingredient and yield tables reviewed."
+    "status": "mapped and calculator executed, primary checks available",
+    "note": "Visually audited PDF ingredient, preparation and nutrition tables (all pages).",
+    "primaryChecksAvailable": 4,
+    "primaryChecksReported": 7,
+    "primaryHold": null
   },
   {
     "id": "barbecued-chicken",
     "url": "https://theicn.org/cnrb/pdfs/cacfp/Barbecued-Chicken_25-50.pdf",
     "pdfDownloaded": true,
     "sha256": "c28fa59f038427b117343600a5eebc7e9b7595854f121a9431ad83d3e30559bd",
-    "status": "reference retrieved only",
-    "note": "Bone-in pieces require edible yield and actual parts."
+    "status": "mapped, diagnostic subtotal executed, primary comparison withheld",
+    "note": "Visually audited PDF ingredient, preparation and nutrition tables (all pages).",
+    "primaryChecksAvailable": 0,
+    "primaryChecksReported": 7,
+    "primaryHold": "Part distribution, sauce retention, unknown salt-free blend and spray prevent a complete verified label. Generic whole-bird edible yield and all sauce known subtotal is illustrative."
   },
   {
     "id": "turkey-sausage",
     "url": "https://theicn.org/cnrb/pdfs/cacfp/Turkey_Breakfast_Sausage_25-50_Draft3_F.pdf",
     "pdfDownloaded": true,
     "sha256": "75065d81756583b55d0db46c9eca8573c5cbd3bf1d1a5040ce4a1d46bb23a37e",
-    "status": "executed",
-    "note": "Source PDF visually checked, exact ingredient and yield tables reviewed."
+    "status": "mapped and calculator executed, primary checks available",
+    "note": "Visually audited PDF ingredient, preparation and nutrition tables (all pages).",
+    "primaryChecksAvailable": 3,
+    "primaryChecksReported": 5,
+    "primaryHold": null
   },
   {
     "id": "pork-pizza",
     "url": "https://theicn.org/cnrb/pdfs/schools/Pizza-Cup-with-Ground-Pork-Topping.pdf",
     "pdfDownloaded": true,
     "sha256": "e8b0bf8c9df3991f3db350e11547fda0403016dc8dd6ff32bda79615381a5c46",
-    "status": "reference retrieved only",
-    "note": "No exact SR 85/15 pork record; 84/16 exceeds permitted fat; dough/cheese batch and yields unreviewed."
+    "status": "mapped, diagnostic subtotal executed, primary comparison withheld",
+    "note": "Visually audited PDF ingredient, preparation and nutrition tables (all pages).",
+    "primaryChecksAvailable": 0,
+    "primaryChecksReported": 7,
+    "primaryHold": "2 lb 2 oz raw ground pork, no more than15% fat: SR 84/16 ground pork exceeds stipulated fat; 96/4 not equivalent. No exact 85/15 pork formulation; omit rather than invent. | Unmeasured pan-release spray: Fat/energy contribution unknown"
   },
   {
     "id": "tilapia",
     "url": "https://theicn.org/cnrb/pdfs/CACFP_Lunch-Supper-Recipes(English)21-30/CACFP-Lunch-Supper-Baked-Tilapia-Fish-Fillets-ages6-18.pdf",
     "pdfDownloaded": true,
     "sha256": "a34dc21ba6d2aeb2734f1c3cdebf5926e3f881e6923ad2941032e5a747e78286",
-    "status": "reference retrieved only",
-    "note": "Seasoned whole wheat breadcrumb and herb blend formulation unreviewed; applied vs retained coating unknown."
+    "status": "mapped, diagnostic subtotal executed, primary comparison withheld",
+    "note": "Visually audited PDF ingredient, preparation and nutrition tables (all pages).",
+    "primaryChecksAvailable": 0,
+    "primaryChecksReported": 7,
+    "primaryHold": "Unmeasured pan-release spray: Fat/energy contribution unknown | \u2153 cup seasoned whole-wheat breadcrumbs: SR seasoned breadcrumbs not whole wheat; mass and formulation unknown. Retained coating weight unknown. | 1\u00bc tsp dried Herbs de Provence seasoning blend (or Italian seasoning): No exact source blend or volume conversion in SR archive."
   },
   {
     "id": "baked-meatballs",
     "url": "https://myplate-stg.kwaps.platform.usda.gov/recipes/baked-meatballs",
     "pdfDownloaded": false,
     "sha256": null,
-    "status": "executed",
-    "note": "Source visually checked; MyPlate source cached full indexed text rather than PDF."
+    "status": "mapped and calculator executed, primary checks available",
+    "note": "Primary USDA full indexed text, not PDF; source version.",
+    "primaryChecksAvailable": 4,
+    "primaryChecksReported": 7,
+    "primaryHold": null
   }
 ]

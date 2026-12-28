@@ -2,7 +2,8 @@
 import { stepEmphasis } from '../lib/ingredient-links.mjs';
 import { setupKitchenTimers } from './kitchen-timers';
 import { confetti, number, replay } from './motion';
-import { chosen, listen, prefs, quiet, speak, type Line, type Narrator, type MicMode } from './voice';
+import { micSession } from './mic-client';
+import { chosen, listen, prefs, quiet, speak, type Line, type Narrator } from './voice';
 
 // Ingredient words get the same hover as on the recipe page.
 function fill(el: HTMLElement, line: Line, emphasize = false) {
@@ -194,8 +195,6 @@ function tickNext() {
 }
 
 /* ---------- Voice commands ---------- */
-let micRequest = 0;
-let micOn = false, stopMic: (() => void) | undefined;
 const numbers = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'];
 function command(heard: string) {
   const words = heard.toLowerCase().replace(/[^a-z0-9 ]/g, '').trim();
@@ -224,36 +223,24 @@ function command(heard: string) {
   if (/\bingredients?\b/.test(words)) return go(0);
   if (/\btimer\b/.test(words)) $('cook-extra').querySelector<HTMLButtonElement>('[data-timer]')?.click();
 }
-function micMessage(on: boolean, message = '') {
-  $('cook-mic-status').textContent = message;
-  document.dispatchEvent(new CustomEvent('mic:state', { detail: { on, message } }));
-}
-async function mic(on: boolean, mode: MicMode = 'unavailable') {
-  const request = ++micRequest;
-  stopMic?.(); stopMic = undefined; micOn = on;
-  if (!on) { micMessage(false); return; }
-  const wanted = () => request === micRequest && micOn && dialog.open && !document.hidden;
-  const stop = await listen(mode, command, (why) => {
-    if (request !== micRequest) return;
-    micOn = false; micMessage(false, why);
-  }, (message) => { if (wanted()) micMessage(true, message); }, wanted);
-  if (stop && wanted()) stopMic = stop; else stop?.();
-}
-
 /* ---------- Keep the screen on, open and close ---------- */
 let lock: any;
 const stayAwake = async () => { try { lock = await (navigator as any).wakeLock?.request('screen'); } catch { /* battery saver */ } };
 document.addEventListener('visibilitychange', () => {
   if (document.visibilityState === 'visible' && dialog.open) stayAwake();
-  else if (micOn) mic(false); // require a new explicit opt-in on return
+
 });
 
 function open(from: HTMLElement) {
   openedFrom = from; dialog.showModal(); document.documentElement.classList.add('cooking');
   kitchenTimers.place(); stayAwake(); draw();
+  // Only this user-activated entry can start an armed session.
+  micSession.enter({ listen, command, isOpen: () => dialog.open });
 }
 dialog.addEventListener('close', () => {
-  hush(); kitchenTimers.place(); mic(false); panel(false, false);
+  // The close event is queued. A rapid close/reopen must not tear down the new cook session.
+  if (dialog.open) return;
+  hush(); kitchenTimers.place(); micSession.leave(); panel(false, false);
   lock?.release?.(); document.documentElement.classList.remove('cooking'); openedFrom?.focus(); label();
 });
 const starter = document.querySelector<HTMLButtonElement>('[data-cook]')!;
@@ -271,7 +258,7 @@ customTimer.addEventListener('submit', event => {
     $('timer-tools').querySelector('summary')?.focus();
   } else $('cook-warn').textContent = 'Choose a duration between 1 second and 24 hours.';
 });
-$('cook-close').addEventListener('click', () => dialog.close());
+$('cook-close').addEventListener('click', () => { micSession.leave(); dialog.close(); });
 $('cook-back').addEventListener('click', () => go(page - 1));
 $('cook-next').addEventListener('click', next);
 $('cook-read').addEventListener('click', () => (speaking ? hush() : readPage()));
@@ -298,7 +285,9 @@ $('cook-voice-close').addEventListener('click', () => panel(false));
 // Escape shuts the panel first, then cook mode.
 dialog.addEventListener('cancel', (event) => {
   if (document.activeElement?.id === 'acc-widget-host') return event.preventDefault(); // Escape closed the reading panel
-  if (!$('cook-voice').hidden) { event.preventDefault(); panel(false); } });
+  if (!$('cook-voice').hidden) { event.preventDefault(); panel(false); }
+  else micSession.leave();
+});
 document.addEventListener('voice:preview', hush);
 document.addEventListener('voice:change', (event) => {
   if ((event as CustomEvent).detail === 'voice') {
@@ -308,6 +297,3 @@ document.addEventListener('voice:change', (event) => {
   if ((event as CustomEvent).detail === 'auto' && !prefs.auto) hush();
 });
 
-document.addEventListener('voice:mic', (event) => {
-  if (dialog.open) { const { on, mode } = (event as CustomEvent).detail; mic(on, mode); }
-});

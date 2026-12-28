@@ -1,0 +1,30 @@
+---
+const { scope = 'page' } = Astro.props as { scope?: 'page' | 'cook' };
+---
+<div class:list={['mic-indicator', 'mic-' + scope]} data-mic-indicator={scope} hidden>
+  <span class="mic-state" role="status" aria-live="polite">
+    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10v1a7 7 0 0 0 14 0v-1M12 18v4m-3 0h6"/></svg>
+    <span data-mic-label></span>
+  </span>
+  <span data-mic-detail class="mic-detail" aria-live="polite" hidden></span>
+  <div class="mic-actions">
+    <button type="button" data-mic-resume hidden>Resume</button>
+    <button type="button" data-mic-off>Turn off voice</button>
+  </div>
+</div>
+<script>import '../scripts/mic-indicator';</script>
+<style>
+.mic-indicator { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.2rem .55rem; min-width:0; border:1px solid var(--line); border-radius:.6rem; background:var(--card); color:var(--ink); padding:.2rem .6rem; font-size:.87rem; line-height:1.3; }
+.mic-page { width:min(calc(100% - 1.5rem), 1140px); margin:.4rem auto 0; }
+.mic-cook { flex:1 1 100%; margin-block:.1rem; }
+.mic-state { display:flex; align-items:center; gap:.35rem; flex:1 1 9rem; font-weight:700; min-width:0; }
+.mic-state svg { flex:none; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+.mic-indicator[data-phase=listening] { border-color:var(--accent); border-inline-start:4px solid var(--accent); background:var(--highlight); }
+.mic-indicator[data-phase=paused], .mic-indicator[data-phase=error] { border-inline-start:4px solid var(--line); }
+.mic-actions { display:flex; flex-wrap:wrap; gap:.25rem; min-width:0; }
+.mic-actions button { min-height:44px; min-width:44px; border:1px solid var(--line); border-radius:.35rem; padding:.3rem .55rem; background:var(--tint); color:var(--ink); font-weight:600; line-height:1.15; }
+.mic-actions [data-mic-resume] { background:var(--accent); border-color:var(--accent); color:white; }
+.mic-detail { flex:1 1 100%; font-size:.8rem; line-height:1.35; overflow-wrap:anywhere; }
+@media (max-width:350px) { .mic-actions button { padding-inline:.35rem; font-size:.82rem; } .mic-cook { padding-inline:.35rem; } }
+@media print { .mic-indicator { display:none !important; } }
+</style>

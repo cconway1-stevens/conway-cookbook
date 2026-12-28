@@ -1,3 +1,4 @@
+import { micSession } from './mic-client';
 import { chosen, micStatus, onVoices, prefs, preview, quiet, savePrefs, voices, type Line, type Voice, type MicMode } from './voice';
 
 const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
@@ -48,27 +49,30 @@ document.querySelectorAll<HTMLInputElement>('[name=v-rate]').forEach((r) => {
   r.addEventListener('change', () => { prefs.rate = Number(r.value); changed('rate'); });
 });
 let mode: MicMode = 'unavailable';
-const inCook = !!document.getElementById('cook');
+let checked = false;
 const note = $('v-mic-note');
-const describe = () => {
-  if (mode === 'unavailable') return 'Speech recognition is unavailable in this browser. Try Safari or use the step buttons.';
-  if (!inCook) return 'Start cooking, open Voice, then switch on listening to use commands.';
-  return mode === 'local'
-    ? 'On-device listening. Your voice stays on this device.'
-    : 'Uses your browser’s speech recognition, which may process audio online. The cookbook does not record or store it. Switch on only if you agree. On iPhone, use Safari with Siri or Dictation enabled.';
-};
-micStatus().then((status) => {
-  mode = status;
-  mic.disabled = !inCook || mode === 'unavailable';
-  mic.checked = false;
-  $('v-commands').hidden = mode === 'unavailable';
-  note.textContent = describe();
-});
+const browserButton = $<HTMLButtonElement>('v-browser-mic');
+function renderMic() {
+  const state = micSession.state();
+  mic.checked = !!state.mode;
+  browserButton.hidden = !checked || mode !== 'local' || state.mode === 'browser';
+  // Disarming always works, even if this page can't probe the speech API.
+  mic.disabled = !state.mode && (!checked || mode === 'unavailable');
+  $('v-commands').hidden = mode === 'unavailable' && !state.mode;
+  if (state.mode) {
+    note.textContent = (state.mode === 'local' ? 'On-device voice is armed.' : 'Browser voice is armed; audio may be processed online.') +
+      ' The microphone only starts inside visible Cook Mode. Turn off here or from the voice badge.';
+  } else if (!checked) note.textContent = 'Checking this browser…';
+  else if (mode === 'unavailable') note.textContent = 'Speech recognition is unavailable. Try Safari or use the step buttons.';
+  else if (mode === 'local') note.textContent = 'On-device listening, limited to visible Cook Mode. Enable for this tab; no audio is captured while browsing.';
+  else note.textContent = 'Your browser’s speech service may process audio online. The cookbook does not record or store audio. Enable only if you agree; listening stays in visible Cook Mode. On iPhone, use Safari with Siri or Dictation enabled.';
+}
+micStatus().then(status => { mode = status; checked = true; renderMic(); });
 mic.addEventListener('change', () => {
-  document.dispatchEvent(new CustomEvent('voice:mic', { detail: { on: mic.checked, mode } }));
+  if (!mic.checked) micSession.disarm();
+  else if (checked && mode !== 'unavailable') micSession.arm(mode);
+  else renderMic();
 });
-document.addEventListener('mic:state', (event) => {
-  const { on, message } = (event as CustomEvent).detail;
-  mic.checked = on;
-  note.textContent = message || describe();
-});
+browserButton.addEventListener('click', () => { if (!browserButton.hidden) micSession.arm('browser'); });
+document.addEventListener('mic:state',renderMic);
+renderMic();

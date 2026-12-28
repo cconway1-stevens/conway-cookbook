@@ -1,0 +1,2256 @@
+{
+  "dataset": "USDA SR Legacy April 2018",
+  "source": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+  "sha256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+  "units": {
+    "Calories": "kcal",
+    "Protein": "g",
+    "Fat": "g",
+    "Carbohydrates": "g",
+    "Sodium": "mg",
+    "Fiber": "g",
+    "Saturated Fat": "g"
+  },
+  "foods": {
+    "167747": {
+      "description": "Lemon juice, raw",
+      "nutrients": {
+        "Protein": 0.35,
+        "Saturated Fat": 0.04,
+        "Fiber": 0.3,
+        "Sodium": 1.0,
+        "Fat": 0.24,
+        "Carbohydrates": 6.9,
+        "Calories": 22.0
+      }
+    },
+    "168156": {
+      "description": "Lime juice, raw",
+      "nutrients": {
+        "Protein": 0.42,
+        "Fiber": 0.4,
+        "Sodium": 2.0,
+        "Fat": 0.07,
+        "Saturated Fat": 0.008,
+        "Carbohydrates": 8.42,
+        "Calories": 25.0
+      }
+    },
+    "168389": {
+      "description": "Asparagus, raw",
+      "nutrients": {
+        "Saturated Fat": 0.04,
+        "Protein": 2.2,
+        "Sodium": 2.0,
+        "Carbohydrates": 3.88,
+        "Calories": 20.0,
+        "Fiber": 2.1,
+        "Fat": 0.12
+      }
+    },
+    "168421": {
+      "description": "Kale, raw",
+      "nutrients": {
+        "Saturated Fat": 0.178,
+        "Protein": 2.92,
+        "Fiber": 4.1,
+        "Sodium": 53.0,
+        "Fat": 1.49,
+        "Carbohydrates": 4.42,
+        "Calories": 35.0
+      }
+    },
+    "168450": {
+      "description": "Pumpkin, canned, without salt",
+      "nutrients": {
+        "Fiber": 2.9,
+        "Carbohydrates": 8.09,
+        "Calories": 34.0,
+        "Protein": 1.1,
+        "Fat": 0.28,
+        "Saturated Fat": 0.146,
+        "Sodium": 5.0
+      }
+    },
+    "168462": {
+      "description": "Spinach, raw",
+      "nutrients": {
+        "Protein": 2.86,
+        "Sodium": 79.0,
+        "Fiber": 2.2,
+        "Fat": 0.39,
+        "Carbohydrates": 3.63,
+        "Calories": 23.0,
+        "Saturated Fat": 0.063
+      }
+    },
+    "168576": {
+      "description": "Peppers, jalapeno, raw",
+      "nutrients": {
+        "Saturated Fat": 0.092,
+        "Fiber": 2.8,
+        "Sodium": 3.0,
+        "Protein": 0.91,
+        "Fat": 0.37,
+        "Carbohydrates": 6.5,
+        "Calories": 29.0
+      }
+    },
+    "168833": {
+      "description": "Sugars, brown",
+      "nutrients": {
+        "Fat": 0.0,
+        "Carbohydrates": 98.09,
+        "Calories": 380.0,
+        "Saturated Fat": 0.0,
+        "Protein": 0.12,
+        "Fiber": 0.0,
+        "Sodium": 28.0
+      }
+    },
+    "168893": {
+      "description": "Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)",
+      "nutrients": {
+        "Fat": 2.5,
+        "Carbohydrates": 71.97,
+        "Calories": 340.0,
+        "Protein": 13.21,
+        "Fiber": 10.7,
+        "Sodium": 2.0,
+        "Saturated Fat": 0.43
+      }
+    },
+    "168936": {
+      "description": "Wheat flour, white, all-purpose, enriched, unbleached",
+      "nutrients": {
+        "Fiber": 2.7,
+        "Fat": 0.98,
+        "Carbohydrates": 76.31,
+        "Calories": 364.0,
+        "Protein": 10.33,
+        "Sodium": 2.0,
+        "Saturated Fat": 0.155
+      }
+    },
+    "169098": {
+      "description": "Orange juice, raw (Includes foods for USDA's Food Distribution Program)",
+      "nutrients": {
+        "Protein": 0.7,
+        "Fiber": 0.2,
+        "Sodium": 1.0,
+        "Saturated Fat": 0.024,
+        "Fat": 0.2,
+        "Carbohydrates": 10.4,
+        "Calories": 45.0
+      }
+    },
+    "169230": {
+      "description": "Garlic, raw",
+      "nutrients": {
+        "Carbohydrates": 33.06,
+        "Calories": 149.0,
+        "Saturated Fat": 0.089,
+        "Fiber": 2.1,
+        "Sodium": 17.0,
+        "Protein": 6.36,
+        "Fat": 0.5
+      }
+    },
+    "169260": {
+      "description": "Okra, raw",
+      "nutrients": {
+        "Fiber": 3.2,
+        "Saturated Fat": 0.026,
+        "Protein": 1.93,
+        "Sodium": 7.0,
+        "Fat": 0.19,
+        "Carbohydrates": 7.45,
+        "Calories": 33.0
+      }
+    },
+    "169291": {
+      "description": "Squash, summer, zucchini, includes skin, raw",
+      "nutrients": {
+        "Fat": 0.32,
+        "Carbohydrates": 3.11,
+        "Calories": 17.0,
+        "Fiber": 1.0,
+        "Sodium": 8.0,
+        "Protein": 1.21,
+        "Saturated Fat": 0.084
+      }
+    },
+    "169640": {
+      "description": "Honey",
+      "nutrients": {
+        "Saturated Fat": 0.0,
+        "Protein": 0.3,
+        "Fiber": 0.2,
+        "Sodium": 4.0,
+        "Fat": 0.0,
+        "Carbohydrates": 82.4,
+        "Calories": 304.0
+      }
+    },
+    "169655": {
+      "description": "Sugars, granulated",
+      "nutrients": {
+        "Protein": 0.0,
+        "Sodium": 1.0,
+        "Fat": 0.0,
+        "Calories": 387.0,
+        "Saturated Fat": 0.0,
+        "Carbohydrates": 99.98,
+        "Fiber": 0.0
+      }
+    },
+    "169988": {
+      "description": "Celery, raw",
+      "nutrients": {
+        "Calories": 14.0,
+        "Saturated Fat": 0.042,
+        "Carbohydrates": 2.97,
+        "Fat": 0.17,
+        "Sodium": 80.0,
+        "Fiber": 1.6,
+        "Protein": 0.69
+      }
+    },
+    "169997": {
+      "description": "Coriander (cilantro) leaves, raw",
+      "nutrients": {
+        "Protein": 2.13,
+        "Carbohydrates": 3.67,
+        "Calories": 23.0,
+        "Saturated Fat": 0.014,
+        "Fiber": 2.8,
+        "Sodium": 46.0,
+        "Fat": 0.52
+      }
+    },
+    "169998": {
+      "description": "Corn, sweet, yellow, raw",
+      "nutrients": {
+        "Fiber": 2.0,
+        "Sodium": 15.0,
+        "Protein": 3.27,
+        "Fat": 1.35,
+        "Saturated Fat": 0.325,
+        "Carbohydrates": 18.7,
+        "Calories": 86.0
+      }
+    },
+    "169999": {
+      "description": "Corn, sweet, yellow, cooked, boiled, drained, without salt",
+      "nutrients": {
+        "Fat": 1.5,
+        "Carbohydrates": 20.98,
+        "Calories": 96.0,
+        "Protein": 3.41,
+        "Fiber": 2.4,
+        "Sodium": 1.0,
+        "Saturated Fat": 0.197
+      }
+    },
+    "170000": {
+      "description": "Onions, raw",
+      "nutrients": {
+        "Fat": 0.1,
+        "Carbohydrates": 9.34,
+        "Calories": 40.0,
+        "Saturated Fat": 0.042,
+        "Protein": 1.1,
+        "Fiber": 1.7,
+        "Sodium": 4.0
+      }
+    },
+    "170138": {
+      "description": "Tomatoes, red, ripe, canned, packed in tomato juice, no salt added",
+      "nutrients": {
+        "Sodium": 10.0,
+        "Fat": 0.25,
+        "Carbohydrates": 3.47,
+        "Calories": 16.0,
+        "Saturated Fat": 0.034,
+        "Protein": 0.79,
+        "Fiber": 1.9
+      }
+    },
+    "170427": {
+      "description": "Peppers, sweet, green, raw",
+      "nutrients": {
+        "Fat": 0.17,
+        "Protein": 0.86,
+        "Fiber": 1.7,
+        "Sodium": 3.0,
+        "Saturated Fat": 0.058,
+        "Carbohydrates": 4.64,
+        "Calories": 20.0
+      }
+    },
+    "170457": {
+      "description": "Tomatoes, red, ripe, raw, year round average",
+      "nutrients": {
+        "Carbohydrates": 3.89,
+        "Calories": 18.0,
+        "Saturated Fat": 0.028,
+        "Fat": 0.2,
+        "Fiber": 1.2,
+        "Sodium": 5.0,
+        "Protein": 0.88
+      }
+    },
+    "170471": {
+      "description": "Vegetables, mixed, frozen, unprepared",
+      "nutrients": {
+        "Fiber": 4.0,
+        "Carbohydrates": 13.47,
+        "Calories": 72.0,
+        "Fat": 0.52,
+        "Protein": 3.33,
+        "Saturated Fat": 0.098,
+        "Sodium": 47.0
+      }
+    },
+    "170563": {
+      "description": "Seeds, sunflower seed kernels, dry roasted, without salt",
+      "nutrients": {
+        "Fiber": 11.1,
+        "Sodium": 3.0,
+        "Protein": 19.33,
+        "Saturated Fat": 5.219,
+        "Fat": 49.8,
+        "Carbohydrates": 24.07,
+        "Calories": 582.0
+      }
+    },
+    "170872": {
+      "description": "Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D",
+      "nutrients": {
+        "Sodium": 44.0,
+        "Protein": 3.37,
+        "Fat": 0.97,
+        "Saturated Fat": 0.633,
+        "Carbohydrates": 4.99,
+        "Calories": 42.0,
+        "Fiber": 0.0
+      }
+    },
+    "170874": {
+      "description": "Milk, buttermilk, fluid, cultured, lowfat",
+      "nutrients": {
+        "Calories": 40.0,
+        "Sodium": 148.0,
+        "Saturated Fat": 0.66,
+        "Fat": 1.07,
+        "Protein": 3.31,
+        "Fiber": 0.0,
+        "Carbohydrates": 4.79
+      }
+    },
+    "170900": {
+      "description": "Cheese, mozzarella, low moisture, part-skim, shredded",
+      "nutrients": {
+        "Fat": 19.72,
+        "Carbohydrates": 8.06,
+        "Calories": 304.0,
+        "Saturated Fat": 11.472,
+        "Protein": 23.63,
+        "Fiber": 0.0,
+        "Sodium": 682.0
+      }
+    },
+    "170923": {
+      "description": "Spices, cumin seed",
+      "nutrients": {
+        "Protein": 17.81,
+        "Fiber": 10.5,
+        "Sodium": 168.0,
+        "Fat": 22.27,
+        "Carbohydrates": 44.24,
+        "Calories": 375.0,
+        "Saturated Fat": 1.535
+      }
+    },
+    "170930": {
+      "description": "Spices, parsley, dried",
+      "nutrients": {
+        "Sodium": 452.0,
+        "Fiber": 26.7,
+        "Protein": 26.63,
+        "Fat": 5.48,
+        "Carbohydrates": 50.64,
+        "Calories": 292.0,
+        "Saturated Fat": 1.378
+      }
+    },
+    "170931": {
+      "description": "Spices, pepper, black",
+      "nutrients": {
+        "Fat": 3.26,
+        "Carbohydrates": 63.95,
+        "Calories": 251.0,
+        "Protein": 10.39,
+        "Fiber": 25.3,
+        "Sodium": 20.0,
+        "Saturated Fat": 1.392
+      }
+    },
+    "170938": {
+      "description": "Spices, thyme, dried",
+      "nutrients": {
+        "Fat": 7.43,
+        "Carbohydrates": 63.94,
+        "Calories": 276.0,
+        "Protein": 9.11,
+        "Sodium": 55.0,
+        "Saturated Fat": 2.73,
+        "Fiber": 37.0
+      }
+    },
+    "171247": {
+      "description": "Cheese, parmesan, grated",
+      "nutrients": {
+        "Fat": 27.84,
+        "Carbohydrates": 13.91,
+        "Calories": 420.0,
+        "Protein": 28.42,
+        "Sodium": 1804.0,
+        "Saturated Fat": 15.371,
+        "Fiber": 0.0
+      }
+    },
+    "171287": {
+      "description": "Egg, whole, raw, fresh",
+      "nutrients": {
+        "Calories": 143.0,
+        "Saturated Fat": 3.126,
+        "Protein": 12.56,
+        "Sodium": 142.0,
+        "Fat": 9.51,
+        "Carbohydrates": 0.72,
+        "Fiber": 0.0
+      }
+    },
+    "171328": {
+      "description": "Spices, oregano, dried",
+      "nutrients": {
+        "Fat": 4.28,
+        "Carbohydrates": 68.92,
+        "Calories": 265.0,
+        "Fiber": 42.5,
+        "Sodium": 25.0,
+        "Saturated Fat": 1.551,
+        "Protein": 9.0
+      }
+    },
+    "171332": {
+      "description": "Spices, pumpkin pie spice",
+      "nutrients": {
+        "Fat": 12.6,
+        "Carbohydrates": 69.28,
+        "Calories": 342.0,
+        "Fiber": 14.8,
+        "Sodium": 52.0,
+        "Protein": 5.76,
+        "Saturated Fat": 6.53
+      }
+    },
+    "171413": {
+      "description": "Oil, olive, salad or cooking",
+      "nutrients": {
+        "Fat": 100.0,
+        "Carbohydrates": 0.0,
+        "Calories": 884.0,
+        "Sodium": 2.0,
+        "Protein": 0.0,
+        "Saturated Fat": 13.808,
+        "Fiber": 0.0
+      }
+    },
+    "171477": {
+      "description": "Chicken, broilers or fryers, breast, meat only, cooked, roasted",
+      "nutrients": {
+        "Fat": 3.57,
+        "Carbohydrates": 0.0,
+        "Calories": 165.0,
+        "Protein": 31.02,
+        "Fiber": 0.0,
+        "Sodium": 74.0,
+        "Saturated Fat": 1.01
+      }
+    },
+    "171609": {
+      "description": "Soup, chicken broth, low sodium, canned",
+      "nutrients": {
+        "Carbohydrates": 1.2,
+        "Fat": 0.6,
+        "Calories": 16.0,
+        "Protein": 2.0,
+        "Fiber": 0.0,
+        "Sodium": 30.0,
+        "Saturated Fat": 0.179
+      }
+    },
+    "171711": {
+      "description": "Blueberries, raw",
+      "nutrients": {
+        "Sodium": 1.0,
+        "Carbohydrates": 14.49,
+        "Calories": 57.0,
+        "Fat": 0.33,
+        "Saturated Fat": 0.028,
+        "Fiber": 2.4,
+        "Protein": 0.74
+      }
+    },
+    "171722": {
+      "description": "Cranberries, raw",
+      "nutrients": {
+        "Calories": 46.0,
+        "Fiber": 3.6,
+        "Protein": 0.46,
+        "Saturated Fat": 0.008,
+        "Carbohydrates": 11.97,
+        "Fat": 0.13,
+        "Sodium": 2.0
+      }
+    },
+    "172232": {
+      "description": "Basil, fresh",
+      "nutrients": {
+        "Saturated Fat": 0.041,
+        "Fat": 0.64,
+        "Carbohydrates": 2.65,
+        "Calories": 23.0,
+        "Fiber": 1.6,
+        "Sodium": 4.0,
+        "Protein": 3.15
+      }
+    },
+    "172240": {
+      "description": "Vinegar, red wine",
+      "nutrients": {
+        "Fat": 0.0,
+        "Carbohydrates": 0.27,
+        "Calories": 19.0,
+        "Protein": 0.04,
+        "Fiber": 0.0,
+        "Sodium": 8.0,
+        "Saturated Fat": 0.0
+      }
+    },
+    "172336": {
+      "description": "Oil, canola",
+      "nutrients": {
+        "Fat": 100.0,
+        "Saturated Fat": 7.365,
+        "Protein": 0.0,
+        "Carbohydrates": 0.0,
+        "Calories": 884.0,
+        "Fiber": 0.0,
+        "Sodium": 0.0
+      }
+    },
+    "172803": {
+      "description": "Leavening agents, baking powder, double-acting, sodium aluminum sulfate",
+      "nutrients": {
+        "Saturated Fat": 0.0,
+        "Fiber": 0.2,
+        "Protein": 0.0,
+        "Sodium": 10600.0,
+        "Fat": 0.0,
+        "Carbohydrates": 27.7,
+        "Calories": 53.0
+      }
+    },
+    "173430": {
+      "description": "Butter, without salt",
+      "nutrients": {
+        "Calories": 717.0,
+        "Saturated Fat": 50.489,
+        "Fat": 81.11,
+        "Carbohydrates": 0.06,
+        "Protein": 0.85,
+        "Fiber": 0.0,
+        "Sodium": 11.0
+      }
+    },
+    "173468": {
+      "description": "Salt, table",
+      "nutrients": {
+        "Fiber": 0.0,
+        "Sodium": 38758.0,
+        "Saturated Fat": 0.0,
+        "Protein": 0.0,
+        "Fat": 0.0,
+        "Carbohydrates": 0.0,
+        "Calories": 0.0
+      }
+    },
+    "173471": {
+      "description": "Vanilla extract",
+      "nutrients": {
+        "Fat": 0.06,
+        "Carbohydrates": 12.65,
+        "Calories": 288.0,
+        "Protein": 0.06,
+        "Fiber": 0.0,
+        "Sodium": 9.0,
+        "Saturated Fat": 0.01
+      }
+    },
+    "173647": {
+      "description": "Beverages, water, tap, drinking",
+      "nutrients": {
+        "Fat": 0.0,
+        "Carbohydrates": 0.0,
+        "Calories": 0.0,
+        "Protein": 0.0,
+        "Fiber": 0.0,
+        "Sodium": 4.0,
+        "Saturated Fat": 0.0
+      }
+    },
+    "173904": {
+      "description": "Cereals, oats, regular and quick, not fortified, dry",
+      "nutrients": {
+        "Saturated Fat": 1.11,
+        "Fiber": 10.1,
+        "Fat": 6.52,
+        "Carbohydrates": 67.7,
+        "Calories": 379.0,
+        "Sodium": 6.0,
+        "Protein": 13.15
+      }
+    },
+    "173944": {
+      "description": "Bananas, raw",
+      "nutrients": {
+        "Saturated Fat": 0.112,
+        "Carbohydrates": 22.84,
+        "Calories": 89.0,
+        "Fiber": 2.6,
+        "Sodium": 1.0,
+        "Protein": 1.09,
+        "Fat": 0.33
+      }
+    },
+    "175040": {
+      "description": "Leavening agents, baking soda",
+      "nutrients": {
+        "Fiber": 0.0,
+        "Saturated Fat": 0.0,
+        "Fat": 0.0,
+        "Carbohydrates": 0.0,
+        "Calories": 0.0,
+        "Protein": 0.0,
+        "Sodium": 27360.0
+      }
+    },
+    "175191": {
+      "description": "Beans, great northern, mature seeds, cooked, boiled, without salt",
+      "nutrients": {
+        "Fat": 0.45,
+        "Carbohydrates": 21.09,
+        "Calories": 118.0,
+        "Protein": 8.33,
+        "Fiber": 7.0,
+        "Sodium": 2.0,
+        "Saturated Fat": 0.14
+      }
+    }
+  },
+  "portions": {
+    "81887": {
+      "fdc": 167747,
+      "grams": 244.0,
+      "modifier": "cup",
+      "amount": 1.0
+    },
+    "82572": {
+      "fdc": 168156,
+      "grams": 242.0,
+      "modifier": "cup",
+      "amount": 1.0
+    },
+    "83114": {
+      "fdc": 168450,
+      "grams": 245.0,
+      "modifier": "cup",
+      "amount": 1.0
+    },
+    "83132": {
+      "fdc": 168462,
+      "grams": 30.0,
+      "modifier": "cup",
+      "amount": 1.0
+    },
+    "83357": {
+      "fdc": 168576,
+      "grams": 14.0,
+      "modifier": "pepper",
+      "amount": 1.0
+    },
+    "83855": {
+      "fdc": 168833,
+      "grams": 220.0,
+      "modifier": "cup packed",
+      "amount": 1.0
+    },
+    "83943": {
+      "fdc": 168893,
+      "grams": 120.0,
+      "modifier": "cup",
+      "amount": 1.0
+    },
+    "84024": {
+      "fdc": 168936,
+      "grams": 125.0,
+      "modifier": "cup",
+      "amount": 1.0
+    },
+    "84231": {
+      "fdc": 169098,
+      "grams": 248.0,
+      "modifier": "cup",
+      "amount": 1.0
+    },
+    "84479": {
+      "fdc": 169230,
+      "grams": 2.8,
+      "modifier": "tsp",
+      "amount": 1.0
+    },
+    "84480": {
+      "fdc": 169230,
+      "grams": 3.0,
+      "modifier": "clove",
+      "amount": 1.0
+    },
+    "84607": {
+      "fdc": 169291,
+      "grams": 124.0,
+      "modifier": "cup, chopped",
+      "amount": 1.0
+    },
+    "85265": {
+      "fdc": 169640,
+      "grams": 21.0,
+      "modifier": "tbsp",
+      "amount": 1.0
+    },
+    "85288": {
+      "fdc": 169655,
+      "grams": 200.0,
+      "modifier": "cup",
+      "amount": 1.0
+    },
+    "85824": {
+      "fdc": 169988,
+      "grams": 101.0,
+      "modifier": "cup chopped",
+      "amount": 1.0
+    },
+    "85844": {
+      "fdc": 169997,
+      "grams": 4.0,
+      "modifier": "cup",
+      "amount": 0.25
+    },
+    "85846": {
+      "fdc": 169998,
+      "grams": 145.0,
+      "modifier": "cup",
+      "amount": 1.0
+    },
+    "85853": {
+      "fdc": 169999,
+      "grams": 149.0,
+      "modifier": "cup cut",
+      "amount": 1.0
+    },
+    "85855": {
+      "fdc": 170000,
+      "grams": 160.0,
+      "modifier": "cup, chopped",
+      "amount": 1.0
+    },
+    "86623": {
+      "fdc": 170427,
+      "grams": 149.0,
+      "modifier": "cup, chopped",
+      "amount": 1.0
+    },
+    "86681": {
+      "fdc": 170457,
+      "grams": 149.0,
+      "modifier": "cup cherry tomatoes",
+      "amount": 1.0
+    },
+    "86682": {
+      "fdc": 170457,
+      "grams": 180.0,
+      "modifier": "cup, chopped or sliced",
+      "amount": 1.0
+    },
+    "86725": {
+      "fdc": 170471,
+      "grams": 284.0,
+      "modifier": "package (10 oz)",
+      "amount": 1.0
+    },
+    "86857": {
+      "fdc": 170563,
+      "grams": 128.0,
+      "modifier": "cup",
+      "amount": 1.0
+    },
+    "87459": {
+      "fdc": 170872,
+      "grams": 244.0,
+      "modifier": "cup",
+      "amount": 1.0
+    },
+    "87464": {
+      "fdc": 170874,
+      "grams": 245.0,
+      "modifier": "cup",
+      "amount": 1.0
+    },
+    "87523": {
+      "fdc": 170900,
+      "grams": 86.0,
+      "modifier": "cup",
+      "amount": 1.0
+    },
+    "87544": {
+      "fdc": 170923,
+      "grams": 2.1,
+      "modifier": "tsp, whole",
+      "amount": 1.0
+    },
+    "87559": {
+      "fdc": 170930,
+      "grams": 1.6,
+      "modifier": "tbsp",
+      "amount": 1.0
+    },
+    "87560": {
+      "fdc": 170931,
+      "grams": 2.3,
+      "modifier": "tsp, ground",
+      "amount": 1.0
+    },
+    "87580": {
+      "fdc": 170938,
+      "grams": 1.4,
+      "modifier": "tsp, ground",
+      "amount": 1.0
+    },
+    "88261": {
+      "fdc": 171247,
+      "grams": 100.0,
+      "modifier": "cup",
+      "amount": 1.0
+    },
+    "88262": {
+      "fdc": 171247,
+      "grams": 5.0,
+      "modifier": "tbsp",
+      "amount": 1.0
+    },
+    "88374": {
+      "fdc": 171287,
+      "grams": 50.0,
+      "modifier": "large",
+      "amount": 1.0
+    },
+    "88445": {
+      "fdc": 171328,
+      "grams": 1.0,
+      "modifier": "tsp, leaves",
+      "amount": 1.0
+    },
+    "88454": {
+      "fdc": 171332,
+      "grams": 5.6,
+      "modifier": "tbsp",
+      "amount": 1.0
+    },
+    "88667": {
+      "fdc": 171413,
+      "grams": 13.5,
+      "modifier": "tablespoon",
+      "amount": 1.0
+    },
+    "88669": {
+      "fdc": 171413,
+      "grams": 4.5,
+      "modifier": "tsp",
+      "amount": 1.0
+    },
+    "88817": {
+      "fdc": 171477,
+      "grams": 140.0,
+      "modifier": "cup, chopped or diced",
+      "amount": 1.0
+    },
+    "89069": {
+      "fdc": 171609,
+      "grams": 240.0,
+      "modifier": "cup",
+      "amount": 1.0
+    },
+    "89238": {
+      "fdc": 171711,
+      "grams": 148.0,
+      "modifier": "cup",
+      "amount": 1.0
+    },
+    "89261": {
+      "fdc": 171722,
+      "grams": 100.0,
+      "modifier": "cup, whole",
+      "amount": 1.0
+    },
+    "90126": {
+      "fdc": 172232,
+      "grams": 5.3,
+      "modifier": "tbsp, chopped",
+      "amount": 2.0
+    },
+    "90142": {
+      "fdc": 172240,
+      "grams": 14.9,
+      "modifier": "tbsp",
+      "amount": 1.0
+    },
+    "90375": {
+      "fdc": 172336,
+      "grams": 218.0,
+      "modifier": "cup",
+      "amount": 1.0
+    },
+    "91437": {
+      "fdc": 172803,
+      "grams": 4.6,
+      "modifier": "tsp",
+      "amount": 1.0
+    },
+    "92512": {
+      "fdc": 173430,
+      "grams": 14.2,
+      "modifier": "tbsp",
+      "amount": 1.0
+    },
+    "92594": {
+      "fdc": 173468,
+      "grams": 6.0,
+      "modifier": "tsp",
+      "amount": 1.0
+    },
+    "92604": {
+      "fdc": 173471,
+      "grams": 13.0,
+      "modifier": "tbsp",
+      "amount": 1.0
+    },
+    "93024": {
+      "fdc": 173647,
+      "grams": 237.0,
+      "modifier": "serving 8 fl oz",
+      "amount": 1.0
+    },
+    "93454": {
+      "fdc": 173904,
+      "grams": 81.0,
+      "modifier": "cup",
+      "amount": 1.0
+    },
+    "93515": {
+      "fdc": 173944,
+      "grams": 118.0,
+      "modifier": "medium (7\" to 7-7/8\" long)",
+      "amount": 1.0
+    },
+    "95484": {
+      "fdc": 175040,
+      "grams": 4.6,
+      "modifier": "tsp",
+      "amount": 1.0
+    },
+    "95819": {
+      "fdc": 175191,
+      "grams": 177.0,
+      "modifier": "cup",
+      "amount": 1.0
+    }
+  },
+  "recipes": {
+    "va-pdf-100": {
+      "title": "Zucchini and Corn with Parmesan",
+      "source": "https://nutrition.va.gov/NUTRITION/docs/UpdatedPatientEd/HealthyCookingatHome_March2021.pdf#page=100",
+      "yield": "2",
+      "portionCount": 2,
+      "assumptions": "Fresh yellow corn; use recipe prepared volume 2 cups zucchini, 1/2 lime explicitly 1 tbsp. Whole zucchini count implies 392g versus 248g by prepared volume; recipe denominator ambiguous. All scores held for this case, which had leaked label on first image inspection.",
+      "items": [
+        {
+          "line": "2 teaspoons olive oil",
+          "components": [
+            {
+              "fdc": 171413,
+              "portion": 88669,
+              "factor": 2
+            }
+          ]
+        },
+        {
+          "line": "1 cloves garlic",
+          "components": [
+            {
+              "fdc": 169230,
+              "portion": 84480,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "2 medium zucchini, diced (about 2 cups)",
+          "components": [
+            {
+              "fdc": 169291,
+              "portion": 84607,
+              "factor": 2
+            }
+          ]
+        },
+        {
+          "line": "1/2 cup corn kernels, fresh",
+          "components": [
+            {
+              "fdc": 169998,
+              "portion": 85846,
+              "factor": 0.5
+            }
+          ]
+        },
+        {
+          "line": "2 tbsp grated and shredded parmesan",
+          "components": [
+            {
+              "fdc": 171247,
+              "portion": 88262,
+              "factor": 2
+            }
+          ]
+        },
+        {
+          "line": "1/2 lime, about 1 tbsp juice",
+          "components": [
+            {
+              "fdc": 168156,
+              "portion": 82572,
+              "factor": 0.0625
+            }
+          ]
+        },
+        {
+          "line": "1 tbsp fresh chopped basil",
+          "components": [
+            {
+              "fdc": 172232,
+              "portion": 90126,
+              "factor": 0.5
+            }
+          ]
+        },
+        {
+          "line": "0.25 tsp pepper",
+          "components": [
+            {
+              "fdc": 170931,
+              "portion": 87560,
+              "factor": 0.25
+            }
+          ]
+        },
+        {
+          "line": "Pinch salt",
+          "excluded": "Pinch quantity undefined",
+          "mask": [
+            "Sodium"
+          ]
+        }
+      ],
+      "sourceHold": true
+    },
+    "va-pdf-79": {
+      "title": "Massaged Kale Salad",
+      "source": "https://nutrition.va.gov/NUTRITION/docs/UpdatedPatientEd/HealthyCookingatHome_March2021.pdf#page=79",
+      "yield": "6",
+      "portionCount": 6,
+      "assumptions": "Use stated 16 oz ready cut kale; 1 pint tomato approximated by stated 2 cups (low end); unsalted sunflower seeds dry roasted. Salt appears in directions steps 2 and 4 but only 1/4 tsp listed; sodium held. Tomato pint is dry measure with no weight, volume range material, so hold all scores rather than claim exact case.",
+      "items": [
+        {
+          "line": "16 oz bag cut kale",
+          "components": [
+            {
+              "fdc": 168421,
+              "mass": {
+                "amount": 453.59237,
+                "unit": "g"
+              }
+            }
+          ]
+        },
+        {
+          "line": "6 tbsp lemon juice",
+          "components": [
+            {
+              "fdc": 167747,
+              "portion": 81887,
+              "factor": 0.375
+            }
+          ]
+        },
+        {
+          "line": "3 tbsp olive oil",
+          "components": [
+            {
+              "fdc": 171413,
+              "portion": 88667,
+              "factor": 3
+            }
+          ]
+        },
+        {
+          "line": "1 tsp honey",
+          "components": [
+            {
+              "fdc": 169640,
+              "portion": 85265,
+              "factor": 0.3333333333333333
+            }
+          ]
+        },
+        {
+          "line": "1/4 tsp salt",
+          "excluded": "Step 2 and step 4 both instruct salt; allocation or duplication unclear",
+          "mask": [
+            "Sodium"
+          ]
+        },
+        {
+          "line": "0.25 tsp pepper",
+          "components": [
+            {
+              "fdc": 170931,
+              "portion": 87560,
+              "factor": 0.25
+            }
+          ]
+        },
+        {
+          "line": "1 pint cherry tomatoes (2-3 cups)",
+          "components": [
+            {
+              "fdc": 170457,
+              "portion": 86681,
+              "factor": 2
+            }
+          ]
+        },
+        {
+          "line": "1/4 cup unsalted sunflower seeds",
+          "components": [
+            {
+              "fdc": 170563,
+              "portion": 86857,
+              "factor": 0.25
+            }
+          ]
+        }
+      ],
+      "sourceHold": true
+    },
+    "va-pdf-108": {
+      "title": "Black Bean and Corn Salsa",
+      "source": "https://nutrition.va.gov/NUTRITION/docs/UpdatedPatientEd/HealthyCookingatHome_March2021.pdf#page=108",
+      "yield": "12",
+      "portionCount": 12,
+      "assumptions": "Unknown drained 15 oz bean net can; do not treat can net mass as edible solids. Tomatoes listed as 2 large versus 3 cups diced; use listed prepared volume diagnostic. Instructions omit tomatoes although listed; include in known subtotal only.",
+      "items": [
+        {
+          "line": "15 oz can no-salt-added black beans, drained/rinsed",
+          "excluded": "No drained weight supplied",
+          "mask": [
+            "Calories",
+            "Protein",
+            "Fat",
+            "Carbohydrates",
+            "Sodium",
+            "Fiber",
+            "Saturated Fat"
+          ]
+        },
+        {
+          "line": "2 cups cooked corn kernels",
+          "components": [
+            {
+              "fdc": 169999,
+              "portion": 85853,
+              "factor": 2
+            }
+          ]
+        },
+        {
+          "line": "2 large diced tomatoes (about 3 cups)",
+          "components": [
+            {
+              "fdc": 170457,
+              "portion": 86682,
+              "factor": 3
+            }
+          ]
+        },
+        {
+          "line": "1 medium onion (about 1 cup)",
+          "components": [
+            {
+              "fdc": 170000,
+              "portion": 85855,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "1/4 cup cilantro",
+          "components": [
+            {
+              "fdc": 169997,
+              "portion": 85844,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "1 jalapeno seeded",
+          "components": [
+            {
+              "fdc": 168576,
+              "portion": 83357,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "1 lime about 2 tbsp juice",
+          "components": [
+            {
+              "fdc": 168156,
+              "portion": 82572,
+              "factor": 0.125
+            }
+          ]
+        },
+        {
+          "line": "1 tbsp red wine vinegar",
+          "components": [
+            {
+              "fdc": 172240,
+              "portion": 90142,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "1/2 tsp cumin",
+          "components": [
+            {
+              "fdc": 170923,
+              "portion": 87544,
+              "factor": 0.5
+            }
+          ]
+        },
+        {
+          "line": "0.25 tsp salt",
+          "components": [
+            {
+              "fdc": 173468,
+              "portion": 92594,
+              "factor": 0.25
+            }
+          ]
+        },
+        {
+          "line": "0.25 tsp pepper",
+          "components": [
+            {
+              "fdc": 170931,
+              "portion": 87560,
+              "factor": 0.25
+            }
+          ]
+        },
+        {
+          "line": "Additional lime/pepper to taste",
+          "excluded": "Omitted optional ingredient in base scenario",
+          "mask": []
+        }
+      ],
+      "sourceHold": false
+    },
+    "va-pdf-49": {
+      "title": "Tuscan Tuna Salad Wrap",
+      "source": "https://nutrition.va.gov/NUTRITION/docs/UpdatedPatientEd/HealthyCookingatHome_March2021.pdf#page=49",
+      "yield": "4",
+      "portionCount": 4,
+      "assumptions": "Tuna can net versus drained unknown. Whole-grain wraps and olive oil mayo unspecified brands, weights and formulations; not comparable. Cooked no-salt Great Northern beans proxy for rinsed canned; omit optional onion.",
+      "items": [
+        {
+          "line": "3 tbsp red wine vinegar",
+          "components": [
+            {
+              "fdc": 172240,
+              "portion": 90142,
+              "factor": 3
+            }
+          ]
+        },
+        {
+          "line": "1 tbsp olive oil",
+          "components": [
+            {
+              "fdc": 171413,
+              "portion": 88667,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "1/4 cup chopped onion optional",
+          "excluded": "Omitted optional ingredient in base scenario",
+          "mask": []
+        },
+        {
+          "line": "1 cloves garlic",
+          "components": [
+            {
+              "fdc": 169230,
+              "portion": 84480,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "1 tbsp dried parsley",
+          "components": [
+            {
+              "fdc": 170930,
+              "portion": 87559,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "3/4 cup drained Great Northern beans",
+          "components": [
+            {
+              "fdc": 175191,
+              "portion": 95819,
+              "factor": 0.75
+            }
+          ]
+        },
+        {
+          "line": "5 oz tuna in water, drained",
+          "excluded": "Drained edible weight not stated",
+          "mask": [
+            "Calories",
+            "Protein",
+            "Fat",
+            "Carbohydrates",
+            "Sodium",
+            "Fiber",
+            "Saturated Fat"
+          ]
+        },
+        {
+          "line": "1/2 cup cherry tomatoes",
+          "components": [
+            {
+              "fdc": 170457,
+              "portion": 86681,
+              "factor": 0.5
+            }
+          ]
+        },
+        {
+          "line": "1/2 cup green bell pepper",
+          "components": [
+            {
+              "fdc": 170427,
+              "portion": 86623,
+              "factor": 0.5
+            }
+          ]
+        },
+        {
+          "line": "1/2 cup diced celery",
+          "components": [
+            {
+              "fdc": 169988,
+              "portion": 85824,
+              "factor": 0.5
+            }
+          ]
+        },
+        {
+          "line": "4 tbsp olive oil mayonnaise",
+          "excluded": "Exact formulation is unstated",
+          "mask": [
+            "Calories",
+            "Protein",
+            "Fat",
+            "Carbohydrates",
+            "Sodium",
+            "Fiber",
+            "Saturated Fat"
+          ]
+        },
+        {
+          "line": "4 8-inch whole-grain wraps",
+          "excluded": "Diameter does not determine weight or formulation",
+          "mask": [
+            "Calories",
+            "Protein",
+            "Fat",
+            "Carbohydrates",
+            "Sodium",
+            "Fiber",
+            "Saturated Fat"
+          ]
+        }
+      ],
+      "sourceHold": false
+    },
+    "va-pdf-127": {
+      "title": "Cranberry-Orange Banana Sorbet",
+      "source": "https://nutrition.va.gov/NUTRITION/docs/UpdatedPatientEd/HealthyCookingatHome_March2021.pdf#page=127",
+      "yield": "4",
+      "portionCount": 4,
+      "assumptions": "Use medium banana and whole cranberries raw USDA equivalents for plain unsweetened frozen fruit. Whole fruit frozen without additives assumed; optional ginger omitted.",
+      "items": [
+        {
+          "line": "2 medium frozen bananas",
+          "components": [
+            {
+              "fdc": 173944,
+              "portion": 93515,
+              "factor": 2
+            }
+          ]
+        },
+        {
+          "line": "1/3 cup frozen cranberries",
+          "components": [
+            {
+              "fdc": 171722,
+              "portion": 89261,
+              "factor": 0.3333333333333333
+            }
+          ]
+        },
+        {
+          "line": "1/4 cup orange juice",
+          "components": [
+            {
+              "fdc": 169098,
+              "portion": 84231,
+              "factor": 0.25
+            }
+          ]
+        },
+        {
+          "line": "1/4 cup 1% milk",
+          "components": [
+            {
+              "fdc": 170872,
+              "portion": 87459,
+              "factor": 0.25
+            }
+          ]
+        },
+        {
+          "line": "1/4 tsp fresh ginger optional",
+          "excluded": "Omitted optional ingredient in base scenario",
+          "mask": []
+        }
+      ],
+      "sourceHold": false
+    },
+    "va-pdf-99": {
+      "title": "Okra with Tomatoes",
+      "source": "https://nutrition.va.gov/NUTRITION/docs/UpdatedPatientEd/HealthyCookingatHome_March2021.pdf#page=99",
+      "yield": "6",
+      "portionCount": 6,
+      "assumptions": "Use fresh okra weighed 24 oz, onion stated prepared cup, canned unsalted tomatoes 14.5 oz net with liquid retained. Choose dried oregano explicit alternative. Cajun blend composition unknown; all checks withheld.",
+      "items": [
+        {
+          "line": "1 tbsp olive oil",
+          "components": [
+            {
+              "fdc": 171413,
+              "portion": 88667,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "1 medium onion about 1 cup diced",
+          "components": [
+            {
+              "fdc": 170000,
+              "portion": 85855,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "4 cloves garlic",
+          "components": [
+            {
+              "fdc": 169230,
+              "portion": 84480,
+              "factor": 4
+            }
+          ]
+        },
+        {
+          "line": "24 oz okra",
+          "components": [
+            {
+              "fdc": 169260,
+              "mass": {
+                "amount": 680.388555,
+                "unit": "g"
+              }
+            }
+          ]
+        },
+        {
+          "line": "14.5 oz no-salt canned tomatoes",
+          "components": [
+            {
+              "fdc": 170138,
+              "mass": {
+                "amount": 411.0680853125,
+                "unit": "g"
+              }
+            }
+          ]
+        },
+        {
+          "line": "1/2 cup water",
+          "components": [
+            {
+              "fdc": 173647,
+              "portion": 93024,
+              "factor": 0.5
+            }
+          ]
+        },
+        {
+          "line": "1/4 tsp dried oregano",
+          "components": [
+            {
+              "fdc": 171328,
+              "portion": 88445,
+              "factor": 0.25
+            }
+          ]
+        },
+        {
+          "line": "1 tbsp low-sodium Cajun seasoning",
+          "excluded": "Exact sodium and spice composition unknown",
+          "mask": [
+            "Calories",
+            "Protein",
+            "Fat",
+            "Carbohydrates",
+            "Sodium",
+            "Fiber",
+            "Saturated Fat"
+          ]
+        },
+        {
+          "line": "1 tbsp lemon juice",
+          "components": [
+            {
+              "fdc": 167747,
+              "portion": 81887,
+              "factor": 0.0625
+            }
+          ]
+        }
+      ],
+      "sourceHold": false
+    },
+    "va-pdf-21": {
+      "title": "Blueberry Oatmeal Pancakes",
+      "source": "https://nutrition.va.gov/NUTRITION/docs/UpdatedPatientEd/HealthyCookingatHome_March2021.pdf#page=21",
+      "yield": "4",
+      "portionCount": 4,
+      "assumptions": "Use regular oats, lowfat buttermilk, whole wheat flour, generic double-acting baking powder, large egg, fresh blueberries. Cooking spray unknown retained amount; sodium and energy/fat/saturated fat held. Baking powder formulation is unknown but sodium already withheld.",
+      "items": [
+        {
+          "line": "1 cup rolled oats",
+          "components": [
+            {
+              "fdc": 173904,
+              "portion": 93454,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "1 cup lowfat buttermilk",
+          "components": [
+            {
+              "fdc": 170874,
+              "portion": 87464,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "1/4 cup whole wheat flour",
+          "components": [
+            {
+              "fdc": 168893,
+              "portion": 83943,
+              "factor": 0.25
+            }
+          ]
+        },
+        {
+          "line": "1.5 tbsp sugar",
+          "components": [
+            {
+              "fdc": 169655,
+              "portion": 85288,
+              "factor": 0.09375
+            }
+          ]
+        },
+        {
+          "line": "1/2 tsp baking powder",
+          "components": [
+            {
+              "fdc": 172803,
+              "portion": 91437,
+              "factor": 0.5
+            }
+          ]
+        },
+        {
+          "line": "1/2 tsp baking soda",
+          "components": [
+            {
+              "fdc": 175040,
+              "portion": 95484,
+              "factor": 0.5
+            }
+          ]
+        },
+        {
+          "line": "1 egg",
+          "components": [
+            {
+              "fdc": 171287,
+              "portion": 88374,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "2 tbsp unsalted butter",
+          "components": [
+            {
+              "fdc": 173430,
+              "portion": 92512,
+              "factor": 2
+            }
+          ]
+        },
+        {
+          "line": "1/2 cup blueberries",
+          "components": [
+            {
+              "fdc": 171711,
+              "portion": 89238,
+              "factor": 0.5
+            }
+          ]
+        },
+        {
+          "line": "Nonstick cooking spray",
+          "excluded": "Product and retained amount unknown; cannot quantify oil and sodium",
+          "mask": [
+            "Calories",
+            "Fat",
+            "Saturated Fat",
+            "Sodium"
+          ]
+        }
+      ],
+      "sourceHold": false
+    },
+    "va-pdf-92": {
+      "title": "Roasted Vegetables",
+      "source": "https://nutrition.va.gov/NUTRITION/docs/UpdatedPatientEd/HealthyCookingatHome_March2021.pdf#page=92",
+      "yield": "4",
+      "portionCount": 4,
+      "assumptions": "Vegetable blend radically alters energy and macros, no basis to choose; garlic use stated 1 tbsp minced. Optional cheese/parsley omitted.",
+      "items": [
+        {
+          "line": "4 cups (about 1 lb) unspecified vegetables",
+          "excluded": "No selected vegetables or proportions",
+          "mask": [
+            "Calories",
+            "Protein",
+            "Fat",
+            "Carbohydrates",
+            "Sodium",
+            "Fiber",
+            "Saturated Fat"
+          ]
+        },
+        {
+          "line": "1 tbsp olive oil",
+          "components": [
+            {
+              "fdc": 171413,
+              "portion": 88667,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "3-6 cloves garlic (about 1 tbsp minced)",
+          "components": [
+            {
+              "fdc": 169230,
+              "portion": 84479,
+              "factor": 3
+            }
+          ]
+        },
+        {
+          "line": "0.25 tsp pepper",
+          "components": [
+            {
+              "fdc": 170931,
+              "portion": 87560,
+              "factor": 0.25
+            }
+          ]
+        },
+        {
+          "line": "0.25 tsp salt",
+          "components": [
+            {
+              "fdc": 173468,
+              "portion": 92594,
+              "factor": 0.25
+            }
+          ]
+        },
+        {
+          "line": "1/4 cup parmesan optional",
+          "excluded": "Omitted optional ingredient in base scenario",
+          "mask": []
+        },
+        {
+          "line": "1 tbsp parsley optional",
+          "excluded": "Omitted optional ingredient in base scenario",
+          "mask": []
+        }
+      ],
+      "sourceHold": false
+    },
+    "va-pdf-56": {
+      "title": "One-Pot Chicken Barley Stew",
+      "source": "https://nutrition.va.gov/NUTRITION/docs/UpdatedPatientEd/HealthyCookingatHome_March2021.pdf#page=56",
+      "yield": "4",
+      "portionCount": 4,
+      "assumptions": "Prepared onion volume, 2 tsp garlic, ground thyme, low-sodium generic chicken broth diagnostic, 10 oz frozen mixed vegetables and roasted skinless cooked breast. No exact quick-cooking barley in SR Legacy; no substitution for dry barley with unknown process. Broth exact formulation not known; hold all.",
+      "items": [
+        {
+          "line": "1 tbsp olive oil",
+          "components": [
+            {
+              "fdc": 171413,
+              "portion": 88667,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "1 large onion about 1.5 cups diced",
+          "components": [
+            {
+              "fdc": 170000,
+              "portion": 85855,
+              "factor": 1.5
+            }
+          ]
+        },
+        {
+          "line": "3-4 cloves garlic about 2 tsp",
+          "components": [
+            {
+              "fdc": 169230,
+              "portion": 84479,
+              "factor": 2
+            }
+          ]
+        },
+        {
+          "line": "1/4 tsp ground thyme",
+          "components": [
+            {
+              "fdc": 170938,
+              "portion": 87580,
+              "factor": 0.25
+            }
+          ]
+        },
+        {
+          "line": "0.25 tsp pepper",
+          "components": [
+            {
+              "fdc": 170931,
+              "portion": 87560,
+              "factor": 0.25
+            }
+          ]
+        },
+        {
+          "line": "0.25 tsp salt",
+          "components": [
+            {
+              "fdc": 173468,
+              "portion": 92594,
+              "factor": 0.25
+            }
+          ]
+        },
+        {
+          "line": "6 cups low-sodium chicken broth",
+          "components": [
+            {
+              "fdc": 171609,
+              "portion": 89069,
+              "factor": 6
+            }
+          ]
+        },
+        {
+          "line": "1 cup uncooked quick-cooking barley",
+          "excluded": "No exact dry quick-cooking barley entry; no weight given",
+          "mask": [
+            "Calories",
+            "Protein",
+            "Fat",
+            "Carbohydrates",
+            "Sodium",
+            "Fiber",
+            "Saturated Fat"
+          ]
+        },
+        {
+          "line": "10 oz frozen mixed vegetables",
+          "components": [
+            {
+              "fdc": 170471,
+              "portion": 86725,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "2 cups diced cooked chicken breast",
+          "components": [
+            {
+              "fdc": 171477,
+              "portion": 88817,
+              "factor": 2
+            }
+          ]
+        }
+      ],
+      "sourceHold": false
+    },
+    "va-pdf-90": {
+      "title": "Asparagus and Spinach Risotto",
+      "source": "https://nutrition.va.gov/NUTRITION/docs/UpdatedPatientEd/HealthyCookingatHome_March2021.pdf#page=90",
+      "yield": "4",
+      "portionCount": 4,
+      "assumptions": "No exact dry Arborio rice record in SR Legacy, a major portion; generic low-sodium broth diagnostic; pepper minimum, optional acid omitted.",
+      "items": [
+        {
+          "line": "4 cups low-sodium chicken broth",
+          "components": [
+            {
+              "fdc": 171609,
+              "portion": 89069,
+              "factor": 4
+            }
+          ]
+        },
+        {
+          "line": "1 tbsp olive oil",
+          "components": [
+            {
+              "fdc": 171413,
+              "portion": 88667,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "1 medium onion about 1 cup diced",
+          "components": [
+            {
+              "fdc": 170000,
+              "portion": 85855,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "1 cup uncooked Arborio rice",
+          "excluded": "No exact Arborio entry or weight; generic rice not exact",
+          "mask": [
+            "Calories",
+            "Protein",
+            "Fat",
+            "Carbohydrates",
+            "Sodium",
+            "Fiber",
+            "Saturated Fat"
+          ]
+        },
+        {
+          "line": "0.25 tsp salt",
+          "components": [
+            {
+              "fdc": 173468,
+              "portion": 92594,
+              "factor": 0.25
+            }
+          ]
+        },
+        {
+          "line": "0.25 tsp pepper",
+          "components": [
+            {
+              "fdc": 170931,
+              "portion": 87560,
+              "factor": 0.25
+            }
+          ]
+        },
+        {
+          "line": "3 cups spinach",
+          "components": [
+            {
+              "fdc": 168462,
+              "portion": 83132,
+              "factor": 3
+            }
+          ]
+        },
+        {
+          "line": "1 lb asparagus",
+          "components": [
+            {
+              "fdc": 168389,
+              "mass": {
+                "amount": 453.59237,
+                "unit": "g"
+              }
+            }
+          ]
+        },
+        {
+          "line": "1/4 cup parmesan",
+          "components": [
+            {
+              "fdc": 171247,
+              "portion": 88261,
+              "factor": 0.25
+            }
+          ]
+        },
+        {
+          "line": "1-2 tbsp lemon juice or white wine vinegar optional",
+          "excluded": "Omitted optional ingredient in base scenario",
+          "mask": []
+        }
+      ],
+      "sourceHold": false
+    },
+    "va-pdf-26": {
+      "title": "Hearty Pumpkin Muffins",
+      "source": "https://nutrition.va.gov/NUTRITION/docs/UpdatedPatientEd/HealthyCookingatHome_March2021.pdf#page=26",
+      "yield": "12",
+      "portionCount": 12,
+      "assumptions": "Use generic unbleached enriched AP, whole wheat flour, generic double-acting baking powder, pumpkin spice, packed brown sugar and canola oil; no optional mix-ins. Spray retained amount and formulation unknown; energy, fat, satfat, sodium all held.",
+      "items": [
+        {
+          "line": "Nonstick cooking spray",
+          "excluded": "Product and retained amount unknown; cannot quantify oil and sodium",
+          "mask": [
+            "Calories",
+            "Fat",
+            "Saturated Fat",
+            "Sodium"
+          ]
+        },
+        {
+          "line": "1 cup AP flour",
+          "components": [
+            {
+              "fdc": 168936,
+              "portion": 84024,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "1 cup whole wheat flour",
+          "components": [
+            {
+              "fdc": 168893,
+              "portion": 83943,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "1 tsp baking powder",
+          "components": [
+            {
+              "fdc": 172803,
+              "portion": 91437,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "1/2 tsp baking soda",
+          "components": [
+            {
+              "fdc": 175040,
+              "portion": 95484,
+              "factor": 0.5
+            }
+          ]
+        },
+        {
+          "line": "0.5 tsp salt",
+          "components": [
+            {
+              "fdc": 173468,
+              "portion": 92594,
+              "factor": 0.5
+            }
+          ]
+        },
+        {
+          "line": "1 tbsp pumpkin pie spice",
+          "components": [
+            {
+              "fdc": 171332,
+              "portion": 88454,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "3/4 cup packed brown sugar",
+          "components": [
+            {
+              "fdc": 168833,
+              "portion": 83855,
+              "factor": 0.75
+            }
+          ]
+        },
+        {
+          "line": "1/3 cup canola oil",
+          "components": [
+            {
+              "fdc": 172336,
+              "portion": 90375,
+              "factor": 0.3333333333333333
+            }
+          ]
+        },
+        {
+          "line": "2 large eggs",
+          "components": [
+            {
+              "fdc": 171287,
+              "portion": 88374,
+              "factor": 2
+            }
+          ]
+        },
+        {
+          "line": "1 cup canned pumpkin puree",
+          "components": [
+            {
+              "fdc": 168450,
+              "portion": 83114,
+              "factor": 1
+            }
+          ]
+        },
+        {
+          "line": "3/4 cup 1% milk",
+          "components": [
+            {
+              "fdc": 170872,
+              "portion": 87459,
+              "factor": 0.75
+            }
+          ]
+        },
+        {
+          "line": "1 tbsp vanilla extract",
+          "components": [
+            {
+              "fdc": 173471,
+              "portion": 92604,
+              "factor": 1
+            }
+          ]
+        }
+      ],
+      "sourceHold": false
+    },
+    "va-pdf-14": {
+      "title": "Spinach-Mozzarella Egg Bake",
+      "source": "https://nutrition.va.gov/NUTRITION/docs/UpdatedPatientEd/HealthyCookingatHome_March2021.pdf#page=14",
+      "yield": "6",
+      "portionCount": 6,
+      "assumptions": "Beans drained weight unknown. Italian seasoning blend unknown formulation; spray unknown; hold all. Use fresh spinach stated weight, shredded low moisture part skim cheese.",
+      "items": [
+        {
+          "line": "Nonstick cooking spray",
+          "excluded": "Product and retained amount unknown; cannot quantify oil and sodium",
+          "mask": [
+            "Calories",
+            "Fat",
+            "Saturated Fat",
+            "Sodium"
+          ]
+        },
+        {
+          "line": "1/2 medium onion about 1/2 cup",
+          "components": [
+            {
+              "fdc": 170000,
+              "portion": 85855,
+              "factor": 0.5
+            }
+          ]
+        },
+        {
+          "line": "1 large tomato about 1.5 cups diced",
+          "components": [
+            {
+              "fdc": 170457,
+              "portion": 86682,
+              "factor": 1.5
+            }
+          ]
+        },
+        {
+          "line": "5 oz spinach",
+          "components": [
+            {
+              "fdc": 168462,
+              "mass": {
+                "amount": 141.747615625,
+                "unit": "g"
+              }
+            }
+          ]
+        },
+        {
+          "line": "12 large eggs",
+          "components": [
+            {
+              "fdc": 171287,
+              "portion": 88374,
+              "factor": 12
+            }
+          ]
+        },
+        {
+          "line": "3/4 cup 1% milk",
+          "components": [
+            {
+              "fdc": 170872,
+              "portion": 87459,
+              "factor": 0.75
+            }
+          ]
+        },
+        {
+          "line": "1 tbsp Italian seasoning blend",
+          "excluded": "Unknown formulation",
+          "mask": [
+            "Calories",
+            "Protein",
+            "Fat",
+            "Carbohydrates",
+            "Sodium",
+            "Fiber",
+            "Saturated Fat"
+          ]
+        },
+        {
+          "line": "15 oz can cannellini beans drained and rinsed",
+          "excluded": "Net weight does not give drained edible mass",
+          "mask": [
+            "Calories",
+            "Protein",
+            "Fat",
+            "Carbohydrates",
+            "Sodium",
+            "Fiber",
+            "Saturated Fat"
+          ]
+        },
+        {
+          "line": "1 cup shredded part skim mozzarella",
+          "components": [
+            {
+              "fdc": 170900,
+              "portion": 87523,
+              "factor": 1
+            }
+          ]
+        }
+      ],
+      "sourceHold": false
+    }
+  }
+}

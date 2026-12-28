@@ -1,4 +1,4 @@
-import { chosen, micStatus, onVoices, prefs, preview, quiet, savePrefs, voices, type Line, type Voice } from './voice';
+import { chosen, micStatus, onVoices, prefs, preview, quiet, savePrefs, voices, type Line, type Voice, type MicMode } from './voice';
 
 const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
 const sample: Line = JSON.parse($('voice-sample').textContent!);
@@ -47,13 +47,28 @@ document.querySelectorAll<HTMLInputElement>('[name=v-rate]').forEach((r) => {
   r.checked = Number(r.value) === prefs.rate;
   r.addEventListener('change', () => { prefs.rate = Number(r.value); changed('rate'); });
 });
+let mode: MicMode = 'unavailable';
+const inCook = !!document.getElementById('cook');
+const note = $('v-mic-note');
+const describe = () => {
+  if (mode === 'unavailable') return 'Speech recognition is unavailable in this browser. Try Safari or use the step buttons.';
+  if (!inCook) return 'Start cooking, open Voice, then switch on listening to use commands.';
+  return mode === 'local'
+    ? 'On-device listening. Your voice stays on this device.'
+    : 'Uses your browser’s speech recognition, which may process audio online. The cookbook does not record or store it. Switch on only if you agree. On iPhone, use Safari with Siri or Dictation enabled.';
+};
 micStatus().then((status) => {
-  const ok = status !== 'unavailable';
-  mic.disabled = !ok; mic.checked = ok && prefs.mic;
-  $('v-commands').hidden = !ok;
-  $('v-mic-note').textContent = ok
-    ? 'Say a command while you cook. Your voice never leaves this device.'
-    : 'This browser can’t listen without sending your voice away, so the microphone stays off.';
+  mode = status;
+  mic.disabled = !inCook || mode === 'unavailable';
+  mic.checked = false;
+  $('v-commands').hidden = mode === 'unavailable';
+  note.textContent = describe();
 });
-mic.addEventListener('change', () => { prefs.mic = mic.checked; changed('mic'); });
-document.addEventListener('mic:failed', (event) => { prefs.mic = mic.checked = false; savePrefs(); $('v-mic-note').textContent = (event as CustomEvent).detail; });
+mic.addEventListener('change', () => {
+  document.dispatchEvent(new CustomEvent('voice:mic', { detail: { on: mic.checked, mode } }));
+});
+document.addEventListener('mic:state', (event) => {
+  const { on, message } = (event as CustomEvent).detail;
+  mic.checked = on;
+  note.textContent = message || describe();
+});

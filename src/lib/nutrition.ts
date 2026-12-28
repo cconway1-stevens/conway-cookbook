@@ -1,5 +1,7 @@
 import { ingredients, type Recipe } from './recipes';
 import { nutritionInput } from './nutrition-input.mjs';
+import { reportedNutrition, reportedNutrientName } from './nutrition-creator.mjs';
+import creatorReviews from '../data/creator-nutrition.json';
 import { labelNutrients } from './nutrition-label.mjs';
 import { caloriesPerGram, estimateGrams, ingredientStatement } from './ingredient-weight';
 
@@ -46,9 +48,42 @@ export function dailyValue(name: string, amount: number, daily: number) {
 
 export type Check = { name: string; status: 'pass' | 'flag' | 'skip'; detail: string };
 
+type PortionEstimate = { portions: number; calories: number; protein?: number; fat?: number; carbs?: number };
+const unavailableRows = () => labelNutrients.map(({ name, indent }) => ({ name, value: '—', indent, daily: '' }));
+const noChecks = (reason: string): Check[] => ['Calories match protein, carbs, and fat', 'Label equals its ingredients', 'Each ingredient looks right for its amount'].map(name => ({ name, status: 'skip', detail: reason }));
+
+// A visual panel can be truthful even when its figures are unavailable.
+const blankPanel = (recipe: Recipe, reason: string) => ({
+  kind: 'unavailable' as 'unavailable' | 'reported' | 'independent' | 'usda',
+  serving: /^\d+$/.test(recipe.data.servings.trim()) ? `1 of ${recipe.data.servings.trim()} servings` : `One portion (recipe yield: ${recipe.data.servings})`,
+  rows: unavailableRows(), more: [] as { name: string; value: string }[],
+  calorieSources: [] as { name: string; share: number; calories: number }[],
+  mismatch: '', checks: noChecks(reason),
+  caloricBreakdown: undefined as Snapshot['caloricBreakdown'],
+  statement: ingredients(recipe).flatMap(group => group.items),
+  sources: [] as {name: string; url: string}[], assumptions: reason,
+  note: recipe.data.nutritionNote,
+  counted: [] as {line: string; as: string}[],
+  alternatives: [] as PortionEstimate[],
+});
+
 export function nutritionFor(recipe: Recipe) {
   const yieldText = recipe.data.servings.trim();
   const lines = ingredients(recipe).flatMap(group => group.items);
+  const reported = reportedNutrition(recipe.id, lines, yieldText, recipe.data.source?.url, creatorReviews);
+  if (reported) {
+    const panel = blankPanel(recipe, 'Creator-reported estimates supplied with this recipe; not an independent calculation. Unreported nutrients are unavailable.');
+    const primary: PortionEstimate = reported.primary;
+    return {
+      ...panel, kind: 'reported' as const, sources: [reported.source], alternatives: reported.alternatives as PortionEstimate[],
+      rows: labelNutrients.map(({ name, unit, indent }) => {
+        const key = reportedNutrientName[name as keyof typeof reportedNutrientName] as keyof PortionEstimate | undefined;
+        const amount = key ? primary[key] : undefined;
+        // Retain creator-reported calories/macros exactly; do not infer other nutrients or %DV.
+        return { name, indent, value: Number.isFinite(amount) ? name === 'Calories' ? String(amount) : `${amount} ${unit}` : '—', daily: '' };
+      }),
+    };
+  }
   const input = nutritionInput(lines, yieldText, recipe.data.nutritionAs);
   const snapshot = snapshots[`../data/nutrition/${recipe.id}.json`];
   // Public display is limited to separately verified snapshots. Provider-derived or unknown data is quarantined pending rights review.
@@ -133,7 +168,7 @@ export function nutritionFor(recipe: Recipe) {
   } else checks.push({ name: 'Each ingredient looks right for its amount', status: 'skip', detail: 'Needs the per-ingredient breakdown, saved on the next nutrition run.' });
 
   return {
-    serving, rows, more, calorieSources, mismatch, checks,
+    kind: 'independent' as const, serving, rows, more, calorieSources, mismatch, checks, alternatives: [] as PortionEstimate[],
     caloricBreakdown: snapshot.caloricBreakdown,
     // Package-style lines, estimated from the recipe itself.
     statement: ingredientStatement(lines),
@@ -142,4 +177,8 @@ export function nutritionFor(recipe: Recipe) {
     // Lines counted differently from how the recipe lists them, for the explanation.
     counted: Object.entries(recipe.data.nutritionAs ?? {}).filter(([line]) => lines.includes(line)).map(([line, as]) => ({ line, as })),
   };
+}
+
+export function nutritionDisplayFor(recipe: Recipe) {
+  return nutritionFor(recipe) ?? blankPanel(recipe, 'No current independent ingredient-and-yield estimate is available. Values are left blank, not treated as zero.');
 }

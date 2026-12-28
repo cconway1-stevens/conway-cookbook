@@ -8,7 +8,7 @@ import RecipeCard from '../../components/RecipeCard.astro';
 import Spot from '../../components/Spot.astro';
 import { academyLinksFor } from '../../lib/academy';
 import AllergenNotice from '../../components/AllergenNotice.astro';
-import { nutritionFor } from '../../lib/nutrition';
+import { nutritionDisplayFor } from '../../lib/nutrition';
 import RecipeExtras from '../../components/RecipeExtras.astro';
 import Parts from '../../components/Parts.astro';
 import CookMode from '../../components/CookMode.astro';
@@ -34,7 +34,7 @@ type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 const { recipe, pairs } = Astro.props;
 const { data } = recipe;
 const skills = academyLinksFor(recipe);
-const nutrition = nutritionFor(recipe);
+const nutrition = nutritionDisplayFor(recipe);
 // A decorative barcode for the box panel, the same for a recipe every time.
 const barcode = (() => {
   const bars: [number, number][] = [];
@@ -144,7 +144,6 @@ const q = (key: string, value: string) => `${base}recipes/?${key}=${encodeURICom
       <div class="block-actions"><button value="print" class="button">Print</button><button value="cancel" class="button quiet">Cancel</button></div></form></dialog>
 
     <div id="nutrition" role="tabpanel" aria-labelledby="tab-nutrition">
-      {nutrition ? <>
         {/* The label is printed on the side panel of a cardboard box, with the ingredients beside it. */}
         <div class="nutrition-box">
         <p class="box-brand" aria-hidden="true"><span>The Conway Cookbook</span><span>{data.title}</span></p>
@@ -155,8 +154,8 @@ const q = (key: string, value: string) => `${base}recipes/?${key}=${encodeURICom
           <p class="nutrition-basis"><strong>Recipe yield:</strong> {data.servings}</p>
           <p class="nutrition-basis"><strong>Serving size</strong> {nutrition.serving}</p>
           <p class="nutrition-note">Prepared serving weight (g) not measured.</p>
-          <p class="nutrition-estimate">Estimated amount per {nutrition.serving === 'Whole recipe' ? 'recipe' : 'serving'}</p>
-          <p class="nutrition-calories"><strong>Calories</strong> <strong>{nutrition.rows[0].value}</strong></p>
+          <p class="nutrition-estimate">{nutrition.kind === 'reported' ? 'Creator-reported amount' : nutrition.kind === 'unavailable' ? 'Independent estimate not yet available' : 'Estimated amount'} per {nutrition.serving === 'Whole recipe' ? 'recipe' : 'serving'}</p>
+          <p class="nutrition-calories"><strong>Calories</strong> <strong>{nutrition.rows[0].value === '—' ? <><span aria-hidden="true">—</span><span class="vh">Not available</span></> : nutrition.rows[0].value}</strong></p>
           <table class="nutrition-table" aria-label="Estimated nutrients">
             <thead><tr><th scope="col" class="vh">Nutrient</th><th scope="col" class="vh">Amount</th><th scope="col">% Daily Value</th></tr></thead>
             <tbody>{nutrition.rows.slice(1).map(({ name, value, daily, indent }) => (
@@ -165,13 +164,17 @@ const q = (key: string, value: string) => `${base}recipes/?${key}=${encodeURICom
               </tr>
             ))}</tbody>
           </table>
-          <p class="nutrition-note">The % Daily Value tells you how much a nutrient in a serving contributes to a daily diet. 2,000 calories a day is used for general nutrition advice. A dash means the estimate is unavailable. This is a recipe estimate, not a verified packaged-food label.</p>
+          <p class="nutrition-note">The % Daily Value tells you how much a nutrient in a serving contributes to a daily diet. 2,000 calories a day is used for general nutrition advice. A dash means the estimate is unavailable. This is a recipe estimate, not a verified packaged-food label.{nutrition.kind === 'reported' && ' Creator-reported figures are shown as supplied; no unreported values or Daily Values are inferred.'}</p>
         </section>
         <div class="box-side">
           <div class="box-panel box-copy">
             <p class="box-ingredients"><strong>Ingredients:</strong> {nutrition.statement.join(', ')}.</p>
             <AllergenNotice recipe={recipe} />
-            <p class="box-fine">Ingredients are listed by estimated weight, most first. This is not a packaged-food ingredient declaration.</p>
+            <p class="box-fine">{nutrition.kind === 'independent' ? 'Ingredients are listed by estimated weight, most first.' : 'Ingredients are shown in recipe order.'} This is not a packaged-food ingredient declaration.</p>
+            {nutrition.alternatives.length > 0 && <section class="nutrition-more" aria-label="Alternative portions">
+              <h3>Other portions</h3>
+              {nutrition.alternatives.map(part => <p><strong>1 of {part.portions} servings:</strong> {part.calories} calories{part.protein !== undefined && ` · ${part.protein} g protein`}{part.fat !== undefined && ` · ${part.fat} g fat`}{part.carbs !== undefined && ` · ${part.carbs} g carbohydrate`}. Creator-reported; other nutrients unavailable.</p>)}
+            </section>}
           </div>
           {(nutrition.caloricBreakdown || nutrition.calorieSources.length > 0) && <section class="box-panel nutrition-more" aria-labelledby="calories-title"><h3 id="calories-title">Where the calories come from</h3>
             {nutrition.mismatch && <p class="notice">{nutrition.mismatch}</p>}
@@ -209,22 +212,15 @@ const q = (key: string, value: string) => `${base}recipes/?${key}=${encodeURICom
               <span><strong>{name}</strong> <span class="vh">{status === 'pass' ? 'passed' : status === 'flag' ? 'needs a look' : 'not checked yet'}.</span> {detail}</span></li>
           ))}</ul>
           <p><a href={base + 'nutrition/'}>How this label is calculated, and how to check it yourself</a></p>
-          <p>Estimated from the listed ingredients and recipe yield. Brands, preparation, and portion size affect the actual values.</p>
+          <p>{nutrition.kind === 'reported' ? 'Reported by the recipe creator; amounts shown as supplied.' : nutrition.kind === 'unavailable' ? 'An independent estimate for this recipe has not yet been verified.' : 'Estimated from the listed ingredients and recipe yield.'} Brands, preparation, and portion size affect actual values.</p>
           {nutrition.assumptions && <p>{nutrition.assumptions}</p>}
           {nutrition.note && <p>{nutrition.note}</p>}
           {nutrition.counted.length > 0 && <>
             <p>To count what you eat rather than everything that goes in the pan, these lines are calculated differently:</p>
             <ul class="counted">{nutrition.counted.map(({ line, as }) => <li>{line} → {as ? <strong>{as}</strong> : <em>left out</em>}</li>)}</ul>
           </>}
-          <p>Data: {nutrition.sources ? nutrition.sources.map(({ name, url }, i) => <>{i > 0 && ' · '}<a href={url}>{name}</a></>) : <a href="https://spoonacular.com/food-api">Spoonacular</a>}.</p>
+          {nutrition.sources?.length > 0 && <p>Data: {nutrition.sources.map(({ name, url }, i) => <>{i > 0 && ' · '}<a href={url}>{name}</a></>)}.</p>}
         </section>
-      </> : <section class="nutrition-guide"><h2>Nutrition Facts</h2><AllergenNotice recipe={recipe} /><p>A verified estimate for the current ingredients and yield is unavailable. Nutrition figures are temporarily withheld while data provenance and publication rights are reviewed. Ingredient allergy information remains available.</p>
-        {data.nutritionNote && <p>{data.nutritionNote}</p>}
-        {data.nutritionAs && <>
-          <p>To count what you eat rather than everything that goes in the pan, these lines are calculated differently:</p>
-          <ul class="counted">{Object.entries(data.nutritionAs).map(([line, as]) => <li>{line} → {as ? <strong>{as}</strong> : <em>left out</em>}</li>)}</ul>
-        </>}
-      </section>}
     </div>
     <div id="details" role="tabpanel" aria-labelledby="tab-details">
       {skills.length > 0 && <details id="skills" class="technique-help"><summary>Technique help</summary>

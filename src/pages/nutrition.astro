@@ -30,7 +30,7 @@ const daily = labelNutrients.filter((n) => n.daily);
 <article class="wrap how">
   <p class="how-kicker">The Nutrition Facts on our recipes</p>
   <h1>How nutrition is calculated</h1>
-  <p class="how-lede">Nutrition values are ingredient-based estimates, not measured in a lab. <strong>Some labels are temporarily unavailable while we verify data provenance and publication rights.</strong> This page explains the method and checks for independently verified nutrition estimates.</p>
+  <p class="how-lede">Every recipe has a visual nutrition panel. Where the creator supplied figures, the panel shows those exact reported portions; where an independent calculation is verified, it shows the estimate. <strong>A dash means a value is unavailable, not zero.</strong> Neither a reported estimate nor a calculation is a laboratory measurement or certified packaged-food label.</p>
 
   <nav class="how-toc" aria-label="On this page">
     <a href="#steps">The six steps</a><a href="#example">A worked example</a><a href="#usda">How USDA does it</a><a href="#adjust">What we adjust</a><a href="#rounding">Rounding</a><a href="#accuracy">How accurate?</a><a href="#checks">Automatic checks</a><a href="#yourself">Check it yourself</a><a href="#allergies">Food allergies</a>
@@ -49,9 +49,9 @@ const daily = labelNutrients.filter((n) => n.daily);
       <li><b>1</b><h3>Read the recipe</h3><p>Each ingredient line, like <q>4 cups medium cheddar</q>, and the yield, like <q>About 12</q>.</p></li>
       <li><b>2</b><h3>Match each food</h3><p>Use independently verified ingredient composition data (for example, USDA FoodData Central or the actual manufacturer label) to identify the food and measured amount. Automatic third-party estimates are paused pending a rights review.</p></li>
       <li><b>3</b><h3>Count what you eat</h3><p>Where cooking changes a food or some of it stays in the pan, the recipe says what to count instead. <a href="#adjust">See how.</a></p></li>
-      <li><b>4</b><h3>Add up the batch</h3><p>Every nutrient from every ingredient is added together for the whole recipe.</p></li>
+      <li><b>4</b><h3>Add up the batch</h3><p>When every ingredient quantity and nutrient match is verified, its values are added together for the whole recipe. Unknowns are not silently counted as zero.</p></li>
       <li><b>5</b><h3>Divide by servings</h3><p>The batch total is split by the yield. For a range like <q>6 to 8</q>, it uses 8, the smaller portion.</p></li>
-      <li><b>6</b><h3>Round like a label</h3><p>Values are rounded the way the FDA requires on a Nutrition Facts label, and % Daily Values use the FDA’s reference amounts.</p></li>
+      <li><b>6</b><h3>Round like a label</h3><p>Independent estimates use the FDA’s label rounding and Daily Values. Creator-reported numbers are shown exactly as supplied, with unreported values and Daily Values unavailable.</p></li>
     </ol>
   </section>
 
@@ -130,7 +130,7 @@ const daily = labelNutrients.filter((n) => n.daily);
 
   <section id="checks" aria-labelledby="checks-title">
     <h2 id="checks-title">Automatic checks</h2>
-    <p>Every label runs three checks, shown under <em>About this estimate</em> on its Nutrition tab.</p>
+    <p>Independently calculated labels run three checks when the relevant data are available. Creator-reported or unavailable estimates do not pass checks that require a complete independent ingredient calculation. Results appear under <em>About this estimate</em>.</p>
     <div class="how-cards three">
       <div class="how-card"><h3>Calories match the nutrients</h3><p>Protein and carbohydrate carry 4 calories a gram, fat 9, alcohol 7. Those should add up to the calories within 15%.</p>
         <p class="atwater" aria-hidden="true"><span class="a-p">4</span><span class="a-c">4</span><span class="a-f">9</span><span class="a-a">7</span></p></div>
@@ -145,7 +145,7 @@ const daily = labelNutrients.filter((n) => n.daily);
         {nutrition ? <>
           <td>{nutrition.rows[0].value}</td>
           {nutrition.checks.map(({ status, detail }) => <td class={`is-${status}`} title={detail}><span aria-hidden="true">{status === 'pass' ? '✓' : status === 'flag' ? '!' : '–'}</span><span class="vh">{status === 'pass' ? 'Passed' : status === 'flag' ? 'Needs a look' : 'Not checked yet'}: {detail}</span></td>)}
-        </> : <td colspan="4" class="is-skip">Estimate unavailable</td>}
+        </> : <td colspan="4" class="is-skip">Estimate unavailable (panel still shown)</td>}
       </tr>)}</tbody>
     </table></div>
   </section>
@@ -153,11 +153,11 @@ const daily = labelNutrients.filter((n) => n.daily);
   <section id="yourself" aria-labelledby="yourself-title">
     <h2 id="yourself-title">Check it yourself</h2>
     <ol class="how-list">
-      <li>Open a recipe’s <strong>Nutrition</strong> tab and look at <em>Where the calories come from</em>. It lists each ingredient’s calories per serving.</li>
+      <li>Open a recipe’s <strong>Nutrition</strong> tab. When an independently checked ingredient breakdown is available, <em>Where the calories come from</em> lists each ingredient’s estimated calories per serving.</li>
       <li>Pick the biggest one and look it up on <a href="https://fdc.nal.usda.gov/">USDA FoodData Central</a>, the government’s free food database. Search for the food (for example “cheddar cheese”) and note calories per 100 g.</li>
-      <li>Work out the recipe’s amount in grams (a cup of shredded cheddar is about 113 g), multiply, and divide by the servings. If you land within about 20% of our number, the match is sound.</li>
+      <li>Work out the recipe’s amount in grams (a cup of shredded cheddar is about 113 g), multiply, and divide by the servings. Compare the estimate; a similar number is a useful check but does not prove the match is accurate.</li>
     </ol>
-    <p>Found one that’s off? Most problems come from how an ingredient line is worded, and rewording it fixes the match on the next nutrition run.</p>
+    <p>Found one that’s off? A new estimate requires a documented review of ingredients, quantities and yield. No automatic external nutrition fetch runs on recipe edits.</p>
   </section>
 
   <section class="how-sources" aria-labelledby="sources-title">
@@ -167,8 +167,7 @@ const daily = labelNutrients.filter((n) => n.daily);
       <li><a href="https://www.ars.usda.gov/ARSUserFiles/80400525/Data/retn/retn06.pdf">USDA Table of Nutrient Retention Factors, Release 6</a> (2007)</li>
       <li><a href="https://www.law.cornell.edu/cfr/text/21/101.9">21 CFR 101.9, Nutrition labeling of food</a></li>
       <li><a href="https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels">FDA: Daily Value on the Nutrition and Supplement Facts labels</a></li>
-      <li><a href="https://fdc.nal.usda.gov/">USDA FoodData Central</a></li>
-      <li><a href="https://fdc.nal.usda.gov/">USDA FoodData Central</a></li>
+      <li><a href="https://fdc.nal.usda.gov/">USDA FoodData Central</a> (data published under <a href="https://fdc.nal.usda.gov/api-guide/">CC0/public domain</a>)</li>
     </ul>
   </section>
 </article>

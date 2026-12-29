@@ -779,3 +779,46 @@ input[role=switch]:disabled { opacity: .4; cursor: not-allowed; }
 
 .nutrition-guide { max-width: 65ch; margin-block: 1rem; }
 .nutrition-guide p { margin-top: .6rem; }
+
+@media screen {
+.recipe #nutrition{min-width:0}
+.recipe .nutrition-intro{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.7rem 1.1rem;margin:.95rem 0 .8rem}
+.recipe .nutrition-intro>div{flex:1 1 16rem;min-width:0}.recipe .nutrition-intro h2{margin:.15rem 0;font-size:clamp(1.35rem,4vw,2rem)}
+.recipe .nutrition-intro p{margin:.15rem 0;font-size:.88rem;line-height:1.4}.recipe .nutrition-kicker{font-size:.72rem!important;text-transform:uppercase;letter-spacing:.1em;color:var(--accent-dark);font-weight:700}
+.recipe .calculation-jump{display:inline-flex;min-height:44px;align-items:center;justify-content:center;gap:.6rem;border:1px solid var(--accent-dark);border-radius:5px;padding:.55rem .8rem;background:var(--card);text-decoration:none;color:var(--accent-dark);font-size:.88rem;font-weight:700}
+.recipe .calculation-jump:hover,.recipe .calculation-jump:focus-visible{background:var(--highlight)}
+.recipe .nutrition-box{margin:.8rem 0 1rem;padding:clamp(.7rem,2.2vw,1.25rem);border-radius:5px}.recipe .nutrition-box::before{display:none}
+.recipe .box-brand{margin:0 0 .7rem;gap:.3rem .8rem;font-size:.68rem}.recipe .box-print{gap:1rem;grid-template-columns:minmax(0,24rem) minmax(0,1fr)}
+.recipe .nutrition-box .nutrition-label{width:100%;max-width:none;min-width:0;box-shadow:none}.recipe .nutrition-label h2{margin:0;letter-spacing:-.045em}
+.recipe .nutrition-label .nutrition-basis{margin:.3rem 0}.recipe .nutrition-table{table-layout:fixed;font-size:clamp(.78rem,2.8vw,1rem)}
+.recipe .nutrition-table col.nutrient-name{width:46%}.recipe .nutrition-table col.nutrient-amount{width:36%}.recipe .nutrition-table col.nutrient-dv{width:18%}
+.recipe .nutrition-table :is(td,th){white-space:normal;overflow-wrap:anywhere}.recipe .nutrition-table .nested-nutrient th{padding-inline-start:.35rem}
+.recipe .nutrition-ingredient-list{margin:.6rem 0}.recipe .nutrition-ingredient-list summary{min-height:44px;padding:.5rem 0;cursor:pointer;font-weight:700;color:var(--accent-dark)}
+.recipe .nutrition-ingredient-list ul{padding-inline-start:1.2rem;margin:.35rem 0}.recipe .nutrition-ingredient-list li{margin:.25rem 0;overflow-wrap:anywhere}
+.recipe .box-side .cal-sources{table-layout:fixed}.recipe .box-side .cal-sources :is(th,td){overflow-wrap:anywhere;white-space:normal}.recipe .box-side .cal-sources td:last-child{width:26%}
+.recipe .box-foot{margin-top:.8rem;padding-top:.55rem}.recipe .nutrition-guide{max-width:none;min-width:0}
+.recipe .nutrition-calculation{border:1px solid var(--line);border-radius:7px;background:var(--card);scroll-margin-top:5rem;overflow:hidden}
+.recipe .nutrition-calculation>summary{min-height:52px;display:flex;align-items:center;justify-content:space-between;gap:.75rem;cursor:pointer;list-style:none;padding:.75rem 1rem;color:var(--ink)}
+.recipe .nutrition-calculation>summary::-webkit-details-marker{display:none}.recipe .nutrition-calculation>summary::after{content:'＋';font-size:1.35rem;color:var(--accent-dark);flex:none}.recipe .nutrition-calculation[open]>summary::after{content:'−'}
+.recipe .nutrition-calculation>summary small{display:block;font-size:.78rem;color:var(--soft);line-height:1.35;margin-top:.2rem}.recipe .nutrition-calculation[open]>summary{border-bottom:1px solid var(--line);background:var(--paper)}
+.recipe .calculation-body{padding:clamp(.8rem,3vw,1.3rem);min-width:0;display:grid;gap:1rem;line-height:1.55;font-size:.9rem;overflow-wrap:anywhere}
+.recipe .calculation-body h4{font-size:1rem;margin:0 0 .45rem}.recipe .calculation-body p{margin:.35rem 0}
+.recipe .calculation-overview ol,.recipe .calculation-uncertainties ul,.recipe .calculation-source-card ul,.recipe .calculation-source-links{padding-inline-start:1.2rem;margin:.35rem 0}
+.recipe .calculation-equation{padding:.65rem .8rem;background:var(--highlight);border-radius:5px;font-weight:600}
+.recipe .calculation-source-card,.recipe .calculation-uncertainties{border:1px solid var(--line);border-radius:5px;padding:.8rem;min-width:0}
+.recipe .calculation-source-card dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,7rem),1fr));gap:.5rem;margin:.55rem 0}.recipe .calculation-source-card dt{font-size:.75rem;color:var(--soft)}.recipe .calculation-source-card dd{font-size:1.25rem;font-weight:700;margin:0;font-variant-numeric:tabular-nums}
+.recipe .ingredient-audit-list{padding:0;margin:.65rem 0;list-style:none;display:grid;gap:.7rem}.recipe .ingredient-audit-card{min-width:0;border:1px solid var(--line);border-radius:6px;padding:.7rem .85rem}
+.recipe .ingredient-audit-card h5{font-size:.98rem;line-height:1.4;margin:0 0 .45rem}.recipe .ingredient-audit-card p{font-size:.85rem}
+.recipe .calculation-source-links li{margin:.35rem 0}.recipe .calculation-source-links a{overflow-wrap:anywhere}
+.recipe .calorie-separate,.recipe .calorie-caveat{font-size:.78rem;line-height:1.45;margin:.4rem 0}.recipe .calorie-total{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2rem .5rem}.recipe .calorie-total strong{font-size:1.25rem;font-variant-numeric:tabular-nums}
+.recipe .calorie-top{list-style:none;padding:0;margin:.6rem 0}.recipe .calorie-top li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.4rem;padding:.3rem 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere;font-size:.81rem}.recipe .calorie-top strong{white-space:nowrap;font-variant-numeric:tabular-nums}
+.recipe .calorie-source-details>summary{cursor:pointer;min-height:44px;font-weight:700;padding:.55rem 0;color:var(--accent-dark)}
+.recipe .saved-macro-split{margin-top:.6rem;padding-top:.5rem;border-top:1px solid var(--line)}
+@media(max-width:850px){.recipe .box-print{grid-template-columns:minmax(0,1fr)}.recipe .nutrition-box .nutrition-label{width:100%}}
+@media(max-width:479px){.recipe .nutrition-box{padding:.45rem;background:transparent;border:1px solid var(--line);box-shadow:none}.recipe .box-brand,.recipe .box-foot{display:none}.recipe .box-panel{padding:.65rem .7rem;box-shadow:none}.recipe .box-panel h3{margin:-.65rem -.7rem .55rem;padding:.4rem .7rem}.recipe .calculation-jump{width:100%}.recipe .nutrition-table{font-size:.8rem}.recipe .nutrition-label{padding:.55rem .6rem}.recipe .nutrition-label h2{font-size:clamp(1.55rem,7vw,2rem)}.recipe .nutrition-calories{font-size:1.5rem}.recipe .nutrition-calculation>summary{padding:.65rem .7rem}}
+}
+.recipe .nutrition-table .dv-narrow{display:none}
+@media screen and (max-width:479px){.recipe .nutrition-table .dv-full{display:none}.recipe .nutrition-table .dv-narrow{display:inline}}
+@media screen {
+  .recipe .nutrition-table thead th:last-child { white-space: normal; overflow-wrap: anywhere; }
+}

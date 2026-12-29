@@ -119,11 +119,11 @@ const q = (key: string, value: string) => `${base}recipes/?${key}=${encodeURICom
       <div id="recipe" role="tabpanel" aria-labelledby="tab-recipe">
       <div class="recipe-view-tools"><a class="ingredients-shortcut" href="#ingredients">Ingredients</a><a href="#directions">Directions ↓</a><button class="linkish" type="button" id="convert-open" hidden>Convert units</button></div>
       {!groups && <UnitChoice />}
-      <AllergenNotice recipe={recipe} />
+      {!groups&&<AllergenNotice recipe={recipe} />}
       <div class="recipe-body">
         {Content && <Content />}
         {groups && <>
-          <section class="sec sec-ingredients" id="ingredients" role="group" aria-describedby="ing-help"><h2>Ingredients</h2><UnitChoice /><p class="ingredient-progress" id="ingredient-progress" role="status" hidden></p>
+          <section class="sec sec-ingredients" id="ingredients" role="group" aria-describedby="ing-help"><div class="ingredients-heading"><h2>Ingredients</h2><AllergenNotice recipe={recipe} compact /></div><UnitChoice /><p class="ingredient-progress" id="ingredient-progress" role="status" hidden></p>
             <div class="ingredient-groups">{groups.map((g, gi) => <div>{g.name && <h3>{g.name}</h3>}<ul>{g.items.map((item, ii) => <li class="ing-line" data-e={link!.ids[gi][ii]}><input type="checkbox" class="ingredient-tick" aria-label={`Gathered: ${item}`} hidden />{item}</li>)}</ul></div>)}</div>
           </section>
           <section class="sec sec-directions" id="directions" role="group" aria-describedby="ing-help"><h2>Directions <small class="step-count">{steps.length} {steps.length === 1 ? 'step' : 'steps'}</small></h2>
@@ -146,13 +146,17 @@ const q = (key: string, value: string) => `${base}recipes/?${key}=${encodeURICom
     <PrintOptions id="recipe-print" title="Print recipe" recipe photo={!!data.image} notes={!!data.familyNotes?.length || !!data.story} nutrition={!!nutrition} />
 
     <div id="nutrition" role="tabpanel" aria-labelledby="tab-nutrition">
+        <div class="nutrition-intro"><div><p class="nutrition-kicker">From our recipe box</p><h2>Nutrition &amp; ingredients</h2>
+          <p>{nutrition.kind==='reported'?'Creator calories and macros, with separate ingredient estimates.':nutrition.kind==='unavailable'?'Some inputs are missing; unavailable values are not zero.':'Per-serving estimates based on the listed ingredients.'}</p></div>
+          <a class="calculation-jump" href="#nutrition-calculation" data-open-calculation>How this was calculated <span aria-hidden="true">↓</span></a>
+        </div>
         {/* The label is printed on the side panel of a cardboard box, with the ingredients beside it. */}
         <div class="nutrition-box">
         <p class="box-brand" aria-hidden="true"><span>The Conway Cookbook</span><span>{data.title}</span></p>
         <div class="box-print">
         <section class="nutrition-label" aria-labelledby="nutrition-title">
           <h2 id="nutrition-title">Nutrition Facts</h2>
-          <a class="nutrition-info" href={base + 'nutrition/'} aria-label="How this label is calculated" title="How this label is calculated">i</a>
+
           <p class="nutrition-basis"><strong>Recipe yield:</strong> {data.servings}</p>
           <p class="nutrition-basis"><strong>Serving size</strong> {nutrition.serving}</p>
           <p class="nutrition-note">{nutrition.servingWeightNote ?? `Prepared serving weight${data.author === 'Adam Wolfe (@adamwolfefitness)' ? '' : ' (g)'} not measured.`}</p>
@@ -160,7 +164,7 @@ const q = (key: string, value: string) => `${base}recipes/?${key}=${encodeURICom
           <p class="nutrition-calories"><strong>Calories</strong> <strong>{nutrition.rows[0].value === '—' ? <><span aria-hidden="true">—</span><span class="vh">Not available</span></> : nutrition.rows[0].value}</strong></p>
           <table class="nutrition-table" aria-label="Estimated nutrients">
             <colgroup><col class="nutrient-name" /><col class="nutrient-amount" /><col class="nutrient-dv" /></colgroup>
-            <thead><tr><th scope="col"><span class="vh">Nutrient</span></th><th scope="col"><span class="vh">Amount</span></th><th scope="col">% Daily Value</th></tr></thead>
+            <thead><tr><th scope="col"><span class="vh">Nutrient</span></th><th scope="col"><span class="vh">Amount</span></th><th scope="col" aria-label="% Daily Value"><span class="dv-full">% Daily Value</span><span class="dv-narrow" aria-hidden="true">% DV</span></th></tr></thead>
             <tbody>{nutrition.rows.slice(1).map(({ name, value, daily, indent }) => (
               <tr class:list={{ 'nested-nutrient': indent, 'nutrient-divider': name === 'Vitamin D' }}>
                 <th scope="row">{name}</th><td>{value === '—' ? <><span aria-hidden="true">—</span><span class="vh">Not available</span></> : value}</td><td>{daily}</td>
@@ -171,27 +175,27 @@ const q = (key: string, value: string) => `${base}recipes/?${key}=${encodeURICom
         </section>
         <div class="box-side">
           <div class="box-panel box-copy">
-            <p class="box-ingredients"><strong>Ingredients:</strong> {nutrition.statement.join(', ')}.</p>
             <AllergenNotice recipe={recipe} />
-            <p class="box-fine">{nutrition.kind === 'independent' ? 'Ingredients are listed by estimated weight, most first.' : 'Ingredients are shown in recipe order.'} This is not a packaged-food ingredient declaration.</p>
+            <details class="nutrition-ingredient-list"><summary>Ingredient list ({nutrition.statement.length})</summary>
+              <ul>{nutrition.statement.map(line=><li>{line}</li>)}</ul><p class="box-fine">{nutrition.kind === 'independent' ? 'Ingredients are listed by estimated weight, most first.' : 'Ingredients are shown in recipe order.'} This is not a packaged-food ingredient declaration.</p>
+            </details>
             {nutrition.alternatives.length > 0 && <section class="nutrition-more" aria-label="Alternative portions">
               <h3>Other portions</h3>
               {nutrition.alternatives.map(part => <p><strong>1 of {part.portions} servings:</strong> {part.calories} calories{part.protein !== undefined && ` · ${part.protein} g protein`}{part.fat !== undefined && ` · ${part.fat} g fat`}{part.carbs !== undefined && ` · ${part.carbs} g carbohydrate`}. Creator-reported; other nutrients unavailable.</p>)}
             </section>}
           </div>
-          {(nutrition.caloricBreakdown || nutrition.calorieSources.length > 0) && <section class="box-panel nutrition-more" aria-labelledby="calories-title"><h3 id="calories-title">Where the calories come from</h3>
-            {nutrition.mismatch && <p class="notice">{nutrition.mismatch}</p>}
-            {nutrition.caloricBreakdown && <>
-              <p class="cal-split" role="img" aria-label={`Calories: ${Math.round(nutrition.caloricBreakdown.percentCarbs)}% from carbohydrate, ${Math.round(nutrition.caloricBreakdown.percentFat)}% from fat, ${Math.round(nutrition.caloricBreakdown.percentProtein)}% from protein`}>
-                <span class="cal-carbs" style={`flex: ${nutrition.caloricBreakdown.percentCarbs}`}></span><span class="cal-fat" style={`flex: ${nutrition.caloricBreakdown.percentFat}`}></span><span class="cal-protein" style={`flex: ${nutrition.caloricBreakdown.percentProtein}`}></span>
-              </p>
-              <p class="cal-key" aria-hidden="true"><span class="cal-carbs">Carbohydrate {Math.round(nutrition.caloricBreakdown.percentCarbs)}%</span> <span class="cal-fat">Fat {Math.round(nutrition.caloricBreakdown.percentFat)}%</span> <span class="cal-protein">Protein {Math.round(nutrition.caloricBreakdown.percentProtein)}%</span></p>
-            </>}
-            {nutrition.calorieSources.length > 0 && <table class="cal-sources">
-              <thead><tr><th scope="col">Ingredient</th><th scope="col">Calories</th><th scope="col">Share</th></tr></thead>
-              <tbody>{nutrition.calorieSources.map(({ name, calories, share }) => <tr><th scope="row">{name}</th><td>{calories}</td><td><span class="cal-bar" style={`--share: ${share}%`}>{share}%</span></td></tr>)}</tbody>
-            </table>}
-          </section>}
+          <section class="box-panel nutrition-more calorie-breakdown" aria-labelledby="calories-title"><h3 id="calories-title">Where the calories come from</h3>
+            {nutrition.kind==='reported'&&<p class="calorie-separate"><strong>Independent ingredient estimate</strong> — separate from the creator’s reported calories.</p>}
+            {nutrition.mismatch&&<p class="notice">{nutrition.mismatch}</p>}
+            {nutrition.calorieBreakdownTotal!==null&&nutrition.calorieSources.length>0?<><p class="calorie-total"><strong>{nutrition.calorieBreakdownTotal.toLocaleString('en-US',{maximumFractionDigits:1})} kcal</strong> {nutrition.calorieBreakdownStatus==='complete'?'estimated total per serving':'known subtotal per serving'}</p>
+              {nutrition.calorieBreakdownStatus!=='complete'&&<p class="calorie-caveat">Some ingredient amounts or calorie values are unavailable, or the saved totals do not reconcile exactly. Shares describe only the known subtotal, not the whole recipe.</p>}
+              <ul class="calorie-top" aria-label="Largest counted calorie sources">{nutrition.calorieSources.slice(0,3).map(row=><li><span>{row.name}</span><strong>{row.calories.toLocaleString('en-US',{maximumFractionDigits:1})} kcal</strong></li>)}</ul>
+              <details class="calorie-source-details"><summary>All counted calorie sources ({nutrition.calorieSources.length})</summary><table class="cal-sources">
+                <thead><tr><th scope="col">Ingredient</th><th scope="col">kcal</th><th scope="col">{nutrition.calorieBreakdownStatus==='complete'?'Share of estimate':'Share of known subtotal'}</th></tr></thead>
+                <tbody>{nutrition.calorieSources.map(({name,calories,share})=><tr><th scope="row">{name}</th><td>{calories.toLocaleString('en-US',{maximumFractionDigits:1})}</td><td><span class="cal-bar" style={`--share: ${share}%`}>{share.toLocaleString('en-US',{maximumFractionDigits:1})}%</span></td></tr>)}</tbody>
+              </table></details></>:<p>Ingredient calorie breakdown unavailable. No component calorie values can be shown from the available evidence.</p>}
+            {nutrition.caloricBreakdown&&<div class="saved-macro-split"><p><strong>Saved macro distribution</strong></p><p class="cal-split" role="img" aria-label={`Calories: ${Math.round(nutrition.caloricBreakdown.percentCarbs)}% from carbohydrate, ${Math.round(nutrition.caloricBreakdown.percentFat)}% from fat, ${Math.round(nutrition.caloricBreakdown.percentProtein)}% from protein`}><span class="cal-carbs" style={`flex: ${nutrition.caloricBreakdown.percentCarbs}`}></span><span class="cal-fat" style={`flex: ${nutrition.caloricBreakdown.percentFat}`}></span><span class="cal-protein" style={`flex: ${nutrition.caloricBreakdown.percentProtein}`}></span></p><p class="cal-key" aria-hidden="true"><span class="cal-carbs">Carbohydrate {Math.round(nutrition.caloricBreakdown.percentCarbs)}%</span> <span class="cal-fat">Fat {Math.round(nutrition.caloricBreakdown.percentFat)}%</span><span class="cal-protein">Protein {Math.round(nutrition.caloricBreakdown.percentProtein)}%</span></p></div>}
+          </section>
         </div>
         {nutrition.more.length > 0 && <section class="box-panel more-nutrients nutrition-more" aria-labelledby="more-title"><h3 id="more-title">Vitamins &amp; minerals <small>per serving</small></h3>
             <dl>{nutrition.more.map(({ name, value }) => <><dt>{name}</dt><dd>{value}</dd></>)}</dl>
@@ -209,34 +213,28 @@ const q = (key: string, value: string) => `${base}recipes/?${key}=${encodeURICom
           </div>
         </div>
         </div>
-        <section class="nutrition-guide"><h3>About this estimate</h3>
-          <ul class="nutrition-checks" aria-label="Automatic checks">{nutrition.checks.map(({ name, status, detail }) => (
-            <li class={`is-${status}`}><span class="check-mark" aria-hidden="true">{status === 'pass' ? '✓' : status === 'flag' ? '!' : '–'}</span>
-              <span><strong>{name}</strong> <span class="vh">{status === 'pass' ? 'passed' : status === 'flag' ? 'needs a look' : 'not checked yet'}.</span> {detail}</span></li>
-          ))}</ul>
-          <p><a href={base + 'nutrition/'}>How this label is calculated, and how to check it yourself</a></p>
-          <p>{nutrition.kind === 'reported' ? 'Reported by the recipe creator; amounts shown as supplied.' : nutrition.kind === 'unavailable' ? 'An independent estimate for this recipe has not yet been verified.' : 'Estimated from the listed ingredients and recipe yield.'} Brands, preparation, and portion size affect actual values.</p>
-          {nutrition.assumptions && <p>{nutrition.assumptions}</p>}
-          {nutrition.note && <p>{nutrition.note}</p>}
-          {nutrition.counted.length > 0 && <>
-            <p>To count what you eat rather than everything that goes in the pan, these lines are calculated differently:</p>
-            <ul class="counted">{nutrition.counted.map(({ line, as }) => <li>{line} → {as ? <strong>{as}</strong> : <em>left out</em>}</li>)}</ul>
-          </>}
-          {nutrition.reviewParts.length > 0 && <details class="nutrition-more">
-            <summary>USDA food matches and ingredient weights</summary>
-            <ul class="counted">{nutrition.reviewParts.map(part => <li><strong>{part.line}</strong> → <a href={`https://fdc.nal.usda.gov/food-details/${part.fdc}/nutrients`}>{part.description}</a> ({Math.round(part.grams * 10) / 10} g per batch; {part.basis}){part.portionFood && <> · <a href={`https://fdc.nal.usda.gov/food-details/${part.portionFood}/nutrients`}>Weight proxy food</a></>}{part.note && <>. {part.note}</>}<NutritionContribution contributions={part.contributions} addedSugarFPID={part.addedSugarFPID}/></li>)}</ul>
-            {nutrition.omitted.length > 0 && <><p><strong>Not counted:</strong></p><ul class="counted">{nutrition.omitted.map(item => <li>{item.line}: {item.reason}</li>)}</ul></>}
-            {nutrition.unresolved.length > 0 && <><p><strong>Needed before a recipe total can be calculated:</strong></p><ul class="counted">{nutrition.unresolved.map(item => <li>{item.line}: {item.reason}</li>)}</ul></>}
-          </details>}
-          {(nutrition.supplementParts?.length > 0 || nutrition.supplementIssues?.length > 0) && <details class="nutrition-more">
-            <summary>Ingredient estimate sources and missing amounts</summary>
-            <p>All quantities below are ingredient input estimates. Automatic matches are provisional; actual package labels, drained weights, cooked yields and retained oil may change them.</p>
-            <ul class="counted">{nutrition.supplementParts.map(part=><li>{part.line} → <a href={part.source}>{part.food}</a> ({part.basis}) {part.note}
-              <NutritionContribution contributions={part.contributions} addedSugarFPID={part.addedSugarFPID}/></li>)}</ul>
-            {nutrition.supplementIssues.length > 0 && <><p><strong>Incomplete nutrients and exclusions</strong></p><ul class="counted">{nutrition.supplementIssues.map(item=><li>{item.name}: {item.reason}</li>)}</ul></>}
-          </details>}
+        <section class="nutrition-guide" aria-labelledby="nutrition-guide-title"><h3 id="nutrition-guide-title">About this estimate</h3>
+          <p>{nutrition.kind==='reported'?'Reported by the recipe creator; calories, protein, fat and carbohydrate are shown exactly as supplied. Calculated estimates for other nutrients are separate.':nutrition.kind==='unavailable'?'An independent estimate for this recipe has not yet been verified.':'Estimated from the listed ingredients and recipe yield.'} Brands, preparation, and portion size affect actual values.</p>
+          {nutrition.kind==='unavailable'&&nutrition.assumptions&&<p>{nutrition.assumptions}</p>}
+          <details id="nutrition-calculation" class="nutrition-calculation"><summary><span><strong>How this was calculated</strong><small>Inputs, source data, quantities and per-serving math</small></span></summary><div class="calculation-body">
+            {nutrition.kind==='reported'&&<aside class="calculation-source-card"><h4>Creator-reported values</h4><p>These were reported per serving by the creator. They are not outputs of the independent ingredient calculation below.</p><dl>{nutrition.rows.filter(row=>['Calories','Protein','Total Fat','Total Carbohydrate'].includes(row.name)).map(row=><div><dt>{row.name}</dt><dd>{row.value}</dd></div>)}</dl>{nutrition.sources[0]&&<a href={nutrition.sources[0].url}>{nutrition.sources[0].name}</a>}</aside>}
+            <section class="calculation-overview"><h4>{nutrition.kind==='reported'?'Independent ingredient scenario':'Ingredient calculation method'}</h4>
+              {nutrition.reviewParts.length||nutrition.supplementParts.length?<><ol><li>Match the ingredient to a documented food or product label and the actual amount counted.</li><li>Scale the source nutrients by the quantity used; apply an explicit retention factor when documented.</li><li>Add included contributions and divide by <strong>{nutrition.calculationDivisor??'the reviewed number of portions'}</strong> for each serving. Unknown amounts are not zero.</li></ol><p class="calculation-equation">Per serving = (source amount × quantity multiplier × applicable retention) ÷ portions. Label values may be rounded separately.</p></>:nutrition.kind==='independent'?<p>The saved independently reviewed analysis was rescaled to the displayed serving with divisor {nutrition.calculationDivisor??'as documented'}. The detailed source operands were not retained; we do not reconstruct missing inputs.</p>:<p>No current ingredient calculation is available. No source values have been invented.</p>}
+            </section>
+            {nutrition.kind!=='unavailable'&&nutrition.assumptions&&<p>{nutrition.assumptions}</p>}{nutrition.note&&<p>{nutrition.note}</p>}
+            {nutrition.counted.length>0&&<section><h4>Adjustments to recipe ingredients</h4><ul class="counted">{nutrition.counted.map(({line,as})=><li>{line} → {as?<strong>{as}</strong>:<em>left out</em>}</li>)}</ul></section>}
+            {nutrition.calculationScenarios.length>0&&<section class="calculation-source-card"><h4>Separate sodium scenarios</h4><p>Known sodium plus the measured salt using each documented brand, not a guarantee of the product used.</p><ul>{nutrition.calculationScenarios.map(s=><li><strong>{s.name}</strong>: {s.knownMg.toLocaleString('en-US',{maximumFractionDigits:2})} mg + ({s.teaspoons} tsp × {s.mgPerTeaspoon} mg/tsp ÷ {s.divisor}) ≈ {s.mg.toLocaleString('en-US',{maximumFractionDigits:2})} mg per serving. {s.source&&<a href={s.source}>Brand label source</a>}</li>)}</ul></section>}
+            {nutrition.reviewParts.length>0&&<section><h4>USDA food matches and ingredient weights</h4><ol class="ingredient-audit-list">{nutrition.reviewParts.map(part=><li class="ingredient-audit-card"><h5>{part.line}</h5><p><strong>Source:</strong> <a href={`https://fdc.nal.usda.gov/food-details/${part.fdc}/nutrients`}>{part.description} (USDA FDC {part.fdc})</a></p><p><strong>Input:</strong> {part.grams} g per batch · {part.basis}{part.portionFood&&<> · <a href={`https://fdc.nal.usda.gov/food-details/${part.portionFood}/nutrients`}>Weight proxy food</a></>}</p>{part.note&&<p>{part.note}</p>}<NutritionContribution contributions={part.contributions} addedSugarFPID={part.addedSugarFPID} calculation={part.calculation}/></li>)}</ol></section>}
+            {(nutrition.supplementParts.length>0||nutrition.supplementIssues.length>0)&&<section><h4>Ingredient estimate sources and missing amounts</h4><p>Automatic matches are provisional. Actual labels, drained weights, cooked yields and retained oil may change estimates.</p><ol class="ingredient-audit-list">{nutrition.supplementParts.map(part=><li class="ingredient-audit-card"><h5>{part.line}</h5><p><strong>Source:</strong> <a href={part.source}>{part.food}</a> · {part.type}</p><p><strong>Input:</strong> {part.basis}</p>{part.note&&<p>{part.note}</p>}<NutritionContribution contributions={part.contributions} addedSugarFPID={part.addedSugarFPID} calculation={part.calculation}/></li>)}</ol></section>}
+            {(nutrition.omitted.length||nutrition.unresolved.length||nutrition.supplementIssues.length)>0&&<section class="calculation-uncertainties"><h4>Incomplete nutrients and exclusions</h4><ul>{[...nutrition.omitted,...nutrition.unresolved].map(item=><li><strong>{item.line}</strong>: {item.reason}</li>)}{nutrition.supplementIssues.filter(item=>![...nutrition.omitted,...nutrition.unresolved].some(i=>i.line===item.name&&i.reason===item.reason)).map(item=><li><strong>{item.name}</strong>: {item.reason}</li>)}</ul></section>}
+            <section><h4>Automatic checks</h4><ul class="nutrition-checks" aria-label="Automatic checks">{nutrition.checks.map(({name,status,detail})=><li class={`is-${status}`}><span class="check-mark" aria-hidden="true">{status==='pass'?'✓':status==='flag'?'!':'–'}</span><span><strong>{name}</strong> <span class="vh">{status==='pass'?'passed':status==='flag'?'needs a look':'not checked yet'}.</span> {detail}</span></li>)}</ul></section>
+            <p><a href={base+'nutrition/'}>Read about the calculator and how to check estimates yourself</a>.</p>{nutrition.sources.length>0&&<section><h4>Data sources</h4><ul class="calculation-source-links">{nutrition.sources.map(({name,url})=><li><a href={url}>{name}</a></li>)}</ul></section>}
+          </div></details>
           {/* Compact provenance for paper/PDF (interactive detail panels are hidden in print). */}
           <div class="print-nutrition-evidence">
+            {nutrition.kind!=='unavailable'&&nutrition.assumptions&&<p>{nutrition.assumptions}</p>}{nutrition.note&&<p>{nutrition.note}</p>}
+            {nutrition.calorieBreakdownTotal!==null&&<p>Ingredient calorie breakdown: {nutrition.calorieBreakdownTotal.toLocaleString('en-US',{maximumFractionDigits:1})} kcal {nutrition.calorieBreakdownStatus==='complete'?'estimated total':'known subtotal'} per serving. {nutrition.kind==='reported'?'Separate from creator-reported calories.':''}</p>}
+            {nutrition.calculationDivisor!==undefined&&<p>Calculation divisor: {nutrition.calculationDivisor}. Source nutrients × ingredient quantity multiplier × applicable retention ÷ portions.</p>}
             {nutrition.alternatives.length > 0 && <section aria-label="Alternative portions"><h3>Other portions</h3>
               {nutrition.alternatives.map(part => <p>1 of {part.portions} servings: {part.calories} calories{part.protein !== undefined && ` · ${part.protein} g protein`}{part.fat !== undefined && ` · ${part.fat} g fat`}{part.carbs !== undefined && ` · ${part.carbs} g carbohydrate`}. Creator-reported; other nutrients unavailable.</p>)}
             </section>}
@@ -249,7 +247,7 @@ const q = (key: string, value: string) => `${base}recipes/?${key}=${encodeURICom
               {nutrition.supplementIssues.filter(item=>![...nutrition.omitted,...nutrition.unresolved].some(i=>i.line===item.name&&i.reason===item.reason)).map(item=><li>{item.name}: {item.reason}</li>)}</ul>
             </section>}
           </div>
-          {nutrition.sources?.length > 0 && <p>Data: {nutrition.sources.map(({ name, url }, i) => <>{i > 0 && ' · '}<a href={url}>{name}</a></>)}.</p>}
+          {nutrition.sources?.length > 0 && <p class="print-nutrition-evidence">Data: {nutrition.sources.map(({ name, url }, i) => <>{i > 0 && ' · '}<a href={url}>{name}</a></>)}.</p>}
         </section>
     </div>
     <div id="details" role="tabpanel" aria-labelledby="tab-details">
@@ -284,6 +282,7 @@ const q = (key: string, value: string) => `${base}recipes/?${key}=${encodeURICom
       link.setAttribute('aria-selected', String(active));
       link.tabIndex = active ? 0 : -1;
     }
+    if (target instanceof HTMLDetailsElement && target.id==='nutrition-calculation') target.open=true;
     if (target && card.contains(target)) target.scrollIntoView({block: 'start'});
   }
   for (const [index, link] of viewLinks.entries()) {
@@ -299,6 +298,10 @@ const q = (key: string, value: string) => `${base}recipes/?${key}=${encodeURICom
   }
   showSection();
   window.addEventListener('hashchange', showSection);
+  for(const jump of card.querySelectorAll<HTMLAnchorElement>('[data-open-calculation]')) jump.addEventListener('click',()=>{
+    const details=card.querySelector<HTMLDetailsElement>('#nutrition-calculation');
+    if(details){details.open=true;requestAnimationFrame(()=>details.querySelector('summary')?.focus({preventScroll:true}));}
+  });
   const progress = document.querySelector<HTMLElement>('#ingredient-progress');
   const ticks = [...document.querySelectorAll<HTMLInputElement>('.ingredient-tick')];
   if (progress && ticks.length) {

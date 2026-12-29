@@ -23,7 +23,7 @@ function plainPrintElement(original: HTMLElement, tag: 'span' | 'h1' | 'h2') {
 function prepareIngredientLeads() {
   if(ingredientLeads.length) return;
   const section=document.querySelector<HTMLElement>('.recipe .sec-ingredients');
-  const overall=section?.querySelector<HTMLElement>(':scope > h2');
+  const overall=section?.querySelector<HTMLElement>(':scope > h2, :scope > .ingredients-heading > h2');
   if(!section||!overall)return;
   const groups=[...section.querySelectorAll<HTMLElement>(':scope > .ingredient-groups > div')];
   const clone=(element:HTMLElement) => {
@@ -39,7 +39,7 @@ function prepareIngredientLeads() {
     const first=list?.querySelector<HTMLElement>(':scope > li');
     if(!list||!first||(!heading&&index!==0))return;
     const lead=document.createElement('div');lead.className='print-ingredient-lead';
-    if(index===0) lead.append(clone(overall));
+    if(index===0 && !overall.closest('.ingredients-heading')) lead.append(clone(overall));
     if(heading) lead.append(clone(heading));
     const one=list.cloneNode(false) as HTMLUListElement;one.removeAttribute('id');one.append(clone(first));lead.append(one);
     group.prepend(lead);ingredientLeads.push(lead);

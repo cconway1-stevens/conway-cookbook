@@ -2,22 +2,122 @@
 import { allergyFor } from '../lib/allergen-recipe';
 import { allergenName } from '../lib/allergens.mjs';
 import { base, type Recipe } from '../lib/recipes';
-const { recipe } = Astro.props as { recipe: Recipe };
+const { recipe, compact = false } = Astro.props as { recipe: Recipe; compact?: boolean };
 const result = allergyFor(recipe);
 const present = Object.entries(result.present);
 const possible = result.possible.map(allergenName);
+const names = present.map(([id]) => allergenName(id));
+const evidence = present.map(([id, foods]) => `${allergenName(id)} (${foods})`);
 ---
-<section class="allergy-notice" aria-label="Ingredient allergy information">
-  <h3>Allergen information</h3>
-  {!result.reviewed ? <p><strong>Ingredient review unavailable.</strong> All allergens are unverified.</p> : present.length > 0 ? <p><strong>Contains (listed ingredients):</strong> {present.map(([id, foods]) => `${allergenName(id)} (${foods})`).join('; ')}.</p> : <p><strong>No listed allergens identified in this review.</strong> This is not an allergen-free claim.</p>}
-  {possible.length > 0 && <p><strong>Possible / unverified:</strong> {possible.join(', ')}.</p>}
-  {result.check.length > 0 && <ul>{result.check.map((note:string) => <li>{note}</li>)}</ul>}
-  <p>Check the exact packages, substitutions and preparation. Cross-contact is unknown; other allergens are possible. <a href={base + 'nutrition/#allergies'}>About this review</a>.</p>
+<section class:list={["allergy-notice", {compact}]} aria-label="Ingredient allergy information">
+  <h3 class="allergy-heading">
+    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 3.4 2.2 17.5a2 2 0 0 0 1.7 3h16.2a2 2 0 0 0 1.7-3L13.7 3.4a2 2 0 0 0-3.4 0Z"/><path d="M12 9v4"/><circle cx="12" cy="16.5" r=".8" fill="currentColor" stroke="none"/></svg>
+    Allergen information
+  </h3>
+  <div class="allergy-summary">
+    {!result.reviewed ? <p><strong>Ingredient review unavailable.</strong> All allergens are unverified.</p> : present.length > 0 ? <p class="allergy-contains"><strong>Contains:</strong> {names.join(', ')}.</p> : <p><strong>No listed allergens identified in this review.</strong> This is not an allergen-free claim.</p>}
+    {possible.length > 0 && <p><strong>Possible / check label:</strong> {possible.join(', ')}.</p>}
+  </div>
+  <p class="allergy-caveat">Check labels. Cross-contact is unknown; other allergens are possible.</p>
+  <details class="allergy-disclosure">
+    <summary>
+      <span>{compact ? 'Allergens' : 'Ingredient & label details'}</span>
+      <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+    </summary>
+    <div class="allergy-evidence">
+      <p class="allergy-check-method">Check exact packages, substitutions and preparation.</p>
+      {present.length > 0 && <div><h4>Why they are listed</h4><ul>{evidence.map(note => <li><span>{note}</span></li>)}</ul></div>}
+      {result.check.length > 0 && <div><h4>What to check</h4><ul>{result.check.map((note:string) => <li><span>{note}</span></li>)}</ul></div>}
+      <a href={base + 'nutrition/#allergies'}>About this review</a>
+    </div>
+  </details>
+  {/* Native closed details are not reliably printed by every browser. Render
+      the same evidence in a print-only semantic block; it is absent from the
+      screen accessibility tree until print media is selected. */}
+  <div class="allergy-print-evidence">
+    <p>Check exact packages, substitutions and preparation.</p>
+    {evidence.length > 0 && <p><strong>Contains (listed ingredients):</strong> {evidence.join('; ')}.</p>}
+    {result.check.length > 0 && <div><p><strong>What to check:</strong></p><ul>{result.check.map((note:string) => <li><span>{note}</span></li>)}</ul></div>}
+    <p><a href={base + 'nutrition/#allergies'}>About this review</a>.</p>
+  </div>
 </section>
 <style>
-.allergy-notice { color:var(--ink); background:var(--card); border:1px solid var(--line); border-inline-start:4px solid var(--accent); border-radius:.4rem; margin-block:.8rem; padding:.65rem .8rem; line-height:1.45; font-size:.9rem; overflow-wrap:anywhere }
-.allergy-notice h3 { font-size:1.1rem; margin:0 0 .35rem; }
-.allergy-notice p { margin-block:.35rem; }
-.allergy-notice ul { padding-inline-start:1.1rem; list-style:disc; margin-block:.4rem; }
-@media print { .allergy-notice { break-inside:avoid; background:white; color:black; border:1pt solid black; font-size:9pt; }}
+.allergy-notice {
+  color:var(--ink); background:var(--card); border:1px solid var(--line);
+  border-inline-start:4px solid var(--accent); border-radius:.5rem;
+  margin-block:.8rem; padding:.7rem .85rem .2rem; min-width:0;
+  line-height:1.45; font-size:.95rem; overflow-wrap:break-word;
+}
+.allergy-heading {
+  display:flex; align-items:center; gap:.4em; font-size:1.05rem;
+  margin:0 0 .5rem; line-height:1.2; text-align:start;
+}
+.allergy-heading svg { width:1.15em; height:1.15em; flex:none; color:var(--accent-dark); }
+.allergy-summary { display:grid; gap:.28rem; min-width:0; }
+.allergy-summary p,.allergy-caveat { margin:0; }
+.allergy-summary strong { font-weight:700; }
+.allergy-caveat { margin-block:.5rem; }
+.allergy-disclosure { border-top:1px solid var(--line); margin-top:.15rem; }
+.allergy-disclosure summary {
+  min-height:44px; display:flex; align-items:center; justify-content:space-between;
+  gap:.5rem; padding:.5rem 0; color:var(--accent-dark);
+  cursor:pointer; font-weight:700; line-height:1.35; list-style:none;
+}
+.allergy-disclosure summary::-webkit-details-marker { display:none; }
+.allergy-disclosure summary::marker { content:''; }
+.allergy-disclosure summary:focus-visible { outline:3px solid var(--second); outline-offset:2px; border-radius:.2rem; }
+.allergy-disclosure summary svg { width:1.2em; height:1.2em; flex:none; }
+.allergy-disclosure[open] summary svg { transform:rotate(180deg); }
+.allergy-evidence { padding:.45rem 0 .7rem; border-top:1px solid var(--line); }
+.allergy-evidence > div + div { margin-top:.65rem; }
+.allergy-check-method { margin:0 0 .5rem; }
+.allergy-evidence h4 { margin:0 0 .3rem; color:var(--ink); font:inherit; font-weight:700; }
+.allergy-evidence ul,.allergy-print-evidence ul { padding-inline-start:1.2em; list-style:disc; margin:.2rem 0 .45rem; }
+.allergy-evidence li + li { margin-top:.2rem; }
+.allergy-evidence a { display:inline-flex; align-items:center; min-height:44px; text-underline-offset:.16em; }
+.allergy-print-evidence { display:none; }
+@media screen {
+  :global(.ingredients-heading) { position:relative; min-width:0; }
+  :global(.ingredients-heading > h2) { min-height:44px; padding-inline-end:7.3rem; margin-bottom:.15rem; text-wrap:initial; }
+  .allergy-notice.compact {
+    border:0; border-radius:0; background:none; margin:0 0 .65rem; padding:0;
+    font-size:.9rem; line-height:1.35;
+  }
+  .compact .allergy-heading { display:none; }
+  .compact .allergy-summary { gap:.18rem; }
+  .compact .allergy-caveat { margin-block:.25rem; }
+  .compact .allergy-disclosure { border:0; margin:0; }
+  .compact .allergy-disclosure summary {
+    position:absolute; inset-block-start:0; inset-inline-end:0;
+    width:auto; max-width:7rem; border:1px solid var(--accent-dark);
+    border-radius:.45rem; padding:.35rem .48rem; justify-content:center; gap:.2rem;
+    background:var(--card); font-size:.9rem; z-index:1;
+  }
+  .compact .allergy-disclosure summary svg { width:1em; height:1em; }
+  .compact .allergy-evidence {
+    background:var(--card); border:1px solid var(--line); border-radius:.45rem;
+    padding:.65rem .8rem; margin-top:.45rem;
+  }
+  .compact .allergy-evidence li { font:inherit; padding:0; border:0; }
+}
+@media screen and (max-width:350px) {
+  :global(.ingredients-heading > h2) { padding-inline-end:6.7rem; font-size:1.35rem; }
+  .compact .allergy-disclosure summary { max-width:6.5rem; padding-inline:.35rem; }
+}
+@media (max-width:480px) {
+  .allergy-notice { padding:.62rem .7rem .2rem; margin-block:.65rem; }
+}
+@media print {
+  .allergy-notice { background:white; color:black; border:1pt solid black; break-inside:auto; }
+  :global(.ingredients-heading > h2) { margin-bottom:.04in; break-after:avoid; }
+  .compact .allergy-heading { font-size:inherit !important; }
+  .allergy-print-evidence li { display:list-item !important; padding:0 !important; border:0 !important; margin:0; font:inherit !important; }
+  .allergy-heading svg,.allergy-disclosure { display:none !important; }
+  .allergy-summary { display:block !important; }
+  .allergy-contains { display:none !important; }
+  .allergy-heading { display:block; }
+  .allergy-summary p,.allergy-caveat { margin-block:.035in; }
+  .allergy-print-evidence { display:block; }
+  .allergy-print-evidence ul { margin-block:.035in; }
+}
 </style>

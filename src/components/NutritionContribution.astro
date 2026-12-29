@@ -1,15 +1,35 @@
 ---
-interface Props { contributions?: Record<string,{low:number|null;high:number|null;unit:string}>; addedSugarFPID?: {source:string;ndbCode:number;modeledAddedSugarTspPer100g:number;notMeasured:boolean}|null }
-const {contributions,addedSugarFPID}=Astro.props;
+import type { CalculationTrace } from '../lib/nutrition-trace';
+interface Props { contributions?:Record<string,{low:number|null;high:number|null;unit:string}>; addedSugarFPID?:{source:string;ndbCode:number;modeledAddedSugarTspPer100g:number;notMeasured:boolean}|null; calculation?:CalculationTrace }
+const {contributions,addedSugarFPID,calculation}=Astro.props;
 const keys=['Calories','Protein','Fat','Carbohydrates','Sodium','Added Sugar'];
-const format=(value:number,key:string)=>value>0&&value<.1?'<0.1':Number(value.toFixed(key==='Calories'||key==='Sodium'?1:2)).toLocaleString('en-US');
-function describe(key:string) {
-  const c=contributions?.[key];
-  if(c?.low==null)return 'unknown';
-  return (c.low===c.high?format(c.low,key):format(c.low,key)+'–'+format(c.high??c.low,key))+' '+c.unit;
-}
+const fmt=(x:number)=>x>0&&x<.00001?x.toExponential(2):x.toLocaleString('en-US',{maximumFractionDigits:5});
+const range=(l:number|null,h:number|null)=>l===null?'unknown':h===null||l===h?fmt(l):fmt(l)+'–'+fmt(h);
+function describe(key:string){const c=contributions?.[key];return c?.low==null?'Unknown':range(c.low,c.high)+' '+c.unit;}
+const inputBasis=calculation?.labelServings!=null?`${fmt(calculation.labelServings)} label servings, each ${calculation.sourceLabelServing ?? 'of the cited label'}`:calculation?.grams!=null&&calculation.sourceBasisGrams!==null?`${fmt(calculation.grams)} g used ÷ ${fmt(calculation.sourceBasisGrams)} g source basis`:'See the cited source quantity.';
 ---
-<div class="ingredient-contribution"><strong>Per serving:</strong> {keys.map((key,i)=><>{i>0&&' · '}{key} {describe(key)}</>)}{addedSugarFPID && <div>Added sugar source: <a href={addedSugarFPID.source}>USDA FPID model (NDB {addedSugarFPID.ndbCode})</a> — generic estimate, not a measured value or a brand guarantee.</div>}</div>
+<div class="ingredient-contribution">
+ {calculation&&<dl class="trace-factors"><div><dt>Quantity used</dt><dd>{inputBasis}</dd></div><div><dt>Source multiplier</dt><dd>× {fmt(calculation.scale)}</dd></div><div><dt>Divide by portions</dt><dd>÷ {fmt(calculation.divisor)}</dd></div></dl>}
+ <p><strong>Per serving contribution</strong></p>
+ <dl class="contribution-grid">{keys.map(key=><div><dt>{key}</dt><dd class:list={{unknown:contributions?.[key]?.low==null}}>{describe(key)}</dd></div>)}</dl>
+ {calculation&&<details class="ingredient-formula"><summary>Show the calculation for this ingredient</summary>
+ <p>Multiply the source value by the amount used, apply an explicit retention factor when applicable, then divide by portions. Operands shown with extra precision; label values round separately.</p>
+ <dl class="formula-list">{Object.entries(calculation.nutrients).map(([name,input])=><div><dt>{name}</dt><dd>{input.status==='used'&&input.sourceLow!==null&&input.retention!==null?<>{range(input.sourceLow,input.sourceHigh)} {input.unit} × {fmt(calculation.scale)}{input.retention!==1&&` × ${fmt(input.retention*100)}% retained`} ÷ {fmt(calculation.divisor)} ≈ <strong>{describe(name)}</strong></>:<span class="unknown">{input.status==='source-unavailable'?'Source does not provide this nutrient.':input.status==='retention-unavailable'?'Required retention factor not provided.':'Excluded by the preparation or measurement scenario.'} Not included as zero.</span>}</dd></div>)}</dl></details>}
+ {addedSugarFPID&&<p class="fpid-source">Added sugar source: <a href={addedSugarFPID.source}>USDA FPID model (NDB {addedSugarFPID.ndbCode})</a> — generic estimate, not a measured value or a brand guarantee.</p>}
+</div>
 <style>
-.ingredient-contribution { margin-top:.18rem; font-size:.86rem; line-height:1.5; overflow-wrap:anywhere; }
+.ingredient-contribution{margin-top:.5rem;font-size:.88rem;line-height:1.5;overflow-wrap:anywhere;min-width:0}
+.trace-factors,.contribution-grid,.formula-list{margin:.45rem 0;display:grid;gap:.4rem}
+.trace-factors{grid-template-columns:repeat(auto-fit,minmax(min(100%,8rem),1fr))}
+.trace-factors>div{min-width:0;border:1px solid var(--line,#ddd);border-radius:5px;padding:.45rem .6rem;background:var(--paper,#faf5ec)}
+.trace-factors dt,.contribution-grid dt{color:var(--soft,#555);font-size:.76rem;line-height:1.4}
+.trace-factors dd,.contribution-grid dd{margin:.2rem 0 0;font-weight:700;font-variant-numeric:tabular-nums}
+.contribution-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,6.5rem),1fr))}
+.contribution-grid>div{min-width:0;padding:.3rem .45rem;border-inline-start:2px solid var(--line,#ddd)}
+.unknown{font-weight:400;color:var(--soft,#555)}
+.ingredient-formula{margin-top:.75rem;border-top:1px solid var(--line,#ddd)}
+.ingredient-formula summary{min-height:44px;padding:.5rem 0;cursor:pointer;color:var(--accent-dark,#70302b);font-weight:700}
+.ingredient-formula p,.fpid-source{font-size:.8rem}
+.formula-list>div{border-bottom:1px solid var(--line,#ddd);padding:.35rem 0}
+.formula-list dt{font-weight:700}.formula-list dd{margin:.15rem 0 0;overflow-wrap:anywhere}
 </style>

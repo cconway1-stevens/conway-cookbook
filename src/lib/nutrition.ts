@@ -1,4 +1,6 @@
 import { importNutrition } from './import-nutrition.mjs';
+import type { CalculationTrace, SodiumScenarioTrace } from './nutrition-trace';
+import { calorieContributionSummary } from './nutrition-calorie-sources.mjs';
 import { calculateReviewedImport } from './import-nutrition-review.mjs';
 import importReviews from '../data/import-nutrition-reviews.json';
 import { ingredients, type Recipe } from './recipes';
@@ -46,21 +48,23 @@ export { labelValue, dailyValue };
 export type Check = { name: string; status: 'pass' | 'flag' | 'skip'; detail: string };
 
 type AddedSugarFPID = {source:string;ndbCode:number;modeledAddedSugarTspPer100g:number;notMeasured:boolean};
-type USDAReviewPart = { line: string; fdc: number; description: string; grams: number; basis: string; portionFood?: number; note?: string; addedSugarFPID?:AddedSugarFPID|null; calories: number|null; contributions: Record<string,{low:number|null;high:number|null;unit:string}> };
+type USDAReviewPart = { line: string; fdc: number; description: string; grams: number; basis: string; portionFood?: number; note?: string; addedSugarFPID?:AddedSugarFPID|null; calories: number|null; calculation?:CalculationTrace; contributions: Record<string,{low:number|null;high:number|null;unit:string}> };
 type USDAReviewIssue = { line: string; reason: string };
 type PortionEstimate = { portions: number; calories: number; protein?: number; fat?: number; carbs?: number };
 const unavailableRows = () => labelNutrients.map(({ name, indent }) => ({ name, value: '—', indent, daily: '' }));
 const noChecks = (reason: string): Check[] => ['Calories match protein, carbs, and fat', 'Label equals its ingredients', 'Each ingredient looks right for its amount'].map(name => ({ name, status: 'skip', detail: reason }));
 
 // A visual panel can be truthful even when its figures are unavailable.
-type SupplementPart = { line: string; food: string; source: string; basis: string; type: string; note?: string; addedSugarFPID?:AddedSugarFPID|null; contributions: Record<string,{low:number|null;high:number|null;unit:string}> };
+type SupplementPart = { line: string; food: string; source: string; basis: string; type: string; note?: string; calculation?:CalculationTrace; addedSugarFPID?:AddedSugarFPID|null; contributions: Record<string,{low:number|null;high:number|null;unit:string}> };
 type SupplementIssue = {name:string; reason:string};
 const blankPanel = (recipe: Recipe, reason: string) => ({
   kind: 'unavailable' as 'unavailable' | 'reported' | 'independent' | 'usda',
   serving: /^\d+$/.test(recipe.data.servings.trim()) ? `1 of ${recipe.data.servings.trim()} servings` : `One portion (recipe yield: ${recipe.data.servings})`,
   servingWeightNote: undefined as string|undefined,
+  calculationDivisor: undefined as number|undefined, calculationScenarios: [] as SodiumScenarioTrace[],
   rows: unavailableRows(), more: [] as { name: string; value: string }[],
   calorieSources: [] as { name: string; share: number; calories: number }[],
+  calorieBreakdownStatus: 'unavailable' as string, calorieBreakdownTotal: null as number|null,
   mismatch: '', checks: noChecks(reason),
   caloricBreakdown: undefined as Snapshot['caloricBreakdown'],
   statement: ingredients(recipe).flatMap(group => group.items),
@@ -99,7 +103,7 @@ export function nutritionFor(recipe: Recipe) {
       return v.name+': '+['Calories','Fat','Protein','Carbohydrates','Sodium'].map(k=>{const x=result.nutrients[k];return k+' '+(x.low===null?'unknown':(x.status==='partial'?'known subtotal ':'≈ ')+x.low.toFixed(k==='Calories'||k==='Sodium'?0:1)+' '+x.unit)}).join(' · ')+'. '+v.assumptions;
     }) : [];
     return {
-      ...panel, kind: 'reported' as const, sources: [reported.source,...(computed?.sources??[]).map((url:string)=>({name:'Portion reference',url}))], alternatives: reported.alternatives as PortionEstimate[],
+      ...panel, kind: 'reported' as const, calculationDivisor:computed?.portions, ...calorieContributionSummary((computed?.parts??[]).map(part=>({name:part.line,calories:part.calories})),computed?.nutrients.Calories.status==='estimate'?computed.nutrients.Calories.low:null), sources: [reported.source,...(computed?.sources??[]).map((url:string)=>({name:'Portion reference',url}))], alternatives: reported.alternatives as PortionEstimate[],
       supplementParts: (computed?.parts ?? []) as SupplementPart[],
       supplementIssues: scenarioIssues,
       checks:computed ? [{name:'Independent ingredient comparison',status:'skip' as const,detail: coreCompare.join('; ') + '. Creator figures retained; no tolerance or laboratory claim.'}] : panel.checks,
@@ -143,7 +147,7 @@ export function nutritionFor(recipe: Recipe) {
           ? `Prepared serving weight: ${generated.servingGrams} g (caller-supplied measurement).`
           : `Reference serving weight: ${generated.servingGrams} g (moisture scenario; actual prepared weight not measured).`
         : undefined;
-      return {...panel,kind:'usda' as const,serving:`1 of ${generated.portions} servings`,servingWeightNote,supplementParts:generated.parts as SupplementPart[],
+      return {...panel,...calorieContributionSummary(generated.parts.map(part=>({name:part.line,calories:part.calories})),generated.nutrients.Calories.status==='estimate'?generated.nutrients.Calories.low:null),kind:'usda' as const,serving:`1 of ${generated.portions} servings`,servingWeightNote,calculationDivisor:generated.portions,supplementParts:generated.parts as SupplementPart[],
         unresolved:generated.omissions.map(i=>({line:i.line,reason:i.reason})),
         sources:[...new Set<string>(generated.parts.map(p=>p.source))].map(url=>({name:'Ingredient source',url})),
         supplementIssues:[...Object.entries(generated.nutrients).flatMap(([name,v])=>v.unknown.length?[{name,reason:v.unknown.join('; ')}]:[]),...generated.omissions.map(i=>({name:i.line,reason:i.reason}))],
@@ -162,12 +166,10 @@ export function nutritionFor(recipe: Recipe) {
     const panel = blankPanel(recipe, usda.assumptions);
     const partial = usda.unresolved.length > 0;
     const total = usda.nutrients.Calories;
-    const byLine = new Map<string, number>();
-    for (const part of usda.parts) if (part.calories !== null) byLine.set(part.line, (byLine.get(part.line) ?? 0) + part.calories);
-    const calorieSources = !partial && total !== null && total > 0 ? [...byLine].filter(([,v])=>v>0)
-      .sort((a,b)=>b[1]-a[1]).map(([name,calories])=>({name,calories:Math.round(calories),share:Math.round(calories/total*100)})) : [];
+    const contributionBreakdown=calorieContributionSummary(usda.parts.map(part=>({name:part.line,calories:part.calories})),!partial?total:null);
     return {
       ...panel, kind: partial ? 'unavailable' as const : 'usda' as const,
+      calculationDivisor:usda.portionCount, calculationScenarios:usda.sodiumScenarios as SodiumScenarioTrace[],
       serving: usda.servingDescription ?? `1 of ${usda.portionCount} portions (recipe yield: ${yieldText})`,
       assumptions: (partial ? 'Not enough information to calculate a full recipe estimate. ' : 'Estimated from quantified listed ingredients only; cooked serving weight and actual prepared yield not measured. ') + usda.assumptions + ' Added sugar counts reviewed plain ingredients and added sweeteners; "At least" means only quantified added sugars are counted, with others unknown.' + (usda.sodiumScenarios.length ? ' Sodium is a two-brand estimate (Diamond Crystal vs Morton kosher salt, all measured salt retained); other brands and cooking losses may differ. Unmeasured salt, including salt absorbed from cooking water, is not counted.' : usda.knownSodium !== null ? ' Sodium marked counted excludes unquantified or unmatched sodium sources; it is not the full recipe total.' : ''),
       rows: labelNutrients.map(({ name, source, unit, daily, indent }) => {
@@ -186,7 +188,7 @@ export function nutritionFor(recipe: Recipe) {
           : null;
         return {name,indent,value:amount===null?(lower ?? sodium ?? '—'):labelValue(name,amount,unit),daily:daily && amount!==null?dailyValue(name,amount,daily):''};
       }),
-      calorieSources,
+      ...contributionBreakdown,
       reviewParts: usda.parts as USDAReviewPart[],
       omitted: usda.omitted as USDAReviewIssue[],
       unresolved: usda.unresolved as USDAReviewIssue[],
@@ -238,12 +240,8 @@ export function nutritionFor(recipe: Recipe) {
 
   // Which ingredients bring the calories, biggest first, as a share of the recipe.
   const total = snapshot.ingredients?.reduce((sum, { calories }) => sum + (calories > 0 ? calories : 0), 0) ?? 0;
-  // An ingredient used twice (cocoa in the cake and the frosting) is one row.
-  const byName = new Map<string, number>();
-  for (const { name, calories } of snapshot.ingredients ?? []) if (calories > 0) byName.set(name, (byName.get(name) ?? 0) + calories);
-  const calorieSources = total > 0 ? [...byName].map(([name, calories]) => ({ name, calories }))
-    .sort((a, b) => b.calories - a.calories)
-    .map(({ name, calories }) => ({ name, share: Math.round(calories / total * 100), calories: Math.round(calories / scale) })) : [];
+  const savedLabelCalories=snapshot.rows.find(({name})=>name==='Calories')?.amount??null;
+  const savedBreakdown=calorieContributionSummary((snapshot.ingredients??[]).map(part=>({name:part.name,calories:part.calories/scale})),savedLabelCalories===null?null:savedLabelCalories/scale);
 
   // The label total should equal the ingredients added up. Say so plainly when it doesn't.
   const labelCalories = snapshot.rows.find(({ name }) => name === 'Calories')?.amount ?? 0;
@@ -284,7 +282,7 @@ export function nutritionFor(recipe: Recipe) {
   } else checks.push({ name: 'Each ingredient looks right for its amount', status: 'skip', detail: 'Needs the per-ingredient breakdown, saved on the next nutrition run.' });
 
   return {
-    kind: 'independent' as const, serving, servingWeightNote: undefined as string|undefined, rows, more, calorieSources, mismatch, checks, alternatives: [] as PortionEstimate[], reviewParts: [] as USDAReviewPart[], omitted: [] as USDAReviewIssue[], unresolved: [] as USDAReviewIssue[], supplementParts: [] as SupplementPart[], supplementIssues: [] as SupplementIssue[],
+    kind: 'independent' as const, serving, servingWeightNote: undefined as string|undefined, calculationDivisor:scale, calculationScenarios: [] as SodiumScenarioTrace[], rows, more, ...savedBreakdown, mismatch, checks, alternatives: [] as PortionEstimate[], reviewParts: [] as USDAReviewPart[], omitted: [] as USDAReviewIssue[], unresolved: [] as USDAReviewIssue[], supplementParts: [] as SupplementPart[], supplementIssues: [] as SupplementIssue[],
     caloricBreakdown: snapshot.caloricBreakdown,
     // Package-style lines, estimated from the recipe itself.
     statement: ingredientStatement(lines),

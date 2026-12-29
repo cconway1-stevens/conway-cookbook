@@ -189,8 +189,8 @@ with patch.object(mod,'fetch',return_value=(html,url,'example.test')):
         if(f.id==='qa-import-reviewed')assert.ok(await page.locator('#nutrition a[href*="qa-product-label"]').count(),id+' product source');
         if(f.stale)includes(await page.locator('.nutrition-guide').innerText(),'stale or mismatched recipe ingredients',id+' stale review');
         if(f.id==='qa-import-partial'||f.id==='qa-import-unmatched') {
-          const details=page.locator('#nutrition details').filter({hasText:'Ingredient estimate sources and missing amounts'});
-          await details.locator('summary').click();
+          const details=page.locator('#nutrition-calculation');
+          await details.locator(':scope > summary').click();
           includes(await details.innerText(),f.lines.at(-1),id+' unknown ingredient');
         }
         if(f.id==='qa-import-yield')includes(await page.locator('.nutrition-guide').innerText(),'Confirm a positive serving count',id+' unresolved yield');

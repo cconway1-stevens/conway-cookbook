@@ -240,3 +240,6 @@
   }
   body .shopping :is(.g-uses,b) { color:#111 !important; }
 }
+@media print {
+.recipe .nutrition-intro,.recipe .nutrition-calculation,.recipe .nutrition-ingredient-list {display:none!important}
+}

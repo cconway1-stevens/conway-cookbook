@@ -22,7 +22,7 @@ export function calculateUSDA(id, lines, yieldText, reviews, data, addedSugarRev
   const unresolved=result.omissions.filter(i=>i.kind==='unresolved').map(i=>({line:i.line,reason:i.reason}));
   const parts=result.parts.map(p=>({
     line:p.line,fdc:Number(p.foodId),description:p.food,grams:p.grams,basis:p.basis,
-    portionFood:p.portionFood,note:p.note,addedSugarFPID:p.addedSugarFPID,calories:p.calories,contributions:p.contributions
+    portionFood:p.portionFood,note:p.note,addedSugarFPID:p.addedSugarFPID,calories:p.calories,calculation:p.calculation,contributions:p.contributions
   }));
   if(!parts.length&&!unresolved.length)return null;
   // Preserve the legacy policy: an unquantified required ingredient blocks the
@@ -47,7 +47,7 @@ export function calculateUSDA(id, lines, yieldText, reviews, data, addedSugarRev
   const allUnknownAreQuantifiedSalt=sodium?.unknown.every(x=>quantified.has(x));
   const sodiumScenarios=!unresolved.length&&saltTeaspoons>0&&allUnknownAreQuantifiedSalt&&
     Number.isFinite(sodium?.low)&&saltReview?.brands?.length===2
-      ? saltReview.brands.map(b=>({name:b.name,mg:sodium.low+saltTeaspoons*b.mgPerTeaspoon/review.portionCount}))
+      ? saltReview.brands.map(b=>({name:b.name,mg:sodium.low+saltTeaspoons*b.mgPerTeaspoon/review.portionCount,knownMg:sodium.low,teaspoons:saltTeaspoons,mgPerTeaspoon:b.mgPerTeaspoon,divisor:review.portionCount,source:b.source}))
       : [];
   const subtotals=Object.fromEntries(Object.entries(result.nutrients).filter(([,v])=>v.status==="partial" && v.low!==null).map(([k,v])=>[k,v.low]));
   return {nutrients,subtotals,parts,omitted,unresolved,portionCount:review.portionCount,servingDescription:review.servingDescription??null,

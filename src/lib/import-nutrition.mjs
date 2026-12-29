@@ -4,13 +4,12 @@ import index from '../data/sr-import.json' with {type:'json'};
 import legacy from '../data/usda-nutrient-data.json' with {type:'json'};
 import { generateReviewedNutrition } from './reviewed-nutrition-generator.mjs';
 import { servingCount, normalizeLine } from './nutrition-text.mjs';
+import {choiceQuantity,measuredPortions,samePortions,moistureAdjustedMass,tablespoonTeaspoonPortion} from './nutrition-quantity.mjs';
+import {recognizeIdentity,suggestIdentity,identityKey} from './nutrition-identity.mjs';
+import {findReviewedBrand,resolveReviewedBrand,parseReviewedBrandLine} from './nutrition-brand-catalog.mjs';
+import {parseQuantity,measuredPieces} from './nutrition-parse.mjs';
 
 const key = s => normalizeLine(s).toLowerCase();
-const ids = new Map();
-for (const [id,[name]] of Object.entries(index.foods)) {
-  const k = key(name);
-  ids.set(k,ids.has(k) ? null : id);
-}
 const aliases = {
   'ground dried ginger':170926,'cayenne':170932,'cayenne pepper':170932,
   'ground allspice':171315,'pumpkin pie spice':171332,'cornstarch':169698,
@@ -51,7 +50,6 @@ const aliases = {
   'fresh lemon juice':167747,'lemon juice':167747,'lime juice':168156,
   'maple syrup':169661,'baking soda':175040,'all-purpose flour':168894, 'bleached enriched all-purpose flour':168894
 };
-const fractions = {'¼':'1/4','½':'1/2','¾':'3/4','⅓':'1/3','⅔':'2/3','⅛':'1/8','⅜':'3/8','⅝':'5/8','⅞':'7/8'};
 // These USDA measures distinguish physical forms of the same food.
 const specific = {
   'water':{cup:[93024,237]},'tap water':{cup:[93024,237]},
@@ -78,45 +76,6 @@ const specific = {
   'packed light brown sugar':{cup:[83855,220],tsp:[83857,4.6]},
   'dried oregano':{tsp:[88445,1]}, 'dried thyme':{tsp:[87578,1],tbsp:[87579,2.7]}
 };
-const units = {slice:'slice',slices:'slice',g:'g',gram:'g',grams:'g',kg:'kg',kilogram:'kg',kilograms:'kg',
-  ounce:'oz',ounces:'oz',oz:'oz',lb:'lb',lbs:'lb',pound:'lb',pounds:'lb',
-  teaspoons:'tsp',teaspoon:'tsp',tsp:'tsp',tablespoons:'tbsp',tablespoon:'tbsp',tbsp:'tbsp',
-  cup:'cup',cups:'cup',serving:'serving',servings:'serving'};
-function parse(line) {
-  const text = key(line).replace(/, divided$/,'').replace(/[¼½¾⅓⅔⅛⅜⅝⅞]/g,c=>' '+fractions[c]).trim();
-  // A package's declared weight belongs to each package. Drained weight and
-  // alternatives require separate evidence. Never silently drop trailing words.
-  const pack=text.match(/^(\d+) +\(?(\d+(?:\.\d+)?)[ -](g|grams?|oz|ounces?|lb|pounds?)\)? +(bags?|boxes|box|packages?|cans?) +(.+)$/);
-  if(pack){
-    if (text.includes('(')!==text.includes(')')) return null;
-    const [,qty,size,u,,name]=pack;
-    if (/drain|rinsed|discard|\bor\b/.test(name) || !(Number(qty)*Number(size)>0))return null;
-    return {amount:Number(qty)*Number(size),unit:units[u],name};
-  }
-  const match = text.match(/^(?:(?:(\d+)\s+)?(\d+)\/(\d+)|(\d*\.?\d+))\s*([a-z]+)\s+(.+)$/);
-  if (!match) return null;
-  const [,whole,num,den,decimal,u,rest] = match;
-  const amount = decimal ? Number(decimal) : Number(whole??0)+Number(num)/Number(den);
-  if (!Number.isFinite(amount) || amount<=0 || (den && Number(den)===0)) return null;
-  if(u==='frozen' && /^medium bananas?, peeled and sliced before freezing$/.test(rest))
-    return {amount,unit:'medium',name:'medium banana'};
-  if (u==='medium' || u==='small') {
-    const base=rest.replace(/, (?:chopped|diced|sliced|peeled|grated)(?: \(about [0-9. /]+ cups?\))?$/,'');
-    const name=u+' '+base.replace(/tomatoes$/,'tomato').replace(/s$/,'');
-    if (Object.hasOwn(specific,name) && specific[name][u]) return {amount,unit:u,name};
-  }
-  const garlic=u+' '+rest;
-  if (/^(?:cloves? garlic|garlic cloves?)(?:, minced(?: \(about [0-9. /]+ teaspoons?\))?)?$/.test(garlic))
-    return {amount,unit:'clove',name:'garlic'};
-  if (u==='large' && /^(?:hard-boiled )?eggs?$/.test(rest)) return {amount,unit:'large',name:'large '+rest};
-  if (Object.hasOwn(units,u) && units[u]==='lb') {
-    const redundant=rest.match(/^\(([0-9.]+) (?:ounces?|oz)\) (.+)$/);
-    if (redundant && Number(redundant[1])===amount*16) return {amount,unit:'lb',name:redundant[2]};
-  }
-  if (Object.hasOwn(units,u)) return {amount,unit:units[u],name:rest};
-  return null;
-}
-
 function explain(line,survey) {
   const s=key(line);
   if (/drain|rinsed/.test(s)) return 'Use the edible weight after draining and the matching drained food.';
@@ -129,22 +88,46 @@ function explain(line,survey) {
   return 'Confirm exact food, preparation, edible weight or product label.';
 }
 function resolve(line,products,data,survey,choice) {
-  const parsed = choice ? {unit:'g',amount:choice.grams,name:''} : parse(line);
+  const parsed = choice ? {unit:'g',amount:choice.grams,name:''} : (parseQuantity(line,specific)??parseReviewedBrandLine(line,parseQuantity,specific));
   if (!parsed) return null;
   const {amount,unit,name} = parsed;
-  const product = !choice && Object.hasOwn(products,name) ? products[name] : null;
+  const productKey=identityKey(name);
+  const hasProduct=!choice&&Object.hasOwn(products,productKey);
+  const product=hasProduct?products[productKey]:null;
+  // A caller's exact product evidence overrides the reviewed catalog, but
+  // invalid supplied evidence must not fall back to a different formulation.
+  if(!choice&&!hasProduct&&findReviewedBrand(name)){
+    const brand=resolveReviewedBrand(parsed);
+    if(!brand)return null;
+    data.foods[brand.id]=brand.record;
+    return brand.component;
+  }
   let id, portions;
-  if (product) {
-    if (!product.source || !product.description || !product.nutrients ||
+  if (hasProduct) {
+    if(!product||typeof product!=='object'||Array.isArray(product))return null;
+    // A supplied label is evidence only for the exact named product. Refuse
+    // unsafe URL schemes, missing weight basis, and malformed/negative values.
+    let validSource=false;
+    try {validSource=new URL(product.source).protocol==='https:';} catch {}
+    if (!validSource || typeof product.description!=='string' || !product.description.trim() ||
+        !product.nutrients || typeof product.nutrients!=='object' || Array.isArray(product.nutrients) ||
         !(Number.isFinite(product.basisGrams) && product.basisGrams>0)) return null;
-    id='product:'+name;
+    for(const [nutrient,value] of Object.entries(product.nutrients)){
+      if(!Object.hasOwn(legacy.units,nutrient))return null;
+      if(value==null)continue;
+      const numeric=typeof value==='number'&&Number.isFinite(value)&&value>=0;
+      const range=value&&typeof value==='object'&&Number.isFinite(value.min)&&Number.isFinite(value.max)&&value.min>=0&&value.max>=value.min;
+      if(!numeric&&!range)return null;
+    }
+    id='product:'+productKey;
     data.foods[id]={...product,type:'Product label'};
   } else {
-    id=choice ? String(choice.fdc) : ids.has(name) ? ids.get(name) : Object.hasOwn(aliases,name) ? String(aliases[name]) : null;
+    const identity=choice?{id:String(choice.fdc),status:'manual-confirmed'}:recognizeIdentity(name,aliases);
+    id=identity.id;
     if (!id) return null;
     if (survey && !profiles[id]) return null;
     const [description,values,p]=index.foods[id];
-    portions=Object.hasOwn(specific,name) ? specific[name] : p;
+    portions=identity.portions??(Object.hasOwn(specific,name) ? specific[name] : p);
     data.foods[id]={description,basisGrams:100,type:'USDA SR Legacy',
       source:'https://fdc.nal.usda.gov/food-details/'+id+'/nutrients',
       nutrients:Object.fromEntries(index.keys.map((k,i)=>[k,values[i]]))};
@@ -160,16 +143,16 @@ function resolve(line,products,data,survey,choice) {
   if (['kg','g','oz','lb'].includes(unit))
     return {id,mass:unit==='kg'?{unit:'g',amount:amount*1000}:{unit,amount}};
   if (!['cup','tbsp','tsp','medium','small','large','clove','slice'].includes(unit)) return null;
-  const convert=unit==='tbsp' && !portions?.tbsp;
-  const p=portions?.[convert?'tsp':unit];
+  const sourceMeasure=tablespoonTeaspoonPortion(unit,portions);
+  const p=portions?.[sourceMeasure.unit];
   if (!p && ['tsp','tbsp'].includes(unit) && portions?.cup && ['167747','168156','170872','173647','169698','167976','169098','169655','168894','168893'].includes(id)) {
     const [portion,grams]=portions.cup;
     data.portions[portion]={id,description:'cup',amount:1,grams};
     return {id,portion,factor:amount/(unit==='tbsp'?16:48)};
   }
   if (!p) return null;
-  data.portions[p[0]]={id,description:convert?'tsp':unit,amount:p[2]??1,grams:p[1]};
-  return {id,portion:p[0],factor:amount*(convert?3:1)/(p[2]??1)};
+  data.portions[p[0]]={id,description:sourceMeasure.unit,amount:p[2]??1,grams:p[1]};
+  return {id,portion:p[0],factor:amount*sourceMeasure.factor/(p[2]??1)};
 }
 
 // A named product is an explicit evidence record per declared serving.
@@ -180,46 +163,76 @@ export function importNutrition({lines,yieldText='',products={},batchGrams=undef
   const survey=dataset==='survey';
   const catalog=Object.create(null);
   for (const [name,product] of Object.entries(products)) {
-    if (Object.hasOwn(catalog,key(name))) throw new Error('Duplicate product name: '+name);
-    catalog[key(name)]=product;
+    if (Object.hasOwn(catalog,identityKey(name))) throw new Error('Duplicate product name: '+name);
+    catalog[identityKey(name)]=product;
   }
   const adjusted=moisturePercent!==undefined;
   if (adjusted && (batchGrams!==undefined || !Number.isFinite(moisturePercent) || moisturePercent<=-100 ||
       !Number.isFinite(servingGrams) || servingGrams<=0 || yieldText.trim() || !lines?.length))
     return {status:'unreviewed',reason:'Provide a single moisture adjustment and a positive reference weight without a second yield.'};
   const weighed=batchGrams!==undefined || servingGrams!==undefined;
-  const count=adjusted ? 1 : weighed ? (Number.isFinite(batchGrams) && Number.isFinite(servingGrams) &&
-    batchGrams>=servingGrams && servingGrams>0 ? batchGrams/servingGrams : null) : servingCount(yieldText);
-  if (!Number.isFinite(count) || !count || !lines?.length || (weighed && yieldText.trim() && servingCount(yieldText)!==count))
+  const count=adjusted ? 1 : weighed ? measuredPortions(batchGrams,servingGrams) : servingCount(yieldText);
+  if (!Number.isFinite(count) || !count || !lines?.length || (weighed && yieldText.trim() && !samePortions(servingCount(yieldText),count)))
     return {status:'unreviewed',reason:'Confirm a positive serving count or measured batch and portion weights.'};
   const data={units:legacy.units,foods:{},portions:{}};
   const overrides=new Map();
   for (const choice of choices) {
     const i=choice.index;
     if (!Number.isInteger(i) || i<0 || i>=lines.length || lines[i]!==choice.line || overrides.has(i) ||
-        !Number.isFinite(choice.grams) || choice.grams<=0 || !Object.hasOwn(index.foods,choice.fdc))
+        !Object.hasOwn(index.foods,choice.fdc))
       return {status:'unreviewed',reason:'Invalid or stale food selection. Check the original line, index, ID and edible grams.'};
-    overrides.set(i,choice);
+    const quantity=choiceQuantity(choice,index.foods[choice.fdc][0],dataset,Object.keys(legacy.units));
+    if(!quantity || (adjusted && ['cooking-yield','raw-retention'].includes(quantity.quantityEvidence?.kind)))
+      return {status:'unreviewed',reason:'Invalid or conflicting quantity evidence. Check the edible state, selected food, measured weight, preparation method, and evidence; do not apply cooking and moisture adjustments twice.'};
+    overrides.set(i,{...choice,...quantity});
   }
+  const identityReview=[];
   const items=lines.map((line,i)=>{
     const choice=overrides.get(i);
-    const component=resolve(line,catalog,data,survey,choice);
-    if (choice && component) component.note='Manually selected edible weight and food.';
-    return component ? {line,components:[component]} :
-      {line,kind:'unresolved',omitted:explain(line,survey)};
+    const pieces=choice?[line]:measuredPieces(line);
+    const components=pieces.map(piece=>resolve(piece,catalog,data,survey,choice));
+    const component=components.every(Boolean)?components[0]:null;
+    const identities=pieces.map((piece,j)=>{
+      const parsed=parseQuantity(piece,specific)??parseReviewedBrandLine(piece,parseQuantity,specific);
+      const identity=choice&&components[j]?{status:'manual-confirmed',id:String(choice.fdc),candidates:[]}:parsed&&Object.hasOwn(catalog,identityKey(parsed.name))?{status:components[j]?'supplied-product':'invalid-product',id:components[j]?.id??null,candidates:[]}:parsed&&findReviewedBrand(parsed.name)?{status:components[j]?'reviewed-brand':'reviewed-brand-amount-unresolved',id:findReviewedBrand(parsed.name).id,candidates:[]}:suggestIdentity(parsed?.name??piece,aliases);
+      return {piece,identityStatus:identity.status,identityId:identity.id??null,applied:!!component&&!!components[j],candidates:components[j]?[]:identity.candidates};
+    });
+    if(pieces.length>1){
+      identityReview.push({index:i,line,identityStatus:component?'multi-measured':'multi-needs-review',identityId:null,applied:!!component,candidates:[],pieces:identities});
+    }else{
+      const {identityStatus,identityId,candidates}=identities[0];
+      identityReview.push({index:i,line,identityStatus,identityId,applied:!!component,candidates:component?[]:candidates});
+    }
+    if (choice && component) {
+      component.note=choice.note;
+      if(choice.quantityEvidence)component.quantityEvidence=choice.quantityEvidence;
+      if(choice.finalGrams!==undefined)component.finalGrams=choice.finalGrams;
+      if(choice.retentionFactors)component.retentionFactors=choice.retentionFactors;
+    }
+    return component ? {line,components} :
+      {line,kind:'unresolved',omitted:pieces.length>1?'At least one measured component is unresolved; enter separate ingredient lines and review each amount.':explain(line,survey)};
   });
   const review={yield:yieldText,portions:[count],items,
-    assumptions:'Generic USDA matches or supplied labels. Check product differences and household portion weights. All listed quantities assumed consumed. Missing items leave known subtotals only.'};
-  let result=generateReviewedNutrition({lines,yieldText,review,data});
+    assumptions:'Generic USDA matches or supplied labels. Check product differences and household portion weights. All listed edible quantities assumed consumed unless explicit cooking/retention evidence says otherwise. Missing items leave known subtotals only.'};
+  let result;
+  try {result=generateReviewedNutrition({lines,yieldText,review,data});}
+  catch {return {status:'unreviewed',reason:'Invalid or overflowing quantity/nutrient arithmetic. Check measurements and source values.'};}
   if (adjusted) {
     if (result.omissions?.length || !result.parts?.every(p=>Number.isFinite(p.grams) && p.grams>0))
       return {status:'unreviewed',reason:'Cannot calculate final weight with unresolved inputs.',omissions:result.omissions};
-    batchGrams=result.parts.reduce((sum,p)=>sum+p.grams,0)*(1+moisturePercent/100);
-    review.portions=[batchGrams/servingGrams];
-    result=generateReviewedNutrition({lines,yieldText,review,data});
-    result.finalGrams=batchGrams;
+    const inputGrams=result.parts.reduce((sum,p)=>sum+p.grams,0);
+    batchGrams=moistureAdjustedMass(inputGrams,moisturePercent);
+    const finalCount=batchGrams===null?null:batchGrams/servingGrams;
+    if(!Number.isFinite(finalCount)||finalCount<=0||finalCount>Number.MAX_SAFE_INTEGER)return {status:'unreviewed',reason:'Adjusted batch weight or reference portion is invalid.'};
+    review.portions=[finalCount];
+    try {result=generateReviewedNutrition({lines,yieldText,review,data});}
+    catch {return {status:'unreviewed',reason:'Invalid or overflowing reference-portion arithmetic.'};}
+    result.finalGrams=batchGrams;result.servingGrams=servingGrams;
+    result.yieldEvidence={kind:'caller-supplied-moisture-scenario',inputGrams,moisturePercent,batchGrams,servingGrams};
     result.assumptions+=' Normalized to '+servingGrams+' g with '+moisturePercent+'% moisture change. No other retention adjustments.';
   }
+  if (weighed&&!adjusted){result.finalGrams=batchGrams;result.servingGrams=servingGrams;result.yieldEvidence={kind:'caller-supplied-finished-weight',batchGrams,servingGrams};result.assumptions+=' Normalized to measured finished batch '+batchGrams+' g and serving '+servingGrams+' g.';}
+  if(!weighed&&!adjusted)result.yieldEvidence={kind:'declared-portion-count',yieldText,portionCount:count};
   if (survey) result.assumptions+=' USDA survey ingredients cover seven nutrients and may assume untreated seafood. Verify product treatment.';
-  return {...result,automatic:true,status:result.status==='reviewed'?'estimate':result.status};
+  return {...result,identityReview,automatic:true,status:result.status==='reviewed'?'estimate':result.status};
 }

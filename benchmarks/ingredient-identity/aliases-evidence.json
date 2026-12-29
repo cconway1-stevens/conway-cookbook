@@ -1,0 +1,1913 @@
+{
+  "chopped fresh cilantro": {
+    "id": "169997",
+    "portions": {
+      "cup": [
+        "85844",
+        4,
+        0.25
+      ]
+    },
+    "description": "Coriander (cilantro) leaves, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169997/nutrients",
+    "portionEvidence": {
+      "cup": {
+        "id": "85844",
+        "fdc_id": "169997",
+        "seq_num": "1",
+        "amount": "0.25",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "cup",
+        "gram_weight": "4",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "fresh chopped cilantro": {
+    "id": "169997",
+    "portions": {
+      "cup": [
+        "85844",
+        4,
+        0.25
+      ]
+    },
+    "description": "Coriander (cilantro) leaves, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169997/nutrients",
+    "portionEvidence": {
+      "cup": {
+        "id": "85844",
+        "fdc_id": "169997",
+        "seq_num": "1",
+        "amount": "0.25",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "cup",
+        "gram_weight": "4",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "chopped cilantro": {
+    "id": "169997",
+    "portions": {
+      "cup": [
+        "85844",
+        4,
+        0.25
+      ]
+    },
+    "description": "Coriander (cilantro) leaves, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169997/nutrients",
+    "portionEvidence": {
+      "cup": {
+        "id": "85844",
+        "fdc_id": "169997",
+        "seq_num": "1",
+        "amount": "0.25",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "cup",
+        "gram_weight": "4",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "fresh cilantro": {
+    "id": "169997",
+    "portions": {
+      "cup": [
+        "85844",
+        4,
+        0.25
+      ]
+    },
+    "description": "Coriander (cilantro) leaves, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169997/nutrients",
+    "portionEvidence": {
+      "cup": {
+        "id": "85844",
+        "fdc_id": "169997",
+        "seq_num": "1",
+        "amount": "0.25",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "cup",
+        "gram_weight": "4",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "cilantro leaves": {
+    "id": "169997",
+    "portions": {
+      "cup": [
+        "85844",
+        4,
+        0.25
+      ]
+    },
+    "description": "Coriander (cilantro) leaves, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169997/nutrients",
+    "portionEvidence": {
+      "cup": {
+        "id": "85844",
+        "fdc_id": "169997",
+        "seq_num": "1",
+        "amount": "0.25",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "cup",
+        "gram_weight": "4",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "raw cilantro": {
+    "id": "169997",
+    "portions": {
+      "cup": [
+        "85844",
+        4,
+        0.25
+      ]
+    },
+    "description": "Coriander (cilantro) leaves, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169997/nutrients",
+    "portionEvidence": {
+      "cup": {
+        "id": "85844",
+        "fdc_id": "169997",
+        "seq_num": "1",
+        "amount": "0.25",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "cup",
+        "gram_weight": "4",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "chopped fresh parsley": {
+    "id": "170416",
+    "portions": {
+      "cup": [
+        "86607",
+        60
+      ],
+      "tbsp": [
+        "86608",
+        3.8
+      ]
+    },
+    "description": "Parsley, fresh",
+    "source": "https://fdc.nal.usda.gov/food-details/170416/nutrients",
+    "portionEvidence": {
+      "cup": {
+        "id": "86607",
+        "fdc_id": "170416",
+        "seq_num": "1",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "cup chopped",
+        "gram_weight": "60",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      },
+      "tbsp": {
+        "id": "86608",
+        "fdc_id": "170416",
+        "seq_num": "2",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "tbsp",
+        "gram_weight": "3.8",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "fresh chopped parsley": {
+    "id": "170416",
+    "portions": {
+      "cup": [
+        "86607",
+        60
+      ],
+      "tbsp": [
+        "86608",
+        3.8
+      ]
+    },
+    "description": "Parsley, fresh",
+    "source": "https://fdc.nal.usda.gov/food-details/170416/nutrients",
+    "portionEvidence": {
+      "cup": {
+        "id": "86607",
+        "fdc_id": "170416",
+        "seq_num": "1",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "cup chopped",
+        "gram_weight": "60",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      },
+      "tbsp": {
+        "id": "86608",
+        "fdc_id": "170416",
+        "seq_num": "2",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "tbsp",
+        "gram_weight": "3.8",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "chopped parsley": {
+    "id": "170416",
+    "portions": {
+      "cup": [
+        "86607",
+        60
+      ],
+      "tbsp": [
+        "86608",
+        3.8
+      ]
+    },
+    "description": "Parsley, fresh",
+    "source": "https://fdc.nal.usda.gov/food-details/170416/nutrients",
+    "portionEvidence": {
+      "cup": {
+        "id": "86607",
+        "fdc_id": "170416",
+        "seq_num": "1",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "cup chopped",
+        "gram_weight": "60",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      },
+      "tbsp": {
+        "id": "86608",
+        "fdc_id": "170416",
+        "seq_num": "2",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "tbsp",
+        "gram_weight": "3.8",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "fresh parsley": {
+    "id": "170416",
+    "portions": {},
+    "description": "Parsley, fresh",
+    "source": "https://fdc.nal.usda.gov/food-details/170416/nutrients"
+  },
+  "chopped fresh basil": {
+    "id": "172232",
+    "portions": {
+      "tbsp": [
+        "90126",
+        5.3,
+        2
+      ]
+    },
+    "description": "Basil, fresh",
+    "source": "https://fdc.nal.usda.gov/food-details/172232/nutrients",
+    "portionEvidence": {
+      "tbsp": {
+        "id": "90126",
+        "fdc_id": "172232",
+        "seq_num": "2",
+        "amount": "2",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "tbsp, chopped",
+        "gram_weight": "5.3",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "fresh chopped basil": {
+    "id": "172232",
+    "portions": {
+      "tbsp": [
+        "90126",
+        5.3,
+        2
+      ]
+    },
+    "description": "Basil, fresh",
+    "source": "https://fdc.nal.usda.gov/food-details/172232/nutrients",
+    "portionEvidence": {
+      "tbsp": {
+        "id": "90126",
+        "fdc_id": "172232",
+        "seq_num": "2",
+        "amount": "2",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "tbsp, chopped",
+        "gram_weight": "5.3",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "fresh basil, chopped": {
+    "id": "172232",
+    "portions": {
+      "tbsp": [
+        "90126",
+        5.3,
+        2
+      ]
+    },
+    "description": "Basil, fresh",
+    "source": "https://fdc.nal.usda.gov/food-details/172232/nutrients",
+    "portionEvidence": {
+      "tbsp": {
+        "id": "90126",
+        "fdc_id": "172232",
+        "seq_num": "2",
+        "amount": "2",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "tbsp, chopped",
+        "gram_weight": "5.3",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "chili powder": {
+    "id": "171319",
+    "description": "Spices, chili powder",
+    "source": "https://fdc.nal.usda.gov/food-details/171319/nutrients"
+  },
+  "ground chili powder": {
+    "id": "171319",
+    "description": "Spices, chili powder",
+    "source": "https://fdc.nal.usda.gov/food-details/171319/nutrients"
+  },
+  "curry powder": {
+    "id": "170924",
+    "description": "Spices, curry powder",
+    "source": "https://fdc.nal.usda.gov/food-details/170924/nutrients"
+  },
+  "ground nutmeg": {
+    "id": "171326",
+    "description": "Spices, nutmeg, ground",
+    "source": "https://fdc.nal.usda.gov/food-details/171326/nutrients"
+  },
+  "dried dill": {
+    "id": "171322",
+    "description": "Spices, dill weed, dried",
+    "source": "https://fdc.nal.usda.gov/food-details/171322/nutrients"
+  },
+  "dried dill weed": {
+    "id": "171322",
+    "description": "Spices, dill weed, dried",
+    "source": "https://fdc.nal.usda.gov/food-details/171322/nutrients"
+  },
+  "dried onion flakes": {
+    "id": "170002",
+    "description": "Onions, dehydrated flakes",
+    "source": "https://fdc.nal.usda.gov/food-details/170002/nutrients"
+  },
+  "dehydrated onion flakes": {
+    "id": "170002",
+    "description": "Onions, dehydrated flakes",
+    "source": "https://fdc.nal.usda.gov/food-details/170002/nutrients"
+  },
+  "dry mustard": {
+    "id": "170929",
+    "description": "Spices, mustard seed, ground",
+    "source": "https://fdc.nal.usda.gov/food-details/170929/nutrients"
+  },
+  "ground mustard seed": {
+    "id": "170929",
+    "description": "Spices, mustard seed, ground",
+    "source": "https://fdc.nal.usda.gov/food-details/170929/nutrients"
+  },
+  "ground dry mustard": {
+    "id": "170929",
+    "description": "Spices, mustard seed, ground",
+    "source": "https://fdc.nal.usda.gov/food-details/170929/nutrients"
+  },
+  "white distilled vinegar": {
+    "id": "172237",
+    "description": "Vinegar, distilled",
+    "source": "https://fdc.nal.usda.gov/food-details/172237/nutrients"
+  },
+  "distilled white vinegar": {
+    "id": "172237",
+    "description": "Vinegar, distilled",
+    "source": "https://fdc.nal.usda.gov/food-details/172237/nutrients"
+  },
+  "white vinegar": {
+    "id": "172237",
+    "description": "Vinegar, distilled",
+    "source": "https://fdc.nal.usda.gov/food-details/172237/nutrients"
+  },
+  "worcestershire sauce": {
+    "id": "171610",
+    "description": "Sauce, worcestershire",
+    "source": "https://fdc.nal.usda.gov/food-details/171610/nutrients"
+  },
+  "lemon zest": {
+    "id": "167749",
+    "description": "Lemon peel, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/167749/nutrients"
+  },
+  "fresh lemon zest": {
+    "id": "167749",
+    "description": "Lemon peel, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/167749/nutrients"
+  },
+  "grated fresh ginger": {
+    "id": "169231",
+    "portions": {
+      "tsp": [
+        "84482",
+        2
+      ]
+    },
+    "description": "Ginger root, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169231/nutrients",
+    "portionEvidence": {
+      "tsp": {
+        "id": "84482",
+        "fdc_id": "169231",
+        "seq_num": "1",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "tsp",
+        "gram_weight": "2",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "fresh grated ginger": {
+    "id": "169231",
+    "portions": {
+      "tsp": [
+        "84482",
+        2
+      ]
+    },
+    "description": "Ginger root, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169231/nutrients",
+    "portionEvidence": {
+      "tsp": {
+        "id": "84482",
+        "fdc_id": "169231",
+        "seq_num": "1",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "tsp",
+        "gram_weight": "2",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "minced fresh ginger": {
+    "id": "169231",
+    "portions": {
+      "tsp": [
+        "84482",
+        2
+      ]
+    },
+    "description": "Ginger root, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169231/nutrients",
+    "portionEvidence": {
+      "tsp": {
+        "id": "84482",
+        "fdc_id": "169231",
+        "seq_num": "1",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "tsp",
+        "gram_weight": "2",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "fresh ginger, grated": {
+    "id": "169231",
+    "portions": {
+      "tsp": [
+        "84482",
+        2
+      ]
+    },
+    "description": "Ginger root, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169231/nutrients",
+    "portionEvidence": {
+      "tsp": {
+        "id": "84482",
+        "fdc_id": "169231",
+        "seq_num": "1",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "tsp",
+        "gram_weight": "2",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "fresh ginger, minced": {
+    "id": "169231",
+    "portions": {
+      "tsp": [
+        "84482",
+        2
+      ]
+    },
+    "description": "Ginger root, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169231/nutrients",
+    "portionEvidence": {
+      "tsp": {
+        "id": "84482",
+        "fdc_id": "169231",
+        "seq_num": "1",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "tsp",
+        "gram_weight": "2",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "no-salt-added tomato paste": {
+    "id": "170459",
+    "description": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+    "source": "https://fdc.nal.usda.gov/food-details/170459/nutrients"
+  },
+  "tomato paste without salt added": {
+    "id": "170459",
+    "description": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+    "source": "https://fdc.nal.usda.gov/food-details/170459/nutrients"
+  },
+  "unsalted tomato paste": {
+    "id": "170459",
+    "description": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+    "source": "https://fdc.nal.usda.gov/food-details/170459/nutrients"
+  },
+  "no-salt-added canned pumpkin puree": {
+    "id": "168450",
+    "description": "Pumpkin, canned, without salt",
+    "source": "https://fdc.nal.usda.gov/food-details/168450/nutrients"
+  },
+  "unsalted canned pumpkin puree": {
+    "id": "168450",
+    "description": "Pumpkin, canned, without salt",
+    "source": "https://fdc.nal.usda.gov/food-details/168450/nutrients"
+  },
+  "canned pumpkin without salt": {
+    "id": "168450",
+    "description": "Pumpkin, canned, without salt",
+    "source": "https://fdc.nal.usda.gov/food-details/168450/nutrients"
+  },
+  "frozen green peas": {
+    "id": "170016",
+    "description": "Peas, green, frozen, unprepared (Includes foods for USDA's Food Distribution Program)",
+    "source": "https://fdc.nal.usda.gov/food-details/170016/nutrients"
+  },
+  "frozen green peas, thawed": {
+    "id": "170016",
+    "description": "Peas, green, frozen, unprepared (Includes foods for USDA's Food Distribution Program)",
+    "source": "https://fdc.nal.usda.gov/food-details/170016/nutrients"
+  },
+  "green peas, frozen, unprepared": {
+    "id": "170016",
+    "description": "Peas, green, frozen, unprepared (Includes foods for USDA's Food Distribution Program)",
+    "source": "https://fdc.nal.usda.gov/food-details/170016/nutrients"
+  },
+  "chopped celery": {
+    "id": "169988",
+    "portions": {
+      "cup": [
+        "85824",
+        101
+      ],
+      "tbsp": [
+        "85826",
+        7.5
+      ]
+    },
+    "description": "Celery, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169988/nutrients",
+    "portionEvidence": {
+      "cup": {
+        "id": "85824",
+        "fdc_id": "169988",
+        "seq_num": "1",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "cup chopped",
+        "gram_weight": "101",
+        "data_points": "12",
+        "footnote": "",
+        "min_year_acquired": ""
+      },
+      "tbsp": {
+        "id": "85826",
+        "fdc_id": "169988",
+        "seq_num": "3",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "tbsp",
+        "gram_weight": "7.5",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "diced celery": {
+    "id": "169988",
+    "portions": {
+      "cup": [
+        "85824",
+        101
+      ],
+      "tbsp": [
+        "85826",
+        7.5
+      ]
+    },
+    "description": "Celery, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169988/nutrients",
+    "portionEvidence": {
+      "cup": {
+        "id": "85824",
+        "fdc_id": "169988",
+        "seq_num": "1",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "cup chopped",
+        "gram_weight": "101",
+        "data_points": "12",
+        "footnote": "",
+        "min_year_acquired": ""
+      },
+      "tbsp": {
+        "id": "85826",
+        "fdc_id": "169988",
+        "seq_num": "3",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "tbsp",
+        "gram_weight": "7.5",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "finely chopped celery": {
+    "id": "169988",
+    "portions": {
+      "cup": [
+        "85824",
+        101
+      ],
+      "tbsp": [
+        "85826",
+        7.5
+      ]
+    },
+    "description": "Celery, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169988/nutrients",
+    "portionEvidence": {
+      "cup": {
+        "id": "85824",
+        "fdc_id": "169988",
+        "seq_num": "1",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "cup chopped",
+        "gram_weight": "101",
+        "data_points": "12",
+        "footnote": "",
+        "min_year_acquired": ""
+      },
+      "tbsp": {
+        "id": "85826",
+        "fdc_id": "169988",
+        "seq_num": "3",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "tbsp",
+        "gram_weight": "7.5",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "finely diced celery": {
+    "id": "169988",
+    "portions": {
+      "cup": [
+        "85824",
+        101
+      ],
+      "tbsp": [
+        "85826",
+        7.5
+      ]
+    },
+    "description": "Celery, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169988/nutrients",
+    "portionEvidence": {
+      "cup": {
+        "id": "85824",
+        "fdc_id": "169988",
+        "seq_num": "1",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "cup chopped",
+        "gram_weight": "101",
+        "data_points": "12",
+        "footnote": "",
+        "min_year_acquired": ""
+      },
+      "tbsp": {
+        "id": "85826",
+        "fdc_id": "169988",
+        "seq_num": "3",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "tbsp",
+        "gram_weight": "7.5",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "celery, chopped": {
+    "id": "169988",
+    "portions": {
+      "cup": [
+        "85824",
+        101
+      ],
+      "tbsp": [
+        "85826",
+        7.5
+      ]
+    },
+    "description": "Celery, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169988/nutrients",
+    "portionEvidence": {
+      "cup": {
+        "id": "85824",
+        "fdc_id": "169988",
+        "seq_num": "1",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "cup chopped",
+        "gram_weight": "101",
+        "data_points": "12",
+        "footnote": "",
+        "min_year_acquired": ""
+      },
+      "tbsp": {
+        "id": "85826",
+        "fdc_id": "169988",
+        "seq_num": "3",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "tbsp",
+        "gram_weight": "7.5",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "celery, diced": {
+    "id": "169988",
+    "portions": {
+      "cup": [
+        "85824",
+        101
+      ],
+      "tbsp": [
+        "85826",
+        7.5
+      ]
+    },
+    "description": "Celery, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169988/nutrients",
+    "portionEvidence": {
+      "cup": {
+        "id": "85824",
+        "fdc_id": "169988",
+        "seq_num": "1",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "cup chopped",
+        "gram_weight": "101",
+        "data_points": "12",
+        "footnote": "",
+        "min_year_acquired": ""
+      },
+      "tbsp": {
+        "id": "85826",
+        "fdc_id": "169988",
+        "seq_num": "3",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "tbsp",
+        "gram_weight": "7.5",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "shredded romaine lettuce": {
+    "id": "169247",
+    "portions": {
+      "cup": [
+        "84506",
+        47
+      ]
+    },
+    "description": "Lettuce, cos or romaine, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169247/nutrients",
+    "portionEvidence": {
+      "cup": {
+        "id": "84506",
+        "fdc_id": "169247",
+        "seq_num": "1",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "cup shredded",
+        "gram_weight": "47",
+        "data_points": "4",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "romaine lettuce, shredded": {
+    "id": "169247",
+    "portions": {
+      "cup": [
+        "84506",
+        47
+      ]
+    },
+    "description": "Lettuce, cos or romaine, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169247/nutrients",
+    "portionEvidence": {
+      "cup": {
+        "id": "84506",
+        "fdc_id": "169247",
+        "seq_num": "1",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "cup shredded",
+        "gram_weight": "47",
+        "data_points": "4",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "chopped peeled cucumber": {
+    "id": "169225",
+    "portions": {
+      "cup": [
+        "84465",
+        133
+      ]
+    },
+    "description": "Cucumber, peeled, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169225/nutrients",
+    "portionEvidence": {
+      "cup": {
+        "id": "84465",
+        "fdc_id": "169225",
+        "seq_num": "1",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "cup, pared, chopped",
+        "gram_weight": "133",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "peeled chopped cucumber": {
+    "id": "169225",
+    "portions": {
+      "cup": [
+        "84465",
+        133
+      ]
+    },
+    "description": "Cucumber, peeled, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169225/nutrients",
+    "portionEvidence": {
+      "cup": {
+        "id": "84465",
+        "fdc_id": "169225",
+        "seq_num": "1",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "cup, pared, chopped",
+        "gram_weight": "133",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "peeled cucumber, chopped": {
+    "id": "169225",
+    "portions": {
+      "cup": [
+        "84465",
+        133
+      ]
+    },
+    "description": "Cucumber, peeled, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169225/nutrients",
+    "portionEvidence": {
+      "cup": {
+        "id": "84465",
+        "fdc_id": "169225",
+        "seq_num": "1",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "cup, pared, chopped",
+        "gram_weight": "133",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "diced peeled cucumber": {
+    "id": "169225",
+    "portions": {
+      "cup": [
+        "84465",
+        133
+      ]
+    },
+    "description": "Cucumber, peeled, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169225/nutrients",
+    "portionEvidence": {
+      "cup": {
+        "id": "84465",
+        "fdc_id": "169225",
+        "seq_num": "1",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "cup, pared, chopped",
+        "gram_weight": "133",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "sliced unpeeled cucumber": {
+    "id": "168409",
+    "portions": {
+      "cup": [
+        "83049",
+        52,
+        0.5
+      ]
+    },
+    "description": "Cucumber, with peel, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/168409/nutrients",
+    "portionEvidence": {
+      "cup": {
+        "id": "83049",
+        "fdc_id": "168409",
+        "seq_num": "1",
+        "amount": "0.5",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "cup slices",
+        "gram_weight": "52",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "unpeeled cucumber, sliced": {
+    "id": "168409",
+    "portions": {
+      "cup": [
+        "83049",
+        52,
+        0.5
+      ]
+    },
+    "description": "Cucumber, with peel, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/168409/nutrients",
+    "portionEvidence": {
+      "cup": {
+        "id": "83049",
+        "fdc_id": "168409",
+        "seq_num": "1",
+        "amount": "0.5",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "cup slices",
+        "gram_weight": "52",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "cucumber with peel, sliced": {
+    "id": "168409",
+    "portions": {
+      "cup": [
+        "83049",
+        52,
+        0.5
+      ]
+    },
+    "description": "Cucumber, with peel, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/168409/nutrients",
+    "portionEvidence": {
+      "cup": {
+        "id": "83049",
+        "fdc_id": "168409",
+        "seq_num": "1",
+        "amount": "0.5",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "cup slices",
+        "gram_weight": "52",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "chopped raw cabbage": {
+    "id": "169975",
+    "portions": {
+      "cup": [
+        "85791",
+        89
+      ]
+    },
+    "description": "Cabbage, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169975/nutrients",
+    "portionEvidence": {
+      "cup": {
+        "id": "85791",
+        "fdc_id": "169975",
+        "seq_num": "1",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "cup, chopped",
+        "gram_weight": "89",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "raw cabbage, chopped": {
+    "id": "169975",
+    "portions": {
+      "cup": [
+        "85791",
+        89
+      ]
+    },
+    "description": "Cabbage, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169975/nutrients",
+    "portionEvidence": {
+      "cup": {
+        "id": "85791",
+        "fdc_id": "169975",
+        "seq_num": "1",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "cup, chopped",
+        "gram_weight": "89",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "shredded raw cabbage": {
+    "id": "169975",
+    "portions": {
+      "cup": [
+        "85792",
+        70
+      ]
+    },
+    "description": "Cabbage, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169975/nutrients",
+    "portionEvidence": {
+      "cup": {
+        "id": "85792",
+        "fdc_id": "169975",
+        "seq_num": "2",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "cup, shredded",
+        "gram_weight": "70",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "raw cabbage, shredded": {
+    "id": "169975",
+    "portions": {
+      "cup": [
+        "85792",
+        70
+      ]
+    },
+    "description": "Cabbage, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169975/nutrients",
+    "portionEvidence": {
+      "cup": {
+        "id": "85792",
+        "fdc_id": "169975",
+        "seq_num": "2",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "cup, shredded",
+        "gram_weight": "70",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "chopped english walnuts": {
+    "id": "170187",
+    "portions": {
+      "cup": [
+        "86201",
+        117
+      ]
+    },
+    "description": "Nuts, walnuts, english",
+    "source": "https://fdc.nal.usda.gov/food-details/170187/nutrients",
+    "portionEvidence": {
+      "cup": {
+        "id": "86201",
+        "fdc_id": "170187",
+        "seq_num": "1",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "cup, chopped",
+        "gram_weight": "117",
+        "data_points": "12",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "english walnuts, chopped": {
+    "id": "170187",
+    "portions": {
+      "cup": [
+        "86201",
+        117
+      ]
+    },
+    "description": "Nuts, walnuts, english",
+    "source": "https://fdc.nal.usda.gov/food-details/170187/nutrients",
+    "portionEvidence": {
+      "cup": {
+        "id": "86201",
+        "fdc_id": "170187",
+        "seq_num": "1",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "cup, chopped",
+        "gram_weight": "117",
+        "data_points": "12",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "ground flax seed": {
+    "id": "169414",
+    "portions": {
+      "tbsp": [
+        "84818",
+        7
+      ],
+      "tsp": [
+        "84820",
+        2.5
+      ]
+    },
+    "description": "Seeds, flaxseed",
+    "source": "https://fdc.nal.usda.gov/food-details/169414/nutrients",
+    "portionEvidence": {
+      "tbsp": {
+        "id": "84818",
+        "fdc_id": "169414",
+        "seq_num": "3",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "tbsp, ground",
+        "gram_weight": "7",
+        "data_points": "6",
+        "footnote": "",
+        "min_year_acquired": ""
+      },
+      "tsp": {
+        "id": "84820",
+        "fdc_id": "169414",
+        "seq_num": "5",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "tsp, ground",
+        "gram_weight": "2.5",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "ground flaxseed": {
+    "id": "169414",
+    "portions": {
+      "tbsp": [
+        "84818",
+        7
+      ],
+      "tsp": [
+        "84820",
+        2.5
+      ]
+    },
+    "description": "Seeds, flaxseed",
+    "source": "https://fdc.nal.usda.gov/food-details/169414/nutrients",
+    "portionEvidence": {
+      "tbsp": {
+        "id": "84818",
+        "fdc_id": "169414",
+        "seq_num": "3",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "tbsp, ground",
+        "gram_weight": "7",
+        "data_points": "6",
+        "footnote": "",
+        "min_year_acquired": ""
+      },
+      "tsp": {
+        "id": "84820",
+        "fdc_id": "169414",
+        "seq_num": "5",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "tsp, ground",
+        "gram_weight": "2.5",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "flax meal": {
+    "id": "169414",
+    "portions": {
+      "tbsp": [
+        "84818",
+        7
+      ],
+      "tsp": [
+        "84820",
+        2.5
+      ]
+    },
+    "description": "Seeds, flaxseed",
+    "source": "https://fdc.nal.usda.gov/food-details/169414/nutrients",
+    "portionEvidence": {
+      "tbsp": {
+        "id": "84818",
+        "fdc_id": "169414",
+        "seq_num": "3",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "tbsp, ground",
+        "gram_weight": "7",
+        "data_points": "6",
+        "footnote": "",
+        "min_year_acquired": ""
+      },
+      "tsp": {
+        "id": "84820",
+        "fdc_id": "169414",
+        "seq_num": "5",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "tsp, ground",
+        "gram_weight": "2.5",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "ground flax seed (flax meal)": {
+    "id": "169414",
+    "portions": {
+      "tbsp": [
+        "84818",
+        7
+      ],
+      "tsp": [
+        "84820",
+        2.5
+      ]
+    },
+    "description": "Seeds, flaxseed",
+    "source": "https://fdc.nal.usda.gov/food-details/169414/nutrients",
+    "portionEvidence": {
+      "tbsp": {
+        "id": "84818",
+        "fdc_id": "169414",
+        "seq_num": "3",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "tbsp, ground",
+        "gram_weight": "7",
+        "data_points": "6",
+        "footnote": "",
+        "min_year_acquired": ""
+      },
+      "tsp": {
+        "id": "84820",
+        "fdc_id": "169414",
+        "seq_num": "5",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "tsp, ground",
+        "gram_weight": "2.5",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "raw green beans, chopped": {
+    "id": "169961",
+    "portions": {
+      "cup": [
+        "85758",
+        100
+      ]
+    },
+    "description": "Beans, snap, green, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169961/nutrients",
+    "portionEvidence": {
+      "cup": {
+        "id": "85758",
+        "fdc_id": "169961",
+        "seq_num": "1",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "cup 1/2\" pieces",
+        "gram_weight": "100",
+        "data_points": "11",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "chopped raw green beans": {
+    "id": "169961",
+    "portions": {
+      "cup": [
+        "85758",
+        100
+      ]
+    },
+    "description": "Beans, snap, green, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169961/nutrients",
+    "portionEvidence": {
+      "cup": {
+        "id": "85758",
+        "fdc_id": "169961",
+        "seq_num": "1",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "cup 1/2\" pieces",
+        "gram_weight": "100",
+        "data_points": "11",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "trimmed and chopped fresh green beans": {
+    "id": "169961",
+    "portions": {
+      "cup": [
+        "85758",
+        100
+      ]
+    },
+    "description": "Beans, snap, green, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169961/nutrients",
+    "portionEvidence": {
+      "cup": {
+        "id": "85758",
+        "fdc_id": "169961",
+        "seq_num": "1",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "cup 1/2\" pieces",
+        "gram_weight": "100",
+        "data_points": "11",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "neufchatel cheese": {
+    "id": "171246",
+    "description": "Cheese, neufchatel",
+    "source": "https://fdc.nal.usda.gov/food-details/171246/nutrients"
+  },
+  "reduced-fat cream cheese (neufchatel)": {
+    "id": "171246",
+    "description": "Cheese, neufchatel",
+    "source": "https://fdc.nal.usda.gov/food-details/171246/nutrients"
+  },
+  "reduced-fat cream cheese (neufch\u00e2tel)": {
+    "id": "171246",
+    "description": "Cheese, neufchatel",
+    "source": "https://fdc.nal.usda.gov/food-details/171246/nutrients"
+  },
+  "lowfat buttermilk": {
+    "id": "170874",
+    "description": "Milk, buttermilk, fluid, cultured, lowfat",
+    "source": "https://fdc.nal.usda.gov/food-details/170874/nutrients"
+  },
+  "low-fat buttermilk": {
+    "id": "170874",
+    "description": "Milk, buttermilk, fluid, cultured, lowfat",
+    "source": "https://fdc.nal.usda.gov/food-details/170874/nutrients"
+  },
+  "low fat cultured buttermilk": {
+    "id": "170874",
+    "description": "Milk, buttermilk, fluid, cultured, lowfat",
+    "source": "https://fdc.nal.usda.gov/food-details/170874/nutrients"
+  },
+  "lowfat cultured buttermilk": {
+    "id": "170874",
+    "description": "Milk, buttermilk, fluid, cultured, lowfat",
+    "source": "https://fdc.nal.usda.gov/food-details/170874/nutrients"
+  },
+  "part-skim ricotta cheese": {
+    "id": "171248",
+    "description": "Cheese, ricotta, part skim milk",
+    "source": "https://fdc.nal.usda.gov/food-details/171248/nutrients"
+  },
+  "part skim ricotta cheese": {
+    "id": "171248",
+    "description": "Cheese, ricotta, part skim milk",
+    "source": "https://fdc.nal.usda.gov/food-details/171248/nutrients"
+  },
+  "shredded cheddar cheese": {
+    "id": "173414",
+    "portions": {
+      "cup": [
+        "92469",
+        113
+      ]
+    },
+    "description": "Cheese, cheddar (Includes foods for USDA's Food Distribution Program)",
+    "source": "https://fdc.nal.usda.gov/food-details/173414/nutrients",
+    "portionEvidence": {
+      "cup": {
+        "id": "92469",
+        "fdc_id": "173414",
+        "seq_num": "3",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "cup, shredded",
+        "gram_weight": "113",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "cheddar cheese, shredded": {
+    "id": "173414",
+    "portions": {
+      "cup": [
+        "92469",
+        113
+      ]
+    },
+    "description": "Cheese, cheddar (Includes foods for USDA's Food Distribution Program)",
+    "source": "https://fdc.nal.usda.gov/food-details/173414/nutrients",
+    "portionEvidence": {
+      "cup": {
+        "id": "92469",
+        "fdc_id": "173414",
+        "seq_num": "3",
+        "amount": "1",
+        "measure_unit_id": "9999",
+        "portion_description": "",
+        "modifier": "cup, shredded",
+        "gram_weight": "113",
+        "data_points": "",
+        "footnote": "",
+        "min_year_acquired": ""
+      }
+    }
+  },
+  "part-skim mozzarella cheese": {
+    "id": "170847",
+    "description": "Cheese, mozzarella, part skim milk",
+    "source": "https://fdc.nal.usda.gov/food-details/170847/nutrients"
+  },
+  "part skim mozzarella cheese": {
+    "id": "170847",
+    "description": "Cheese, mozzarella, part skim milk",
+    "source": "https://fdc.nal.usda.gov/food-details/170847/nutrients"
+  },
+  "shredded part-skim mozzarella cheese": {
+    "id": "170847",
+    "description": "Cheese, mozzarella, part skim milk",
+    "source": "https://fdc.nal.usda.gov/food-details/170847/nutrients"
+  },
+  "parmesan cheese, grated": {
+    "id": "171247",
+    "description": "Cheese, parmesan, grated",
+    "source": "https://fdc.nal.usda.gov/food-details/171247/nutrients"
+  },
+  "plain nonfat greek yogurt": {
+    "id": "170894",
+    "description": "Yogurt, Greek, plain, nonfat (Includes foods for USDA's Food Distribution Program)",
+    "source": "https://fdc.nal.usda.gov/food-details/170894/nutrients"
+  },
+  "plain fat-free greek yogurt": {
+    "id": "170894",
+    "description": "Yogurt, Greek, plain, nonfat (Includes foods for USDA's Food Distribution Program)",
+    "source": "https://fdc.nal.usda.gov/food-details/170894/nutrients"
+  },
+  "plain fat free greek yogurt": {
+    "id": "170894",
+    "description": "Yogurt, Greek, plain, nonfat (Includes foods for USDA's Food Distribution Program)",
+    "source": "https://fdc.nal.usda.gov/food-details/170894/nutrients"
+  },
+  "nonfat greek yogurt, plain": {
+    "id": "170894",
+    "description": "Yogurt, Greek, plain, nonfat (Includes foods for USDA's Food Distribution Program)",
+    "source": "https://fdc.nal.usda.gov/food-details/170894/nutrients"
+  },
+  "raw egg whites": {
+    "id": "172183",
+    "description": "Egg, white, raw, fresh",
+    "source": "https://fdc.nal.usda.gov/food-details/172183/nutrients"
+  },
+  "raw egg white": {
+    "id": "172183",
+    "description": "Egg, white, raw, fresh",
+    "source": "https://fdc.nal.usda.gov/food-details/172183/nutrients"
+  },
+  "fresh raw egg whites": {
+    "id": "172183",
+    "description": "Egg, white, raw, fresh",
+    "source": "https://fdc.nal.usda.gov/food-details/172183/nutrients"
+  },
+  "large egg, beaten": {
+    "id": "171287",
+    "description": "Egg, whole, raw, fresh",
+    "source": "https://fdc.nal.usda.gov/food-details/171287/nutrients"
+  },
+  "large egg, lightly beaten": {
+    "id": "171287",
+    "description": "Egg, whole, raw, fresh",
+    "source": "https://fdc.nal.usda.gov/food-details/171287/nutrients"
+  },
+  "large eggs, beaten": {
+    "id": "171287",
+    "description": "Egg, whole, raw, fresh",
+    "source": "https://fdc.nal.usda.gov/food-details/171287/nutrients"
+  },
+  "hard-boiled egg, peeled": {
+    "id": "173424",
+    "description": "Egg, whole, cooked, hard-boiled",
+    "source": "https://fdc.nal.usda.gov/food-details/173424/nutrients"
+  },
+  "hardboiled egg, peeled": {
+    "id": "173424",
+    "description": "Egg, whole, cooked, hard-boiled",
+    "source": "https://fdc.nal.usda.gov/food-details/173424/nutrients"
+  },
+  "peeled hard-boiled egg": {
+    "id": "173424",
+    "description": "Egg, whole, cooked, hard-boiled",
+    "source": "https://fdc.nal.usda.gov/food-details/173424/nutrients"
+  },
+  "spinach (raw)": {
+    "id": "168462",
+    "description": "Spinach, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/168462/nutrients"
+  },
+  "raw spinach": {
+    "id": "168462",
+    "description": "Spinach, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/168462/nutrients"
+  },
+  "raw arugula": {
+    "id": "169387",
+    "description": "Arugula, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169387/nutrients"
+  },
+  "fresh arugula": {
+    "id": "169387",
+    "description": "Arugula, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169387/nutrients"
+  },
+  "raw shallots": {
+    "id": "170499",
+    "description": "Shallots, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/170499/nutrients"
+  },
+  "raw shallot": {
+    "id": "170499",
+    "description": "Shallots, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/170499/nutrients"
+  },
+  "raw pineapple": {
+    "id": "169124",
+    "description": "Pineapple, raw, all varieties",
+    "source": "https://fdc.nal.usda.gov/food-details/169124/nutrients"
+  },
+  "fresh pineapple": {
+    "id": "169124",
+    "description": "Pineapple, raw, all varieties",
+    "source": "https://fdc.nal.usda.gov/food-details/169124/nutrients"
+  },
+  "raw blueberries": {
+    "id": "171711",
+    "description": "Blueberries, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/171711/nutrients"
+  },
+  "raw jalapenos": {
+    "id": "168576",
+    "description": "Peppers, jalapeno, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/168576/nutrients"
+  },
+  "fresh jalape\u00f1os": {
+    "id": "168576",
+    "description": "Peppers, jalapeno, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/168576/nutrients"
+  },
+  "raw radishes": {
+    "id": "169276",
+    "description": "Radishes, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169276/nutrients"
+  },
+  "raw apple with skin": {
+    "id": "171688",
+    "description": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
+    "source": "https://fdc.nal.usda.gov/food-details/171688/nutrients"
+  },
+  "raw apples with skin": {
+    "id": "171688",
+    "description": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
+    "source": "https://fdc.nal.usda.gov/food-details/171688/nutrients"
+  },
+  "raw orange": {
+    "id": "169097",
+    "description": "Oranges, raw, all commercial varieties",
+    "source": "https://fdc.nal.usda.gov/food-details/169097/nutrients"
+  },
+  "raw oranges": {
+    "id": "169097",
+    "description": "Oranges, raw, all commercial varieties",
+    "source": "https://fdc.nal.usda.gov/food-details/169097/nutrients"
+  },
+  "raw cantaloupe": {
+    "id": "169092",
+    "description": "Melons, cantaloupe, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169092/nutrients"
+  },
+  "raw watermelon": {
+    "id": "167765",
+    "description": "Watermelon, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/167765/nutrients"
+  },
+  "raw raspberries": {
+    "id": "167755",
+    "description": "Raspberries, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/167755/nutrients"
+  },
+  "fresh raspberries": {
+    "id": "167755",
+    "description": "Raspberries, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/167755/nutrients"
+  },
+  "raw green kiwi": {
+    "id": "168153",
+    "description": "Kiwifruit, green, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/168153/nutrients"
+  },
+  "raw green kiwifruit": {
+    "id": "168153",
+    "description": "Kiwifruit, green, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/168153/nutrients"
+  },
+  "raw blackberries": {
+    "id": "173946",
+    "description": "Blackberries, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/173946/nutrients"
+  },
+  "fresh blackberries": {
+    "id": "173946",
+    "description": "Blackberries, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/173946/nutrients"
+  },
+  "fresh chives": {
+    "id": "169994",
+    "description": "Chives, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169994/nutrients"
+  },
+  "raw chives": {
+    "id": "169994",
+    "description": "Chives, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169994/nutrients"
+  },
+  "fresh rosemary": {
+    "id": "173473",
+    "description": "Rosemary, fresh",
+    "source": "https://fdc.nal.usda.gov/food-details/173473/nutrients"
+  },
+  "raw avocado": {
+    "id": "171705",
+    "description": "Avocados, raw, all commercial varieties",
+    "source": "https://fdc.nal.usda.gov/food-details/171705/nutrients"
+  },
+  "raw strawberries": {
+    "id": "167762",
+    "description": "Strawberries, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/167762/nutrients"
+  },
+  "fresh strawberries": {
+    "id": "167762",
+    "description": "Strawberries, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/167762/nutrients"
+  },
+  "raw lemon without peel": {
+    "id": "167746",
+    "description": "Lemons, raw, without peel",
+    "source": "https://fdc.nal.usda.gov/food-details/167746/nutrients"
+  },
+  "raw cranberries": {
+    "id": "171722",
+    "description": "Cranberries, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/171722/nutrients"
+  },
+  "raw banana": {
+    "id": "173944",
+    "description": "Bananas, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/173944/nutrients"
+  },
+  "raw bananas": {
+    "id": "173944",
+    "description": "Bananas, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/173944/nutrients"
+  },
+  "raw pear": {
+    "id": "169118",
+    "description": "Pears, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169118/nutrients"
+  },
+  "raw pears": {
+    "id": "169118",
+    "description": "Pears, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169118/nutrients"
+  },
+  "raw honeydew melon": {
+    "id": "169911",
+    "description": "Melons, honeydew, raw",
+    "source": "https://fdc.nal.usda.gov/food-details/169911/nutrients"
+  },
+  "dried chia seeds": {
+    "id": "170554",
+    "description": "Seeds, chia seeds, dried",
+    "source": "https://fdc.nal.usda.gov/food-details/170554/nutrients"
+  }
+}

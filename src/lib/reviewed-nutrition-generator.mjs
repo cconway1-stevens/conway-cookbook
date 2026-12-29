@@ -35,21 +35,26 @@ export function generateReviewedNutrition({lines, yieldText, review, data, porti
         if(!valid(grams)||grams===0)throw new Error('Invalid reviewed weight');
         scale=grams/f.basisGrams;
       }
+      if(!Number.isFinite(scale)||scale<=0)throw new Error('Invalid quantity scale');
+      if(c.retentionFactors && (!valid(c.finalGrams)||c.finalGrams===0||!c.quantityEvidence))throw new Error('Retention requires explicit preparation evidence');
       /** @type {Record<string,{low:number|null,high:number|null,unit:string}>} */
       const contributions={};
       for(const [key,t] of Object.entries(totals)){
         const n=bounds(f.nutrients[key]);
-        if(!n||c.mask?.includes(key)){
+        const factor=c.retentionFactors?c.retentionFactors[key]:1;
+        if(!n||c.mask?.includes(key)||factor===undefined){
           t.unknown.push(item.line+' ('+f.description+')');
           contributions[key]={low:null,high:null,unit:data.units[key]};
           continue;
         }
-        const low=n[0]*scale,high=n[1]*scale;
+        if(!valid(factor)||factor>1)throw new Error('Invalid nutrient retention factor');
+        const low=n[0]*scale*factor,high=n[1]*scale*factor;
+        if(![low,high,t.low+low,t.high+high,low/count,high/count,(t.low+low)/count,(t.high+high)/count].every(Number.isFinite))throw new Error('Non-finite nutrient arithmetic');
         t.low+=low;t.high+=high;t.known++;
         // Same component amount added to total, expressed per reviewed portion.
         contributions[key]={low:low/count,high:high/count,unit:data.units[key]};
       }
-      parts.push({index,line:item.line,foodId:c.id,food:f.description,evidence:f.evidence,source:f.source,type:f.type,basis,grams,portionFood,calories:contributions.Calories?.low===contributions.Calories?.high?contributions.Calories?.low??null:null,note:c.note??f.notes??'',addedSugarFPID:contributions['Added Sugar']?.low!=null?f.addedSugarFPID??null:null,contributions});
+      parts.push({index,line:item.line,foodId:c.id,food:f.description,evidence:f.evidence,source:f.source,type:f.type,basis,grams,portionFood,calories:contributions.Calories?.low===contributions.Calories?.high?contributions.Calories?.low??null:null,note:c.note??f.notes??'',...(c.quantityEvidence?{quantityEvidence:c.quantityEvidence}:{}),...(c.finalGrams!==undefined?{finalGrams:c.finalGrams}:{}),addedSugarFPID:contributions['Added Sugar']?.low!=null?f.addedSugarFPID??null:null,contributions});
     }
   }
   const nutrients=Object.fromEntries(Object.entries(totals).map(([k,v])=>[k,{

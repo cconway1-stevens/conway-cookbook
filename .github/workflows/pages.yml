@@ -53,8 +53,10 @@ jobs:
       - run: npm ci --omit=dev
       - name: Validate reviewed recipe inputs and regression tests
         run: |
-          node --test scripts/test-nutrition.mjs scripts/test-nutrition-usda.mjs scripts/test-reviewed-nutrition.mjs scripts/test-nutrition-rounding.mjs scripts/test-allergens.mjs scripts/test-voice.mjs
-          node scripts/generate-recipe-labels.mjs --check
+          npm run test:nutrition
+          node --test scripts/test-allergens.mjs scripts/test-voice.mjs
+      - name: Verify import-to-label workflow in an isolated build
+        run: STATIC_ONLY=1 node scripts/test-import-workflow.mjs
       - run: npm run build
         env:
           PAGES_ORIGIN: ${{ steps.pages.outputs.origin }}

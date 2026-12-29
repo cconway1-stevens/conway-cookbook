@@ -154,6 +154,7 @@
   .recipe .nutrition-table thead { display:table-header-group; }
   .recipe .nutrition-table :is(th,td) { white-space:normal; overflow-wrap:anywhere; font:inherit; padding:.035in .025in; border-bottom:.5pt solid #777; }
   .recipe .nutrition-table th { text-align:start; }
+  .recipe .nutrition-table thead th:last-child { text-align:end; }
   .recipe .nutrition-table td { text-align:end; }
   .recipe .nutrition-table .nested-nutrient th { padding-inline-start:.13in; }
   .recipe .box-side .box-copy { display:none !important; } /* full ingredients and allergy notice already printed above */
@@ -162,6 +163,8 @@
   .recipe .nutrition-guide { margin:.08in 0; padding:0; max-width:none; }
   .recipe .nutrition-guide p { margin:.04in 0; font:var(--print-small)/var(--print-leading) Arial,Helvetica,sans-serif; }
   .recipe .nutrition-guide h3 { margin:.07in 0 .03in; }
+  .recipe .print-nutrition-evidence ul { font:var(--print-small)/var(--print-leading) Arial,Helvetica,sans-serif; padding-inline-start:.2in; margin:0 0 .07in; }
+  .recipe .print-nutrition-evidence li { overflow-wrap:anywhere; margin:.015in 0; }
   /* Table menus and shopping lists print the intended panel, even when off-screen. */
   body.has-print-shopping .builder { display:none !important; }
   .print-shopping-document { display:block; }

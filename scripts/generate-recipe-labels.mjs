@@ -1,4 +1,6 @@
 import {importNutrition} from '../src/lib/import-nutrition.mjs';
+import {calculateReviewedImport} from '../src/lib/import-nutrition-review.mjs';
+import importReviews from '../src/data/import-nutrition-reviews.json' with {type:'json'};
 import { readFileSync,readdirSync } from 'node:fs';
 import { generateReviewedNutrition,adaptUSDAReview } from '../src/lib/reviewed-nutrition-generator.mjs';
 import { independentNutrition } from '../src/lib/nutrition-provenance.mjs';
@@ -17,7 +19,8 @@ for(const path of files){
  if(target&&target!==id)continue;
  const lines=flatten(recipe),yieldText=recipe.servings.trim();
  let res;
- if(review[id])res=generateReviewedNutrition({lines,yieldText,review:review[id],data});
+ if(Object.hasOwn(importReviews,id)&&!creator[id])res=calculateReviewedImport({recipeId:id,lines,yieldText,sourceUrl:recipe.source?.url??null,manifest:importReviews[id]});
+ else if(review[id])res=generateReviewedNutrition({lines,yieldText,review:review[id],data});
  else if(old[id]){const a=adaptUSDAReview(old[id],oldData,addedSugar);res=generateReviewedNutrition({lines,yieldText,...a});}
  else{
   // The generator runs every recipe even when no reviewed map exists; existing independently reviewed snapshots are NOT copied into its inputs.
@@ -38,4 +41,10 @@ else{
  console.log('Recipes processed:',output.length);
 }
 
-if(args.includes('--check')){const failures=output.filter(e=>e.status==='unreviewed'||e.result.automatic);if(failures.length){console.error('Nutrition review needed for: '+failures.map(f=>f.id).join(', '));process.exitCode=1}else console.log('Verified every selected recipe has current reviewed inputs (uncertainty stays explicit).')}
+if(args.includes('--check')){
+ const failures=output.filter(e=>e.status==='unreviewed'||(e.result.automatic&&!e.result.manifestReviewed)).map(e=>e.id);
+ const ids=new Set(files.map(path=>path.split('/').pop().replace(/\.json$/,'')));
+ for(const id of Object.keys(importReviews))if((!target||target===id)&&(!ids.has(id)||creator[id]))failures.push(id+' (orphaned or creator-owned import review)');
+ if(failures.length){console.error('Nutrition review needed for: '+failures.join(', '));process.exitCode=1}
+ else console.log('Verified every selected recipe has current reviewed inputs (uncertainty stays explicit).')
+}

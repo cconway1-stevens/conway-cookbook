@@ -26,10 +26,12 @@ jobs:
           path: |
             mixed.csv
             methods.csv
-      - name: Public benchmark report (discrepancies are flagged, not force-fitted)
-        run: node scripts/benchmark-usda-upgrade.mjs
-
-      - name: Independent recipe and meat preparation comparisons
-        run: |
-          node benchmarks/recipes/scripts/run_pilots.mjs
-          node benchmarks/meat-method/scripts/run.mjs
+      - name: Replay every offline nutrition benchmark
+        run: node scripts/run-nutrition-benchmarks.mjs
+        env:
+          NUTRITION_ARTIFACT_DIR: nutrition-benchmark-artifacts
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: all-offline-nutrition-benchmarks
+          path: nutrition-benchmark-artifacts/

@@ -1,0 +1,5102 @@
+[
+  {
+    "id": "dish_1573848236",
+    "source": "dish_metadata_cafe2.csv",
+    "row": 222,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 2.868919
+      },
+      {
+        "ingredient_id": "ingr_0000000243",
+        "name": "mozzarella cheese",
+        "grams": 11.475675
+      },
+      {
+        "ingredient_id": "ingr_0000000521",
+        "name": "basil",
+        "grams": 2.868919
+      },
+      {
+        "ingredient_id": "ingr_0000000549",
+        "name": "",
+        "grams": 15.179731
+      },
+      {
+        "ingredient_id": "ingr_0000000551",
+        "name": "",
+        "grams": 8.606756
+      }
+    ],
+    "detectedPlateGroup": "dish_1573848236"
+  },
+  {
+    "id": "dish_1563898107",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3897,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000040",
+        "name": "raspberries",
+        "grams": 40.0
+      },
+      {
+        "ingredient_id": "ingr_0000000545",
+        "name": "greek yogurt",
+        "grams": 42.64159
+      },
+      {
+        "ingredient_id": "ingr_0000000201",
+        "name": "blueberries",
+        "grams": 28.0
+      },
+      {
+        "ingredient_id": "ingr_0000000004",
+        "name": "bacon",
+        "grams": 10.0
+      },
+      {
+        "ingredient_id": "ingr_0000000038",
+        "name": "pineapple",
+        "grams": 119.0
+      },
+      {
+        "ingredient_id": "ingr_0000000502",
+        "name": "milk",
+        "grams": 45.660465
+      },
+      {
+        "ingredient_id": "ingr_0000000543",
+        "name": "chia seeds",
+        "grams": 10.697945
+      },
+      {
+        "ingredient_id": "ingr_0000000008",
+        "name": "scrambled eggs",
+        "grams": 128.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1563898107"
+  },
+  {
+    "id": "dish_1565034635",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 806,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000471",
+        "name": "cherry tomatoes",
+        "grams": 4.851312
+      },
+      {
+        "ingredient_id": "ingr_0000000189",
+        "name": "vinegar",
+        "grams": 3.736884
+      },
+      {
+        "ingredient_id": "ingr_0000000517",
+        "name": "chard",
+        "grams": 6.993218
+      },
+      {
+        "ingredient_id": "ingr_0000000201",
+        "name": "blueberries",
+        "grams": 2.797287
+      },
+      {
+        "ingredient_id": "ingr_0000000031",
+        "name": "cucumbers",
+        "grams": 6.06414
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.565453
+      },
+      {
+        "ingredient_id": "ingr_0000000030",
+        "name": "lettuce",
+        "grams": 12.12828
+      },
+      {
+        "ingredient_id": "ingr_0000000124",
+        "name": "walnuts",
+        "grams": 1.398643
+      },
+      {
+        "ingredient_id": "ingr_0000000367",
+        "name": "lime",
+        "grams": 0.606414
+      },
+      {
+        "ingredient_id": "ingr_0000000312",
+        "name": "pepper",
+        "grams": 0.195311
+      },
+      {
+        "ingredient_id": "ingr_0000000515",
+        "name": "arugula",
+        "grams": 39.162022
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 10.445887
+      },
+      {
+        "ingredient_id": "ingr_0000000126",
+        "name": "mustard",
+        "grams": 0.437076
+      },
+      {
+        "ingredient_id": "ingr_0000000094",
+        "name": "onions",
+        "grams": 2.425656
+      },
+      {
+        "ingredient_id": "ingr_0000000029",
+        "name": "mixed greens",
+        "grams": 18.192421
+      }
+    ],
+    "detectedPlateGroup": "dish_1565034681"
+  },
+  {
+    "id": "dish_1551488485",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3485,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000048",
+        "name": "ham",
+        "grams": 29.0
+      },
+      {
+        "ingredient_id": "ingr_0000000058",
+        "name": "orange",
+        "grams": 10.0
+      },
+      {
+        "ingredient_id": "ingr_0000000012",
+        "name": "olives",
+        "grams": 40.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1551488485"
+  },
+  {
+    "id": "dish_1562613898",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3942,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000133",
+        "name": "shallots",
+        "grams": 1.329446
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.166181
+      },
+      {
+        "ingredient_id": "ingr_0000000153",
+        "name": "bulgur",
+        "grams": 6.64723
+      },
+      {
+        "ingredient_id": "ingr_0000000520",
+        "name": "lemon juice",
+        "grams": 0.664723
+      },
+      {
+        "ingredient_id": "ingr_0000000526",
+        "name": "mustard greens",
+        "grams": 19.94169
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 5.317784
+      },
+      {
+        "ingredient_id": "ingr_0000000122",
+        "name": "garlic",
+        "grams": 0.332362
+      },
+      {
+        "ingredient_id": "ingr_0000000473",
+        "name": "cranberries",
+        "grams": 1.329446
+      },
+      {
+        "ingredient_id": "ingr_0000000027",
+        "name": "broccoli",
+        "grams": 105.0
+      },
+      {
+        "ingredient_id": "ingr_0000000515",
+        "name": "arugula",
+        "grams": 13.29446
+      },
+      {
+        "ingredient_id": "ingr_0000000524",
+        "name": "parsley",
+        "grams": 1.329446
+      },
+      {
+        "ingredient_id": "ingr_0000000054",
+        "name": "apple",
+        "grams": 6.64723
+      }
+    ],
+    "detectedPlateGroup": "dish_1562613974"
+  },
+  {
+    "id": "dish_1562168471",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2910,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000013",
+        "name": "berries",
+        "grams": 103.0
+      },
+      {
+        "ingredient_id": "ingr_0000000016",
+        "name": "brussels sprouts",
+        "grams": 58.056583
+      },
+      {
+        "ingredient_id": "ingr_0000000433",
+        "name": "roasted potatoes",
+        "grams": 63.0
+      },
+      {
+        "ingredient_id": "ingr_0000000128",
+        "name": "egg whites",
+        "grams": 125.0
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 0.580566
+      },
+      {
+        "ingredient_id": "ingr_0000000312",
+        "name": "pepper",
+        "grams": 0.072571
+      },
+      {
+        "ingredient_id": "ingr_0000000038",
+        "name": "pineapple",
+        "grams": 140.0
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.290283
+      }
+    ],
+    "detectedPlateGroup": "dish_1562168471"
+  },
+  {
+    "id": "dish_1565195436",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 4058,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 2.512195
+      },
+      {
+        "ingredient_id": "ingr_0000000510",
+        "name": "chicken apple sausage",
+        "grams": 23.0
+      },
+      {
+        "ingredient_id": "ingr_0000000437",
+        "name": "sweet potato",
+        "grams": 100.487808
+      },
+      {
+        "ingredient_id": "ingr_0000000004",
+        "name": "bacon",
+        "grams": 38.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1565195493"
+  },
+  {
+    "id": "dish_1560456305",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2440,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000029",
+        "name": "mixed greens",
+        "grams": 4.941176
+      },
+      {
+        "ingredient_id": "ingr_0000000030",
+        "name": "lettuce",
+        "grams": 2.470588
+      },
+      {
+        "ingredient_id": "ingr_0000000531",
+        "name": "pumpkin seeds",
+        "grams": 0.988235
+      },
+      {
+        "ingredient_id": "ingr_0000000126",
+        "name": "mustard",
+        "grams": 0.154412
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.092647
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 1.976471
+      },
+      {
+        "ingredient_id": "ingr_0000000189",
+        "name": "vinegar",
+        "grams": 0.988235
+      },
+      {
+        "ingredient_id": "ingr_0000000515",
+        "name": "arugula",
+        "grams": 7.411765
+      },
+      {
+        "ingredient_id": "ingr_0000000045",
+        "name": "carrot",
+        "grams": 1.976471
+      }
+    ],
+    "detectedPlateGroup": "dish_1560456370"
+  },
+  {
+    "id": "dish_1550707995",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 4532,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000045",
+        "name": "carrot",
+        "grams": 29.0
+      },
+      {
+        "ingredient_id": "ingr_0000000025",
+        "name": "beef",
+        "grams": 35.0
+      },
+      {
+        "ingredient_id": "ingr_0000000033",
+        "name": "bell peppers",
+        "grams": 43.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1550707995"
+  },
+  {
+    "id": "dish_1559241099",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3727,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.18854
+      },
+      {
+        "ingredient_id": "ingr_0000000312",
+        "name": "pepper",
+        "grams": 0.031423
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 0.502773
+      },
+      {
+        "ingredient_id": "ingr_0000000045",
+        "name": "carrot",
+        "grams": 50.277264
+      },
+      {
+        "ingredient_id": "ingr_0000000058",
+        "name": "orange",
+        "grams": 128.0
+      },
+      {
+        "ingredient_id": "ingr_0000000213",
+        "name": "pears",
+        "grams": 203.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1559241099"
+  },
+  {
+    "id": "dish_1561654346",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3095,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 0.373924
+      },
+      {
+        "ingredient_id": "ingr_0000000338",
+        "name": "vinaigrette",
+        "grams": 2.967742
+      },
+      {
+        "ingredient_id": "ingr_0000000312",
+        "name": "pepper",
+        "grams": 0.04674
+      },
+      {
+        "ingredient_id": "ingr_0000000029",
+        "name": "mixed greens",
+        "grams": 29.677418
+      },
+      {
+        "ingredient_id": "ingr_0000000294",
+        "name": "granola",
+        "grams": 7.419354
+      },
+      {
+        "ingredient_id": "ingr_0000000041",
+        "name": "blackberries",
+        "grams": 2.967742
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.186962
+      },
+      {
+        "ingredient_id": "ingr_0000000040",
+        "name": "raspberries",
+        "grams": 2.967742
+      },
+      {
+        "ingredient_id": "ingr_0000000016",
+        "name": "brussels sprouts",
+        "grams": 37.392376
+      }
+    ],
+    "detectedPlateGroup": "dish_1561654392"
+  },
+  {
+    "id": "dish_1563984199",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3889,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000128",
+        "name": "egg whites",
+        "grams": 472.0
+      },
+      {
+        "ingredient_id": "ingr_0000000037",
+        "name": "cantaloupe",
+        "grams": 136.0
+      },
+      {
+        "ingredient_id": "ingr_0000000038",
+        "name": "pineapple",
+        "grams": 62.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1563984296"
+  },
+  {
+    "id": "dish_1560526472",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2308,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.22714
+      },
+      {
+        "ingredient_id": "ingr_0000000045",
+        "name": "carrot",
+        "grams": 2.640777
+      },
+      {
+        "ingredient_id": "ingr_0000000032",
+        "name": "tomatoes",
+        "grams": 1.24183
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 7.268482
+      },
+      {
+        "ingredient_id": "ingr_0000000077",
+        "name": "almonds",
+        "grams": 1.320388
+      },
+      {
+        "ingredient_id": "ingr_0000000126",
+        "name": "mustard",
+        "grams": 0.45428
+      },
+      {
+        "ingredient_id": "ingr_0000000524",
+        "name": "parsley",
+        "grams": 0.330097
+      },
+      {
+        "ingredient_id": "ingr_0000000526",
+        "name": "mustard greens",
+        "grams": 2.48366
+      },
+      {
+        "ingredient_id": "ingr_0000000189",
+        "name": "vinegar",
+        "grams": 2.313853
+      },
+      {
+        "ingredient_id": "ingr_0000000201",
+        "name": "blueberries",
+        "grams": 6.601942
+      },
+      {
+        "ingredient_id": "ingr_0000000036",
+        "name": "spinach (raw)",
+        "grams": 42.944351
+      },
+      {
+        "ingredient_id": "ingr_0000000031",
+        "name": "cucumbers",
+        "grams": 1.986928
+      },
+      {
+        "ingredient_id": "ingr_0000000013",
+        "name": "berries",
+        "grams": 44.0
+      },
+      {
+        "ingredient_id": "ingr_0000000122",
+        "name": "garlic",
+        "grams": 0.186275
+      }
+    ],
+    "detectedPlateGroup": "dish_1560527225"
+  },
+  {
+    "id": "dish_1565204891",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 307,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 5.12123
+      },
+      {
+        "ingredient_id": "ingr_0000000094",
+        "name": "onions",
+        "grams": 28.616138
+      },
+      {
+        "ingredient_id": "ingr_0000000016",
+        "name": "brussels sprouts",
+        "grams": 103.321037
+      },
+      {
+        "ingredient_id": "ingr_0000000155",
+        "name": "chicken thighs",
+        "grams": 38.325184
+      },
+      {
+        "ingredient_id": "ingr_0000000520",
+        "name": "lemon juice",
+        "grams": 4.08802
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 1.53861
+      },
+      {
+        "ingredient_id": "ingr_0000000122",
+        "name": "garlic",
+        "grams": 4.08802
+      },
+      {
+        "ingredient_id": "ingr_0000000038",
+        "name": "pineapple",
+        "grams": 20.440098
+      },
+      {
+        "ingredient_id": "ingr_0000000026",
+        "name": "white rice",
+        "grams": 81.760391
+      },
+      {
+        "ingredient_id": "ingr_0000000523",
+        "name": "cilantro",
+        "grams": 2.04401
+      },
+      {
+        "ingredient_id": "ingr_0000000312",
+        "name": "pepper",
+        "grams": 0.129151
+      },
+      {
+        "ingredient_id": "ingr_0000000189",
+        "name": "vinegar",
+        "grams": 4.08802
+      },
+      {
+        "ingredient_id": "ingr_0000000072",
+        "name": "kale",
+        "grams": 20.440098
+      }
+    ],
+    "detectedPlateGroup": "dish_1565204931"
+  },
+  {
+    "id": "dish_1563389446",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2234,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000122",
+        "name": "garlic",
+        "grams": 0.234177
+      },
+      {
+        "ingredient_id": "ingr_0000000073",
+        "name": "radishes",
+        "grams": 7.493671
+      },
+      {
+        "ingredient_id": "ingr_0000000201",
+        "name": "blueberries",
+        "grams": 7.493671
+      },
+      {
+        "ingredient_id": "ingr_0000000036",
+        "name": "spinach (raw)",
+        "grams": 46.835442
+      },
+      {
+        "ingredient_id": "ingr_0000000189",
+        "name": "vinegar",
+        "grams": 3.746835
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 7.493671
+      },
+      {
+        "ingredient_id": "ingr_0000000126",
+        "name": "mustard",
+        "grams": 0.468354
+      },
+      {
+        "ingredient_id": "ingr_0000000027",
+        "name": "broccoli",
+        "grams": 99.0
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.234177
+      }
+    ],
+    "detectedPlateGroup": "dish_1563389446"
+  },
+  {
+    "id": "dish_1565640914",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3556,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000012",
+        "name": "olives",
+        "grams": 77.0
+      },
+      {
+        "ingredient_id": "ingr_0000000029",
+        "name": "mixed greens",
+        "grams": 54.0
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 35.0
+      },
+      {
+        "ingredient_id": "ingr_0000000320",
+        "name": "black beans",
+        "grams": 43.0
+      },
+      {
+        "ingredient_id": "ingr_0000000031",
+        "name": "cucumbers",
+        "grams": 95.0
+      },
+      {
+        "ingredient_id": "ingr_0000000148",
+        "name": "parmesan cheese",
+        "grams": 16.0
+      },
+      {
+        "ingredient_id": "ingr_0000000028",
+        "name": "chicken",
+        "grams": 137.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1565640914"
+  },
+  {
+    "id": "dish_1562788794",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 1604,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.263923
+      },
+      {
+        "ingredient_id": "ingr_0000000027",
+        "name": "broccoli",
+        "grams": 3.243243
+      },
+      {
+        "ingredient_id": "ingr_0000000521",
+        "name": "basil",
+        "grams": 0.324324
+      },
+      {
+        "ingredient_id": "ingr_0000000520",
+        "name": "lemon juice",
+        "grams": 0.648649
+      },
+      {
+        "ingredient_id": "ingr_0000000524",
+        "name": "parsley",
+        "grams": 0.324324
+      },
+      {
+        "ingredient_id": "ingr_0000000094",
+        "name": "onions",
+        "grams": 2.925478
+      },
+      {
+        "ingredient_id": "ingr_0000000026",
+        "name": "white rice",
+        "grams": 103.0
+      },
+      {
+        "ingredient_id": "ingr_0000000189",
+        "name": "vinegar",
+        "grams": 0.648649
+      },
+      {
+        "ingredient_id": "ingr_0000000462",
+        "name": "pork",
+        "grams": 97.297295
+      },
+      {
+        "ingredient_id": "ingr_0000000023",
+        "name": "brown rice",
+        "grams": 12.972973
+      },
+      {
+        "ingredient_id": "ingr_0000000312",
+        "name": "pepper",
+        "grams": 1.297297
+      },
+      {
+        "ingredient_id": "ingr_0000000534",
+        "name": "country rice",
+        "grams": 8.1409
+      },
+      {
+        "ingredient_id": "ingr_0000000133",
+        "name": "shallots",
+        "grams": 0.648649
+      },
+      {
+        "ingredient_id": "ingr_0000000471",
+        "name": "cherry tomatoes",
+        "grams": 3.243243
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 3.408685
+      },
+      {
+        "ingredient_id": "ingr_0000000122",
+        "name": "garlic",
+        "grams": 1.50082
+      },
+      {
+        "ingredient_id": "ingr_0000000049",
+        "name": "fish",
+        "grams": 40.704502
+      },
+      {
+        "ingredient_id": "ingr_0000000535",
+        "name": "green onions",
+        "grams": 0.407045
+      }
+    ],
+    "detectedPlateGroup": "dish_1562788845"
+  },
+  {
+    "id": "dish_1565726915",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3855,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 8.278842
+      },
+      {
+        "ingredient_id": "ingr_0000000515",
+        "name": "arugula",
+        "grams": 36.963696
+      },
+      {
+        "ingredient_id": "ingr_0000000189",
+        "name": "vinegar",
+        "grams": 2.957096
+      },
+      {
+        "ingredient_id": "ingr_0000000433",
+        "name": "roasted potatoes",
+        "grams": 51.0
+      },
+      {
+        "ingredient_id": "ingr_0000000021",
+        "name": "squash",
+        "grams": 77.928482
+      },
+      {
+        "ingredient_id": "ingr_0000000528",
+        "name": "celery root",
+        "grams": 0.462046
+      },
+      {
+        "ingredient_id": "ingr_0000000094",
+        "name": "onions",
+        "grams": 5.914192
+      },
+      {
+        "ingredient_id": "ingr_0000000027",
+        "name": "broccoli",
+        "grams": 63.414635
+      },
+      {
+        "ingredient_id": "ingr_0000000126",
+        "name": "mustard",
+        "grams": 0.739274
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.384641
+      },
+      {
+        "ingredient_id": "ingr_0000000473",
+        "name": "cranberries",
+        "grams": 2.957096
+      }
+    ],
+    "detectedPlateGroup": "dish_1565726949"
+  },
+  {
+    "id": "dish_1560366410",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 4029,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000201",
+        "name": "blueberries",
+        "grams": 1.832705
+      },
+      {
+        "ingredient_id": "ingr_0000000126",
+        "name": "mustard",
+        "grams": 0.28636
+      },
+      {
+        "ingredient_id": "ingr_0000000124",
+        "name": "walnuts",
+        "grams": 0.916353
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.171816
+      },
+      {
+        "ingredient_id": "ingr_0000000312",
+        "name": "pepper",
+        "grams": 0.028636
+      },
+      {
+        "ingredient_id": "ingr_0000000014",
+        "name": "asparagus",
+        "grams": 58.0
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 3.665411
+      },
+      {
+        "ingredient_id": "ingr_0000000515",
+        "name": "arugula",
+        "grams": 25.657875
+      },
+      {
+        "ingredient_id": "ingr_0000000517",
+        "name": "chard",
+        "grams": 4.581763
+      },
+      {
+        "ingredient_id": "ingr_0000000189",
+        "name": "vinegar",
+        "grams": 0.859081
+      }
+    ],
+    "detectedPlateGroup": "dish_1560366460"
+  },
+  {
+    "id": "dish_1563909982",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 4380,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000028",
+        "name": "chicken",
+        "grams": 74.087265
+      },
+      {
+        "ingredient_id": "ingr_0000000043",
+        "name": "green beans",
+        "grams": 49.725002
+      },
+      {
+        "ingredient_id": "ingr_0000000189",
+        "name": "vinegar",
+        "grams": 6.936709
+      },
+      {
+        "ingredient_id": "ingr_0000000036",
+        "name": "spinach (raw)",
+        "grams": 90.413223
+      },
+      {
+        "ingredient_id": "ingr_0000000201",
+        "name": "blueberries",
+        "grams": 13.873418
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 18.852781
+      },
+      {
+        "ingredient_id": "ingr_0000000094",
+        "name": "onions",
+        "grams": 3.704363
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 2.285726
+      },
+      {
+        "ingredient_id": "ingr_0000000033",
+        "name": "bell peppers",
+        "grams": 9.260908
+      },
+      {
+        "ingredient_id": "ingr_0000000312",
+        "name": "pepper",
+        "grams": 0.347284
+      },
+      {
+        "ingredient_id": "ingr_0000000073",
+        "name": "radishes",
+        "grams": 13.873418
+      },
+      {
+        "ingredient_id": "ingr_0000000448",
+        "name": "jalapenos",
+        "grams": 3.704363
+      },
+      {
+        "ingredient_id": "ingr_0000000126",
+        "name": "mustard",
+        "grams": 0.867089
+      },
+      {
+        "ingredient_id": "ingr_0000000513",
+        "name": "millet",
+        "grams": 18.521816
+      },
+      {
+        "ingredient_id": "ingr_0000000032",
+        "name": "tomatoes",
+        "grams": 9.260908
+      },
+      {
+        "ingredient_id": "ingr_0000000122",
+        "name": "garlic",
+        "grams": 2.285726
+      }
+    ],
+    "detectedPlateGroup": "dish_1563910708"
+  },
+  {
+    "id": "dish_1559848929",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3406,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000213",
+        "name": "pears",
+        "grams": 201.0
+      },
+      {
+        "ingredient_id": "ingr_0000000440",
+        "name": "grapes",
+        "grams": 67.0
+      },
+      {
+        "ingredient_id": "ingr_0000000507",
+        "name": "mandarin oranges",
+        "grams": 53.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1559848929"
+  },
+  {
+    "id": "dish_1551235270",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3034,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000019",
+        "name": "bread",
+        "grams": 59.0
+      },
+      {
+        "ingredient_id": "ingr_0000000029",
+        "name": "mixed greens",
+        "grams": 14.0
+      },
+      {
+        "ingredient_id": "ingr_0000000052",
+        "name": "cheese",
+        "grams": 39.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1551235270"
+  },
+  {
+    "id": "dish_1565117990",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 4098,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000402",
+        "name": "tuna",
+        "grams": 102.0
+      },
+      {
+        "ingredient_id": "ingr_0000000244",
+        "name": "chicken breast",
+        "grams": 133.0
+      },
+      {
+        "ingredient_id": "ingr_0000000033",
+        "name": "bell peppers",
+        "grams": 69.0
+      },
+      {
+        "ingredient_id": "ingr_0000000011",
+        "name": "cheese pizza",
+        "grams": 76.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1565118096"
+  },
+  {
+    "id": "dish_1567007814",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3803,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000038",
+        "name": "pineapple",
+        "grams": 46.0
+      },
+      {
+        "ingredient_id": "ingr_0000000013",
+        "name": "berries",
+        "grams": 45.0
+      },
+      {
+        "ingredient_id": "ingr_0000000040",
+        "name": "raspberries",
+        "grams": 19.0
+      },
+      {
+        "ingredient_id": "ingr_0000000037",
+        "name": "cantaloupe",
+        "grams": 42.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1567007848"
+  },
+  {
+    "id": "dish_1573763139",
+    "source": "dish_metadata_cafe2.csv",
+    "row": 32,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000027",
+        "name": "broccoli",
+        "grams": 46.883709
+      },
+      {
+        "ingredient_id": "ingr_0000000076",
+        "name": "brisket",
+        "grams": 79.523811
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 0.87907
+      },
+      {
+        "ingredient_id": "ingr_0000000174",
+        "name": "bread crumbs",
+        "grams": 0.646006
+      },
+      {
+        "ingredient_id": "ingr_0000000254",
+        "name": "mashed potatoes",
+        "grams": 79.523811
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.005168
+      },
+      {
+        "ingredient_id": "ingr_0000000441",
+        "name": "butter",
+        "grams": 7.952381
+      },
+      {
+        "ingredient_id": "ingr_0000000448",
+        "name": "jalapenos",
+        "grams": 0.586046
+      }
+    ],
+    "detectedPlateGroup": "dish_1573763139"
+  },
+  {
+    "id": "dish_1565898432",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2377,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000133",
+        "name": "shallots",
+        "grams": 7.368376
+      },
+      {
+        "ingredient_id": "ingr_0000000201",
+        "name": "blueberries",
+        "grams": 2.556142
+      },
+      {
+        "ingredient_id": "ingr_0000000515",
+        "name": "arugula",
+        "grams": 35.785984
+      },
+      {
+        "ingredient_id": "ingr_0000000043",
+        "name": "green beans",
+        "grams": 26.325001
+      },
+      {
+        "ingredient_id": "ingr_0000000540",
+        "name": "ginger",
+        "grams": 0.362647
+      },
+      {
+        "ingredient_id": "ingr_0000000036",
+        "name": "spinach (raw)",
+        "grams": 3.626473
+      },
+      {
+        "ingredient_id": "ingr_0000000023",
+        "name": "brown rice",
+        "grams": 14.505893
+      },
+      {
+        "ingredient_id": "ingr_0000000448",
+        "name": "jalapenos",
+        "grams": 0.725295
+      },
+      {
+        "ingredient_id": "ingr_0000000517",
+        "name": "chard",
+        "grams": 6.390354
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 6.850503
+      },
+      {
+        "ingredient_id": "ingr_0000000126",
+        "name": "mustard",
+        "grams": 0.399397
+      },
+      {
+        "ingredient_id": "ingr_0000000124",
+        "name": "walnuts",
+        "grams": 1.278071
+      },
+      {
+        "ingredient_id": "ingr_0000000203",
+        "name": "chili",
+        "grams": 0.181324
+      },
+      {
+        "ingredient_id": "ingr_0000000367",
+        "name": "lime",
+        "grams": 0.090662
+      },
+      {
+        "ingredient_id": "ingr_0000000122",
+        "name": "garlic",
+        "grams": 2.175884
+      },
+      {
+        "ingredient_id": "ingr_0000000523",
+        "name": "cilantro",
+        "grams": 0.725295
+      },
+      {
+        "ingredient_id": "ingr_0000000332",
+        "name": "salmon",
+        "grams": 72.529465
+      },
+      {
+        "ingredient_id": "ingr_0000000525",
+        "name": "bok choy",
+        "grams": 2.596246
+      },
+      {
+        "ingredient_id": "ingr_0000000025",
+        "name": "beef",
+        "grams": 77.887367
+      },
+      {
+        "ingredient_id": "ingr_0000000189",
+        "name": "vinegar",
+        "grams": 1.328004
+      },
+      {
+        "ingredient_id": "ingr_0000000312",
+        "name": "pepper",
+        "grams": 0.03994
+      },
+      {
+        "ingredient_id": "ingr_0000000520",
+        "name": "lemon juice",
+        "grams": 0.725295
+      },
+      {
+        "ingredient_id": "ingr_0000000094",
+        "name": "onions",
+        "grams": 4.046835
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.518321
+      },
+      {
+        "ingredient_id": "ingr_0000000511",
+        "name": "spinach (cooked)",
+        "grams": 2.596246
+      },
+      {
+        "ingredient_id": "ingr_0000000513",
+        "name": "millet",
+        "grams": 10.384983
+      }
+    ],
+    "detectedPlateGroup": "dish_1565898758"
+  },
+  {
+    "id": "dish_1565987298",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 4729,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000026",
+        "name": "white rice",
+        "grams": 3.944954
+      },
+      {
+        "ingredient_id": "ingr_0000000046",
+        "name": "mushroom",
+        "grams": 3.944954
+      },
+      {
+        "ingredient_id": "ingr_0000000034",
+        "name": "celery",
+        "grams": 0.493119
+      },
+      {
+        "ingredient_id": "ingr_0000000094",
+        "name": "onions",
+        "grams": 0.986239
+      },
+      {
+        "ingredient_id": "ingr_0000000072",
+        "name": "kale",
+        "grams": 0.986239
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 0.394495
+      },
+      {
+        "ingredient_id": "ingr_0000000527",
+        "name": "chive",
+        "grams": 0.098624
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.098624
+      },
+      {
+        "ingredient_id": "ingr_0000000341",
+        "name": "cream",
+        "grams": 0.788991
+      },
+      {
+        "ingredient_id": "ingr_0000000421",
+        "name": "ground turkey",
+        "grams": 29.587156
+      },
+      {
+        "ingredient_id": "ingr_0000000518",
+        "name": "thyme",
+        "grams": 0.024656
+      },
+      {
+        "ingredient_id": "ingr_0000000045",
+        "name": "carrot",
+        "grams": 0.493119
+      },
+      {
+        "ingredient_id": "ingr_0000000122",
+        "name": "garlic",
+        "grams": 0.049312
+      },
+      {
+        "ingredient_id": "ingr_0000000011",
+        "name": "cheese pizza",
+        "grams": 45.0
+      },
+      {
+        "ingredient_id": "ingr_0000000179",
+        "name": "eggs",
+        "grams": 1.109518
+      }
+    ],
+    "detectedPlateGroup": "dish_1565987298"
+  },
+  {
+    "id": "dish_1561739238",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 26,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000128",
+        "name": "egg whites",
+        "grams": 71.0
+      },
+      {
+        "ingredient_id": "ingr_0000000015",
+        "name": "hash browns",
+        "grams": 43.0
+      },
+      {
+        "ingredient_id": "ingr_0000000013",
+        "name": "berries",
+        "grams": 61.0
+      },
+      {
+        "ingredient_id": "ingr_0000000437",
+        "name": "sweet potato",
+        "grams": 82.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1561739973"
+  },
+  {
+    "id": "dish_1561578603",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 4341,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 0.330894
+      },
+      {
+        "ingredient_id": "ingr_0000000094",
+        "name": "onions",
+        "grams": 1.65447
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.062043
+      },
+      {
+        "ingredient_id": "ingr_0000000433",
+        "name": "roasted potatoes",
+        "grams": 31.0
+      },
+      {
+        "ingredient_id": "ingr_0000000511",
+        "name": "spinach (cooked)",
+        "grams": 1.65447
+      },
+      {
+        "ingredient_id": "ingr_0000000133",
+        "name": "shallots",
+        "grams": 3.30894
+      },
+      {
+        "ingredient_id": "ingr_0000000525",
+        "name": "bok choy",
+        "grams": 1.65447
+      },
+      {
+        "ingredient_id": "ingr_0000000513",
+        "name": "millet",
+        "grams": 6.617881
+      },
+      {
+        "ingredient_id": "ingr_0000000025",
+        "name": "beef",
+        "grams": 49.634109
+      },
+      {
+        "ingredient_id": "ingr_0000000189",
+        "name": "vinegar",
+        "grams": 0.082724
+      }
+    ],
+    "detectedPlateGroup": "dish_1561578676"
+  },
+  {
+    "id": "dish_1560367904",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2555,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 1.080235
+      },
+      {
+        "ingredient_id": "ingr_0000000122",
+        "name": "garlic",
+        "grams": 0.270059
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.135029
+      },
+      {
+        "ingredient_id": "ingr_0000000535",
+        "name": "green onions",
+        "grams": 0.540117
+      },
+      {
+        "ingredient_id": "ingr_0000000094",
+        "name": "onions",
+        "grams": 2.16047
+      },
+      {
+        "ingredient_id": "ingr_0000000049",
+        "name": "fish",
+        "grams": 54.011742
+      },
+      {
+        "ingredient_id": "ingr_0000000534",
+        "name": "country rice",
+        "grams": 10.802348
+      }
+    ],
+    "detectedPlateGroup": "dish_1560368019"
+  },
+  {
+    "id": "dish_1563568118",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 4147,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000517",
+        "name": "chard",
+        "grams": 3.759754
+      },
+      {
+        "ingredient_id": "ingr_0000000072",
+        "name": "kale",
+        "grams": 4.699693
+      },
+      {
+        "ingredient_id": "ingr_0000000524",
+        "name": "parsley",
+        "grams": 0.939939
+      },
+      {
+        "ingredient_id": "ingr_0000000122",
+        "name": "garlic",
+        "grams": 0.058746
+      },
+      {
+        "ingredient_id": "ingr_0000000133",
+        "name": "shallots",
+        "grams": 1.879877
+      },
+      {
+        "ingredient_id": "ingr_0000000527",
+        "name": "chive",
+        "grams": 0.234985
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 3.759754
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.234985
+      },
+      {
+        "ingredient_id": "ingr_0000000049",
+        "name": "fish",
+        "grams": 93.993858
+      },
+      {
+        "ingredient_id": "ingr_0000000471",
+        "name": "cherry tomatoes",
+        "grams": 3.759754
+      },
+      {
+        "ingredient_id": "ingr_0000000514",
+        "name": "wheat berry",
+        "grams": 18.798773
+      },
+      {
+        "ingredient_id": "ingr_0000000520",
+        "name": "lemon juice",
+        "grams": 1.879877
+      }
+    ],
+    "detectedPlateGroup": "dish_1563568148"
+  },
+  {
+    "id": "dish_1565711326",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 1664,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000192",
+        "name": "yam",
+        "grams": 82.547165
+      },
+      {
+        "ingredient_id": "ingr_0000000037",
+        "name": "cantaloupe",
+        "grams": 93.0
+      },
+      {
+        "ingredient_id": "ingr_0000000437",
+        "name": "sweet potato",
+        "grams": 82.547165
+      },
+      {
+        "ingredient_id": "ingr_0000000440",
+        "name": "grapes",
+        "grams": 17.0
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 9.905661
+      }
+    ],
+    "detectedPlateGroup": "dish_1565711358"
+  },
+  {
+    "id": "dish_1565119739",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 4329,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 4.858474
+      },
+      {
+        "ingredient_id": "ingr_0000000094",
+        "name": "onions",
+        "grams": 2.010818
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.075406
+      },
+      {
+        "ingredient_id": "ingr_0000000072",
+        "name": "kale",
+        "grams": 39.0
+      },
+      {
+        "ingredient_id": "ingr_0000000485",
+        "name": "zucchini",
+        "grams": 75.5
+      },
+      {
+        "ingredient_id": "ingr_0000000133",
+        "name": "shallots",
+        "grams": 4.021636
+      },
+      {
+        "ingredient_id": "ingr_0000000511",
+        "name": "spinach (cooked)",
+        "grams": 2.010818
+      },
+      {
+        "ingredient_id": "ingr_0000000513",
+        "name": "millet",
+        "grams": 8.043271
+      },
+      {
+        "ingredient_id": "ingr_0000000525",
+        "name": "bok choy",
+        "grams": 2.010818
+      },
+      {
+        "ingredient_id": "ingr_0000000025",
+        "name": "beef",
+        "grams": 60.324532
+      },
+      {
+        "ingredient_id": "ingr_0000000514",
+        "name": "wheat berry",
+        "grams": 148.543686
+      },
+      {
+        "ingredient_id": "ingr_0000000517",
+        "name": "chard",
+        "grams": 39.0
+      },
+      {
+        "ingredient_id": "ingr_0000000529",
+        "name": "chayote squash",
+        "grams": 75.5
+      },
+      {
+        "ingredient_id": "ingr_0000000189",
+        "name": "vinegar",
+        "grams": 0.100541
+      }
+    ],
+    "detectedPlateGroup": "dish_1565119739"
+  },
+  {
+    "id": "dish_1550790042",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2740,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000026",
+        "name": "white rice",
+        "grams": 82.0
+      },
+      {
+        "ingredient_id": "ingr_0000000049",
+        "name": "fish",
+        "grams": 69.0
+      },
+      {
+        "ingredient_id": "ingr_0000000025",
+        "name": "beef",
+        "grams": 90.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1550790042"
+  },
+  {
+    "id": "dish_1566414780",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2364,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000514",
+        "name": "wheat berry",
+        "grams": 20.399027
+      },
+      {
+        "ingredient_id": "ingr_0000000028",
+        "name": "chicken",
+        "grams": 267.990295
+      },
+      {
+        "ingredient_id": "ingr_0000000341",
+        "name": "cream",
+        "grams": 8.159611
+      },
+      {
+        "ingredient_id": "ingr_0000000519",
+        "name": "oregano",
+        "grams": 0.63747
+      },
+      {
+        "ingredient_id": "ingr_0000000043",
+        "name": "green beans",
+        "grams": 49.725002
+      },
+      {
+        "ingredient_id": "ingr_0000000520",
+        "name": "lemon juice",
+        "grams": 0.509976
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 4.489071
+      },
+      {
+        "ingredient_id": "ingr_0000000518",
+        "name": "thyme",
+        "grams": 0.63747
+      },
+      {
+        "ingredient_id": "ingr_0000000094",
+        "name": "onions",
+        "grams": 2.348337
+      },
+      {
+        "ingredient_id": "ingr_0000000122",
+        "name": "garlic",
+        "grams": 2.333445
+      },
+      {
+        "ingredient_id": "ingr_0000000428",
+        "name": "white wine",
+        "grams": 0.509976
+      },
+      {
+        "ingredient_id": "ingr_0000000049",
+        "name": "fish",
+        "grams": 58.708416
+      },
+      {
+        "ingredient_id": "ingr_0000000312",
+        "name": "pepper",
+        "grams": 1.019951
+      },
+      {
+        "ingredient_id": "ingr_0000000006",
+        "name": "caesar salad",
+        "grams": 118.0
+      },
+      {
+        "ingredient_id": "ingr_0000000515",
+        "name": "arugula",
+        "grams": 5.099757
+      },
+      {
+        "ingredient_id": "ingr_0000000046",
+        "name": "mushroom",
+        "grams": 10.199513
+      },
+      {
+        "ingredient_id": "ingr_0000000441",
+        "name": "butter",
+        "grams": 2.039903
+      },
+      {
+        "ingredient_id": "ingr_0000000535",
+        "name": "green onions",
+        "grams": 0.587084
+      },
+      {
+        "ingredient_id": "ingr_0000000516",
+        "name": "rosemary",
+        "grams": 0.63747
+      },
+      {
+        "ingredient_id": "ingr_0000000521",
+        "name": "basil",
+        "grams": 1.019951
+      },
+      {
+        "ingredient_id": "ingr_0000000133",
+        "name": "shallots",
+        "grams": 1.019951
+      },
+      {
+        "ingredient_id": "ingr_0000000534",
+        "name": "country rice",
+        "grams": 11.741683
+      },
+      {
+        "ingredient_id": "ingr_0000000433",
+        "name": "roasted potatoes",
+        "grams": 81.0
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 2.186674
+      }
+    ],
+    "detectedPlateGroup": "dish_1566414780"
+  },
+  {
+    "id": "dish_1563813501",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 4529,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000052",
+        "name": "cheese",
+        "grams": 8.190476
+      },
+      {
+        "ingredient_id": "ingr_0000000039",
+        "name": "sausage",
+        "grams": 30.0
+      },
+      {
+        "ingredient_id": "ingr_0000000038",
+        "name": "pineapple",
+        "grams": 87.0
+      },
+      {
+        "ingredient_id": "ingr_0000000312",
+        "name": "pepper",
+        "grams": 0.04674
+      },
+      {
+        "ingredient_id": "ingr_0000000004",
+        "name": "bacon",
+        "grams": 38.0
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.186962
+      },
+      {
+        "ingredient_id": "ingr_0000000008",
+        "name": "scrambled eggs",
+        "grams": 163.809525
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 1.569046
+      },
+      {
+        "ingredient_id": "ingr_0000000016",
+        "name": "brussels sprouts",
+        "grams": 37.392376
+      },
+      {
+        "ingredient_id": "ingr_0000000437",
+        "name": "sweet potato",
+        "grams": 47.804878
+      }
+    ],
+    "detectedPlateGroup": "dish_1563813501"
+  },
+  {
+    "id": "dish_1551314360",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 691,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000038",
+        "name": "pineapple",
+        "grams": 67.0
+      },
+      {
+        "ingredient_id": "ingr_0000000057",
+        "name": "lemon",
+        "grams": 41.0
+      },
+      {
+        "ingredient_id": "ingr_0000000058",
+        "name": "orange",
+        "grams": 31.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1551314390"
+  },
+  {
+    "id": "dish_1565813414",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3094,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000122",
+        "name": "garlic",
+        "grams": 0.072785
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.072785
+      },
+      {
+        "ingredient_id": "ingr_0000000126",
+        "name": "mustard",
+        "grams": 0.14557
+      },
+      {
+        "ingredient_id": "ingr_0000000201",
+        "name": "blueberries",
+        "grams": 2.329114
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 2.329114
+      },
+      {
+        "ingredient_id": "ingr_0000000050",
+        "name": "tofu",
+        "grams": 156.0
+      },
+      {
+        "ingredient_id": "ingr_0000000036",
+        "name": "spinach (raw)",
+        "grams": 14.556962
+      },
+      {
+        "ingredient_id": "ingr_0000000189",
+        "name": "vinegar",
+        "grams": 1.164557
+      },
+      {
+        "ingredient_id": "ingr_0000000073",
+        "name": "radishes",
+        "grams": 2.329114
+      }
+    ],
+    "detectedPlateGroup": "dish_1565813446"
+  },
+  {
+    "id": "dish_1565207865",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 4579,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000524",
+        "name": "parsley",
+        "grams": 1.142857
+      },
+      {
+        "ingredient_id": "ingr_0000000016",
+        "name": "brussels sprouts",
+        "grams": 78.720787
+      },
+      {
+        "ingredient_id": "ingr_0000000153",
+        "name": "bulgur",
+        "grams": 5.714286
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.536461
+      },
+      {
+        "ingredient_id": "ingr_0000000473",
+        "name": "cranberries",
+        "grams": 1.142857
+      },
+      {
+        "ingredient_id": "ingr_0000000520",
+        "name": "lemon juice",
+        "grams": 0.571429
+      },
+      {
+        "ingredient_id": "ingr_0000000133",
+        "name": "shallots",
+        "grams": 1.142857
+      },
+      {
+        "ingredient_id": "ingr_0000000054",
+        "name": "apple",
+        "grams": 5.714286
+      },
+      {
+        "ingredient_id": "ingr_0000000122",
+        "name": "garlic",
+        "grams": 0.285714
+      },
+      {
+        "ingredient_id": "ingr_0000000312",
+        "name": "pepper",
+        "grams": 0.098401
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 5.358637
+      },
+      {
+        "ingredient_id": "ingr_0000000515",
+        "name": "arugula",
+        "grams": 11.428572
+      },
+      {
+        "ingredient_id": "ingr_0000000526",
+        "name": "mustard greens",
+        "grams": 17.142857
+      }
+    ],
+    "detectedPlateGroup": "dish_1565207896"
+  },
+  {
+    "id": "dish_1573679123",
+    "source": "dish_metadata_cafe2.csv",
+    "row": 192,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000026",
+        "name": "white rice",
+        "grams": 9.195402
+      },
+      {
+        "ingredient_id": "ingr_0000000094",
+        "name": "onions",
+        "grams": 3.218391
+      },
+      {
+        "ingredient_id": "ingr_0000000122",
+        "name": "garlic",
+        "grams": 0.45977
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 0.45977
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.114943
+      },
+      {
+        "ingredient_id": "ingr_0000000357",
+        "name": "lentils",
+        "grams": 25.0
+      },
+      {
+        "ingredient_id": "ingr_0000000462",
+        "name": "pork",
+        "grams": 68.965515
+      },
+      {
+        "ingredient_id": "ingr_0000000485",
+        "name": "zucchini",
+        "grams": 4.597701
+      },
+      {
+        "ingredient_id": "ingr_0000000515",
+        "name": "arugula",
+        "grams": 2.298851
+      },
+      {
+        "ingredient_id": "ingr_0000000516",
+        "name": "rosemary",
+        "grams": 0.45977
+      },
+      {
+        "ingredient_id": "ingr_0000000524",
+        "name": "parsley",
+        "grams": 0.229885
+      },
+      {
+        "ingredient_id": "ingr_0000000525",
+        "name": "bok choy",
+        "grams": 37.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1573679123"
+  },
+  {
+    "id": "dish_1565640365",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 1164,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000514",
+        "name": "wheat berry",
+        "grams": 17.905544
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 0.671458
+      },
+      {
+        "ingredient_id": "ingr_0000000518",
+        "name": "thyme",
+        "grams": 0.447639
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.223819
+      },
+      {
+        "ingredient_id": "ingr_0000000033",
+        "name": "bell peppers",
+        "grams": 54.0
+      },
+      {
+        "ingredient_id": "ingr_0000000122",
+        "name": "garlic",
+        "grams": 1.790555
+      },
+      {
+        "ingredient_id": "ingr_0000000471",
+        "name": "cherry tomatoes",
+        "grams": 248.952774
+      },
+      {
+        "ingredient_id": "ingr_0000000244",
+        "name": "chicken breast",
+        "grams": 179.055435
+      },
+      {
+        "ingredient_id": "ingr_0000000392",
+        "name": "pepperoni pizza",
+        "grams": 111.0
+      },
+      {
+        "ingredient_id": "ingr_0000000148",
+        "name": "parmesan cheese",
+        "grams": 4.476386
+      },
+      {
+        "ingredient_id": "ingr_0000000036",
+        "name": "spinach (raw)",
+        "grams": 4.476386
+      }
+    ],
+    "detectedPlateGroup": "dish_1565640365"
+  },
+  {
+    "id": "dish_1550785915",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3080,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000025",
+        "name": "beef",
+        "grams": 58.0
+      },
+      {
+        "ingredient_id": "ingr_0000000026",
+        "name": "white rice",
+        "grams": 81.0
+      },
+      {
+        "ingredient_id": "ingr_0000000029",
+        "name": "mixed greens",
+        "grams": 23.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1550785975"
+  },
+  {
+    "id": "dish_1567525744",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2906,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000031",
+        "name": "cucumbers",
+        "grams": 19.636364
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 15.70909
+      },
+      {
+        "ingredient_id": "ingr_0000000122",
+        "name": "garlic",
+        "grams": 0.981818
+      },
+      {
+        "ingredient_id": "ingr_0000000033",
+        "name": "bell peppers",
+        "grams": 19.636364
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.490909
+      },
+      {
+        "ingredient_id": "ingr_0000000004",
+        "name": "bacon",
+        "grams": 10.0
+      },
+      {
+        "ingredient_id": "ingr_0000000073",
+        "name": "radishes",
+        "grams": 15.70909
+      },
+      {
+        "ingredient_id": "ingr_0000000008",
+        "name": "scrambled eggs",
+        "grams": 114.0
+      },
+      {
+        "ingredient_id": "ingr_0000000015",
+        "name": "hash browns",
+        "grams": 93.0
+      },
+      {
+        "ingredient_id": "ingr_0000000126",
+        "name": "mustard",
+        "grams": 0.981818
+      },
+      {
+        "ingredient_id": "ingr_0000000189",
+        "name": "vinegar",
+        "grams": 7.854545
+      }
+    ],
+    "detectedPlateGroup": "dish_1567525744"
+  },
+  {
+    "id": "dish_1562959129",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 292,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000049",
+        "name": "fish",
+        "grams": 68.874168
+      },
+      {
+        "ingredient_id": "ingr_0000000122",
+        "name": "garlic",
+        "grams": 0.344371
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.172185
+      },
+      {
+        "ingredient_id": "ingr_0000000380",
+        "name": "pizza",
+        "grams": 79.0
+      },
+      {
+        "ingredient_id": "ingr_0000000094",
+        "name": "onions",
+        "grams": 2.754967
+      },
+      {
+        "ingredient_id": "ingr_0000000312",
+        "name": "pepper",
+        "grams": 2.754967
+      },
+      {
+        "ingredient_id": "ingr_0000000377",
+        "name": "quinoa",
+        "grams": 13.774834
+      },
+      {
+        "ingredient_id": "ingr_0000000095",
+        "name": "artichokes",
+        "grams": 38.0
+      },
+      {
+        "ingredient_id": "ingr_0000000520",
+        "name": "lemon juice",
+        "grams": 1.377483
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 2.754967
+      },
+      {
+        "ingredient_id": "ingr_0000000515",
+        "name": "arugula",
+        "grams": 3.443708
+      },
+      {
+        "ingredient_id": "ingr_0000000448",
+        "name": "jalapenos",
+        "grams": 0.172185
+      },
+      {
+        "ingredient_id": "ingr_0000000541",
+        "name": "tomatillo",
+        "grams": 6.887417
+      },
+      {
+        "ingredient_id": "ingr_0000000162",
+        "name": "parsnips",
+        "grams": 39.0
+      },
+      {
+        "ingredient_id": "ingr_0000000523",
+        "name": "cilantro",
+        "grams": 0.688742
+      },
+      {
+        "ingredient_id": "ingr_0000000433",
+        "name": "roasted potatoes",
+        "grams": 33.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1562959799"
+  },
+  {
+    "id": "dish_1563551164",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2173,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000264",
+        "name": "bagels",
+        "grams": 57.600002
+      },
+      {
+        "ingredient_id": "ingr_0000000437",
+        "name": "sweet potato",
+        "grams": 94.634148
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 2.365854
+      },
+      {
+        "ingredient_id": "ingr_0000000128",
+        "name": "egg whites",
+        "grams": 101.0
+      },
+      {
+        "ingredient_id": "ingr_0000000495",
+        "name": "cream cheese",
+        "grams": 14.400001
+      }
+    ],
+    "detectedPlateGroup": "dish_1563551220"
+  },
+  {
+    "id": "dish_1551227669",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 4056,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000016",
+        "name": "brussels sprouts",
+        "grams": 87.0
+      },
+      {
+        "ingredient_id": "ingr_0000000007",
+        "name": "cauliflower",
+        "grams": 126.0
+      },
+      {
+        "ingredient_id": "ingr_0000000033",
+        "name": "bell peppers",
+        "grams": 31.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1551227669"
+  },
+  {
+    "id": "dish_1562873002",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3528,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000527",
+        "name": "chive",
+        "grams": 0.202946
+      },
+      {
+        "ingredient_id": "ingr_0000000471",
+        "name": "cherry tomatoes",
+        "grams": 54.0
+      },
+      {
+        "ingredient_id": "ingr_0000000043",
+        "name": "green beans",
+        "grams": 18.525
+      },
+      {
+        "ingredient_id": "ingr_0000000524",
+        "name": "parsley",
+        "grams": 0.202946
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 4.128028
+      },
+      {
+        "ingredient_id": "ingr_0000000434",
+        "name": "sour cream",
+        "grams": 4.05892
+      },
+      {
+        "ingredient_id": "ingr_0000000045",
+        "name": "carrot",
+        "grams": 4.05892
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.202946
+      },
+      {
+        "ingredient_id": "ingr_0000000049",
+        "name": "fish",
+        "grams": 81.178391
+      },
+      {
+        "ingredient_id": "ingr_0000000312",
+        "name": "pepper",
+        "grams": 1.623568
+      },
+      {
+        "ingredient_id": "ingr_0000000047",
+        "name": "corn",
+        "grams": 16.23568
+      },
+      {
+        "ingredient_id": "ingr_0000000538",
+        "name": "jicama",
+        "grams": 3.247136
+      },
+      {
+        "ingredient_id": "ingr_0000000539",
+        "name": "nopales",
+        "grams": 2.435352
+      },
+      {
+        "ingredient_id": "ingr_0000000515",
+        "name": "arugula",
+        "grams": 4.05892
+      },
+      {
+        "ingredient_id": "ingr_0000000122",
+        "name": "garlic",
+        "grams": 0.405892
+      },
+      {
+        "ingredient_id": "ingr_0000000367",
+        "name": "lime",
+        "grams": 2.435352
+      },
+      {
+        "ingredient_id": "ingr_0000000472",
+        "name": "couscous",
+        "grams": 110.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1562873544"
+  },
+  {
+    "id": "dish_1551237321",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3405,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000058",
+        "name": "orange",
+        "grams": 216.0
+      },
+      {
+        "ingredient_id": "ingr_0000000033",
+        "name": "bell peppers",
+        "grams": 23.0
+      },
+      {
+        "ingredient_id": "ingr_0000000048",
+        "name": "ham",
+        "grams": 33.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1551237348"
+  },
+  {
+    "id": "dish_1564516732",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3425,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000045",
+        "name": "carrot",
+        "grams": 53.234749
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 0.532348
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.19963
+      },
+      {
+        "ingredient_id": "ingr_0000000312",
+        "name": "pepper",
+        "grams": 0.033272
+      }
+    ],
+    "detectedPlateGroup": "dish_1564516760"
+  },
+  {
+    "id": "dish_1550705724",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 4392,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000033",
+        "name": "bell peppers",
+        "grams": 51.0
+      },
+      {
+        "ingredient_id": "ingr_0000000007",
+        "name": "cauliflower",
+        "grams": 75.0
+      },
+      {
+        "ingredient_id": "ingr_0000000028",
+        "name": "chicken",
+        "grams": 66.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1550705724"
+  },
+  {
+    "id": "dish_1550707110",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 4085,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000039",
+        "name": "sausage",
+        "grams": 117.0
+      },
+      {
+        "ingredient_id": "ingr_0000000008",
+        "name": "scrambled eggs",
+        "grams": 102.0
+      },
+      {
+        "ingredient_id": "ingr_0000000005",
+        "name": "potatoes",
+        "grams": 118.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1550707156"
+  },
+  {
+    "id": "dish_1561746876",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 1694,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000515",
+        "name": "arugula",
+        "grams": 2.522996
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.157687
+      },
+      {
+        "ingredient_id": "ingr_0000000518",
+        "name": "thyme",
+        "grams": 0.078844
+      },
+      {
+        "ingredient_id": "ingr_0000000332",
+        "name": "salmon",
+        "grams": 63.074902
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 2.396846
+      },
+      {
+        "ingredient_id": "ingr_0000000312",
+        "name": "pepper",
+        "grams": 3.153745
+      },
+      {
+        "ingredient_id": "ingr_0000000023",
+        "name": "brown rice",
+        "grams": 12.614981
+      }
+    ],
+    "detectedPlateGroup": "dish_1561746970"
+  },
+  {
+    "id": "dish_1550792315",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2019,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000033",
+        "name": "bell peppers",
+        "grams": 56.0
+      },
+      {
+        "ingredient_id": "ingr_0000000054",
+        "name": "apple",
+        "grams": 53.0
+      },
+      {
+        "ingredient_id": "ingr_0000000037",
+        "name": "cantaloupe",
+        "grams": 72.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1550792365"
+  },
+  {
+    "id": "dish_1564588567",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 1373,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000039",
+        "name": "sausage",
+        "grams": 51.0
+      },
+      {
+        "ingredient_id": "ingr_0000000008",
+        "name": "scrambled eggs",
+        "grams": 145.0
+      },
+      {
+        "ingredient_id": "ingr_0000000128",
+        "name": "egg whites",
+        "grams": 116.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1564588567"
+  },
+  {
+    "id": "dish_1562789301",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2581,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000006",
+        "name": "caesar salad",
+        "grams": 85.0
+      },
+      {
+        "ingredient_id": "ingr_0000000312",
+        "name": "pepper",
+        "grams": 1.019305
+      },
+      {
+        "ingredient_id": "ingr_0000000205",
+        "name": "corn on the cob",
+        "grams": 196.0
+      },
+      {
+        "ingredient_id": "ingr_0000000520",
+        "name": "lemon juice",
+        "grams": 0.509652
+      },
+      {
+        "ingredient_id": "ingr_0000000524",
+        "name": "parsley",
+        "grams": 0.254826
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 2.03861
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.127413
+      },
+      {
+        "ingredient_id": "ingr_0000000471",
+        "name": "cherry tomatoes",
+        "grams": 2.548263
+      },
+      {
+        "ingredient_id": "ingr_0000000011",
+        "name": "cheese pizza",
+        "grams": 55.0
+      },
+      {
+        "ingredient_id": "ingr_0000000462",
+        "name": "pork",
+        "grams": 76.447876
+      },
+      {
+        "ingredient_id": "ingr_0000000023",
+        "name": "brown rice",
+        "grams": 10.19305
+      },
+      {
+        "ingredient_id": "ingr_0000000189",
+        "name": "vinegar",
+        "grams": 0.509652
+      },
+      {
+        "ingredient_id": "ingr_0000000521",
+        "name": "basil",
+        "grams": 0.254826
+      },
+      {
+        "ingredient_id": "ingr_0000000094",
+        "name": "onions",
+        "grams": 1.019305
+      },
+      {
+        "ingredient_id": "ingr_0000000122",
+        "name": "garlic",
+        "grams": 1.019305
+      },
+      {
+        "ingredient_id": "ingr_0000000027",
+        "name": "broccoli",
+        "grams": 2.548263
+      },
+      {
+        "ingredient_id": "ingr_0000000133",
+        "name": "shallots",
+        "grams": 0.509652
+      }
+    ],
+    "detectedPlateGroup": "dish_1562789328"
+  },
+  {
+    "id": "dish_1568233478",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2223,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000029",
+        "name": "mixed greens",
+        "grams": 38.0
+      },
+      {
+        "ingredient_id": "ingr_0000000028",
+        "name": "chicken",
+        "grams": 268.0
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 30.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1568233509"
+  },
+  {
+    "id": "dish_1551324331",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2425,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000004",
+        "name": "bacon",
+        "grams": 14.0
+      },
+      {
+        "ingredient_id": "ingr_0000000051",
+        "name": "shrimp",
+        "grams": 59.0
+      },
+      {
+        "ingredient_id": "ingr_0000000007",
+        "name": "cauliflower",
+        "grams": 118.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1551324331"
+  },
+  {
+    "id": "dish_1562876674",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2436,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.067947
+      },
+      {
+        "ingredient_id": "ingr_0000000011",
+        "name": "cheese pizza",
+        "grams": 43.0
+      },
+      {
+        "ingredient_id": "ingr_0000000028",
+        "name": "chicken",
+        "grams": 54.35746
+      },
+      {
+        "ingredient_id": "ingr_0000000534",
+        "name": "country rice",
+        "grams": 45.0
+      },
+      {
+        "ingredient_id": "ingr_0000000036",
+        "name": "spinach (raw)",
+        "grams": 1.358937
+      },
+      {
+        "ingredient_id": "ingr_0000000524",
+        "name": "parsley",
+        "grams": 0.271787
+      },
+      {
+        "ingredient_id": "ingr_0000000122",
+        "name": "garlic",
+        "grams": 0.271787
+      },
+      {
+        "ingredient_id": "ingr_0000000021",
+        "name": "squash",
+        "grams": 2.717873
+      },
+      {
+        "ingredient_id": "ingr_0000000514",
+        "name": "wheat berry",
+        "grams": 5.435746
+      },
+      {
+        "ingredient_id": "ingr_0000000521",
+        "name": "basil",
+        "grams": 0.135894
+      },
+      {
+        "ingredient_id": "ingr_0000000520",
+        "name": "lemon juice",
+        "grams": 0.271787
+      },
+      {
+        "ingredient_id": "ingr_0000000485",
+        "name": "zucchini",
+        "grams": 2.717873
+      },
+      {
+        "ingredient_id": "ingr_0000000516",
+        "name": "rosemary",
+        "grams": 0.135894
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 1.087149
+      },
+      {
+        "ingredient_id": "ingr_0000000518",
+        "name": "thyme",
+        "grams": 0.135894
+      },
+      {
+        "ingredient_id": "ingr_0000000312",
+        "name": "pepper",
+        "grams": 0.033973
+      }
+    ],
+    "detectedPlateGroup": "dish_1562876756"
+  },
+  {
+    "id": "dish_1551488197",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 4179,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000048",
+        "name": "ham",
+        "grams": 40.0
+      },
+      {
+        "ingredient_id": "ingr_0000000045",
+        "name": "carrot",
+        "grams": 19.0
+      },
+      {
+        "ingredient_id": "ingr_0000000014",
+        "name": "asparagus",
+        "grams": 20.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1551488197"
+  },
+  {
+    "id": "dish_1566501352",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 668,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000471",
+        "name": "cherry tomatoes",
+        "grams": 57.0
+      },
+      {
+        "ingredient_id": "ingr_0000000094",
+        "name": "onions",
+        "grams": 30.0
+      },
+      {
+        "ingredient_id": "ingr_0000000012",
+        "name": "olives",
+        "grams": 26.0
+      },
+      {
+        "ingredient_id": "ingr_0000000045",
+        "name": "carrot",
+        "grams": 57.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1566501473"
+  },
+  {
+    "id": "dish_1567110631",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 1625,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000029",
+        "name": "mixed greens",
+        "grams": 34.985424
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.58309
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 13.78333
+      },
+      {
+        "ingredient_id": "ingr_0000000030",
+        "name": "lettuce",
+        "grams": 23.323614
+      },
+      {
+        "ingredient_id": "ingr_0000000031",
+        "name": "cucumbers",
+        "grams": 11.661807
+      },
+      {
+        "ingredient_id": "ingr_0000000094",
+        "name": "onions",
+        "grams": 4.664723
+      },
+      {
+        "ingredient_id": "ingr_0000000367",
+        "name": "lime",
+        "grams": 1.166181
+      },
+      {
+        "ingredient_id": "ingr_0000000514",
+        "name": "wheat berry",
+        "grams": 106.796112
+      },
+      {
+        "ingredient_id": "ingr_0000000043",
+        "name": "green beans",
+        "grams": 48.75
+      },
+      {
+        "ingredient_id": "ingr_0000000189",
+        "name": "vinegar",
+        "grams": 4.664723
+      },
+      {
+        "ingredient_id": "ingr_0000000471",
+        "name": "cherry tomatoes",
+        "grams": 9.329447
+      },
+      {
+        "ingredient_id": "ingr_0000000312",
+        "name": "pepper",
+        "grams": 0.291545
+      }
+    ],
+    "detectedPlateGroup": "dish_1567110848"
+  },
+  {
+    "id": "dish_1566332193",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 1450,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000036",
+        "name": "spinach (raw)",
+        "grams": 65.0
+      },
+      {
+        "ingredient_id": "ingr_0000000042",
+        "name": "avocado",
+        "grams": 79.0
+      },
+      {
+        "ingredient_id": "ingr_0000000012",
+        "name": "olives",
+        "grams": 112.0
+      },
+      {
+        "ingredient_id": "ingr_0000000028",
+        "name": "chicken",
+        "grams": 150.0
+      },
+      {
+        "ingredient_id": "ingr_0000000031",
+        "name": "cucumbers",
+        "grams": 98.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1566332268"
+  },
+  {
+    "id": "dish_1568146977",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2085,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000029",
+        "name": "mixed greens",
+        "grams": 74.0
+      },
+      {
+        "ingredient_id": "ingr_0000000028",
+        "name": "chicken",
+        "grams": 200.0
+      },
+      {
+        "ingredient_id": "ingr_0000000027",
+        "name": "broccoli",
+        "grams": 71.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1568147044"
+  },
+  {
+    "id": "dish_1550708702",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3460,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000052",
+        "name": "cheese",
+        "grams": 34.0
+      },
+      {
+        "ingredient_id": "ingr_0000000008",
+        "name": "scrambled eggs",
+        "grams": 67.0
+      },
+      {
+        "ingredient_id": "ingr_0000000038",
+        "name": "pineapple",
+        "grams": 75.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1550708702"
+  },
+  {
+    "id": "dish_1571944531",
+    "source": "dish_metadata_cafe2.csv",
+    "row": 208,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000018",
+        "name": "turkey",
+        "grams": 130.0
+      },
+      {
+        "ingredient_id": "ingr_0000000021",
+        "name": "squash",
+        "grams": 97.390755
+      },
+      {
+        "ingredient_id": "ingr_0000000031",
+        "name": "cucumbers",
+        "grams": 20.0
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 1.826077
+      },
+      {
+        "ingredient_id": "ingr_0000000214",
+        "name": "seeds",
+        "grams": 2.555049
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.010736
+      },
+      {
+        "ingredient_id": "ingr_0000000359",
+        "name": "honey",
+        "grams": 1.217384
+      }
+    ],
+    "detectedPlateGroup": "dish_1571944571"
+  },
+  {
+    "id": "dish_1568143362",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 504,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000133",
+        "name": "shallots",
+        "grams": 0.531876
+      },
+      {
+        "ingredient_id": "ingr_0000000010",
+        "name": "steak",
+        "grams": 53.187614
+      },
+      {
+        "ingredient_id": "ingr_0000000189",
+        "name": "vinegar",
+        "grams": 4.505342
+      },
+      {
+        "ingredient_id": "ingr_0000000522",
+        "name": "tatsoi",
+        "grams": 2.659381
+      },
+      {
+        "ingredient_id": "ingr_0000000094",
+        "name": "onions",
+        "grams": 6.558559
+      },
+      {
+        "ingredient_id": "ingr_0000000126",
+        "name": "mustard",
+        "grams": 0.546547
+      },
+      {
+        "ingredient_id": "ingr_0000000031",
+        "name": "cucumbers",
+        "grams": 10.930931
+      },
+      {
+        "ingredient_id": "ingr_0000000520",
+        "name": "lemon juice",
+        "grams": 1.063752
+      },
+      {
+        "ingredient_id": "ingr_0000000036",
+        "name": "spinach (raw)",
+        "grams": 54.654655
+      },
+      {
+        "ingredient_id": "ingr_0000000027",
+        "name": "broccoli",
+        "grams": 66.0
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.539211
+      },
+      {
+        "ingredient_id": "ingr_0000000523",
+        "name": "cilantro",
+        "grams": 0.531876
+      },
+      {
+        "ingredient_id": "ingr_0000000122",
+        "name": "garlic",
+        "grams": 1.078423
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 10.87225
+      },
+      {
+        "ingredient_id": "ingr_0000000380",
+        "name": "pizza",
+        "grams": 93.0
+      },
+      {
+        "ingredient_id": "ingr_0000000524",
+        "name": "parsley",
+        "grams": 1.063752
+      },
+      {
+        "ingredient_id": "ingr_0000000448",
+        "name": "jalapenos",
+        "grams": 0.265938
+      },
+      {
+        "ingredient_id": "ingr_0000000023",
+        "name": "brown rice",
+        "grams": 10.637523
+      },
+      {
+        "ingredient_id": "ingr_0000000457",
+        "name": "sun dried tomatoes",
+        "grams": 4.372373
+      }
+    ],
+    "detectedPlateGroup": "dish_1568143362"
+  },
+  {
+    "id": "dish_1551318422",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3488,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000056",
+        "name": "kiwi",
+        "grams": 47.0
+      },
+      {
+        "ingredient_id": "ingr_0000000061",
+        "name": "potato chips",
+        "grams": 17.0
+      },
+      {
+        "ingredient_id": "ingr_0000000047",
+        "name": "corn",
+        "grams": 33.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1551318422"
+  },
+  {
+    "id": "dish_1563824377",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 1620,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000471",
+        "name": "cherry tomatoes",
+        "grams": 53.0
+      },
+      {
+        "ingredient_id": "ingr_0000000094",
+        "name": "onions",
+        "grams": 43.0
+      },
+      {
+        "ingredient_id": "ingr_0000000012",
+        "name": "olives",
+        "grams": 36.0
+      },
+      {
+        "ingredient_id": "ingr_0000000033",
+        "name": "bell peppers",
+        "grams": 43.0
+      },
+      {
+        "ingredient_id": "ingr_0000000105",
+        "name": "grilled chicken",
+        "grams": 163.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1563824406"
+  },
+  {
+    "id": "dish_1551395800",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 308,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000026",
+        "name": "white rice",
+        "grams": 47.0
+      },
+      {
+        "ingredient_id": "ingr_0000000014",
+        "name": "asparagus",
+        "grams": 20.0
+      },
+      {
+        "ingredient_id": "ingr_0000000038",
+        "name": "pineapple",
+        "grams": 51.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1551395800"
+  },
+  {
+    "id": "dish_1561494032",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2821,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.886182
+      },
+      {
+        "ingredient_id": "ingr_0000000124",
+        "name": "walnuts",
+        "grams": 2.556142
+      },
+      {
+        "ingredient_id": "ingr_0000000126",
+        "name": "mustard",
+        "grams": 0.798794
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 11.309647
+      },
+      {
+        "ingredient_id": "ingr_0000000515",
+        "name": "arugula",
+        "grams": 71.571968
+      },
+      {
+        "ingredient_id": "ingr_0000000517",
+        "name": "chard",
+        "grams": 12.780708
+      },
+      {
+        "ingredient_id": "ingr_0000000201",
+        "name": "blueberries",
+        "grams": 5.112283
+      },
+      {
+        "ingredient_id": "ingr_0000000189",
+        "name": "vinegar",
+        "grams": 2.396383
+      },
+      {
+        "ingredient_id": "ingr_0000000021",
+        "name": "squash",
+        "grams": 108.508011
+      },
+      {
+        "ingredient_id": "ingr_0000000007",
+        "name": "cauliflower",
+        "grams": 91.0
+      },
+      {
+        "ingredient_id": "ingr_0000000312",
+        "name": "pepper",
+        "grams": 0.079879
+      }
+    ],
+    "detectedPlateGroup": "dish_1561494032"
+  },
+  {
+    "id": "dish_1550876969",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 790,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000032",
+        "name": "tomatoes",
+        "grams": 30.0
+      },
+      {
+        "ingredient_id": "ingr_0000000042",
+        "name": "avocado",
+        "grams": 19.0
+      },
+      {
+        "ingredient_id": "ingr_0000000052",
+        "name": "cheese",
+        "grams": 17.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1550876969"
+  },
+  {
+    "id": "dish_1562085185",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 1710,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000004",
+        "name": "bacon",
+        "grams": 17.0
+      },
+      {
+        "ingredient_id": "ingr_0000000015",
+        "name": "hash browns",
+        "grams": 83.0
+      },
+      {
+        "ingredient_id": "ingr_0000000008",
+        "name": "scrambled eggs",
+        "grams": 127.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1562085185"
+  },
+  {
+    "id": "dish_1568060501",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3490,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000032",
+        "name": "tomatoes",
+        "grams": 14.878981
+      },
+      {
+        "ingredient_id": "ingr_0000000471",
+        "name": "cherry tomatoes",
+        "grams": 14.878981
+      },
+      {
+        "ingredient_id": "ingr_0000000122",
+        "name": "garlic",
+        "grams": 0.807152
+      },
+      {
+        "ingredient_id": "ingr_0000000520",
+        "name": "lemon juice",
+        "grams": 2.231847
+      },
+      {
+        "ingredient_id": "ingr_0000000031",
+        "name": "cucumbers",
+        "grams": 14.878981
+      },
+      {
+        "ingredient_id": "ingr_0000000526",
+        "name": "mustard greens",
+        "grams": 29.757961
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 2.29505
+      },
+      {
+        "ingredient_id": "ingr_0000000524",
+        "name": "parsley",
+        "grams": 0.403576
+      },
+      {
+        "ingredient_id": "ingr_0000000516",
+        "name": "rosemary",
+        "grams": 0.807152
+      },
+      {
+        "ingredient_id": "ingr_0000000367",
+        "name": "lime",
+        "grams": 2.231847
+      },
+      {
+        "ingredient_id": "ingr_0000000194",
+        "name": "fried rice",
+        "grams": 109.0
+      },
+      {
+        "ingredient_id": "ingr_0000000349",
+        "name": "mangos",
+        "grams": 14.878981
+      },
+      {
+        "ingredient_id": "ingr_0000000026",
+        "name": "white rice",
+        "grams": 16.14304
+      },
+      {
+        "ingredient_id": "ingr_0000000462",
+        "name": "pork",
+        "grams": 121.072792
+      },
+      {
+        "ingredient_id": "ingr_0000000485",
+        "name": "zucchini",
+        "grams": 8.07152
+      },
+      {
+        "ingredient_id": "ingr_0000000448",
+        "name": "jalapenos",
+        "grams": 1.487898
+      },
+      {
+        "ingredient_id": "ingr_0000000515",
+        "name": "arugula",
+        "grams": 48.672703
+      },
+      {
+        "ingredient_id": "ingr_0000000094",
+        "name": "onions",
+        "grams": 8.62586
+      },
+      {
+        "ingredient_id": "ingr_0000000523",
+        "name": "cilantro",
+        "grams": 1.487898
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.387775
+      }
+    ],
+    "detectedPlateGroup": "dish_1568060542"
+  },
+  {
+    "id": "dish_1561665452",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 840,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000517",
+        "name": "chard",
+        "grams": 6.231454
+      },
+      {
+        "ingredient_id": "ingr_0000000023",
+        "name": "brown rice",
+        "grams": 24.925817
+      },
+      {
+        "ingredient_id": "ingr_0000000189",
+        "name": "vinegar",
+        "grams": 1.090694
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 9.129799
+      },
+      {
+        "ingredient_id": "ingr_0000000521",
+        "name": "basil",
+        "grams": 0.311573
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 1.382627
+      },
+      {
+        "ingredient_id": "ingr_0000000513",
+        "name": "millet",
+        "grams": 4.362774
+      },
+      {
+        "ingredient_id": "ingr_0000000527",
+        "name": "chive",
+        "grams": 0.311573
+      },
+      {
+        "ingredient_id": "ingr_0000000045",
+        "name": "carrot",
+        "grams": 24.925817
+      },
+      {
+        "ingredient_id": "ingr_0000000054",
+        "name": "apple",
+        "grams": 5.453468
+      },
+      {
+        "ingredient_id": "ingr_0000000028",
+        "name": "chicken",
+        "grams": 249.258163
+      },
+      {
+        "ingredient_id": "ingr_0000000094",
+        "name": "onions",
+        "grams": 2.181387
+      },
+      {
+        "ingredient_id": "ingr_0000000205",
+        "name": "corn on the cob",
+        "grams": 70.0
+      },
+      {
+        "ingredient_id": "ingr_0000000520",
+        "name": "lemon juice",
+        "grams": 2.025412
+      },
+      {
+        "ingredient_id": "ingr_0000000524",
+        "name": "parsley",
+        "grams": 0.584246
+      },
+      {
+        "ingredient_id": "ingr_0000000516",
+        "name": "rosemary",
+        "grams": 0.311573
+      },
+      {
+        "ingredient_id": "ingr_0000000122",
+        "name": "garlic",
+        "grams": 1.246291
+      },
+      {
+        "ingredient_id": "ingr_0000000029",
+        "name": "mixed greens",
+        "grams": 27.26734
+      }
+    ],
+    "detectedPlateGroup": "dish_1561665452"
+  },
+  {
+    "id": "dish_1551136814",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3303,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000062",
+        "name": "noodles",
+        "grams": 47.0
+      },
+      {
+        "ingredient_id": "ingr_0000000004",
+        "name": "bacon",
+        "grams": 13.0
+      },
+      {
+        "ingredient_id": "ingr_0000000008",
+        "name": "scrambled eggs",
+        "grams": 55.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1551136814"
+  },
+  {
+    "id": "dish_1567526785",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2892,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000128",
+        "name": "egg whites",
+        "grams": 433.0
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 6.0
+      },
+      {
+        "ingredient_id": "ingr_0000000437",
+        "name": "sweet potato",
+        "grams": 50.0
+      },
+      {
+        "ingredient_id": "ingr_0000000192",
+        "name": "yam",
+        "grams": 50.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1567526888"
+  },
+  {
+    "id": "dish_1559242066",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3235,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.195933
+      },
+      {
+        "ingredient_id": "ingr_0000000312",
+        "name": "pepper",
+        "grams": 0.032656
+      },
+      {
+        "ingredient_id": "ingr_0000000045",
+        "name": "carrot",
+        "grams": 52.24892
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 0.522489
+      }
+    ],
+    "detectedPlateGroup": "dish_1559242066"
+  },
+  {
+    "id": "dish_1568144925",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3385,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 0.611214
+      },
+      {
+        "ingredient_id": "ingr_0000000094",
+        "name": "onions",
+        "grams": 60.0
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.229205
+      },
+      {
+        "ingredient_id": "ingr_0000000045",
+        "name": "carrot",
+        "grams": 127.121384
+      },
+      {
+        "ingredient_id": "ingr_0000000012",
+        "name": "olives",
+        "grams": 31.0
+      },
+      {
+        "ingredient_id": "ingr_0000000312",
+        "name": "pepper",
+        "grams": 0.038201
+      },
+      {
+        "ingredient_id": "ingr_0000000471",
+        "name": "cherry tomatoes",
+        "grams": 59.0
+      },
+      {
+        "ingredient_id": "ingr_0000000140",
+        "name": "caesar dressing",
+        "grams": 44.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1568145177"
+  },
+  {
+    "id": "dish_1551306691",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 4474,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000063",
+        "name": "bean(seed)",
+        "grams": 70.0
+      },
+      {
+        "ingredient_id": "ingr_0000000007",
+        "name": "cauliflower",
+        "grams": 62.0
+      },
+      {
+        "ingredient_id": "ingr_0000000046",
+        "name": "mushroom",
+        "grams": 38.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1551306691"
+  },
+  {
+    "id": "dish_1568405405",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3820,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000032",
+        "name": "tomatoes",
+        "grams": 4.836602
+      },
+      {
+        "ingredient_id": "ingr_0000000122",
+        "name": "garlic",
+        "grams": 0.72549
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 7.738562
+      },
+      {
+        "ingredient_id": "ingr_0000000526",
+        "name": "mustard greens",
+        "grams": 9.673203
+      },
+      {
+        "ingredient_id": "ingr_0000000031",
+        "name": "cucumbers",
+        "grams": 7.738562
+      },
+      {
+        "ingredient_id": "ingr_0000000126",
+        "name": "mustard",
+        "grams": 0.48366
+      },
+      {
+        "ingredient_id": "ingr_0000000189",
+        "name": "vinegar",
+        "grams": 3.869281
+      },
+      {
+        "ingredient_id": "ingr_0000000036",
+        "name": "spinach (raw)",
+        "grams": 38.692814
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.24183
+      }
+    ],
+    "detectedPlateGroup": "dish_1568405499"
+  },
+  {
+    "id": "dish_1558639876",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 1067,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000045",
+        "name": "carrot",
+        "grams": 57.0
+      },
+      {
+        "ingredient_id": "ingr_0000000037",
+        "name": "cantaloupe",
+        "grams": 59.0
+      },
+      {
+        "ingredient_id": "ingr_0000000007",
+        "name": "cauliflower",
+        "grams": 99.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1558639876"
+  },
+  {
+    "id": "dish_1559843222",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 1651,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000440",
+        "name": "grapes",
+        "grams": 68.0
+      },
+      {
+        "ingredient_id": "ingr_0000000027",
+        "name": "broccoli",
+        "grams": 31.0
+      },
+      {
+        "ingredient_id": "ingr_0000000507",
+        "name": "mandarin oranges",
+        "grams": 53.0
+      },
+      {
+        "ingredient_id": "ingr_0000000002",
+        "name": "strawberries",
+        "grams": 77.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1559844113"
+  },
+  {
+    "id": "dish_1562787745",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3896,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000122",
+        "name": "garlic",
+        "grams": 0.338192
+      },
+      {
+        "ingredient_id": "ingr_0000000153",
+        "name": "bulgur",
+        "grams": 6.763848
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.169096
+      },
+      {
+        "ingredient_id": "ingr_0000000133",
+        "name": "shallots",
+        "grams": 1.35277
+      },
+      {
+        "ingredient_id": "ingr_0000000473",
+        "name": "cranberries",
+        "grams": 1.35277
+      },
+      {
+        "ingredient_id": "ingr_0000000526",
+        "name": "mustard greens",
+        "grams": 20.291546
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 5.411079
+      },
+      {
+        "ingredient_id": "ingr_0000000520",
+        "name": "lemon juice",
+        "grams": 0.676385
+      },
+      {
+        "ingredient_id": "ingr_0000000515",
+        "name": "arugula",
+        "grams": 13.527697
+      },
+      {
+        "ingredient_id": "ingr_0000000524",
+        "name": "parsley",
+        "grams": 1.35277
+      },
+      {
+        "ingredient_id": "ingr_0000000054",
+        "name": "apple",
+        "grams": 6.763848
+      }
+    ],
+    "detectedPlateGroup": "dish_1562787848"
+  },
+  {
+    "id": "dish_1551564456",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 1329,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000045",
+        "name": "carrot",
+        "grams": 18.0
+      },
+      {
+        "ingredient_id": "ingr_0000000058",
+        "name": "orange",
+        "grams": 66.0
+      },
+      {
+        "ingredient_id": "ingr_0000000012",
+        "name": "olives",
+        "grams": 56.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1551564480"
+  },
+  {
+    "id": "dish_1550862399",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 4715,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000055",
+        "name": "banana",
+        "grams": 166.0
+      },
+      {
+        "ingredient_id": "ingr_0000000037",
+        "name": "cantaloupe",
+        "grams": 84.0
+      },
+      {
+        "ingredient_id": "ingr_0000000013",
+        "name": "berries",
+        "grams": 44.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1550862399"
+  },
+  {
+    "id": "dish_1568141951",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2429,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000045",
+        "name": "carrot",
+        "grams": 52.24892
+      },
+      {
+        "ingredient_id": "ingr_0000000011",
+        "name": "cheese pizza",
+        "grams": 110.0
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.195933
+      },
+      {
+        "ingredient_id": "ingr_0000000140",
+        "name": "caesar dressing",
+        "grams": 6.90835
+      },
+      {
+        "ingredient_id": "ingr_0000000072",
+        "name": "kale",
+        "grams": 41.4501
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 0.522489
+      },
+      {
+        "ingredient_id": "ingr_0000000148",
+        "name": "parmesan cheese",
+        "grams": 4.317719
+      },
+      {
+        "ingredient_id": "ingr_0000000312",
+        "name": "pepper",
+        "grams": 0.032656
+      },
+      {
+        "ingredient_id": "ingr_0000000306",
+        "name": "croutons",
+        "grams": 0.323829
+      }
+    ],
+    "detectedPlateGroup": "dish_1568141951"
+  },
+  {
+    "id": "dish_1564518542",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3240,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000094",
+        "name": "onions",
+        "grams": 3.311954
+      },
+      {
+        "ingredient_id": "ingr_0000000520",
+        "name": "lemon juice",
+        "grams": 0.052885
+      },
+      {
+        "ingredient_id": "ingr_0000000122",
+        "name": "garlic",
+        "grams": 0.211538
+      },
+      {
+        "ingredient_id": "ingr_0000000133",
+        "name": "shallots",
+        "grams": 0.423077
+      },
+      {
+        "ingredient_id": "ingr_0000000511",
+        "name": "spinach (cooked)",
+        "grams": 1.057692
+      },
+      {
+        "ingredient_id": "ingr_0000000045",
+        "name": "carrot",
+        "grams": 45.348122
+      },
+      {
+        "ingredient_id": "ingr_0000000029",
+        "name": "mixed greens",
+        "grams": 24.839651
+      },
+      {
+        "ingredient_id": "ingr_0000000030",
+        "name": "lettuce",
+        "grams": 16.559767
+      },
+      {
+        "ingredient_id": "ingr_0000000471",
+        "name": "cherry tomatoes",
+        "grams": 6.623907
+      },
+      {
+        "ingredient_id": "ingr_0000000312",
+        "name": "pepper",
+        "grams": 0.23534
+      },
+      {
+        "ingredient_id": "ingr_0000000046",
+        "name": "mushroom",
+        "grams": 2.115385
+      },
+      {
+        "ingredient_id": "ingr_0000000155",
+        "name": "chicken thighs",
+        "grams": 42.307693
+      },
+      {
+        "ingredient_id": "ingr_0000000335",
+        "name": "eggplant",
+        "grams": 2.115385
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 7.183157
+      },
+      {
+        "ingredient_id": "ingr_0000000367",
+        "name": "lime",
+        "grams": 0.827988
+      },
+      {
+        "ingredient_id": "ingr_0000000031",
+        "name": "cucumbers",
+        "grams": 8.279883
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.636934
+      },
+      {
+        "ingredient_id": "ingr_0000000011",
+        "name": "cheese pizza",
+        "grams": 62.0
+      },
+      {
+        "ingredient_id": "ingr_0000000092",
+        "name": "wine",
+        "grams": 0.211538
+      },
+      {
+        "ingredient_id": "ingr_0000000377",
+        "name": "quinoa",
+        "grams": 4.230769
+      },
+      {
+        "ingredient_id": "ingr_0000000189",
+        "name": "vinegar",
+        "grams": 3.311954
+      },
+      {
+        "ingredient_id": "ingr_0000000021",
+        "name": "squash",
+        "grams": 2.115385
+      }
+    ],
+    "detectedPlateGroup": "dish_1564518586"
+  },
+  {
+    "id": "dish_1566590007",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 765,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000033",
+        "name": "bell peppers",
+        "grams": 14.247552
+      },
+      {
+        "ingredient_id": "ingr_0000000122",
+        "name": "garlic",
+        "grams": 2.84951
+      },
+      {
+        "ingredient_id": "ingr_0000000032",
+        "name": "tomatoes",
+        "grams": 14.247552
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 2.84951
+      },
+      {
+        "ingredient_id": "ingr_0000000094",
+        "name": "onions",
+        "grams": 5.69902
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 5.69902
+      },
+      {
+        "ingredient_id": "ingr_0000000380",
+        "name": "pizza",
+        "grams": 135.0
+      },
+      {
+        "ingredient_id": "ingr_0000000312",
+        "name": "pepper",
+        "grams": 0.534283
+      },
+      {
+        "ingredient_id": "ingr_0000000050",
+        "name": "tofu",
+        "grams": 122.0
+      },
+      {
+        "ingredient_id": "ingr_0000000448",
+        "name": "jalapenos",
+        "grams": 5.69902
+      },
+      {
+        "ingredient_id": "ingr_0000000036",
+        "name": "spinach (raw)",
+        "grams": 5.69902
+      },
+      {
+        "ingredient_id": "ingr_0000000028",
+        "name": "chicken",
+        "grams": 113.980415
+      },
+      {
+        "ingredient_id": "ingr_0000000513",
+        "name": "millet",
+        "grams": 28.495104
+      }
+    ],
+    "detectedPlateGroup": "dish_1566590056"
+  },
+  {
+    "id": "dish_1551307090",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 30,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000061",
+        "name": "potato chips",
+        "grams": 20.0
+      },
+      {
+        "ingredient_id": "ingr_0000000004",
+        "name": "bacon",
+        "grams": 11.0
+      },
+      {
+        "ingredient_id": "ingr_0000000046",
+        "name": "mushroom",
+        "grams": 22.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1551307090"
+  },
+  {
+    "id": "dish_1568061272",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 4349,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000377",
+        "name": "quinoa",
+        "grams": 23.30097
+      },
+      {
+        "ingredient_id": "ingr_0000000244",
+        "name": "chicken breast",
+        "grams": 46.817249
+      },
+      {
+        "ingredient_id": "ingr_0000000514",
+        "name": "wheat berry",
+        "grams": 4.681725
+      },
+      {
+        "ingredient_id": "ingr_0000000148",
+        "name": "parmesan cheese",
+        "grams": 1.170431
+      },
+      {
+        "ingredient_id": "ingr_0000000036",
+        "name": "spinach (raw)",
+        "grams": 1.170431
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 2.727954
+      },
+      {
+        "ingredient_id": "ingr_0000000122",
+        "name": "garlic",
+        "grams": 0.468172
+      },
+      {
+        "ingredient_id": "ingr_0000000518",
+        "name": "thyme",
+        "grams": 0.117043
+      },
+      {
+        "ingredient_id": "ingr_0000000471",
+        "name": "cherry tomatoes",
+        "grams": 2.340862
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.811342
+      },
+      {
+        "ingredient_id": "ingr_0000000011",
+        "name": "cheese pizza",
+        "grams": 55.0
+      },
+      {
+        "ingredient_id": "ingr_0000000312",
+        "name": "pepper",
+        "grams": 0.057811
+      },
+      {
+        "ingredient_id": "ingr_0000000038",
+        "name": "pineapple",
+        "grams": 91.0
+      },
+      {
+        "ingredient_id": "ingr_0000000021",
+        "name": "squash",
+        "grams": 139.08754
+      },
+      {
+        "ingredient_id": "ingr_0000000016",
+        "name": "brussels sprouts",
+        "grams": 46.248463
+      }
+    ],
+    "detectedPlateGroup": "dish_1568061320"
+  },
+  {
+    "id": "dish_1550862106",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 4388,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000058",
+        "name": "orange",
+        "grams": 67.0
+      },
+      {
+        "ingredient_id": "ingr_0000000008",
+        "name": "scrambled eggs",
+        "grams": 48.0
+      },
+      {
+        "ingredient_id": "ingr_0000000054",
+        "name": "apple",
+        "grams": 28.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1550862106"
+  },
+  {
+    "id": "dish_1573232499",
+    "source": "dish_metadata_cafe2.csv",
+    "row": 11,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000004",
+        "name": "bacon",
+        "grams": 36.0
+      },
+      {
+        "ingredient_id": "ingr_0000000008",
+        "name": "scrambled eggs",
+        "grams": 269.0
+      },
+      {
+        "ingredient_id": "ingr_0000000027",
+        "name": "broccoli",
+        "grams": 45.853661
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 1.146341
+      },
+      {
+        "ingredient_id": "ingr_0000000194",
+        "name": "fried rice",
+        "grams": 122.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1573232499"
+  },
+  {
+    "id": "dish_1562873838",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 2836,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000312",
+        "name": "pepper",
+        "grams": 0.321072
+      },
+      {
+        "ingredient_id": "ingr_0000000036",
+        "name": "spinach (raw)",
+        "grams": 4.096504
+      },
+      {
+        "ingredient_id": "ingr_0000000520",
+        "name": "lemon juice",
+        "grams": 0.819301
+      },
+      {
+        "ingredient_id": "ingr_0000000031",
+        "name": "cucumbers",
+        "grams": 8.746356
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 11.749289
+      },
+      {
+        "ingredient_id": "ingr_0000000516",
+        "name": "rosemary",
+        "grams": 0.40965
+      },
+      {
+        "ingredient_id": "ingr_0000000367",
+        "name": "lime",
+        "grams": 0.874636
+      },
+      {
+        "ingredient_id": "ingr_0000000471",
+        "name": "cherry tomatoes",
+        "grams": 6.997085
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.642143
+      },
+      {
+        "ingredient_id": "ingr_0000000524",
+        "name": "parsley",
+        "grams": 0.819301
+      },
+      {
+        "ingredient_id": "ingr_0000000021",
+        "name": "squash",
+        "grams": 8.193008
+      },
+      {
+        "ingredient_id": "ingr_0000000514",
+        "name": "wheat berry",
+        "grams": 16.386017
+      },
+      {
+        "ingredient_id": "ingr_0000000028",
+        "name": "chicken",
+        "grams": 163.860168
+      },
+      {
+        "ingredient_id": "ingr_0000000485",
+        "name": "zucchini",
+        "grams": 8.193008
+      },
+      {
+        "ingredient_id": "ingr_0000000043",
+        "name": "green beans",
+        "grams": 57.525002
+      },
+      {
+        "ingredient_id": "ingr_0000000189",
+        "name": "vinegar",
+        "grams": 3.498542
+      },
+      {
+        "ingredient_id": "ingr_0000000521",
+        "name": "basil",
+        "grams": 0.40965
+      },
+      {
+        "ingredient_id": "ingr_0000000094",
+        "name": "onions",
+        "grams": 3.498542
+      },
+      {
+        "ingredient_id": "ingr_0000000518",
+        "name": "thyme",
+        "grams": 0.40965
+      },
+      {
+        "ingredient_id": "ingr_0000000029",
+        "name": "mixed greens",
+        "grams": 26.239067
+      },
+      {
+        "ingredient_id": "ingr_0000000122",
+        "name": "garlic",
+        "grams": 0.819301
+      },
+      {
+        "ingredient_id": "ingr_0000000030",
+        "name": "lettuce",
+        "grams": 17.492712
+      }
+    ],
+    "detectedPlateGroup": "dish_1562873838"
+  },
+  {
+    "id": "dish_1560800918",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 3916,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000524",
+        "name": "parsley",
+        "grams": 0.438356
+      },
+      {
+        "ingredient_id": "ingr_0000000312",
+        "name": "pepper",
+        "grams": 3.506849
+      },
+      {
+        "ingredient_id": "ingr_0000000187",
+        "name": "chickpeas",
+        "grams": 8.767123
+      },
+      {
+        "ingredient_id": "ingr_0000000153",
+        "name": "bulgur",
+        "grams": 4.383562
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.109589
+      },
+      {
+        "ingredient_id": "ingr_0000000520",
+        "name": "lemon juice",
+        "grams": 1.753425
+      },
+      {
+        "ingredient_id": "ingr_0000000072",
+        "name": "kale",
+        "grams": 17.534246
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 3.506849
+      }
+    ],
+    "detectedPlateGroup": "dish_1560801041"
+  },
+  {
+    "id": "dish_1560802730",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 4261,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 0.620081
+      },
+      {
+        "ingredient_id": "ingr_0000000187",
+        "name": "chickpeas",
+        "grams": 1.09589
+      },
+      {
+        "ingredient_id": "ingr_0000000072",
+        "name": "kale",
+        "grams": 2.191781
+      },
+      {
+        "ingredient_id": "ingr_0000000520",
+        "name": "lemon juice",
+        "grams": 0.219178
+      },
+      {
+        "ingredient_id": "ingr_0000000153",
+        "name": "bulgur",
+        "grams": 0.547945
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.074274
+      },
+      {
+        "ingredient_id": "ingr_0000000524",
+        "name": "parsley",
+        "grams": 0.054795
+      },
+      {
+        "ingredient_id": "ingr_0000000471",
+        "name": "cherry tomatoes",
+        "grams": 2.422998
+      },
+      {
+        "ingredient_id": "ingr_0000000312",
+        "name": "pepper",
+        "grams": 0.438356
+      },
+      {
+        "ingredient_id": "ingr_0000000036",
+        "name": "spinach (raw)",
+        "grams": 1.211499
+      },
+      {
+        "ingredient_id": "ingr_0000000518",
+        "name": "thyme",
+        "grams": 0.12115
+      },
+      {
+        "ingredient_id": "ingr_0000000122",
+        "name": "garlic",
+        "grams": 0.4846
+      },
+      {
+        "ingredient_id": "ingr_0000000244",
+        "name": "chicken breast",
+        "grams": 48.459957
+      },
+      {
+        "ingredient_id": "ingr_0000000148",
+        "name": "parmesan cheese",
+        "grams": 1.211499
+      },
+      {
+        "ingredient_id": "ingr_0000000514",
+        "name": "wheat berry",
+        "grams": 4.845996
+      }
+    ],
+    "detectedPlateGroup": "dish_1560802853"
+  },
+  {
+    "id": "dish_1564171935",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 589,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000332",
+        "name": "salmon",
+        "grams": 145.672989
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.364182
+      },
+      {
+        "ingredient_id": "ingr_0000000518",
+        "name": "thyme",
+        "grams": 0.182091
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 8.885088
+      },
+      {
+        "ingredient_id": "ingr_0000000514",
+        "name": "wheat berry",
+        "grams": 111.650482
+      },
+      {
+        "ingredient_id": "ingr_0000000515",
+        "name": "arugula",
+        "grams": 5.82692
+      },
+      {
+        "ingredient_id": "ingr_0000000023",
+        "name": "brown rice",
+        "grams": 29.134598
+      },
+      {
+        "ingredient_id": "ingr_0000000312",
+        "name": "pepper",
+        "grams": 7.283649
+      }
+    ],
+    "detectedPlateGroup": "dish_1564171996"
+  },
+  {
+    "id": "dish_1566851198",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 1685,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000377",
+        "name": "quinoa",
+        "grams": 161.874344
+      },
+      {
+        "ingredient_id": "ingr_0000000189",
+        "name": "vinegar",
+        "grams": 3.363364
+      },
+      {
+        "ingredient_id": "ingr_0000000152",
+        "name": "cabbage",
+        "grams": 7.961165
+      },
+      {
+        "ingredient_id": "ingr_0000000133",
+        "name": "shallots",
+        "grams": 0.809372
+      },
+      {
+        "ingredient_id": "ingr_0000000094",
+        "name": "onions",
+        "grams": 5.045045
+      },
+      {
+        "ingredient_id": "ingr_0000000126",
+        "name": "mustard",
+        "grams": 0.42042
+      },
+      {
+        "ingredient_id": "ingr_0000000031",
+        "name": "cucumbers",
+        "grams": 8.408408
+      },
+      {
+        "ingredient_id": "ingr_0000000518",
+        "name": "thyme",
+        "grams": 0.809372
+      },
+      {
+        "ingredient_id": "ingr_0000000045",
+        "name": "carrot",
+        "grams": 1.990291
+      },
+      {
+        "ingredient_id": "ingr_0000000312",
+        "name": "pepper",
+        "grams": 0.199029
+      },
+      {
+        "ingredient_id": "ingr_0000000116",
+        "name": "mayonnaise",
+        "grams": 1.592233
+      },
+      {
+        "ingredient_id": "ingr_0000000514",
+        "name": "wheat berry",
+        "grams": 7.961165
+      },
+      {
+        "ingredient_id": "ingr_0000000462",
+        "name": "pork",
+        "grams": 59.708736
+      },
+      {
+        "ingredient_id": "ingr_0000000448",
+        "name": "jalapenos",
+        "grams": 0.099515
+      },
+      {
+        "ingredient_id": "ingr_0000000036",
+        "name": "spinach (raw)",
+        "grams": 42.042042
+      },
+      {
+        "ingredient_id": "ingr_0000000520",
+        "name": "lemon juice",
+        "grams": 1.200802
+      },
+      {
+        "ingredient_id": "ingr_0000000515",
+        "name": "arugula",
+        "grams": 16.187433
+      },
+      {
+        "ingredient_id": "ingr_0000000524",
+        "name": "parsley",
+        "grams": 3.635545
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 7.934157
+      },
+      {
+        "ingredient_id": "ingr_0000000122",
+        "name": "garlic",
+        "grams": 5.263395
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 2.130811
+      },
+      {
+        "ingredient_id": "ingr_0000000457",
+        "name": "sun dried tomatoes",
+        "grams": 3.363364
+      }
+    ],
+    "detectedPlateGroup": "dish_1566851222"
+  },
+  {
+    "id": "dish_1563566810",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 749,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000126",
+        "name": "mustard",
+        "grams": 0.673854
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 11.771962
+      },
+      {
+        "ingredient_id": "ingr_0000000031",
+        "name": "cucumbers",
+        "grams": 13.477089
+      },
+      {
+        "ingredient_id": "ingr_0000000471",
+        "name": "cherry tomatoes",
+        "grams": 13.477089
+      },
+      {
+        "ingredient_id": "ingr_0000000070",
+        "name": "figs",
+        "grams": 13.477089
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 0.336927
+      },
+      {
+        "ingredient_id": "ingr_0000000189",
+        "name": "vinegar",
+        "grams": 5.390835
+      },
+      {
+        "ingredient_id": "ingr_0000000009",
+        "name": "wild rice",
+        "grams": 118.0
+      },
+      {
+        "ingredient_id": "ingr_0000000012",
+        "name": "olives",
+        "grams": 54.0
+      },
+      {
+        "ingredient_id": "ingr_0000000514",
+        "name": "wheat berry",
+        "grams": 33.009708
+      },
+      {
+        "ingredient_id": "ingr_0000000517",
+        "name": "chard",
+        "grams": 26.954178
+      },
+      {
+        "ingredient_id": "ingr_0000000036",
+        "name": "spinach (raw)",
+        "grams": 40.431267
+      }
+    ],
+    "detectedPlateGroup": "dish_1563566810"
+  },
+  {
+    "id": "dish_1566329021",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 1867,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000033",
+        "name": "bell peppers",
+        "grams": 10.186999
+      },
+      {
+        "ingredient_id": "ingr_0000000133",
+        "name": "shallots",
+        "grams": 3.868915
+      },
+      {
+        "ingredient_id": "ingr_0000000025",
+        "name": "beef",
+        "grams": 58.033726
+      },
+      {
+        "ingredient_id": "ingr_0000000122",
+        "name": "garlic",
+        "grams": 2.0374
+      },
+      {
+        "ingredient_id": "ingr_0000000189",
+        "name": "vinegar",
+        "grams": 0.096723
+      },
+      {
+        "ingredient_id": "ingr_0000000036",
+        "name": "spinach (raw)",
+        "grams": 4.0748
+      },
+      {
+        "ingredient_id": "ingr_0000000312",
+        "name": "pepper",
+        "grams": 0.490254
+      },
+      {
+        "ingredient_id": "ingr_0000000161",
+        "name": "olive oil",
+        "grams": 5.32762
+      },
+      {
+        "ingredient_id": "ingr_0000000032",
+        "name": "tomatoes",
+        "grams": 10.186999
+      },
+      {
+        "ingredient_id": "ingr_0000000011",
+        "name": "cheese pizza",
+        "grams": 89.0
+      },
+      {
+        "ingredient_id": "ingr_0000000291",
+        "name": "salt",
+        "grams": 2.542906
+      },
+      {
+        "ingredient_id": "ingr_0000000028",
+        "name": "chicken",
+        "grams": 81.495995
+      },
+      {
+        "ingredient_id": "ingr_0000000525",
+        "name": "bok choy",
+        "grams": 1.934458
+      },
+      {
+        "ingredient_id": "ingr_0000000448",
+        "name": "jalapenos",
+        "grams": 4.0748
+      },
+      {
+        "ingredient_id": "ingr_0000000016",
+        "name": "brussels sprouts",
+        "grams": 86.592865
+      },
+      {
+        "ingredient_id": "ingr_0000000094",
+        "name": "onions",
+        "grams": 6.009257
+      },
+      {
+        "ingredient_id": "ingr_0000000194",
+        "name": "fried rice",
+        "grams": 90.0
+      },
+      {
+        "ingredient_id": "ingr_0000000511",
+        "name": "spinach (cooked)",
+        "grams": 1.934458
+      },
+      {
+        "ingredient_id": "ingr_0000000513",
+        "name": "millet",
+        "grams": 28.111828
+      }
+    ],
+    "detectedPlateGroup": "dish_1566329257"
+  },
+  {
+    "id": "dish_1558720236",
+    "source": "dish_metadata_cafe1.csv",
+    "row": 90,
+    "items": [
+      {
+        "ingredient_id": "ingr_0000000054",
+        "name": "apple",
+        "grams": 143.0
+      },
+      {
+        "ingredient_id": "ingr_0000000045",
+        "name": "carrot",
+        "grams": 74.0
+      },
+      {
+        "ingredient_id": "ingr_0000000007",
+        "name": "cauliflower",
+        "grams": 57.0
+      },
+      {
+        "ingredient_id": "ingr_0000000077",
+        "name": "almonds",
+        "grams": 133.0
+      }
+    ],
+    "detectedPlateGroup": "dish_1558720236"
+  }
+]

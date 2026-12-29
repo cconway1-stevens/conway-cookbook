@@ -1,4 +1,6 @@
 import { importNutrition } from './import-nutrition.mjs';
+import { calculateReviewedImport } from './import-nutrition-review.mjs';
+import importReviews from '../data/import-nutrition-reviews.json';
 import { ingredients, type Recipe } from './recipes';
 import { nutritionInput } from './nutrition-input.mjs';
 import { reportedNutrition, reportedNutrientName } from './nutrition-creator.mjs';
@@ -56,6 +58,7 @@ type SupplementIssue = {name:string; reason:string};
 const blankPanel = (recipe: Recipe, reason: string) => ({
   kind: 'unavailable' as 'unavailable' | 'reported' | 'independent' | 'usda',
   serving: /^\d+$/.test(recipe.data.servings.trim()) ? `1 of ${recipe.data.servings.trim()} servings` : `One portion (recipe yield: ${recipe.data.servings})`,
+  servingWeightNote: undefined as string|undefined,
   rows: unavailableRows(), more: [] as { name: string; value: string }[],
   calorieSources: [] as { name: string; share: number; calories: number }[],
   mismatch: '', checks: noChecks(reason),
@@ -117,18 +120,32 @@ export function nutritionFor(recipe: Recipe) {
   // the recipe has no creator macro report. Existing reviewed USDA snapshots are
   // kept as-is until explicitly remapped.
   const newReview = ingredientReviews[recipe.id as keyof typeof ingredientReviews];
-  if(newReview || (!(recipe.id in usdaReviews) && !snapshots[`../data/nutrition/${recipe.id}.json`])){
-    const generated = newReview
+  const hasImportReview = Object.hasOwn(importReviews, recipe.id);
+  if(hasImportReview || newReview || (!(recipe.id in usdaReviews) && !snapshots[`../data/nutrition/${recipe.id}.json`])){
+    const generated = hasImportReview
+      ? calculateReviewedImport({recipeId:recipe.id,lines,yieldText,sourceUrl:recipe.data.source?.url??null,manifest:(importReviews as Record<string,unknown>)[recipe.id]})
+      : newReview
       ? (!('source' in newReview) || !newReview.source || newReview.source===recipe.data.source?.url
         ? generateReviewedNutrition({lines,yieldText,review:newReview,data:ingredientSources}) : null)
       : importNutrition({lines,yieldText});
     if (!generated || !('nutrients' in generated) || !generated.nutrients) {
       return blankPanel(recipe,generated?.reason ?? 'Review the changed recipe source or ingredient list.');
     }
-    if (!generated.parts.length) return blankPanel(recipe,'No reliable food matches. Confirm edible weights, food state and product labels.');
+    if (!generated.parts.length) return {
+      ...blankPanel(recipe,'No reliable food matches. Confirm edible weights, food state and product labels.'),
+      supplementIssues: generated.omissions.map(i=>({name:i.line,reason:i.reason})),
+      unresolved: generated.omissions.map(i=>({line:i.line,reason:i.reason})),
+    };
     if('nutrients' in generated){
       const panel=blankPanel(recipe,generated.assumptions);
-      return {...panel,kind:'usda' as const,supplementParts:generated.parts as SupplementPart[],
+      const servingWeightNote = 'servingGrams' in generated && typeof generated.servingGrams === 'number'
+        ? 'yieldEvidence' in generated && generated.yieldEvidence && typeof generated.yieldEvidence === 'object' && 'kind' in generated.yieldEvidence && generated.yieldEvidence.kind === 'caller-supplied-finished-weight'
+          ? `Prepared serving weight: ${generated.servingGrams} g (caller-supplied measurement).`
+          : `Reference serving weight: ${generated.servingGrams} g (moisture scenario; actual prepared weight not measured).`
+        : undefined;
+      return {...panel,kind:'usda' as const,serving:`1 of ${generated.portions} servings`,servingWeightNote,supplementParts:generated.parts as SupplementPart[],
+        unresolved:generated.omissions.map(i=>({line:i.line,reason:i.reason})),
+        sources:[...new Set<string>(generated.parts.map(p=>p.source))].map(url=>({name:'Ingredient source',url})),
         supplementIssues:[...Object.entries(generated.nutrients).flatMap(([name,v])=>v.unknown.length?[{name,reason:v.unknown.join('; ')}]:[]),...generated.omissions.map(i=>({name:i.line,reason:i.reason}))],
         rows:labelNutrients.map(({name,source,unit,indent,daily})=>{
           const est=generated.nutrients[source??name];
@@ -267,7 +284,7 @@ export function nutritionFor(recipe: Recipe) {
   } else checks.push({ name: 'Each ingredient looks right for its amount', status: 'skip', detail: 'Needs the per-ingredient breakdown, saved on the next nutrition run.' });
 
   return {
-    kind: 'independent' as const, serving, rows, more, calorieSources, mismatch, checks, alternatives: [] as PortionEstimate[], reviewParts: [] as USDAReviewPart[], omitted: [] as USDAReviewIssue[], unresolved: [] as USDAReviewIssue[], supplementParts: [] as SupplementPart[], supplementIssues: [] as SupplementIssue[],
+    kind: 'independent' as const, serving, servingWeightNote: undefined as string|undefined, rows, more, calorieSources, mismatch, checks, alternatives: [] as PortionEstimate[], reviewParts: [] as USDAReviewPart[], omitted: [] as USDAReviewIssue[], unresolved: [] as USDAReviewIssue[], supplementParts: [] as SupplementPart[], supplementIssues: [] as SupplementIssue[],
     caloricBreakdown: snapshot.caloricBreakdown,
     // Package-style lines, estimated from the recipe itself.
     statement: ingredientStatement(lines),

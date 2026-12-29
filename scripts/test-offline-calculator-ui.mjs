@@ -1,0 +1,66 @@
+// Actual offline calculator entry point; exercises manual identity/quantity
+// confirmation, rejection/recovery, and the exported JSON evidence.
+import assert from 'node:assert/strict';
+import {mkdtempSync,readFileSync,rmSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import path from 'node:path';
+import {pathToFileURL} from 'node:url';
+import {execFileSync} from 'node:child_process';
+const temp=mkdtempSync(path.join(tmpdir(),'nutrition-offline-qa-'));
+let browser;
+try{
+ const file=path.join(temp,'nutrition.html');
+ execFileSync(process.execPath,['scripts/build-nutrition-tool.mjs',file],{stdio:'inherit'});
+ const {chromium}=await import(process.env.PLAYWRIGHT_MODULE||'playwright');
+ browser=await chromium.launch({headless:true,...(process.env.CHROME_PATH?{executablePath:process.env.CHROME_PATH}:{}),...(process.env.PRINT_NO_SANDBOX==='1'?{args:['--no-sandbox']}: {})});
+ const page=await browser.newPage({acceptDownloads:true,viewport:{width:390,height:844}});
+ const errors=[];page.on('pageerror',e=>errors.push(String(e)));
+ await page.goto(pathToFileURL(file).href);
+ await page.locator('#servings').fill('4');
+ await page.locator('#lines').fill('100 g olive oil\n200 g dry enriched pasta');
+ await page.locator('#calc').click();
+ const exportResult=async()=>{
+  const download=page.waitForEvent('download');await page.locator('#save').click();const d=await download;
+  const dest=path.join(temp,'export.json');await d.saveAs(dest);return JSON.parse(readFileSync(dest,'utf8'));
+ };
+ let report=await exportResult();assert.equal(report.result.nutrients.Calories.low,406.5);assert.equal(report.confirmedMatches,undefined);
+ await page.locator('#confirm-matches').check();report=await exportResult();assert.equal(report.confirmedMatches.length,2);assert.equal(report.confirmedMatches[0].foodId,'171413');
+ assert.equal(report.result.omissions.length,0);
+ await page.locator('#servings').fill('1');
+ await page.locator('#lines').fill('58 g Boursin Garlic & Fine Herbs Cheese\n2 cups Swanson Unsalted Chicken Broth');
+ await page.locator('#calc').click();report=await exportResult();
+ assert.equal(report.result.nutrients.Calories.low,260);
+ assert.equal(report.result.parts[1].grams,null);
+ assert.match(report.result.parts[0].source,/boursin/);
+ assert.match(await page.locator('#detail').innerText(),/Exact reviewed manufacturer product/);
+ await page.locator('#servings').fill('2');
+ await page.locator('#lines').fill('canned corn, drained\n100 g tempeh');
+ await page.locator('#calc').click();
+ const first=page.locator('#detail article').first();
+ const second=page.locator('#detail article').nth(1);
+ assert.match(await second.innerText(),/Conditional food identity/);
+ assert.equal(await second.locator('select').first().inputValue(),'');
+ await first.locator('summary').click();
+ await first.getByLabel('Food name or FDC ID').fill('169214');
+ await first.getByLabel('Matching foods').selectOption('169214');
+ assert.equal(await first.getByRole('button',{name:'Use selection'}).isEnabled(),false);
+ await first.getByLabel('Amount eaten in the whole recipe (g)').fill('250');
+ await first.getByLabel('Measured state (optional)').selectOption('drained-edible');
+ assert.equal(await first.getByRole('button',{name:'Use selection'}).isEnabled(),false);
+ await first.getByLabel('How was the weight measured?').fill('Kitchen scale after draining');
+ await first.getByLabel('Evidence or source (e.g. kitchen scale reading)').fill('Measured on test scale');
+ await first.getByLabel('Initial weight before draining/cooking (g, optional)').fill('100');
+ await first.getByRole('button',{name:'Use selection'}).click();
+ assert.match(await first.getByRole('alert').innerText(),/Invalid or conflicting quantity evidence/);
+ await first.getByLabel('Initial weight before draining/cooking (g, optional)').fill('400');
+ await first.getByRole('button',{name:'Use selection'}).click();
+ assert.match(await page.locator('#detail article').first().innerText(),/Measured drained-edible/);
+ report=await exportResult();assert.equal(report.confirmedMatches,undefined);
+ assert.equal(report.result.omissions.length,1);assert.equal(report.result.omissions[0].line,'100 g tempeh');
+ assert.equal(report.result.nutrients.Calories.status,'partial');
+ const part=report.result.parts[0];assert.equal(part.grams,250);assert.equal(String(part.foodId),'169214');
+ assert.equal(part.quantityEvidence.state,'drained-edible');assert.equal(part.quantityEvidence.inputGrams,400);
+ assert.ok(part.quantityEvidence.source.includes('Measured'));
+ assert.deepEqual(errors,[]);
+ console.log('PASS offline calculator: exact estimate, confirmed-source export, exact brands, conditional hold, invalid measurement recovery, measured grams, unknown-preserving JSON export.');
+}finally{if(browser)await browser.close();rmSync(temp,{recursive:true,force:true});}
